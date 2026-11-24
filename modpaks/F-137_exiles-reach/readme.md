@@ -73,9 +73,9 @@
    --directory DarkmaulCitadel --name "Darkmaul Citadel" --tele-base 22360 --dungeon 2175 721.7 -1838.4`
 4. Art: `python -I tools/models/mop_assets.py modpaks/F-137_exiles-reach <stage> --common-out <WHE-common>/patch-ER.MPQ
    --version 12.1.5.70961 --tiles <tiles> --fetch --convert --install` (the dungeon's with `--tiles <dungeon tiles>`).
-   The ships' decks: `python -I tools/models/wmo_collide_detail.py <WHE-common>/patch-ER.MPQ/world/wmo/zuldazar/forsaken/
-   8fk_forsaken_shiplarge04.wmo <WHE-common>/patch-ER.MPQ/world/wmo/expansion08/human/9hu_human_shiplarge01.wmo`
-   (retail's render-only "detail" triangles, the planks too, made solid: the 3.3.5a client let players fall through)
+   Solid floors: `python -I tools/models/wmo_collide_detail.py <every root .wmo in patch-ER.MPQ>` (retail flags most
+   visible triangles, floors and the ships' decks too, "detail", which 3.3.5a's movement collision skips: players
+   fell through Darkmaul Citadel's floors and the ships' decks)
 5. World map: `python -I tools/models/retail_map_art.py <csv> 1409 ExilesReach <art>` (a scratch folder: the
    retail tiles are only the fog's source), then `python -I tools/models/retail_map_fog.py
    <art>/Interface/WorldMap/ExilesReach <tiles> modpaks/F-137_exiles-reach <WHE-common>/patch-ER.MPQ --uimap 1409

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Make a retail WMO's rendered "detail" triangles solid for the 3.3.5a client (F-137's ships).
+"""Make a retail WMO's rendered "detail" triangles solid for the 3.3.5a client (F-137's WMOs).
 
   python -I wmo_collide_detail.py ROOT_WMO...
 
-The 3.3.5a client collides with a triangle when its MOPY flags have F_COLLISION (0x08), or F_RENDER (0x20) without
-F_DETAIL (0x04). Retail flags most of a ship's visible geometry, the deck planks included, render + detail (0x24 /
-0x64), so a player standing on the Exile's Reach ships fell through the deck. This clears F_DETAIL on every rendered
+Player movement queries WMOs with an ignore mask of 0x84 (CMovement_C::GetFacetQueryFlags 0x100111 through
+CMapObj::CreateWmoIgnoreFlags), so a triangle whose MOPY flags have F_DETAIL (0x04) never stops a player. Retail flags
+most visible geometry render + detail (0x24 / 0x64), floors included: players fell through Darkmaul Citadel's floors
+and the Exile's Reach ships' decks. This clears F_DETAIL on every rendered
 triangle in the root's groups (<root>_NNN.wmo, the _lodN groups too). The BSP (MOBN / MOBR) already lists every
 triangle, so nothing else changes. Safe to rerun."""
 import glob, struct, sys
