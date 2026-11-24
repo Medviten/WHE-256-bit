@@ -20,7 +20,7 @@ don't link it: D: is a USB disk enclosure, and reading the art through a link ma
 Without flags it only reports what is missing and what the listfile can't name. --no-doodads leaves out the M2 doodads
 (the tiles' MMDX and the WMOs' doodad sets), for terrain textures and WMOs only.
 """
-import argparse, glob, os, re, shutil, subprocess, sys, time
+import argparse, glob, os, re, shutil, subprocess, sys, time, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -167,6 +167,14 @@ def patient_get(url, tries=10):
     for n in range(tries):
         try:
             return get(url)
+        except urllib.error.HTTPError as e:
+            if 400 <= e.code < 500:  # wago won't serve this file (seen: 400 for one of Draenor's); retrying can't help
+                print("%s: HTTP %d, skipped" % (url, e.code), flush=True)
+                return None
+            if n + 1 == tries:
+                raise
+            print("network error (%s), retrying in 60 s" % e, flush=True)
+            time.sleep(60)
         except OSError as e:
             if n + 1 == tries:
                 raise

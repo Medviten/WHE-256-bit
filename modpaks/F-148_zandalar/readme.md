@@ -6,7 +6,7 @@
   `D:\WoW\Continent Maps\5. Kul Tiras, Zandalar (kultiras, zandalar) - Stable-ish`)
 - One zone, "Zandalar" (area 61148), covering the whole map: zone text, exploration (area bit 4091) and flying (F-006's flags)
 - `.tele` targets from TrinityCore's retail TDB (24), e.g. `.tele Zuldazar`, `.tele TempleOfAkunda`, `.tele Ataldazar`
-- Terrain, its textures and the WMOs (buildings) in the tiles; no doodads (trees, rocks, props), creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
 
 ### Setup
 - Client: WHE-common's `patch-Zandalar.MPQ` (tiles in `World/Maps/Zandalar`, terrain textures and WMOs). Copy it into the client's
@@ -19,9 +19,10 @@
 ### Considerations
 - Art: retail 12.1.5.70961's terrain textures and WMOs, fetched and converted with
   `python -I tools/models/mop_assets.py modpaks/F-148_zandalar <stage> --common-out <WHE-common>/patch-Zandalar.MPQ --version 12.1.5.70961
-  --tiles <WHE-common>/patch-Zandalar.MPQ/World/Maps/<dir> --no-doodads --fetch --convert`, then
-  `tools/models/wmo_mop_fixups.py <stage>-out`, then the first command again with `--install`. Doodads are left out (`--no-doodads`): without them the
-  ground is bare apart from the buildings, and the WMOs' own doodad sets point at models no client has
+  --tiles <WHE-common>/patch-Zandalar.MPQ/World/Maps/<dir> --fetch --convert`, then
+  `tools/models/wmo_mop_fixups.py <stage>-out`, then the first command again with `--install`; then
+  `mop_m2_env.py` and `mop_m2_nobatch.py` over the patch folder (glow layers, doodad flicker), as for F-134.
+  The client needs the WMO scale support (wowdecomp-256-bit's CMap::CreateMapObjDef): many retail placements are scaled.
 - The tiles were checked on 2026-11-22: every MCIN/MCNK/MHDR offset is sound, and retail's .tele heights match the
   ground within a few yards wherever they stand on terrain; targets on buildings' floors were left out
 - Retail's area ids are replaced by the one zone in the shipped tiles (`tools/models/adt_set_area.py 61148`); there aren't

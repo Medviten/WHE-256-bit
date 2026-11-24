@@ -16,8 +16,13 @@ Groups whose liquid id isn't in the stock LiquidType.dbc (retail's, e.g. 940 8XP
 is over that water (CMapObjGroup::QueryLiquid reads the missing record's flags). They get the stock WMO liquid of the
 same kind, from retail 12.1.5's LiquidType (sound bank and material); retail's fog volumes, which stock has no liquid
 for, get WMO Water with every MLIQ tile marked empty (flags 0xF), so no water is drawn or swum in. Other unknown ids get
-WMO Water. Safe to rerun."""
-import glob, os, struct, sys
+WMO Water.
+
+Legion+ render batches (MOBA) keep their material id as a uint16 at 0x0A, flag 0x02 set, and leave the int16 bounding
+box (0x00-0x0B) zero; the 3.3.5 client reads the material from byte 0x17 (so every batch drew material 0, one texture
+over a whole building) and culls batches by that box. Such batches get the material at 0x17, flag 0x02 cleared and a
+box around their vertices (MOVI/MOVT). Material ids above 255 can't fit and are reported. Safe to rerun."""
+import glob, math, os, struct, sys
 
 LIMIT = 128
 RIVER, WMO_WATER = (1, 5), 13
@@ -57,6 +62,28 @@ def patch(path):
                     d[i] |= 0xF
             struct.pack_into('<I', d, p + 8 + 0x34, RETAIL.get(liquid, WMO_WATER))
             changed += 1
+        sub = {bytes(st): (sp + 8, sn) for st, sp, sn in chunks(d, p + 8 + 0x44, p + 8 + n)}
+        if b'ABOM' in sub:
+            bo, bn = sub[b'ABOM']
+            for b in range(bo, bo + bn - 23, 24):
+                # A batch with flag 0x02 and a real box (ER's npedungeon_spiderdungeon02, brokenboataft02) has its
+                # box's max Z at 0x0A, not a material: reading it as one gave ids past MOMT and crashed the client.
+                if not d[b + 22] & 0x2 or any(d[b:b + 10]):
+                    continue
+                mat = struct.unpack_from('<H', d, b + 0x0A)[0]
+                if mat > 255:
+                    print('%s: batch material %d > 255, left as is' % (path, mat))
+                    continue
+                start, count = struct.unpack_from('<IH', d, b + 12)
+                io, vo = sub[b'IVOM'][0], sub[b'TVOM'][0]
+                idx = struct.unpack_from('<%dH' % count, d, io + start * 2)
+                pts = [struct.unpack_from('<3f', d, vo + i * 12) for i in idx] or [(0.0, 0.0, 0.0)]
+                lo = [max(-32768, math.floor(min(q[a] for q in pts))) for a in range(3)]
+                hi = [min(32767, math.ceil(max(q[a] for q in pts))) for a in range(3)]
+                struct.pack_into('<6h', d, b, *lo, *hi)
+                d[b + 22] &= ~0x2 & 0xFF
+                d[b + 23] = mat
+                changed += 1
         if not struct.unpack_from('<I', d, p + 16)[0] & 0x8:
             continue
         for st, sp, sn in chunks(d, p + 8 + 0x44, p + 8 + n):
@@ -77,7 +104,7 @@ def main():
     for x in sys.argv[1:]:
         files += glob.glob(os.path.join(x, '**', '*_[0-9][0-9][0-9].wmo'), recursive=True) if os.path.isdir(x) else [x]
     n = sum(patch(f) for f in files)
-    print('fixed %d vertex colour sets and WMO waters in %d group files' % (n, len(files)))
+    print('fixed %d vertex colour sets, WMO waters and batches in %d group files' % (n, len(files)))
 
 
 if __name__ == '__main__':
