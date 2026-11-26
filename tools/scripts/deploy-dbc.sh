@@ -352,6 +352,35 @@ else
 fi
 
 ###############################################################################
+# Build the realm's part of the Questie-X-WHE addon
+###############################################################################
+
+# build-dbc.sh exports the world DB's quests, creatures and gameobjects
+# (questie_world.tsv in REMOTE_CSV_DIR); questie_whe.py turns them and the
+# realm's DBCs just synced into Realm-<tag>.lua of the client's Questie-X-WHE,
+# keeping the other realms' files. Only where Questie-X is installed. Not fatal:
+# the addon is optional, the DBCs are already deployed.
+QUESTIE_ADDONS="${LOCAL_DATA_DIR:+$LOCAL_DATA_DIR/../Interface/AddOns}"
+if [[ -n "${QUESTIE_STOCK_DBC:-}" && -n "$QUESTIE_ADDONS" && -d "$QUESTIE_ADDONS/Questie-X" \
+      && -n "$CLIENT_TAG" && -n "${LOCAL_SOURCE_DIR:-}" && -n "${REMOTE_CSV_DIR:-}" ]]; then
+    echo
+    if rsync -az -e "ssh -o ControlPath=$CONTROL_PATH" \
+        "$SSH_HOST:$REMOTE_CSV_DIR/questie_world.tsv" "$TMP_DIR/" 2>/dev/null; then
+        echo "Building Questie-X-WHE for $CLIENT_TAG..."
+        python3 "$LOCAL_SOURCE_DIR/tools/questie/questie_whe.py" "$QUESTIE_STOCK_DBC" \
+            "$QUESTIE_ADDONS/Questie-X-WHE" --realm "$CLIENT_TAG=$LOCAL_DBFILES_CLIENT" \
+            --world "$TMP_DIR/questie_world.tsv" \
+            || echo "WARNING: Questie-X-WHE build failed; the addon keeps its previous files." >&2
+    else
+        echo "No questie_world.tsv from the build: Questie-X-WHE not updated."
+    fi
+else
+    echo
+    echo "Skipping Questie-X-WHE: needs QUESTIE_STOCK_DBC, LOCAL_DATA_DIR with Questie-X installed, a realm tag,"
+    echo "LOCAL_SOURCE_DIR and REMOTE_CSV_DIR."
+fi
+
+###############################################################################
 # Clean up the remote export directory
 ###############################################################################
 

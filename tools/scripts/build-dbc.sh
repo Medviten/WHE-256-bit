@@ -187,6 +187,12 @@ MINIMAP_TRS="${MINIMAP_TRS:-$SERVER_DBC/md5translate.trs}"
 # (WHE-common's modpaks/<name>/) into the realm's client patch.
 MODPAK_LIST="${MODPAK_LIST:-$SERVER_DBC/modpaks.txt}"
 
+# Where the world DB's quests, creatures and gameobjects are exported for the
+# Questie-X-WHE addon (tools/questie/questie_world.sql, next to $MODPAKS; needs
+# WORLD_DATABASE and the 256-bit quest_template). deploy-dbc.sh fetches it and
+# builds the addon. Set it empty to skip the export.
+QUESTIE_WORLD_TSV="${QUESTIE_WORLD_TSV-$SERVER_DBC/questie_world.tsv}"
+
 # Optional: apply extra per-modpak SQL to additional databases (e.g. your
 # worldserver DB), using the same single-connection + config.sql approach
 # as the DBC build. EXTRA_SQL_DATABASES and EXTRA_SQL_PATTERNS are
@@ -1288,6 +1294,19 @@ if [[ -n "$WORLD_DATABASE" ]]; then
     # Header line plus one race ID per line (the client skips the header).
     mysql_cmd -B "$WORLD_DATABASE" -e "SELECT race AS RaceID FROM player_race_template WHERE shapeshift_skin_color = 1 ORDER BY race" \
         > "$SKIN_COLOR_RACES_CSV"
+
+    QUESTIE_WORLD_SQL="$MODPAKS/../tools/questie/questie_world.sql"
+    if [[ -n "$QUESTIE_WORLD_TSV" && -f "$QUESTIE_WORLD_SQL" ]]; then
+        echo "Exporting quests, creatures and gameobjects for Questie-X-WHE to $QUESTIE_WORLD_TSV..."
+        # Non-fatal: the addon is optional, a failed export must not fail the DBC build. A partial file is removed,
+        # so deploy-dbc.sh keeps the addon's previous world data instead of building from it.
+        if ! mysql_cmd -B "$WORLD_DATABASE" < "$QUESTIE_WORLD_SQL" > "$QUESTIE_WORLD_TSV.tmp"; then
+            echo "WARNING: Questie-X-WHE export failed; the addon keeps its previous world data." >&2
+            rm -f -- "$QUESTIE_WORLD_TSV.tmp" "$QUESTIE_WORLD_TSV"
+        else
+            mv -- "$QUESTIE_WORLD_TSV.tmp" "$QUESTIE_WORLD_TSV"
+        fi
+    fi
 else
     echo
     echo "Skipping player_shapeshift_model and skin color races CSV exports: WORLD_DATABASE is not set."

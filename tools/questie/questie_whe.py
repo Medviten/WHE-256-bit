@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Build the Questie-X-WHE addon: the world maps and area names a WHE realm adds or moves, for Questie-X.
 
-  python questie_whe.py STOCK_DBC_DIR OUT_DIR --realm NAME=DBC_DIR [--realm NAME=DBC_DIR ...]
+  python questie_whe.py STOCK_DBC_DIR OUT_DIR --realm NAME=DBC_DIR [--realm NAME=DBC_DIR ...] [--world TSV]
 
 STOCK_DBC_DIR: stock 3.3.5a DBCs (References/original-client-dbc), what Questie-X's own map data matches.
-DBC_DIR: a realm's built client DBCs (the client's Data/patch-A.<realm>.MPQ/DBFilesClient after deploy-dbc.sh).
-NAME: the realm name as GetRealmName() returns it ("War", "256-bit"); the addon picks the matching set, or the first.
-OUT_DIR: the addon folder, e.g. <client>/Interface/AddOns/Questie-X-WHE (Questie-X-WHE.toc, Data.lua, Plugin.lua).
+DBC_DIR: a realm's built client DBCs (the client's Data/patch-WHE.<realm>.MPQ/DBFilesClient after deploy-dbc.sh).
+NAME: the realm name as GetRealmName() returns it, case ignored ("war", "256-bit"); the addon picks the matching set,
+or the first.
+OUT_DIR: the addon folder, e.g. <client>/Interface/AddOns/Questie-X-WHE: Questie-X-WHE.toc, Plugin.lua and one
+Realm-<name>.lua per realm. Realm files of realms not given are kept (deploy-dbc.sh runs this for one realm at a time).
 
 Per realm, from WorldMapArea (only maps on open-world continents, whole-zone maps without dungeon floors, with bounds):
 - moved: stock rows moved to another map (OA's Azuremyst, Eversong, ...), keyed by GetCurrentMapAreaID() (id + 1):
@@ -14,7 +16,11 @@ Per realm, from WorldMapArea (only maps on open-world continents, whole-zone map
 - zones: rows stock lacks: the same plus {area id, name, map type (2 continent, 3 zone)}; stock rows that kept their
   map but changed bounds too, with a 9th value, true: for the player's position only
 - areas: AreaTable rows stock lacks: {map, name}
-Plugin.lua (next to this script) applies them; see its header. Rerun after the realm's DBCs change."""
+Plugin.lua (next to this script) applies them; see its header. Rerun after the realm's DBCs change.
+
+--world TSV (questie_world.sql's output; one --realm only) adds QuestieWHE_DB to the realm's file: Questie-X DB entries
+for the quests, NPCs, objects and items of the new zones (NPCs/objects spawned there, quests they start or end or
+sorted there, and what those quests need), with every spawn, also in stock zones, converted to zone percent."""
 import argparse, os, shutil, struct, sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "races"))
@@ -26,8 +32,6 @@ TOC = """## Interface: 30300
 ## Dependencies: Questie-X
 ## OptionalDeps: Questie-X-WotLKDB
 
-Data.lua
-Plugin.lua
 """
 
 
@@ -40,7 +44,7 @@ def num(x):
 
 
 def lua_str(s):
-    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n").replace("\r", "\\r") + '"'
 
 
 def bounds(r):
@@ -72,6 +76,253 @@ def realm_data(stock_dir, dbc_dir):
     return moved, zones, areas
 
 
+def read_world(path):
+    """questie_world.sql's batch output: {tag: [row dict, ...]}, values as text (None for NULL)."""
+    esc = {"n": "\n", "t": "\t", "0": "\0", "\\": "\\"}
+
+    def unescape(v):
+        if v == "NULL":
+            return None
+        out, i = [], 0
+        while i < len(v):
+            if v[i] == "\\" and i + 1 < len(v):
+                out.append(esc.get(v[i + 1], v[i + 1]))
+                i += 2
+            else:
+                out.append(v[i])
+                i += 1
+        return "".join(out)
+
+    tables, cols = {}, None
+    with open(path, encoding="utf-8", newline="\n") as fh:  # quest texts hold raw \r, which mysql -B doesn't escape
+        for line in fh:
+            parts = line.rstrip("\n").split("\t")
+            if parts[0] == "t":
+                cols = parts[1:]
+                continue
+            tables.setdefault(parts[0], []).append(dict(zip(cols, (unescape(v) for v in parts[1:]))))
+    return tables
+
+
+def race_mask(words):
+    """The 4x64-bit mask as one Lua number, or 0 (no filter) when a double can't hold it exactly."""
+    mask = sum(int(w or 0) << (64 * i) for i, w in enumerate(words))
+    if mask == 0:
+        return 0
+    low = (mask & -mask).bit_length() - 1
+    # shortcut: masks wider than 53 bits (low and >53 races together) show for every race; needs a Questie-X
+    # HasRequiredRace that takes several words
+    return mask if mask >> low < 1 << 53 else 0
+
+
+def zone_rects(stock_dir, dbc_dir, zones):
+    """Per map: [(area id, bounds)] for every open-world zone map, smallest first; the bounds Questie uses for it."""
+    wma, maps = Dbc(os.path.join(dbc_dir, "WorldMapArea.dbc")), Dbc(os.path.join(dbc_dir, "Map.dbc"))
+    st_wma = Dbc(os.path.join(stock_dir, "WorldMapArea.dbc"))
+    rects = {}
+    for i, r in wma.rows.items():
+        m = maps.get(r[1])
+        b = bounds(r)
+        if not r[2] or not m or m[2] != 0 or r[9] or b[0] <= 0 or b[1] <= 0:
+            continue
+        z = zones.get(i + 1)
+        if z and len(z) > 8:  # player-position-only entry: spawns stay on the stock bounds
+            b = bounds(st_wma.get(i))
+        rects.setdefault(r[1], []).append((r[2], b))
+    for v in rects.values():
+        v.sort(key=lambda e: e[1][0] * e[1][1])
+    return rects
+
+
+def locate(rects, m, zone_id, x, y):
+    """(area id, x%, y%) of a world position, or None outside every zone map."""
+    cands = rects.get(m, [])
+    if zone_id:
+        cands = [e for e in cands if e[0] == zone_id] + [e for e in cands if e[0] != zone_id]
+    for area, (w, h, left, top) in cands:
+        px, py = (left - y) / w * 100, (top - x) / h * 100
+        if 0 <= px <= 100 and 0 <= py <= 100:
+            return area, round(px, 2), round(py, 2)
+    return None
+
+
+def world_data(tables, rects, new_areas, faction_tpl):
+    """Questie-X DB entries (positional, in its key order) for the quests, NPCs, objects and items of the new zones."""
+    def spawns_of(rows):
+        out = {}
+        for r in rows:
+            hit = locate(rects, int(r["map"]), int(r["zoneId"] or 0), float(r["position_x"]), float(r["position_y"]))
+            if hit:
+                pts = out.setdefault(hit[0], [])
+                if (hit[1], hit[2]) not in pts:
+                    pts.append((hit[1], hit[2]))
+        return out
+
+    def by(tag, key):
+        out = {}
+        for r in tables.get(tag, []):
+            out.setdefault(int(r[key]), []).append(r)
+        return out
+
+    c_spawn, g_spawn = by("c", "id"), by("g", "id")
+    ct = {int(r["entry"]): r for r in tables.get("ct", [])}
+    gt = {int(r["entry"]): r for r in tables.get("gt", [])}
+    items = {int(r["entry"]): r for r in tables.get("i", [])}
+    quests = {int(r["ID"]): r for r in tables.get("q", [])}
+    rel = {tag: [(int(r["id"]), int(r["quest"])) for r in tables.get(tag, [])] for tag in ("cs", "ce", "gs", "ge")}
+
+    c_where = {e: spawns_of(rows) for e, rows in c_spawn.items()}
+    g_where = {e: spawns_of(rows) for e, rows in g_spawn.items()}
+    npcs = {e for e, s in c_where.items() if new_areas & s.keys() and e in ct}
+    objs = {e for e, s in g_where.items() if new_areas & s.keys() and e in gt}
+
+    qids = {q for e, q in rel["cs"] + rel["ce"] if e in npcs} | {q for e, q in rel["gs"] + rel["ge"] if e in objs}
+    qids |= {i for i, r in quests.items() if int(r["QuestSortID"]) in new_areas}
+    qids &= quests.keys()
+
+    def objectives(r):
+        cre, obj = [], []
+        for n in range(1, 5):
+            v, text = int(r[f"RequiredNpcOrGo{n}"]), r[f"ObjectiveText{n}"] or None
+            if v > 0:
+                cre.append((v, text))
+            elif v < 0:
+                obj.append((-v, text))
+        its = [int(r[f"RequiredItemId{n}"]) for n in range(1, 7) if int(r[f"RequiredItemId{n}"])]
+        return cre, obj, its
+
+    killers = {}
+    for e, r in ct.items():
+        for k in ("KillCredit1", "KillCredit2"):
+            if int(r[k] or 0):
+                killers.setdefault(int(r[k]), []).append(e)
+
+    excl = {}
+    for i, r in quests.items():
+        g = int(r["ExclusiveGroup"] or 0)
+        if g > 0:
+            excl.setdefault(g, []).append(i)
+
+    item_start = {int(r["startquest"]): int(e) for e, r in items.items() if int(r["startquest"] or 0)}
+    quest_db, related = {}, {}
+    for i in sorted(qids):
+        r = quests[i]
+        cre, obj, its = objectives(r)
+        for e, _ in cre:
+            npcs.update(k for k in [e] + killers.get(e, []) if k in ct)
+        objs.update(e for e, _ in obj if e in gt)
+        for it in its:
+            related.setdefault(it, []).append(i)
+        starters = [[e for e, q in rel["cs"] if q == i], [e for e, q in rel["gs"] if q == i],
+                    [item_start[i]] if i in item_start else []]
+        enders = [[e for e, q in rel["ce"] if q == i], [e for e, q in rel["ge"] if q == i]]
+        npcs.update(e for e in starters[0] + enders[0] if e in ct)
+        objs.update(e for e in starters[1] + enders[1] if e in gt)
+        kill = [([e] + killers[e], e, t) for e, t in cre if e in killers]
+        plain = [(e, t) for e, t in cre if e not in killers]
+        rep = (int(r["RequiredFactionId1"]), int(r["RequiredFactionValue1"])) if int(r["RequiredFactionId1"]) else None
+        level, minlevel = int(r["QuestLevel"]), int(r["MinLevel"])
+        skill = (int(r["RequiredSkillID"] or 0), int(r["RequiredSkillPoints"] or 0))
+        minrep = (int(r["RequiredMinRepFaction"] or 0), int(r["RequiredMinRepValue"] or 0))
+        maxrep = (int(r["RequiredMaxRepFaction"] or 0), int(r["RequiredMaxRepValue"] or 0))
+        prev, nxt = int(r["PrevQuestID"] or 0), int(r["RewardNextQuest"] or 0)
+        g = int(r["ExclusiveGroup"] or 0)
+        quest_db[i] = [
+            r["LogTitle"] or f"Quest {i}",
+            [s or None for s in starters] if any(starters) else None,
+            [s or None for s in enders] if any(enders) else None,
+            minlevel,
+            level if level > 0 else max(minlevel, 1),
+            race_mask([r["AllowableRaces"], r["AllowableRaces_2"], r["AllowableRaces_3"], r["AllowableRaces_4"]]),
+            int(r["AllowableClasses"] or 0),
+            [r["LogDescription"]] if r["LogDescription"] else None,
+            None,  # triggerEnd: exploration objectives need areatrigger data, not exported
+            [plain or None, obj or None, [(it,) for it in its] or None, rep, kill or None]
+            if plain or obj or its or rep or kill else None,
+            int(r["StartItem"]) or None,
+            None,
+            [prev] if prev > 0 else None,
+            None,
+            None,
+            [q for q in excl.get(g, []) if q != i] or None,
+            int(r["QuestSortID"]),
+            skill if skill[0] else None,
+            minrep if minrep[0] else None,
+            maxrep if maxrep[0] else None,
+            None,
+            nxt or None,
+            int(r["Flags"]),
+            int(r["SpecialFlags"] or 0),
+        ]
+
+    def side(tpl_id):
+        ft = faction_tpl.get(tpl_id)
+        if not ft:
+            return "AH"
+        hostile = ft[5]
+        return ("" if hostile & 3 else "A") + ("" if hostile & 5 else "H") or None
+
+    starts = lambda tag, e: sorted({q for x, q in rel[tag] if x == e}) or None  # noqa: E731
+    npc_db = {}
+    for e in sorted(npcs):
+        r, s = ct[e], c_where.get(e, {})
+        npc_db[e] = [r["name"], 0, 0, int(r["minlevel"]), int(r["maxlevel"]), int(r["rank"]), s or None, None,
+                     max(s, key=lambda a: len(s[a])) if s else 0, starts("cs", e), starts("ce", e),
+                     int(r["faction"]), side(int(r["faction"])), r["subname"] or None, int(r["npcflag"])]
+    obj_db = {}
+    for e in sorted(objs):
+        r, s = gt[e], g_where.get(e, {})
+        obj_db[e] = [r["name"], starts("gs", e), starts("ge", e), s or None,
+                     max(s, key=lambda a: len(s[a])) if s else 0]
+
+    loot_c, loot_g = by("cl", "Item"), by("gl", "Item")
+    by_lootid = {}
+    for e, r in ct.items():
+        if int(r["lootid"] or 0):
+            by_lootid.setdefault(int(r["lootid"]), []).append(e)
+    chest = {}
+    for e, r in gt.items():
+        if int(r["type"]) == 3 and int(r["Data1"] or 0):
+            chest.setdefault(int(r["Data1"]), []).append(e)
+    item_db = {}
+    for it in sorted(set(related) | {q[10] for q in quest_db.values() if q[10]}):
+        r = items.get(it)
+        if not r:
+            continue
+        drops = sorted({c for l in loot_c.get(it, []) for c in by_lootid.get(int(l["Entry"]), [])})
+        odrops = sorted({g for l in loot_g.get(it, []) for g in chest.get(int(l["Entry"]), [])})
+        item_db[it] = [r["name"], drops or None, odrops or None, None, int(r["startquest"] or 0) or None, None,
+                       int(r["Flags"]), None, int(r["ItemLevel"]), int(r["RequiredLevel"]), None, int(r["class"]),
+                       int(r["subclass"]), None, sorted(related.get(it, [])) or None, None]
+    return {"QUEST": quest_db, "NPC": npc_db, "OBJECT": obj_db, "ITEM": item_db}
+
+
+def lua(v):
+    if v is None:
+        return "nil"
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, str):
+        return lua_str(v)
+    if isinstance(v, float):
+        return num(v)
+    if isinstance(v, int):
+        return str(v)
+    if isinstance(v, dict):
+        return "{" + ",".join(f"[{k}]={lua(x)}" for k, x in v.items()) + "}"
+    return "{" + ",".join(lua(x) for x in v) + "}"
+
+
+def emit_world(name, db):
+    out = [f"QuestieWHE_DB[{lua_str(name)}] = {{"]
+    for kind, entries in db.items():
+        out.append(f"    {kind} = {{")
+        out.extend(f"        [{i}] = {lua(e)}," for i, e in entries.items())
+        out.append("    },")
+    out.append("}")
+    return "\n".join(out)
+
+
 def emit(name, moved, zones, areas):
     out = [f"QuestieWHE_Data[{lua_str(name)}] = {{", "    moved = {"]
     for k, v in moved.items():
@@ -95,19 +346,35 @@ def main():
     p.add_argument("stock_dbc")
     p.add_argument("out_dir")
     p.add_argument("--realm", action="append", required=True, metavar="NAME=DBC_DIR")
+    p.add_argument("--world", metavar="TSV", help="questie_world.sql's output: adds the new zones' quests, NPCs, "
+                   "objects and items (coordinates from the first --realm's DBCs)")
     a = p.parse_args()
-    parts = ["-- Generated by WHE's tools/questie/questie_whe.py from the realms' DBCs: rerun it, don't edit.",
-             "QuestieWHE_Data = {}"]
+    if a.world and len(a.realm) != 1:
+        p.error("--world goes with exactly one --realm (each realm has its own world DB)")
+    os.makedirs(a.out_dir, exist_ok=True)
     for spec in a.realm:
         name, _, dbc_dir = spec.partition("=")
+        name = name.lower()  # Plugin.lua matches GetRealmName() ignoring case
         moved, zones, areas = realm_data(a.stock_dbc, dbc_dir)
         print(f"{name}: {len(moved)} moved maps, {len(zones)} new maps, {len(areas)} new areas")
-        parts.append(emit(name, moved, zones, areas))
-    os.makedirs(a.out_dir, exist_ok=True)
-    with open(os.path.join(a.out_dir, "Data.lua"), "w", encoding="utf-8", newline="\n") as fh:
-        fh.write("\n".join(parts) + "\n")
+        parts = [f"-- Generated by WHE's tools/questie/questie_whe.py for realm {name}: rerun it, don't edit.",
+                 "QuestieWHE_Data = QuestieWHE_Data or {}", "QuestieWHE_DB = QuestieWHE_DB or {}",
+                 emit(name, moved, zones, areas)]
+        if a.world:
+            new_areas = {z[5] for z in zones.values() if z[5] > 0 and len(z) <= 8}
+            ft = Dbc(os.path.join(dbc_dir, "FactionTemplate.dbc")).rows
+            db = world_data(read_world(a.world), zone_rects(a.stock_dbc, dbc_dir, zones), new_areas, ft)
+            print(f"{name} world: " + ", ".join(f"{len(v)} {k.lower()}s" for k, v in db.items()))
+            parts.append(emit_world(name, db))
+        with open(os.path.join(a.out_dir, f"Realm-{name}.lua"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write("\n".join(parts) + "\n")
+    # One file per realm, so a deploy for one realm keeps the others'; Data.lua/WorldDB.lua were the old layout
+    for old in ("Data.lua", "WorldDB.lua"):
+        if os.path.exists(os.path.join(a.out_dir, old)):
+            os.remove(os.path.join(a.out_dir, old))
+    realms = sorted(n for n in os.listdir(a.out_dir) if n.startswith("Realm-") and n.endswith(".lua"))
     with open(os.path.join(a.out_dir, "Questie-X-WHE.toc"), "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(TOC)
+        fh.write(TOC + "".join(n + "\n" for n in realms) + "Plugin.lua\n")
     shutil.copyfile(os.path.join(os.path.dirname(os.path.abspath(__file__)), "Plugin.lua"),
                     os.path.join(a.out_dir, "Plugin.lua"))
 

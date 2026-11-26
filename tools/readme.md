@@ -69,7 +69,8 @@
 - `questie/questie_whe.py <stock dbc> <client>/Interface/AddOns/Questie-X-WHE --realm NAME=<realm DBFilesClient> ...`:
   builds the Questie-X-WHE addon, which gives [Questie-X](https://github.com/Xurkon/Questie-X) the maps a realm adds or
   moves (Open Azeroth's zones, Pandaria) so its arrow, coordinates and zone names work there. Rerun after the realm's
-  WorldMapArea or AreaTable changes
+  WorldMapArea or AreaTable changes. With `--world <tsv>` (the output of `mysql -B <world db> < questie/questie_world.sql`)
+  it also adds the new zones' quests, NPCs, objects and items
 - `models/mop_map_art.py <MoP dbc> <WHE-common>/patch-MoP.MPQ --world`: downloads MoP's world map art for Pandaria (and
   the World map) from wago.tools at MoP Classic's version. `models/zmp_from_maps.py <map> <data dir> <out.zmp>` builds
   a continent's click grid from the server map files (used for Kalimdor's Kezan and Lost Isles, and Pandaria)
