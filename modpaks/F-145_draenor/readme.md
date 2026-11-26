@@ -4,7 +4,8 @@
 ### Features
 - Draenor (Warlords of Draenor's map 1116, `Draenor`) as a visitable continent, for the 1221 converted 3.3.5a tiles in `Patch-6.mpq` (from
   `D:\WoW\Continent Maps\3. Draenor (draenor) - Stable-ish`)
-- One zone, "Draenor" (area 61145), covering the whole map: zone text, exploration (area bit 4094) and flying (F-006's flags)
+- Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
+  flying (F-006's flags). Zone maps come with F-149
 - `.tele` targets from TrinityCore's retail TDB (30), e.g. `.tele DraenorShadowmoonValley`, `.tele DraenorNagrand`, `.tele Stormshield`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
 
@@ -25,7 +26,10 @@
   (Draenor places no WMO scaled, so the client's WMO scale support isn't needed here.)
 - The tiles were checked on 2026-11-22: every MCIN/MCNK/MHDR offset is sound, and retail's .tele heights match the
   ground within a few yards wherever they stand on terrain; targets on buildings' floors were left out
-- Retail's area ids are replaced by the one zone in the shipped tiles (`tools/models/adt_set_area.py 61145`); there aren't
-  enough free area bits below 4096 for retail's subzones. The source tiles in `Patch-6.mpq` keep them
+- Areas: `tools/races/retail_zones_port.py` (its docstring has the command), from wago.tools' AreaTable of 12.1.5.70961.
+  The shipped tiles are `Patch-6.mpq`'s unchanged, retail's area ids included. Their area bits are above 4095, which
+  only a core from 2026-11-23 on (16384 explored-zone bits) counts as explored
+- Updating from the one-zone version (area 61145): copy the tiles again and rebuild the server's `.map` files
+  (Setup), whose AREA section holds the tiles' area ids
 - The vmtree is empty, so the buildings don't block line of sight or movement on the server yet
 - Not ported to the 32-bit flavour

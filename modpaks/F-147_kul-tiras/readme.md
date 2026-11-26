@@ -4,7 +4,8 @@
 ### Features
 - Kul Tiras (Battle for Azeroth's map 1643, `KulTiras`) as a visitable continent, for the 600 converted 3.3.5a tiles in `Patch-8.mpq` (from
   `D:\WoW\Continent Maps\5. Kul Tiras, Zandalar (kultiras, zandalar) - Stable-ish`)
-- One zone, "Kul Tiras" (area 61147), covering the whole map: zone text, exploration (area bit 4092) and flying (F-006's flags)
+- Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
+  flying (F-006's flags). Zone maps come with F-149
 - `.tele` targets from TrinityCore's retail TDB (43), e.g. `.tele TiragardeSoundNorth`, `.tele Drustvar`, `.tele StormSongValley`, `.tele MechagonIsland`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
 
@@ -26,7 +27,10 @@
   (`tileset/terrain cube maps/tcb_sicklysky_s.blp`) isn't in the community listfile, so it's missing
 - The tiles were checked on 2026-11-22: every MCIN/MCNK/MHDR offset is sound, and retail's .tele heights match the
   ground within a few yards wherever they stand on terrain; targets on buildings' floors were left out
-- Retail's area ids are replaced by the one zone in the shipped tiles (`tools/models/adt_set_area.py 61147`); there aren't
-  enough free area bits below 4096 for retail's subzones. The source tiles in `Patch-8.mpq` keep them
+- Areas: `tools/races/retail_zones_port.py` (its docstring has the command), from wago.tools' AreaTable of 12.1.5.70961.
+  The shipped tiles are `Patch-8.mpq`'s unchanged, retail's area ids included. Their area bits are above 4095, which
+  only a core from 2026-11-23 on (16384 explored-zone bits) counts as explored
+- Updating from the one-zone version (area 61147): copy the tiles again and rebuild the server's `.map` files
+  (Setup), whose AREA section holds the tiles' area ids
 - The `1643.vmtree` is empty, so nothing blocks line of sight, matching the missing buildings
 - Not ported to the 32-bit flavour

@@ -1,0 +1,142 @@
+diff -ru a/Interface/FrameXML/WorldMapFrame.lua b/Interface/FrameXML/WorldMapFrame.lua
+--- a/Interface/FrameXML/WorldMapFrame.lua	2026-11-23 19:33:01.075774100 +0100
++++ b/Interface/FrameXML/WorldMapFrame.lua	2026-11-23 19:33:01.095686700 +0100
+@@ -9,6 +9,18 @@
+ WORLDMAP_WORLD_ID = 0;
+ WORLDMAP_OUTLAND_ID = 3;
+ WORLDMAP_WINTERGRASP_ID = 502;
++-- F-149: Draenor, a continent on the Cosmic map as Outland; found by its map name, since its index depends on which
++-- continents the realm has
++WORLDMAP_DRAENOR_NAME = "Draenor";
++
++function WorldMapFrame_GetContinentIndex(name)
++	local continents = {GetMapContinents()};
++	for i = 1, #continents do
++		if ( continents[i] == name ) then
++			return i;
++		end
++	end
++end
+ 
+ QUESTFRAME_MINHEIGHT = 34;
+ QUESTFRAME_PADDING = 19;
+@@ -237,15 +249,20 @@
+ 			mapFileName = "Cosmic";
+ 			OutlandButton:Show();
+ 			AzerothButton:Show();
++			if ( WorldMapFrame_GetContinentIndex(WORLDMAP_DRAENOR_NAME) ) then
++				DraenorButton:Show();
++			end
+ 		else
+ 			-- Temporary Hack (Temporary meaning 2 yrs, haha)
+ 			mapFileName = "World";
+ 			OutlandButton:Hide();
+ 			AzerothButton:Hide();
++			DraenorButton:Hide();
+ 		end
+ 	else
+ 		OutlandButton:Hide();
+ 		AzerothButton:Hide();
++		DraenorButton:Hide();
+ 	end
+ 
+ 	local texName;
+@@ -639,7 +656,7 @@
+ 		ZoomOut();
+ 	elseif ( GetCurrentMapContinent() == WORLDMAP_COSMIC_ID ) then
+ 		ZoomOut();
+-	elseif ( GetCurrentMapContinent() == WORLDMAP_OUTLAND_ID ) then
++	elseif ( GetCurrentMapContinent() == WORLDMAP_OUTLAND_ID or GetCurrentMapContinent() == WorldMapFrame_GetContinentIndex(WORLDMAP_DRAENOR_NAME) ) then
+ 		SetMapZoom(WORLDMAP_COSMIC_ID);
+ 	else
+ 		SetMapZoom(WORLDMAP_WORLD_ID);
+diff -ru a/Interface/FrameXML/WorldMapFrame.xml b/Interface/FrameXML/WorldMapFrame.xml
+--- a/Interface/FrameXML/WorldMapFrame.xml	2026-11-23 19:33:01.011690600 +0100
++++ b/Interface/FrameXML/WorldMapFrame.xml	2026-11-23 19:33:01.056689000 +0100
+@@ -839,59 +839,60 @@
+ 							</Layer>
+ 						</Layers>
+ 					</Frame>
++					<!-- F-149: retail's Cosmic map; the buttons are retail's UiMapLink rectangles (tools/models/retail_world_map.py prints them) -->
+ 					<Button name="OutlandButton" hidden="true">
+ 						<Size>
+-							<AbsDimension x="320" y="320"/>
++							<AbsDimension x="306" y="237"/>
+ 						</Size>
+ 						<Anchors>
+ 							<Anchor point="TOPLEFT">
+ 								<Offset>
+-									<AbsDimension x="115" y="-90"/>
++									<AbsDimension x="40" y="-377"/>
+ 								</Offset>
+ 							</Anchor>
+ 						</Anchors>
+ 						<Scripts>
+ 							<OnClick>
+-								SetMapZoom(3);
++								SetMapZoom(WORLDMAP_OUTLAND_ID);
+ 							</OnClick>
+ 						</Scripts>
+-						<HighlightTexture name="$parentHighlight" file="Interface\WorldMap\Cosmic\Cosmic-Outland-Highlight">
+-							<Size x="856" y="605"/>
+-							<Anchors>
+-								<Anchor point="CENTER">
+-									<Offset>
+-										<AbsDimension x="176" y="-87"/>
+-									</Offset>
+-								</Anchor>
+-							</Anchors>
+-						</HighlightTexture>
++						<HighlightTexture name="$parentHighlight" file="Interface\WorldMap\Cosmic\Cosmic-Outland-Highlight" setAllPoints="true" alphaMode="ADD"/>
+ 					</Button>
+ 					<Button name="AzerothButton" hidden="true">
+ 						<Size>
+-							<AbsDimension x="366" y="366"/>
++							<AbsDimension x="333" y="331"/>
+ 						</Size>
+ 						<Anchors>
+ 							<Anchor point="TOPLEFT">
+ 								<Offset>
+-									<AbsDimension x="593" y="-255"/>
++									<AbsDimension x="349" y="-167"/>
+ 								</Offset>
+ 							</Anchor>
+ 						</Anchors>
+ 						<Scripts>
+ 							<OnClick>
+-								SetMapZoom(0);
++								SetMapZoom(WORLDMAP_WORLD_ID);
+ 							</OnClick>
+ 						</Scripts>
+-						<HighlightTexture name="$parentHighlight" file="Interface\WorldMap\Cosmic\Cosmic-Azeroth-Highlight">
+-							<Size x="898" y="647"/>
+-							<Anchors>
+-								<Anchor point="CENTER">
+-									<Offset>
+-										<AbsDimension x="-224" y="104"/>
+-									</Offset>
+-								</Anchor>
+-							</Anchors>
+-						</HighlightTexture>
++						<HighlightTexture name="$parentHighlight" file="Interface\WorldMap\Cosmic\Cosmic-Azeroth-Highlight" setAllPoints="true" alphaMode="ADD"/>
++					</Button>
++					<Button name="DraenorButton" hidden="true">
++						<Size>
++							<AbsDimension x="298" y="251"/>
++						</Size>
++						<Anchors>
++							<Anchor point="TOPLEFT">
++								<Offset>
++									<AbsDimension x="686" y="-274"/>
++								</Offset>
++							</Anchor>
++						</Anchors>
++						<Scripts>
++							<OnClick>
++								SetMapZoom(WorldMapFrame_GetContinentIndex(WORLDMAP_DRAENOR_NAME));
++							</OnClick>
++						</Scripts>
++						<HighlightTexture name="$parentHighlight" file="Interface\WorldMap\Cosmic\Cosmic-Draenor-Highlight" setAllPoints="true" alphaMode="ADD"/>
+ 					</Button>
+ 				</Frames>
+ <!-- This animation blanks the wall display in Wintergrasp. Remove for now, revisit later.
