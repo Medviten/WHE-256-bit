@@ -80,7 +80,7 @@ local KAL_EAST_SPLIT_X = 11037   -- south of this -> EK, north of this -> Northr
 -- tiles reaching Y -13333. Across their X band the edge moves out past them, so they can be reached.
 local KAL_EAST_ISLANDS = {
     { minX = -12800, maxX = -7466, y = -13500 },  -- Kezan
-    { minX = -1600,  maxX = 3733,  y = -13500 },  -- the Lost Isles
+    { minX = -1600,  maxX = 3733,  y = -16994 },  -- the Lost Isles and the Maelstrom test (was -13500)
 }
 
 -- Eastern Kingdoms' western ocean edge (Y increases going west)
