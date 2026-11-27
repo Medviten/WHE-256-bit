@@ -1,0 +1,327 @@
+#!/usr/bin/env python3
+"""Cataclysm's Archaeology (F-150_archaeology): the client DBC rows and items, from the 4.0.6a client DBCs.
+
+  python -I cata_archaeology_port.py MODPAK_DIR [--cata DIR] [--stock DIR] [--base-dbc DIR] [--dbctool-meta DIR]
+
+--base-dbc is a built client DBC folder with every other modpak in it (default: the test client's 256-bit realm
+patch); its ids count as taken, as stock's do. --dbctool-meta writes DBCTool's *.meta.json for the new tables.
+
+What it writes, keeping Cataclysm's ids (all of them are free here; a taken one stops the port):
+- the research tables 3.3.5a lacks, in their 4.0.6a layout (single strings, as Cataclysm's DBCs have them):
+  ResearchField, ResearchBranch, ResearchProject, ResearchSite and the QuestPOIBlob / QuestPOIPoint shapes of the
+  dig sites. Their dbc/ files create the tables, since the baseline dump has none. Left out: branch 29 "Other" and
+  its test projects, and the three TEMPLATE sites without a shape. Dig sites in Southern Barrens and the Cape of
+  Stranglethorn (Cataclysm-only zones) are drawn on the Barrens and Stranglethorn maps (WORLD_MAP_AREA)
+- skill 794 Archaeology (secondary, all races and classes, SkillTiers 224 = 75 .. 525), its SkillLineAbility rows
+  (the seven Archaeology ranks, Survey and the 133 solve spells), and those spells with their icons
+- the nine fragment currencies (CurrencyCategory 82 "Archaeology"): 3.3.5a currencies are items in the currency bag,
+  so each gets an item, FRAGMENT_ITEM + the currency id, and a free known-currency bit (Cataclysm's overlap stock's)
+- the solve spells' items and the keystones, as item_template rows (cata_items.py) and Item.dbc rows
+
+Not ported: Survey Mastery, Searching for Artifacts and Track Archaeology Chests (unused in 4.0.6a), the spells the
+reward items use (mounts, pets, toys: their creatures are missing too; listed at the end), and the server side."""
+import argparse, json, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import cata406_dbc_port as c406  # noqa: E402
+from cata_items import CataItems, ITEM_TEMPLATE_COLUMNS, DISPLAY_COLUMNS, sql_value  # noqa: E402
+
+TAG = "F-150"
+CATA_DBC = r"D:\GitHub\References\Cataclysm\Cataclysm_data\dbc"
+STOCK_DBC = r"D:\GitHub\References\original-client-dbc"
+BASE_DBC = r"C:\Users\Medviten\Desktop\WowSquished-256-bit\Data\patch-WHE.256-bit.MPQ\DBFilesClient"
+
+SKILL, SKILL_RACE_CLASS, SKILL_TIER = 794, 978, 224
+ARCHAEOLOGY_CATEGORY = 82
+RANKS = [78670, 88961, 89718, 89719, 89720, 89721, 89722]
+SURVEY = 80451
+TEST_BRANCH = 29
+FRAGMENT_ITEM = 190000                   # + currency id: the item behind each fragment currency
+FIRST_CURRENCY_BIT = 30                  # stock's known-currency bits stop at 29; the field has 64
+FRAGMENT_CAP = 200                       # Cataclysm's fragment cap (CurrencyTypes field 7)
+WORLD_MAP_AREA = {607: 11, 673: 37}      # Southern Barrens -> The Barrens, Cape of Stranglethorn -> Stranglethorn
+ALL_RACES = 18446744073709551615         # every bit of each race-mask word, so races added later can learn it
+ALL_CLASSES = 4294967295
+LOC_FLAGS = 16712190                     # stock's flags word on a SkillLine / CurrencyCategory name
+# ids that a base DBC built before 2026-11-27 still has, moved for Cataclysm's: the Dark Iron Dwarf racials 794 ->
+# 2597, High Elf 791 -> 871, Mag'har 792 -> 2598 (Cataclysm's Archaeology and Gilnean and Goblin languages)
+MOVED = {"SkillLine": {SKILL, 791, 792}}
+ICON_BASE = 15000001                     # new SpellIcon ids, as F-134's 13400001 and up
+
+# name -> [(column, DBCTool type)] in the 4.0.6a field order
+NEW_TABLES = {
+    "ResearchField": [("id", "uint32"), ("name", "string"), ("slot", "uint32")],
+    "ResearchBranch": [("id", "uint32"), ("name", "string"), ("research_field_id", "uint32"),
+                       ("currency_id", "uint32"), ("texture", "string"), ("item_id", "uint32")],
+    "ResearchProject": [("id", "uint32"), ("name", "string"), ("description", "string"), ("rarity", "uint32"),
+                        ("research_branch_id", "uint32"), ("spell_id", "uint32"), ("num_sockets", "uint32"),
+                        ("texture", "string"), ("required_weight", "uint32")],
+    "ResearchSite": [("id", "uint32"), ("map_id", "uint32"), ("quest_poi_blob_id", "uint32"), ("name", "string"),
+                     ("area_poi_icon_enum", "uint32")],
+    "QuestPOIBlob": [("id", "uint32"), ("num_points", "uint32"), ("map_id", "uint32"),
+                     ("world_map_area_id", "uint32")],
+    "QuestPOIPoint": [("id", "uint32"), ("x", "int32"), ("y", "int32"), ("quest_poi_blob_id", "uint32")],
+}
+SQL_TYPE = {"uint32": "INT UNSIGNED DEFAULT 0", "int32": "INT DEFAULT 0", "string": "TEXT"}  # as DBCTool's import
+
+
+def dbc(folder, name, fallback=None):
+    path = os.path.join(folder, name + ".dbc")
+    if fallback and not os.path.exists(path):
+        path = os.path.join(fallback, name + ".dbc")
+    return c406.Dbc(path)
+
+
+def in_list(ids):
+    return "(" + ", ".join(str(i) for i in sorted(ids)) + ")"
+
+
+def insert(table, cols, rows, comment, key="id"):
+    return "-- %s\nDELETE FROM `%s` WHERE `%s` IN %s;\nINSERT INTO `%s` (%s) VALUES\n%s;\n" % (
+        comment, table, key, in_list(r[0] for r in rows), table, ", ".join("`%s`" % c for c in cols),
+        ",\n".join("  (" + ", ".join(sql_value(v) for v in r) + ")" for r in rows))
+
+
+class Port:
+    def __init__(self, a):
+        self.a = a
+        self.c = lambda n: dbc(a.cata, n)
+        self.taken = lambda n: set(dbc(a.base_dbc, n, a.stock).rows) | set(dbc(a.stock, n).rows)
+        self.files = {}
+        self.tag = TAG
+        self.notes = []
+
+    def write(self, name, text, folder="dbc"):
+        self.files[os.path.join(folder, "[%s]_%s.sql" % (self.tag, name))] = text
+
+    def free(self, table, ids, what):
+        clash = sorted(set(ids) & self.taken(table) - MOVED.get(table, set()))
+        if clash:
+            raise SystemExit("%s %s: %s already used here; give them new ids" % (table, what, clash[:20]))
+
+    # ---- research tables ------------------------------------------------------------------------------------
+    def research(self):
+        t = {n: self.c(n) for n in NEW_TABLES}
+        s = lambda n, v: t[n].s(v)
+        branches = [r for r in t["ResearchBranch"].records if r[0] != TEST_BRANCH]
+        projects = [r for r in t["ResearchProject"].records if r[4] != TEST_BRANCH]
+        blobs = t["QuestPOIBlob"]
+        shaped = {r[3] for r in t["QuestPOIPoint"].records}
+        sites = [r for r in t["ResearchSite"].records if r[2] in shaped and blobs.get(r[2])]
+        used = {r[2] for r in sites}
+        points = [r for r in t["QuestPOIPoint"].records if r[3] in used]
+        rows = {
+            "ResearchField": [[r[0], s("ResearchField", r[1]), r[2]] for r in t["ResearchField"].records],
+            "ResearchBranch": [[r[0], s("ResearchBranch", r[1]), r[2], r[3], s("ResearchBranch", r[4]), r[5]]
+                               for r in branches],
+            "ResearchProject": [[r[0], s("ResearchProject", r[1]), s("ResearchProject", r[2]), r[3], r[4], r[5],
+                                 r[6], s("ResearchProject", r[7]), r[8]] for r in projects],
+            "ResearchSite": [[r[0], r[1], r[2], s("ResearchSite", r[3]), r[4]] for r in sites],
+            "QuestPOIBlob": [[b[0], b[1], b[2], WORLD_MAP_AREA.get(b[3], b[3])] for b in map(blobs.get, sorted(used))],
+            "QuestPOIPoint": [list(r) for r in points],
+        }
+        moved = sum(1 for b in rows["QuestPOIBlob"] if blobs.get(b[0])[3] in WORLD_MAP_AREA)
+        self.notes.append("%d dig sites drawn on the Barrens / Stranglethorn maps (Cataclysm-only zones)" % moved)
+        for name, cols in NEW_TABLES.items():
+            table = name.lower()
+            create = "CREATE TABLE IF NOT EXISTS `%s` (%s, PRIMARY KEY(`id`));\n" % (
+                table, ", ".join("`%s` %s" % (c, SQL_TYPE[k]) for c, k in cols))
+            self.write(table, "-- %s.dbc (new in 4.0.6a; Cataclysm's layout), generated by cata_archaeology_port.py\n"
+                       % name + create + insert(table, [c for c, _ in cols], rows[name], "%d rows" % len(rows[name])))
+        self.projects, self.branches = projects, branches
+        self.solves = [r[5] for r in projects]
+
+    def metas(self, folder):
+        for name, cols in NEW_TABLES.items():
+            meta = {"file": name + ".dbc", "primaryKeys": ["id"],
+                    "sortOrder": [{"name": "id", "direction": "ASC"}],
+                    "fields": [{"name": c, "type": k} for c, k in cols], "tableName": name.lower()}
+            path = os.path.join(folder, name.lower() + ".meta.json")
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(meta, f, indent=2)
+                f.write("\n")
+            print(path)
+
+    # ---- skill --------------------------------------------------------------------------------------------------
+    def skill(self):
+        sl = self.c("SkillLine").get(SKILL)
+        self.free("SkillLine", [SKILL], "Archaeology")
+        names = self.c("SkillLine")
+        self.skill_icon = sl[5]
+        self.skill_row = [SKILL, sl[1], 0, names.s(sl[3]), LOC_FLAGS, names.s(sl[4]), LOC_FLAGS, sl[5], LOC_FLAGS,
+                          sl[7]]              # its icon is set by spells()
+        sr = [r for r in self.c("SkillRaceClassInfo").records if r[1] == SKILL][0]
+        self.free("SkillRaceClassInfo", [sr[0]], "Archaeology")
+        self.write("skillraceclassinfo", insert(
+            "skillraceclassinfo", ["id", "skill_id", "race_mask", "race_mask_2", "race_mask_3", "race_mask_4",
+                                   "class_mask", "flags", "min_level", "skill_tier_id", "skill_cost_id"],
+            [[sr[0], SKILL, ALL_RACES, ALL_RACES, ALL_RACES, ALL_RACES, ALL_CLASSES, sr[4], sr[6], sr[7], sr[8]]],
+            "Archaeology for every race and class"))
+        tier = self.c("SkillTiers").get(SKILL_TIER)
+        self.free("SkillTiers", [SKILL_TIER], "Archaeology")
+        self.write("skilltiers", insert(
+            "skilltiers", ["id"] + ["cost_%d" % i for i in range(1, 17)] + ["value_%d" % i for i in range(1, 17)],
+            [list(tier)], "Archaeology's ranks: 75 .. 525"))
+        keep = set(RANKS + [SURVEY] + self.solves)
+        sla = [r for r in self.c("SkillLineAbility").records if r[1] == SKILL and r[2] in keep]
+        missing = keep - {r[2] for r in sla}
+        if missing:
+            raise SystemExit("no SkillLineAbility row for spells %s" % sorted(missing))
+        self.free("SkillLineAbility", [r[0] for r in sla], "Archaeology")
+        # 4.0.6a field 12 is the solve's skill-ups (5 or 15) and 13 a unique bit; 3.3.5a has character points there
+        self.write("skilllineability", insert(
+            "skilllineability", ["id", "skill_line", "spell_id", "required_races", "required_races_2",
+                                 "required_races_3", "required_races_4", "required_classes", "excluded_races",
+                                 "excluded_classes", "min_skill_value", "spell_parent_id", "acquire_method",
+                                 "skill_grey_level", "skill_yellow_level", "character_points_1",
+                                 "character_points_2"],
+            [[r[0], SKILL, r[2], 0, 0, 0, 0, 0, 0, 0, r[7], r[8], r[9], r[10], r[11], 0, 0] for r in sla],
+            "the Archaeology ranks, Survey and the solve spells"))
+        self.spell_ids = sorted(keep)
+
+    # ---- spells ---------------------------------------------------------------------------------------------------
+    def spells(self, out):
+        self.free("Spell", self.spell_ids, "Archaeology")
+        # the visuals are new (Survey 19438, solving 19444) but use old kits Cataclysm reworked: keep stock's
+        ns = argparse.Namespace(effect_name=[], no_sound=[], sound_map=[], sound_ext=None,
+                                skip_kit=list(dbc(self.a.stock, "SpellVisualKit").rows), skip_visual=[])
+        port = c406.Port(self.a.cata, self.a.stock, ns)
+        port.spells(self.spell_ids)
+        spells = {k: c for k, (c, _) in port.out["spell"].items()}
+        # 4.x's effect 105 is Survey; in 3.3.5a it summons a gameobject (slot 2). The server script does the survey
+        assert spells[SURVEY]["effect_1"] == 105
+        spells[SURVEY]["effect_1"], spells[SURVEY]["effect_misc_value_a_1"] = 3, 0
+        icon = self.icons({c["spell_icon_id"] for c in spells.values()} | {self.skill_icon})
+        for c in spells.values():
+            c["spell_icon_id"] = icon.get(c["spell_icon_id"], 0)
+        self.skill_row[7] = icon[self.skill_icon]
+        self.write("skillline", insert("skillline", ["id", "category", "cost", "name_enus", "name_flags",
+                                                     "desc_enus", "desc_flags", "icon_id", "verb_flags", "can_link"],
+                                       [self.skill_row], "Archaeology (secondary skill)"))
+        port.write(os.path.join(out, "dbc"), "[%s]_cata" % TAG, "for F-150 by cata_archaeology_port.py")
+
+    def icons(self, cata_ids):
+        """Cataclysm SpellIcon id -> id here. Other modpaks use Cataclysm's ids for other icons, so an icon is the
+        row here with the same file, or a new one at ICON_BASE and up."""
+        si = self.c("SpellIcon")
+        here = {}
+        for d in (dbc(self.a.stock, "SpellIcon"), dbc(self.a.base_dbc, "SpellIcon", self.a.stock)):
+            for r in d.records:
+                here.setdefault(d.s(r[1]).lower(), r[0])
+        taken, out, new = self.taken("SpellIcon"), {}, []
+        for i in sorted(cata_ids - {0}):
+            name = si.s(si.get(i)[1])
+            if name.lower() in here:
+                out[i] = here[name.lower()]
+                continue
+            out[i] = ICON_BASE + len(new)
+            if out[i] in taken:
+                raise SystemExit("SpellIcon %d is taken: move ICON_BASE" % out[i])
+            new.append([out[i], name])
+        if new:
+            self.write("spellicon", insert("spellicon", ["id", "name"], new,
+                                           "the Cataclysm icons of the skill and its spells (files: WHE-common)"))
+        self.icon_files = [n for _, n in new]
+        return out
+
+    # ---- currencies and items -------------------------------------------------------------------------------------
+    def items(self):
+        items = CataItems(self.a.cata, self.a.stock)
+        spell, effects = self.c("Spell"), self.c("SpellEffect")
+        made = {}
+        for e in effects.records:
+            if e[c406.EFFECT["spell"]] in self.solves and e[c406.EFFECT["effect"]] == 24:
+                made[e[c406.EFFECT["item_type"]]] = e[c406.EFFECT["spell"]]
+        keystones = [r[5] for r in self.branches if r[5]]
+        ids = sorted(set(made) | set(keystones))
+        self.free("Item", ids, "rewards and keystones")
+        tmpl = [items.template(i, i) for i in ids]
+        for t in tmpl:
+            if t["AllowableRace"] not in (-1, 0, 0x7FFFFFFF):          # all of these mean every race
+                raise SystemExit("item %d is race-limited (%d): map its mask to config.sql's" % (
+                    t["entry"], t["AllowableRace"]))
+            t["AllowableRace"] = -1
+
+        cur, cat = self.c("CurrencyTypes"), self.c("CurrencyCategory")
+        frags = [r for r in cur.records if r[1] == ARCHAEOLOGY_CATEGORY]
+        self.free("CurrencyTypes", [r[0] for r in frags], "fragments")
+        self.free("CurrencyCategory", [ARCHAEOLOGY_CATEGORY], "Archaeology")
+        self.free("Item", [FRAGMENT_ITEM + r[0] for r in frags], "fragment items")
+        self.free("ItemDisplayInfo", [FRAGMENT_ITEM + r[0] for r in frags], "fragment icons")
+        name = [cat.s(r[2]) for r in cat.records if r[0] == ARCHAEOLOGY_CATEGORY][0]
+        flags = [r[1] for r in cat.records if r[0] == ARCHAEOLOGY_CATEGORY][0]
+        self.write("currencycategory", insert("currencycategory", ["id", "flags", "name_enus", "name_flags"],
+                                              [[ARCHAEOLOGY_CATEGORY, flags, name, LOC_FLAGS]], "Archaeology"))
+        self.write("currencytypes", insert(
+            "currencytypes", ["id", "item", "category", "bit_index"],
+            [[r[0], FRAGMENT_ITEM + r[0], ARCHAEOLOGY_CATEGORY, FIRST_CURRENCY_BIT + i] for i, r in enumerate(frags)],
+            "the fragment currencies, each an item in the currency bag; bits after stock's"))
+        display = []
+        for r in frags:
+            row = dict.fromkeys(DISPLAY_COLUMNS, 0)
+            row.update({k: "" for k in DISPLAY_COLUMNS if k.endswith(("model", "texture")) or k.startswith("icon")})
+            row.update(id=FRAGMENT_ITEM + r[0], icon_1=cur.s(r[3]))
+            display.append(list(row.values()))
+            t = dict.fromkeys(ITEM_TEMPLATE_COLUMNS, 0)
+            t.update({"entry": FRAGMENT_ITEM + r[0], "class": 10, "SoundOverrideSubclass": -1, "name": cur.s(r[2]),
+                      "displayid": FRAGMENT_ITEM + r[0], "Quality": 1, "Flags": 2048, "BuyCount": 1,
+                      "AllowableClass": -1, "AllowableRace": -1, "stackable": FRAGMENT_CAP, "bonding": 1,
+                      "Material": -1, "BagFamily": 8192, "RequiredDisenchantSkill": -1, "ScriptName": "",
+                      "description": ""})
+            for k in range(1, 6):
+                t["spellcooldown_%d" % k] = t["spellcategorycooldown_%d" % k] = -1
+            tmpl.append(t)
+        self.write("fragment_itemdisplayinfo", insert("itemdisplayinfo", DISPLAY_COLUMNS, display,
+                                                      "fragment currency icons"))
+        self.write("item_template", insert(
+            "item_template", ITEM_TEMPLATE_COLUMNS, [[t[c] for c in ITEM_TEMPLATE_COLUMNS] for t in tmpl],
+            "solve rewards and keystones (Cataclysm items, cata_items.py) and the fragment currency items",
+            key="entry"), os.path.join("sql", "db-world", "base"))
+        self.write("item", insert(
+            "item", "id class subclass sound_override_subclass material display_id inventory_type sheath".split(),
+            [[t["entry"], t["class"], t["subclass"], t["SoundOverrideSubclass"], t["Material"], t["displayid"],
+              t["InventoryType"], t["sheath"]] for t in tmpl], "Item.dbc rows of the items above"))
+        if items.added:
+            self.write("cata_itemdisplayinfo", insert("itemdisplayinfo", DISPLAY_COLUMNS,
+                                                      [list(row.values()) for _, row in items.display_rows()],
+                                                      "Cataclysm item displays the rewards use"))
+        self.item_spells = sorted(items.spells_used)
+        self.item_icons = sorted({row["icon_1"] for _, row in items.display_rows()})
+        self.notes.append("%d items (%d solve rewards, %d keystones), %d fragment items" % (
+            len(ids) + len(frags), len(made), len(keystones), len(frags)))
+
+    def save(self, out):
+        for rel, text in sorted(self.files.items()):
+            path = os.path.join(out, rel)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            print(path)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("modpak")
+    p.add_argument("--cata", default=CATA_DBC)
+    p.add_argument("--stock", default=STOCK_DBC)
+    p.add_argument("--base-dbc", default=BASE_DBC)
+    p.add_argument("--dbctool-meta")
+    a = p.parse_args()
+    port = Port(a)
+    port.research()
+    if a.dbctool_meta:
+        port.metas(a.dbctool_meta)
+    port.skill()
+    port.spells(a.modpak)
+    port.items()
+    port.save(a.modpak)
+    for n in port.notes:
+        print(n)
+    print("new SpellIcon rows:", len(port.icon_files), "(icon files: WHE-common patch-A.MPQ/Interface/Icons)")
+    if port.item_spells:
+        print("reward item spells not ported (mounts, pets, toys):", port.item_spells)
+
+
+if __name__ == "__main__":
+    main()

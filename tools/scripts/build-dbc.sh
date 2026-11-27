@@ -361,6 +361,27 @@ find_original_dbc() {
     return 1
 }
 
+# The DBC file a table exports to: its original DBC, or, for a table 3.3.5a
+# lacks (one a modpak's dbc/ SQL creates, e.g. F-150's research tables),
+# the "file" of its DBCTool meta (in the meta folder of $DBCTOOL/config.json).
+find_dbc_file() {
+    local table="$1" meta_dir meta file
+
+    find_original_dbc "$table" 2>/dev/null && return 0
+
+    meta_dir="$(sed -n 's/.*"meta"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$DBCTOOL/config.json" 2>/dev/null)"
+    [[ "$meta_dir" == /* ]] || meta_dir="$DBCTOOL/${meta_dir:-meta}"
+    meta="$meta_dir/$(normalize_name "$table").meta.json"
+    file="$(sed -n 's/.*"file"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$meta" 2>/dev/null)"
+    if [[ -n "$file" ]]; then
+        printf '%s\n' "$file"
+        return 0
+    fi
+
+    echo "ERROR: Could not find an original DBC or DBCTool meta for table '$table'." >&2
+    return 1
+}
+
 # Extract table names affected by a SQL file, by scanning its contents for
 # DELETE FROM `x`, INSERT INTO `y`, and UPDATE `z` statements (case
 # insensitive). Handles an optional `schema`.`table` qualifier by always
@@ -1134,7 +1155,7 @@ AUX_TABLES_FILE="$TMP_DIR/aux_tables"
 : > "$AUX_TABLES_FILE"
 
 while IFS= read -r table; do
-    if original_dbc="$(find_original_dbc "$table" 2>/dev/null)"; then
+    if original_dbc="$(find_dbc_file "$table" 2>/dev/null)"; then
         printf '%s\n' "$table" >> "$DBC_TABLES_FILE"
     else
         printf '%s\n' "$table" >> "$AUX_TABLES_FILE"
@@ -1214,7 +1235,7 @@ echo
 echo "Checking exported DBCs..."
 
 while IFS= read -r table; do
-    original_dbc="$(find_original_dbc "$table")"
+    original_dbc="$(find_dbc_file "$table")"
     expected_filename="$(basename "$original_dbc")"
     exported="$EXPORT_DIR/$expected_filename"
 

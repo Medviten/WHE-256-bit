@@ -1,0 +1,47 @@
+diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
+index 4541fc96d..0222304ab 100644
+--- a/src/server/game/Globals/ObjectMgr.cpp
++++ b/src/server/game/Globals/ObjectMgr.cpp
+@@ -253,7 +253,10 @@ LanguageDesc lang_description[LANGUAGES_COUNT] =
+     { LANG_DRAENEI,     29932, SKILL_LANG_DRAENEI      },
+     { LANG_ZOMBIE,          0, 0                       },
+     { LANG_GNOMISH_BINARY,  0, 0                       },
+-    { LANG_GOBLIN_BINARY,   0, 0                       }
++    { LANG_GOBLIN_BINARY,   0, 0                       },
++    // Custom: Cataclysm's languages; the spells and skills are WHE F-151's DBC rows
++    { LANG_GILNEAN,     69270, SKILL_LANG_GILNEAN      },
++    { LANG_GOBLIN,      69269, SKILL_LANG_GOBLIN       }
+ };
+ 
+ LanguageDesc const* GetLanguageDescByID(uint32 lang)
+diff --git a/src/server/shared/SharedDefines.h b/src/server/shared/SharedDefines.h
+index 230a29944..acdd87e25 100644
+--- a/src/server/shared/SharedDefines.h
++++ b/src/server/shared/SharedDefines.h
+@@ -740,10 +740,12 @@ enum Language
+     LANG_ZOMBIE         = 36,
+     LANG_GNOMISH_BINARY = 37,
+     LANG_GOBLIN_BINARY  = 38,
++    LANG_GILNEAN        = 39,                               // Custom: Cataclysm's Gilnean and Goblin (WHE F-151)
++    LANG_GOBLIN         = 40,
+     LANG_ADDON          = 0xFFFFFFFF                        // used by addons, in 2.4.0 not exist, replaced by messagetype?
+ };
+ 
+-#define LANGUAGES_COUNT   19
++#define LANGUAGES_COUNT   21                                // Custom: 19 + Gilnean and Goblin
+ 
+ enum TeamId : uint8
+ {
+@@ -3249,7 +3251,11 @@ enum SkillType
+     SKILL_PET_WASP                 = 785,
+     SKILL_PET_EXOTIC_RHINO         = 786,
+     SKILL_PET_EXOTIC_CORE_HOUND    = 787,
+-    SKILL_PET_EXOTIC_SPIRIT_BEAST  = 788
++    SKILL_PET_EXOTIC_SPIRIT_BEAST  = 788,
++    // Custom: Cataclysm's (and retail's) language skills (WHE F-151). MAX_SKILL_TYPE stays 789: it only bounds an
++    // item's RequiredSkill, and no item asks for a language
++    SKILL_LANG_GILNEAN             = 791,
++    SKILL_LANG_GOBLIN              = 792
+ };
+ 
+ #define MAX_SKILL_TYPE               789
