@@ -23,10 +23,9 @@ index 1051edcee..b858d8e9c 100644
  ###################################################################################################
  
 diff --git a/src/server/game/Maps/PhaseMgr.cpp b/src/server/game/Maps/PhaseMgr.cpp
-index 472e76d28..f0510b6b2 100644
 --- a/src/server/game/Maps/PhaseMgr.cpp
 +++ b/src/server/game/Maps/PhaseMgr.cpp
-@@ -57,7 +57,9 @@ void PhaseMgr::Recalculate()
+@@ -62,7 +62,9 @@ void PhaseMgr::Recalculate()
              break;
      }
  
@@ -37,8 +36,8 @@ index 472e76d28..f0510b6b2 100644
      if (_player->GetPhaseMask() != finalMask)
          _player->SetPhaseMask(finalMask, true);
  
-@@ -65,6 +67,14 @@ void PhaseMgr::Recalculate()
-         SendTerrainSwap(terrainSwap);
+@@ -98,6 +100,14 @@ void PhaseMgr::RefreshTerrainSwaps()
+     SendTerrainSwaps(swaps);
  }
  
 +bool PhaseMgr::HandlesCurrentZone() const
@@ -49,23 +48,22 @@ index 472e76d28..f0510b6b2 100644
 +    return store.find(_player->GetZoneId()) != store.end();
 +}
 +
- void PhaseMgr::SendTerrainSwap(uint32 swapMapId)
+ void PhaseMgr::SendTerrainSwaps(std::vector<uint32> const& swapMapIds)
  {
-     _terrainSwap = swapMapId;
+     _terrainSwaps = swapMapIds;
 diff --git a/src/server/game/Maps/PhaseMgr.h b/src/server/game/Maps/PhaseMgr.h
-index 63c9fdae0..b985b75f6 100644
 --- a/src/server/game/Maps/PhaseMgr.h
 +++ b/src/server/game/Maps/PhaseMgr.h
-@@ -80,6 +80,9 @@ public:
+@@ -105,6 +105,9 @@ public:
      // quest accept/complete/reward/abandon, login). Currently just recalculates.
      void NotifyConditionChanged() { Recalculate(); }
  
 +    // Custom: F-134, whether the player's zone has phase_definitions (then phase auras go through Recalculate)
 +    [[nodiscard]] bool HandlesCurrentZone() const;
 +
- private:
-     // WHE F-102: tell the client which map's tiles replace the base terrain (0 = none). Our client reads the
-     // swap map and its base map after SMSG_SET_PHASE_SHIFT's phase; stock clients only read the phase.
+     // WHE F-152: send the client the terrain swaps for the player's map and phasemask if they changed: the zone's
+     // (from Recalculate) first, then terrain_swap_phase's. Called after phase aura changes too.
+     void RefreshTerrainSwaps();
 diff --git a/src/server/game/Spells/Auras/SpellAuraEffects.cpp b/src/server/game/Spells/Auras/SpellAuraEffects.cpp
 index 24a1d1a1c..90d63a209 100644
 --- a/src/server/game/Spells/Auras/SpellAuraEffects.cpp

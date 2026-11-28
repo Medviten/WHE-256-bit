@@ -1,8 +1,38 @@
+diff --git a/src/server/apps/worldserver/worldserver.conf.dist b/src/server/apps/worldserver/worldserver.conf.dist
+index 337f0eaf2..b3e3940f6 100644
+--- a/src/server/apps/worldserver/worldserver.conf.dist
++++ b/src/server/apps/worldserver/worldserver.conf.dist
+@@ -1426,6 +1426,25 @@ DontCacheRandomMovementPaths = 0
+ #
+ ###################################################################################################
+ 
++###################################################################################################
++# TERRAIN PHASING
++#
++#    TerrainPhasing.Enable
++#        Description: Map-wide terrain swaps by phase (WHE modpak F-152): the terrain_swap_phase table
++#                     names, per map, phase bits and the swap map whose tiles replace the map's for
++#                     anything in those phases (players with a phase aura, creatures spawned in
++#                     them): for the client (this project's client draws them) and the server
++#                     (heights, water and a swap navmesh from the swap map's server files). Several
++#                     swaps can be active at once with phase_definitions' (GoblinStartZone.Enable).
++#                     Requires the terrain_swap_phase table from F-152 when enabled.
++#        Default:     1 - (Enabled)
++#                     0 - (Disabled, stock behaviour)
++
++TerrainPhasing.Enable = 1
++
++#
++###################################################################################################
++
+ ###################################################################################################
+ # GOBLIN START ZONE
+ #
 diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
-index 33cfc0fab..4cdf2324b 100644
+index 1a8666a1a..00fb8d2e4 100644
 --- a/src/server/game/Globals/ObjectMgr.cpp
 +++ b/src/server/game/Globals/ObjectMgr.cpp
-@@ -8539,6 +8539,29 @@ void ObjectMgr::LoadPhaseDefinitions()
+@@ -8535,10 +8535,86 @@ void ObjectMgr::LoadPhaseDefinitions()
          ++count;
      } while (result->NextRow());
  
@@ -32,13 +62,72 @@ index 33cfc0fab..4cdf2324b 100644
      LOG_INFO("server.loading", ">> Loaded {} phasing definitions in {} ms", count, GetMSTimeDiffToNow(oldMSTime));
      LOG_INFO("server.loading", " ");
  }
+ 
++// WHE F-152 terrain phasing: map-wide terrain swaps by phase bits, added to the swap rules after the zones' ones
++// (LoadPhaseDefinitions builds those, so this loads after it).
++void ObjectMgr::LoadTerrainSwapPhases()
++{
++    uint32 oldMSTime = getMSTime();
++    for (auto& [mapId, info] : _terrainSwapStore)
++    {
++        info.mapRules.clear();
++        info.mapRuleBits = 0;
++    }
++
++    //                                                  0       1          2
++    QueryResult result = WorldDatabase.Query("SELECT map_id, phasemask, terrainswapmap FROM terrain_swap_phase ORDER BY priority, map_id, phasemask");
++    if (!result)
++    {
++        LOG_INFO("server.loading", ">> Loaded 0 terrain swap phases. DB table `terrain_swap_phase` is empty.");
++        LOG_INFO("server.loading", " ");
++        return;
++    }
++
++    uint32 count = 0;
++    do
++    {
++        Field* fields = result->Fetch();
++        uint32 const mapId = fields[0].Get<uint32>();
++        uint32 const phasemask = fields[1].Get<uint32>();
++        uint32 const swapMapId = fields[2].Get<uint32>();
++
++        if (!sMapStore.LookupEntry(mapId) || !sMapStore.LookupEntry(swapMapId))
++        {
++            LOG_ERROR("sql.sql", "Table `terrain_swap_phase`: map {} or swap map {} is not in Map.dbc, ignored.", mapId, swapMapId);
++            continue;
++        }
++
++        // Phase 1 is everyone's: a swap on it would swap the map for all, which needs no phasing
++        if (!(phasemask & ~uint32(PHASEMASK_NORMAL)) || (phasemask & PHASEMASK_NORMAL))
++        {
++            LOG_ERROR("sql.sql", "Table `terrain_swap_phase`: map {} swap {} has phasemask {}, which must have bits other than 1 and not 1 itself, ignored.", mapId, swapMapId, phasemask);
++            continue;
++        }
++
++        TerrainSwapInfo& info = _terrainSwapStore[mapId];
++        info.mapRules.push_back({ phasemask, swapMapId });
++        info.mapRuleBits |= phasemask;
++        if (std::find(info.swapMapIds.begin(), info.swapMapIds.end(), swapMapId) == info.swapMapIds.end())
++            info.swapMapIds.push_back(swapMapId);
++        ++count;
++    } while (result->NextRow());
++
++    LOG_INFO("server.loading", ">> Loaded {} terrain swap phases in {} ms", count, GetMSTimeDiffToNow(oldMSTime));
++    LOG_INFO("server.loading", " ");
++}
++
+ void ObjectMgr::LoadQuestPOI()
+ {
+     if (!sWorld->getBoolConfig(CONFIG_QUEST_POI_ENABLED))
 diff --git a/src/server/game/Globals/ObjectMgr.h b/src/server/game/Globals/ObjectMgr.h
-index 03df0d69d..7f21f7e27 100644
+index e4a4440cb..c1868d2a8 100644
 --- a/src/server/game/Globals/ObjectMgr.h
 +++ b/src/server/game/Globals/ObjectMgr.h
-@@ -1129,6 +1129,11 @@ public:
+@@ -1128,7 +1128,13 @@ public:
+ 
      // F-194 Cata zone phasing progression
      void LoadPhaseDefinitions();
++    void LoadTerrainSwapPhases(); // Custom: F-152
      [[nodiscard]] PhaseDefinitionStore const& GetPhaseDefinitionStore() const { return _phaseDefinitionStore; }
 +    [[nodiscard]] TerrainSwapInfo const* GetTerrainSwapInfo(uint32 mapId) const // I-385
 +    {
@@ -48,7 +137,7 @@ index 03df0d69d..7f21f7e27 100644
      void LoadCreatureDefaultTrainers();
  
      std::string GeneratePetName(uint32 entry);
-@@ -1711,6 +1716,7 @@ private:
+@@ -1710,6 +1716,7 @@ private:
      PointOfInterestLocaleContainer _pointOfInterestLocaleStore;
  
      PhaseDefinitionStore _phaseDefinitionStore; // F-194 zone -> ordered phase definitions
@@ -162,10 +251,10 @@ index 99758a5dd..95d37d4f2 100644
  
  #endif
 diff --git a/src/server/game/Maps/Map.cpp b/src/server/game/Maps/Map.cpp
-index ba4c57ed8..684b535dc 100644
+index ba4c57ed8..e5205b303 100644
 --- a/src/server/game/Maps/Map.cpp
 +++ b/src/server/game/Maps/Map.cpp
-@@ -1137,6 +1137,39 @@ GridTerrainData* Map::GetGridTerrainData(float x, float y)
+@@ -1137,6 +1137,40 @@ GridTerrainData* Map::GetGridTerrainData(float x, float y)
      return GetGridTerrainData(gridCoord);
  }
  
@@ -181,10 +270,11 @@ index ba4c57ed8..684b535dc 100644
 +
 +    EnsureGridCreated(gridCoord);
 +    MapGridType* grid = _mapGridManager.GetGrid(gridCoord.x_coord, gridCoord.y_coord);
++    // Custom: F-152, the first of the object's swaps (the zone's, then map-wide ones) that has a tile for this grid
 +    if (grid->HasSwapTerrainData())
-+        if (uint32 swapMapId = GetTerrainSwapMapId(phaseMask))
-+            if (GridTerrainData* swapTerrain = grid->GetSwapTerrainData(swapMapId))
-+                return swapTerrain;
++        if (TerrainSwapInfo const* swapInfo = GetTerrainSwapInfo())
++            if (uint32 swapMapId = swapInfo->FindSwap(phaseMask, [grid](uint32 id) { return grid->GetSwapTerrainData(id) != nullptr; }))
++                return grid->GetSwapTerrainData(swapMapId);
 +
 +    return grid->GetTerrainData();
 +}
@@ -199,13 +289,13 @@ index ba4c57ed8..684b535dc 100644
 +uint32 Map::GetTerrainSwapMapId(uint32 phaseMask) const
 +{
 +    TerrainSwapInfo const* swapInfo = GetTerrainSwapInfo();
-+    return swapInfo ? swapInfo->Resolve(phaseMask) : 0;
++    return swapInfo ? swapInfo->FindSwap(phaseMask, [](uint32) { return true; }) : 0;
 +}
 +
  float Map::GetWaterOrGroundLevel(uint32 phasemask, float x, float y, float z, float* ground /*= nullptr*/, bool /*swim = false*/, float collisionHeight) const
  {
      // we need ground level (including grid height version) for proper return water level in point
-@@ -1186,10 +1219,16 @@ Transport* Map::GetTransportForPos(uint32 phase, float x, float y, float z, Worl
+@@ -1186,10 +1220,16 @@ Transport* Map::GetTransportForPos(uint32 phase, float x, float y, float z, Worl
  }
  
  float Map::GetHeight(float x, float y, float z, bool checkVMap /*= true*/, float maxSearchDist /*= DEFAULT_HEIGHT_SEARCH*/) const
@@ -223,7 +313,7 @@ index ba4c57ed8..684b535dc 100644
      if (G3D::fuzzyGe(z, gridHeight - GROUND_HEIGHT_TOLERANCE))
          mapHeight = gridHeight;
  
-@@ -1227,6 +1266,14 @@ float Map::GetGridHeight(float x, float y) const
+@@ -1227,6 +1267,14 @@ float Map::GetGridHeight(float x, float y) const
      return INVALID_HEIGHT;
  }
  
@@ -238,7 +328,7 @@ index ba4c57ed8..684b535dc 100644
  float Map::GetMinHeight(float x, float y) const
  {
      if (GridTerrainData const* grid = const_cast<Map*>(this)->GetGridTerrainData(x, y))
-@@ -1265,7 +1312,7 @@ bool Map::GetAreaInfo(uint32 phaseMask, float x, float y, float z, uint32& flags
+@@ -1265,7 +1313,7 @@ bool Map::GetAreaInfo(uint32 phaseMask, float x, float y, float z, uint32& flags
      if (hasVmapAreaInfo || hasDynamicAreaInfo)
      {
          // check if there's terrain between player height and object height
@@ -247,7 +337,7 @@ index ba4c57ed8..684b535dc 100644
          {
              float mapHeight = gmap->getHeight(x, y);
              // z + 2.0f condition taken from GetHeight(), not sure if it's such a great choice...
-@@ -1288,7 +1335,7 @@ uint32 Map::GetAreaId(uint32 phaseMask, float x, float y, float z) const
+@@ -1288,7 +1336,7 @@ uint32 Map::GetAreaId(uint32 phaseMask, float x, float y, float z) const
  
      uint32 gridAreaId    = 0;
      float  gridMapHeight = INVALID_HEIGHT;
@@ -256,7 +346,7 @@ index ba4c57ed8..684b535dc 100644
      {
          gridAreaId    = gmap->getArea(x, y);
          gridMapHeight = gmap->getHeight(x, y);
-@@ -1396,7 +1443,7 @@ LiquidData const Map::GetLiquidData(uint32 phaseMask, float x, float y, float z,
+@@ -1396,7 +1444,7 @@ LiquidData const Map::GetLiquidData(uint32 phaseMask, float x, float y, float z,
  
      if (useGridLiquid)
      {
@@ -265,7 +355,7 @@ index ba4c57ed8..684b535dc 100644
          {
              LiquidData const& map_data = gmap->GetLiquidData(x, y, z, collisionHeight, ReqLiquidType);
              // Not override LIQUID_MAP_ABOVE_WATER with LIQUID_MAP_NO_WATER:
-@@ -1418,7 +1465,7 @@ LiquidData const Map::GetLiquidData(uint32 phaseMask, float x, float y, float z,
+@@ -1418,7 +1466,7 @@ LiquidData const Map::GetLiquidData(uint32 phaseMask, float x, float y, float z,
  
  void Map::GetFullTerrainStatusForPosition(uint32 phaseMask, float x, float y, float z, float collisionHeight, PositionFullTerrainStatus& data, Optional<uint8> reqLiquidType)
  {
@@ -274,7 +364,7 @@ index ba4c57ed8..684b535dc 100644
  
      VMAP::AreaAndLiquidData vmapData;
      VMAP::AreaAndLiquidData dynData;
-@@ -1607,7 +1654,7 @@ bool Map::isInLineOfSight(float x1, float y1, float z1, float x2, float y2, floa
+@@ -1607,7 +1655,7 @@ bool Map::isInLineOfSight(float x1, float y1, float z1, float x2, float y2, floa
  float Map::GetHeight(uint32 phasemask, float x, float y, float z, bool vmap/*=true*/, float maxSearchDist /*= DEFAULT_HEIGHT_SEARCH*/) const
  {
      float h1, h2;
@@ -283,7 +373,7 @@ index ba4c57ed8..684b535dc 100644
      h2 = _mapCollisionData.GetDynamicTree().getHeight(x, y, z, maxSearchDist, phasemask);
      return std::max<float>(h1, h2);
  }
-@@ -3536,7 +3583,7 @@ bool Map::CheckCollisionAndGetValidCoords(WorldObject const* source, float start
+@@ -3536,7 +3584,7 @@ bool Map::CheckCollisionAndGetValidCoords(WorldObject const* source, float start
      if (groundZ <= INVALID_HEIGHT && unit && !unit->CanFly())
      {
          // fall back to gridHeight if any
@@ -472,24 +562,33 @@ index bb8a3cdac..b43fa6355 100644
      DynamicVMapCollisionData _dynamicVMapData;
      StaticVMapCollisionData _staticVMapData;
 diff --git a/src/server/game/Maps/PhaseMgr.cpp b/src/server/game/Maps/PhaseMgr.cpp
-index 85f06b7e6..472e76d28 100644
+index 85f06b7e6..74febbc81 100644
 --- a/src/server/game/Maps/PhaseMgr.cpp
 +++ b/src/server/game/Maps/PhaseMgr.cpp
-@@ -8,6 +8,7 @@
+@@ -8,25 +8,38 @@
  #include "ObjectMgr.h"
  #include "Player.h"
  #include "World.h"
 +#include "WorldPacket.h"
++#include <algorithm>
  
  void PhaseMgr::Recalculate()
  {
-@@ -17,16 +18,23 @@ void PhaseMgr::Recalculate()
+-    if (!_player || !sWorld->getBoolConfig(CONFIG_GOBLIN_START_ZONE))
++    if (!_player)
+         return;
+ 
++    // WHE F-152: zones without phase_definitions (or with them off) still get the map-wide terrain swaps
      PhaseDefinitionStore const& store = sObjectMgr->GetPhaseDefinitionStore();
-     PhaseDefinitionStore::const_iterator itr = store.find(_player->GetZoneId());
+-    PhaseDefinitionStore::const_iterator itr = store.find(_player->GetZoneId());
++    PhaseDefinitionStore::const_iterator itr = store.end();
++    if (sWorld->getBoolConfig(CONFIG_GOBLIN_START_ZONE))
++        itr = store.find(_player->GetZoneId());
++
      if (itr == store.end())
 +    {
-+        if (_terrainSwap)
-+            SendTerrainSwap(0); // left a zone with swapped terrain
++        _zoneTerrainSwap = 0; // left a zone with swapped terrain, if any
++        RefreshTerrainSwaps();
          return; // this zone is not phased — leave the phasemask as-is (auras / other systems own it)
 +    }
  
@@ -497,8 +596,8 @@ index 85f06b7e6..472e76d28 100644
      {
          if (_player->GetPhaseMask() != uint32(PHASEMASK_ANYWHERE))
              _player->SetPhaseMask(PHASEMASK_ANYWHERE, true);
-+        if (_terrainSwap)
-+            SendTerrainSwap(0); // GMs see every phase, on the base terrain
++        _zoneTerrainSwap = 0;
++        RefreshTerrainSwaps(); // GMs see every phase, on the base terrain
          return;
      }
  
@@ -507,7 +606,7 @@ index 85f06b7e6..472e76d28 100644
      for (PhaseDefinition const& def : itr->second)
      {
          ConditionList const conditions = sConditionMgr->GetConditionsForPhaseDefinition(def.zoneId, def.entry);
-@@ -34,7 +42,12 @@ void PhaseMgr::Recalculate()
+@@ -34,7 +47,12 @@ void PhaseMgr::Recalculate()
              continue;
  
          if (def.IsOverwritingExistingPhases())
@@ -520,22 +619,52 @@ index 85f06b7e6..472e76d28 100644
          else if (def.IsNegatingPhasemask())
              phasemask &= ~def.phasemask;
          else
-@@ -47,4 +60,48 @@ void PhaseMgr::Recalculate()
+@@ -47,4 +65,78 @@ void PhaseMgr::Recalculate()
      uint32 const finalMask = phasemask ? phasemask : uint32(PHASEMASK_NORMAL);
      if (_player->GetPhaseMask() != finalMask)
          _player->SetPhaseMask(finalMask, true);
 +
-+    if (terrainSwap != _terrainSwap)
-+        SendTerrainSwap(terrainSwap);
++    _zoneTerrainSwap = terrainSwap;
++    RefreshTerrainSwaps();
 +}
 +
-+void PhaseMgr::SendTerrainSwap(uint32 swapMapId)
++void PhaseMgr::RefreshTerrainSwaps()
 +{
-+    _terrainSwap = swapMapId;
-+    WorldPacket data(SMSG_SET_PHASE_SHIFT, 12);
++    // Stock behaviour (no extra SMSG_SET_PHASE_SHIFT) unless a swap source is on
++    if (!_player || !(sWorld->getBoolConfig(CONFIG_TERRAIN_PHASING) || sWorld->getBoolConfig(CONFIG_GOBLIN_START_ZONE)))
++        return;
++
++    std::vector<uint32> swaps;
++    if (!_player->IsGameMaster()) // GMs see every phase, on the base terrain
++    {
++        if (_zoneTerrainSwap)
++            swaps.push_back(_zoneTerrainSwap);
++
++        uint32 const mask = _player->GetPhaseMask();
++        if (TerrainSwapInfo const* info = sObjectMgr->GetTerrainSwapInfo(_player->GetMapId()))
++            for (TerrainSwapRule const& rule : info->mapRules)
++                if ((mask & rule.phasemask) == rule.phasemask && std::find(swaps.begin(), swaps.end(), rule.swapMapId) == swaps.end())
++                    swaps.push_back(rule.swapMapId);
++    }
++
++    // Sent at least once per PhaseMgr (login), as the client keeps the last swaps it was told
++    int32 const mapId = int32(_player->GetMapId());
++    if (mapId == _terrainSwapMapId && swaps == _terrainSwaps)
++        return;
++
++    _terrainSwapMapId = mapId;
++    SendTerrainSwaps(swaps);
++}
++
++void PhaseMgr::SendTerrainSwaps(std::vector<uint32> const& swapMapIds)
++{
++    _terrainSwaps = swapMapIds;
++    WorldPacket data(SMSG_SET_PHASE_SHIFT, 4 + 8 * std::max<std::size_t>(swapMapIds.size(), 1));
 +    data << uint32(_player->GetPhaseMask());
-+    data << uint32(swapMapId);
-+    data << int32(_player->GetMapId());
++    if (swapMapIds.empty())
++        data << uint32(0) << int32(_player->GetMapId()); // none
++    for (uint32 swapMapId : swapMapIds)
++        data << uint32(swapMapId) << int32(_player->GetMapId());
 +    _player->SendDirectMessage(&data);
 +}
 +
@@ -570,10 +699,10 @@ index 85f06b7e6..472e76d28 100644
 +    return found;
  }
 diff --git a/src/server/game/Maps/PhaseMgr.h b/src/server/game/Maps/PhaseMgr.h
-index 1c4535b06..63c9fdae0 100644
+index 1c4535b06..e45775557 100644
 --- a/src/server/game/Maps/PhaseMgr.h
 +++ b/src/server/game/Maps/PhaseMgr.h
-@@ -4,9 +4,10 @@
+@@ -4,9 +4,13 @@
   * Server-side, definition-driven phasing backported from TrinityCore 4.3.4 (Project
   * Neltharion) so a zone's world-state progresses as the player quests. Per-zone ordered
   * phase_definitions are gated by conditions (CONDITION_SOURCE_TYPE_PHASE) on quest state;
@@ -584,10 +713,13 @@ index 1c4535b06..63c9fdae0 100644
 + * swap (terrainswapmap) is sent with SMSG_SET_PHASE_SHIFT (WHE F-102); the SERVER side of it (heights, liquid,
 + * area, navmesh) is TerrainSwapInfo below, consumed by Map/GridTerrainLoader/PathGenerator (I-385).
 + * phaseId is ignored on 3.3.5a.
++ *
++ * WHE F-152 (terrain phasing) widens the terrain swap: several swaps at once (the zone's, then map-wide ones), and
++ * map-wide swaps by phase bits from terrain_swap_phase (TerrainPhasing.Enable), so a phase aura can swap terrain.
   */
  
  #ifndef ZEPPELIN_PHASEMGR_H
-@@ -15,6 +16,7 @@
+@@ -15,6 +19,7 @@
  #include "Define.h"
  #include <list>
  #include <unordered_map>
@@ -595,7 +727,7 @@ index 1c4535b06..63c9fdae0 100644
  
  class Player;
  
-@@ -31,7 +33,7 @@ struct PhaseDefinition
+@@ -31,7 +36,7 @@ struct PhaseDefinition
      uint32 entry          = 0;
      uint32 phasemask      = 0;
      uint32 phaseId        = 0;   // client-side (terrain-swap era) — ignored on 3.3.5a
@@ -604,7 +736,7 @@ index 1c4535b06..63c9fdae0 100644
      uint32 originmap      = 0;
      uint8  flags          = 0;
  
-@@ -43,6 +45,28 @@ struct PhaseDefinition
+@@ -43,6 +48,50 @@ struct PhaseDefinition
  typedef std::list<PhaseDefinition> PhaseDefinitionContainer;
  typedef std::unordered_map<uint32 /*zoneId*/, PhaseDefinitionContainer> PhaseDefinitionStore;
  
@@ -624,8 +756,30 @@ index 1c4535b06..63c9fdae0 100644
 +    std::vector<TerrainSwapRule> rules;   // definition (entry) order
 +    std::vector<uint32> swapMapIds;
 +
-+    // Swap map for an object's phasemask, 0 = base terrain.
++    // WHE F-152: map-wide swaps from terrain_swap_phase, for anything whose phasemask has all of a rule's bits (a
++    // phase aura's, e.g. F-153's Cataclysm world). They come after the zone's swap, so a zone phase's tiles win where
++    // both have one. mapRuleBits: their bits together, left out of the mask the zone rules match.
++    std::vector<TerrainSwapRule> mapRules;
++    uint32 mapRuleBits = 0;
++
++    // Swap map for an object's phasemask from the zone rules, 0 = base terrain.
 +    [[nodiscard]] uint32 Resolve(uint32 phaseMask) const;
++
++    // WHE F-152: the first swap map, the zone's then the map-wide ones, for which has(swapMapId) is true; 0 = none.
++    // has() says whether that swap has what the caller needs here (a grid's terrain, a navmesh tile).
++    template<class Has>
++    [[nodiscard]] uint32 FindSwap(uint32 phaseMask, Has&& has) const
++    {
++        if (uint32 zoneSwap = Resolve(phaseMask & ~mapRuleBits))
++            if (has(zoneSwap))
++                return zoneSwap;
++
++        for (TerrainSwapRule const& rule : mapRules)
++            if ((phaseMask & rule.phasemask) == rule.phasemask && has(rule.swapMapId))
++                return rule.swapMapId;
++
++        return 0;
++    }
 +};
 +
 +typedef std::unordered_map<uint32 /*mapId*/, TerrainSwapInfo> TerrainSwapStore;
@@ -633,24 +787,40 @@ index 1c4535b06..63c9fdae0 100644
  class PhaseMgr
  {
  public:
-@@ -57,7 +81,12 @@ public:
+@@ -56,8 +105,20 @@ public:
+     // quest accept/complete/reward/abandon, login). Currently just recalculates.
      void NotifyConditionChanged() { Recalculate(); }
  
++    // WHE F-152: send the client the terrain swaps for the player's map and phasemask if they changed: the zone's
++    // (from Recalculate) first, then terrain_swap_phase's. Called after phase aura changes too.
++    void RefreshTerrainSwaps();
++
  private:
-+    // WHE F-102: tell the client which map's tiles replace the base terrain (0 = none). Our client reads the
-+    // swap map and its base map after SMSG_SET_PHASE_SHIFT's phase; stock clients only read the phase.
-+    void SendTerrainSwap(uint32 swapMapId);
++    // WHE F-102/F-152: tell the client which maps' tiles replace the base terrain, first listed first. Our client reads
++    // (swap map, base map) pairs after SMSG_SET_PHASE_SHIFT's phase (one pair 0, -1 = none); stock clients only read
++    // the phase, and F-102's single-swap client reads only the first pair.
++    void SendTerrainSwaps(std::vector<uint32> const& swapMapIds);
 +
      Player* _player;
-+    uint32 _terrainSwap = 0;
++    uint32 _zoneTerrainSwap = 0;                  // the zone's swap, from Recalculate
++    std::vector<uint32> _terrainSwaps;            // last sent
++    int32 _terrainSwapMapId = -1;                 // the map they were sent for
  };
  
  #endif // ZEPPELIN_PHASEMGR_H
 diff --git a/src/server/game/Movement/MovementGenerators/PathGenerator.cpp b/src/server/game/Movement/MovementGenerators/PathGenerator.cpp
-index 76afe3335..ecfa4b910 100644
+index 76afe3335..7767f4a7a 100644
 --- a/src/server/game/Movement/MovementGenerators/PathGenerator.cpp
 +++ b/src/server/game/Movement/MovementGenerators/PathGenerator.cpp
-@@ -169,6 +169,8 @@ bool PathGenerator::CalculatePath(float x, float y, float z, float destX, float
+@@ -23,6 +23,7 @@
+ #include "MMapMgr.h"
+ #include "Map.h"
+ #include "Metric.h"
++#include "PhaseMgr.h" // Custom: F-152 TerrainSwapInfo::FindSwap
+ #include "Player.h"
+ #include "WorldSession.h"
+ 
+@@ -169,6 +170,8 @@ bool PathGenerator::CalculatePath(float x, float y, float z, float destX, float
  
      _forceDestination = forceDest;
  
@@ -659,7 +829,7 @@ index 76afe3335..ecfa4b910 100644
      // make sure navMesh works - we can run on map w/o mmap
      // check if the start and end point have a .mmtile loaded (can we pass via not loaded tile on the way?)
      Unit const* _sourceUnit = _source->ToUnit();
-@@ -836,6 +838,57 @@ NavTerrain PathGenerator::GetNavTerrain(float x, float y, float z) const
+@@ -836,6 +839,63 @@ NavTerrain PathGenerator::GetNavTerrain(float x, float y, float z) const
      }
  }
  
@@ -672,46 +842,52 @@ index 76afe3335..ecfa4b910 100644
 +    _navMesh = mmapData.GetNavMesh();
 +    _navMeshQuery = mmapData.GetNavMeshQuery();
 +
-+    uint32 const swapMapId = map->GetTerrainSwapMapId(_source->GetPhaseMask());
-+    if (!swapMapId)
-+        return;
-+
-+    dtNavMesh const* swapNavMesh = mmapData.GetSwapNavMesh(swapMapId);
-+    if (!swapNavMesh)
++    TerrainSwapInfo const* swapInfo = map->GetTerrainSwapInfo();
++    if (!swapInfo)
 +        return;
 +
 +    dtNavMesh const* baseNavMesh = _navMesh;
 +    dtNavMeshQuery const* baseQuery = _navMeshQuery;
-+    _navMesh = swapNavMesh;
-+    if (!HaveTile(startPos) || !HaveTile(endPos))
-+    {
-+        _navMesh = baseNavMesh;
-+        return;
-+    }
 +
 +    // A swap tile is no proof the swap mesh holds the unit's floor: anything walkable that is not
 +    // in the vmaps it was built with is a hole (phase-only WMOs such as the Phase2 town; the
 +    // Gallywix Labor Mine while the staging linked the wrong vmtiles). Planning there leaves the
 +    // creature unable to reach anyone and it evades every pull. Use the swap mesh only when it
 +    // has floor right at both ends; height and LoS stay base anyway.
-+    dtNavMeshQuery const* swapQuery = mmapData.GetSwapNavMeshQuery(swapMapId);
-+    auto onFloor = [&](G3D::Vector3 const& p)
++    auto onFloor = [&](dtNavMeshQuery const* query, G3D::Vector3 const& p)
 +    {
 +        float const point[VERTEX_SIZE] = { p.y, p.z, p.x };
 +        float const extents[VERTEX_SIZE] = { 3.0f, 5.0f, 3.0f };
 +        float closest[VERTEX_SIZE];
 +        dtPolyRef ref = INVALID_POLYREF;
-+        return swapQuery && dtStatusSucceed(swapQuery->findNearestPoly(point, extents, &_filter, &ref, closest)) &&
++        return query && dtStatusSucceed(query->findNearestPoly(point, extents, &_filter, &ref, closest)) &&
 +            ref != INVALID_POLYREF;
 +    };
 +
-+    if (onFloor(startPos) && onFloor(endPos))
-+        _navMeshQuery = swapQuery;
-+    else
++    // Custom: F-152, the first of the unit's swaps (the zone's, then map-wide ones) whose navmesh covers the path
++    uint32 const swapMapId = swapInfo->FindSwap(_source->GetPhaseMask(), [&](uint32 id)
 +    {
++        dtNavMesh const* swapNavMesh = mmapData.GetSwapNavMesh(id);
++        if (!swapNavMesh)
++            return false;
++
++        _navMesh = swapNavMesh;
++        bool const covered = HaveTile(startPos) && HaveTile(endPos);
 +        _navMesh = baseNavMesh;
-+        _navMeshQuery = baseQuery;
++        if (!covered)
++            return false;
++
++        dtNavMeshQuery const* swapQuery = mmapData.GetSwapNavMeshQuery(id);
++        return onFloor(swapQuery, startPos) && onFloor(swapQuery, endPos);
++    });
++
++    if (swapMapId)
++    {
++        _navMesh = mmapData.GetSwapNavMesh(swapMapId);
++        _navMeshQuery = mmapData.GetSwapNavMeshQuery(swapMapId);
 +    }
++    else
++        _navMeshQuery = baseQuery;
 +}
 +
  bool PathGenerator::HaveTile(G3D::Vector3 const& p) const
@@ -729,3 +905,59 @@ index a2390152b..5c4853ca6 100644
  
          void BuildPolyPath(G3D::Vector3 const& startPos, G3D::Vector3 const& endPos);
          void BuildPointPath(float const* startPoint, float const* endPoint);
+diff --git a/src/server/game/Spells/Auras/SpellAuraEffects.cpp b/src/server/game/Spells/Auras/SpellAuraEffects.cpp
+index 2f1b9fb83..885db084f 100644
+--- a/src/server/game/Spells/Auras/SpellAuraEffects.cpp
++++ b/src/server/game/Spells/Auras/SpellAuraEffects.cpp
+@@ -1938,6 +1938,10 @@ void AuraEffect::HandlePhase(AuraApplication const* aurApp, uint8 mode, bool app
+ 
+         player->SetPhaseMask(newPhase, false);
+         player->GetSession()->SendSetPhaseShift(newPhase);
++
++        // Custom: F-152, a phase aura can swap terrain (terrain_swap_phase)
++        if (PhaseMgr* pm = player->GetPhaseMgr())
++            pm->RefreshTerrainSwaps();
+     }
+     else
+     {
+diff --git a/src/server/game/World/World.cpp b/src/server/game/World/World.cpp
+index e6c9b35d7..56b95dae4 100644
+--- a/src/server/game/World/World.cpp
++++ b/src/server/game/World/World.cpp
+@@ -821,6 +821,12 @@ void World::SetInitialWorldSettings()
+         sObjectMgr->LoadPhaseDefinitions();
+     }
+ 
++    if (sWorld->getBoolConfig(CONFIG_TERRAIN_PHASING)) // Custom: F-152, terrain_swap_phase only exists with F-152
++    {
++        LOG_INFO("server.loading", "Loading Terrain Swap Phases...");
++        sObjectMgr->LoadTerrainSwapPhases();
++    }
++
+     LOG_INFO("server.loading", "Loading Faction Change Achievement Pairs...");
+     sObjectMgr->LoadFactionChangeAchievements();
+ 
+diff --git a/src/server/game/World/WorldConfig.cpp b/src/server/game/World/WorldConfig.cpp
+index 614d30a6a..40215ec0c 100644
+--- a/src/server/game/World/WorldConfig.cpp
++++ b/src/server/game/World/WorldConfig.cpp
+@@ -295,6 +295,7 @@ void WorldConfig::BuildConfigCache()
+     SetConfigValue<uint32>(CONFIG_GROUP_VISIBILITY, "Visibility.GroupMode", 1);
+ 
+     SetConfigValue<bool>(CONFIG_OBJECT_SPARKLES, "Visibility.ObjectSparkles", true);
++    SetConfigValue<bool>(CONFIG_TERRAIN_PHASING, "TerrainPhasing.Enable", true); // Custom: F-152
+ 
+     SetConfigValue<bool>(CONFIG_LOW_LEVEL_REGEN_BOOST, "EnableLowLevelRegenBoost", true);
+ 
+diff --git a/src/server/game/World/WorldConfig.h b/src/server/game/World/WorldConfig.h
+index c4283fb17..75a6e7667 100644
+--- a/src/server/game/World/WorldConfig.h
++++ b/src/server/game/World/WorldConfig.h
+@@ -136,6 +136,7 @@ enum ServerConfigs
+     CONFIG_QUEST_POI_ENABLED,
+     CONFIG_VMAP_BLIZZLIKE_PVP_LOS,
+     CONFIG_VMAP_BLIZZLIKE_LOS_OPEN_WORLD,
++    CONFIG_TERRAIN_PHASING, // Custom: F-152 map-wide terrain swaps by phase bits (terrain_swap_phase)
+     CONFIG_OBJECT_SPARKLES,
+     CONFIG_LOW_LEVEL_REGEN_BOOST,
+     CONFIG_OBJECT_QUEST_MARKERS,
