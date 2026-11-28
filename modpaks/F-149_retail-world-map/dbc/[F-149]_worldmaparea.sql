@@ -405,3 +405,18 @@ INSERT INTO `worldmaparea` SET
   `display_map_id` = -1,
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
+
+-- TheMaelstrom
+DELETE FROM `worldmaparea` WHERE `id` = 10028;
+INSERT INTO `worldmaparea` SET
+  `id` = 10028,
+  `map_id` = 1469,
+  `area_id` = 0,
+  `area_name` = 'TheMaelstrom',
+  `loc_left` = 1408.33,
+  `loc_right` = 358.33,
+  `loc_top` = 1366.67,
+  `loc_bottom` = 666.67,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;

@@ -10,7 +10,11 @@
 - Continent maps for the Broken Isles, Kul Tiras, Zandalar and Draenor (retail's continent art), with retail's zone maps
   (art and hover highlights; Tol Dagor has no highlight in retail). Clicking a zone opens it; the player shows on the
   zone map. No explored-area overlays or subzone names on hover yet
-- The Dragon Isles, Khaz Algar, the Maelstrom and the other retail islands are only drawn: they have no terrain here
+- The Maelstrom (map 1469, The Heart of Azeroth: F-010's teleport map, `.tele Maelstrom`) is on the whirlpool between
+  the Broken Isles and Zandalar: clickable (a ring outlines it on hover), retail's map of it as its continent map, and
+  the player shows on the whirlpool while there. Where its rectangle meets Zandalar's (the whirlpool's lower right
+  corner), Zandalar wins
+- The Dragon Isles, Khaz Algar and the other retail islands are only drawn: they have no terrain here
 
 ### Setup
 - Client files: the art and the changed `Interface/FrameXML/WorldMapFrame.xml` and `.lua` are in WHE-common's

@@ -23,6 +23,9 @@ F-146..F-148 tiles' WDTs): which tiles exist bounds the clickable rectangles and
   own UiMap's UiMapAssignment) and retail's continent art as <name>1..12. No zones: F-146..F-148 have one zone each.
   Their WorldMapArea ids come after every other row's, so the existing continents keep their indices (FrameXML's
   WORLDMAP_OUTLAND_ID is 3).
+- Painted continents (PAINTED: the Maelstrom, map 1469): retail draws them but places no map there, so their own
+  UiMap's region is set on the painting by hand, then placed as the others. A continent row and art as the new
+  continents' (written after every other row, so no id moves); the highlight is a ring round the painting.
 - The Dragon Isles and Khaz Algar are only drawn: there's no terrain for them yet.
 - Cosmic map (UiMap 946): its art as Cosmic1..12, and a highlight for each UiMapLink button the FrameXML has
   (Cosmic-<name>-Highlight, stretched over the button: the art inside the button's ellipse). The buttons' rectangles
@@ -53,9 +56,16 @@ WORLD_UIMAP = 947
 # map id: (WorldMapArea folder name, WDT file in WDT_DIR)
 CONTINENTS = {0: ("Azeroth", "Azeroth.wdt"), 1: ("Kalimdor", "Kalimdor.wdt"), 571: ("Northrend", "Northrend.wdt"),
               870: ("Pandaria", "HawaiiMainLand.wdt"), 1220: ("BrokenIsles", "troll raid.wdt"),
-              1643: ("KulTiras", "kultiras.wdt"), 1642: ("Zandalar", "zandalar.wdt")}
+              1643: ("KulTiras", "kultiras.wdt"), 1642: ("Zandalar", "zandalar.wdt"),
+              1469: ("TheMaelstrom", "MaelstromShaman.wdt")}
 # the continents this modpak adds: map id -> their own UiMap
 NEW = {1220: 619, 1643: 876, 1642: 875}
+# continents retail's World art paints but places nowhere (no UiMapAssignment on UiMap 947): map id -> (their own
+# UiMap, the painted centre in pixels of the 1002 x 668 art, the width in pixels their own UiMap's region gets there).
+# The Maelstrom (map 1469, The Heart of Azeroth) goes on the whirlpool between the Broken Isles and Zandalar, a
+# teleport map of its own (not on Kalimdor), with retail's art of it as its continent map (F-010's zone map,
+# MaelstromShaman, stays Open Azeroth's); the highlight is a ring round the whirlpool
+PAINTED = {1469: (726, (462, 320), 80)}
 # continents reached from the Cosmic map only, as Outland: map id -> (their own UiMap, folder name, WDT)
 COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt")}
 COSMIC_UIMAP = 946
@@ -185,7 +195,7 @@ def placement(rows, maps):
     puts world position p at (31.3125 + offset - p * scale / 533.33) / 62.625 of the map's width (20.875 and 41.75
     for the height)."""
     out = {}
-    for r in rows["UiMapAssignment"]:
+    for r in rows["UiMapAssignment"] + painted_regions(rows):
         m = int(r["MapID"])
         if int(r["UiMapID"]) != WORLD_UIMAP or m not in maps or m in out:
             continue
@@ -198,6 +208,41 @@ def placement(rows, maps):
                   round((f["UiMin_1"] + xmax * ky) * 41.75 - 20.875, 5), round(kx * TILE * 62.625, 4),
                   (tile(ymax), tile(ymin) - 1, tile(xmax), tile(xmin) - 1))
     return out
+
+
+def own_region(rows, ui, m):
+    """(xmin, ymin, xmax, ymax): map m's world region on its own UiMap ui (the one spanning the whole map art)."""
+    own = next(r for r in rows["UiMapAssignment"] if int(r["UiMapID"]) == ui and int(r["MapID"]) == m
+               and float(r["UiMin_0"]) == 0 and float(r["UiMax_0"]) == 1)
+    return own, tuple(float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
+
+
+def painted_regions(rows):
+    """UiMapAssignment-like rows on the World map for PAINTED: the map's own region at the given width (the height
+    keeps its aspect, so both axes get the same pixels per yard), placed so the middle of the tiles it touches (the
+    clickable rectangle) lands on the painted spot."""
+    out = []
+    for m, (ui, (cx, cy), width) in PAINTED.items():
+        own, (xmin, ymin, xmax, ymax) = own_region(rows, ui, m)
+        w, h = width / 1002, width * (xmax - xmin) / (ymax - ymin) / 668
+        kx, ky = w / (ymax - ymin), h / (xmax - xmin)
+        tile = lambda v: round((32 * TILE - v) / TILE)   # as placement()
+        mid_y = (32 - (tile(ymax) + tile(ymin)) / 2) * TILE   # world y, x of the tile range's middle
+        mid_x = (32 - (tile(xmax) + tile(xmin)) / 2) * TILE
+        u0, v0 = cx / 1002 - (ymax - mid_y) * kx, cy / 668 - (xmax - mid_x) * ky
+        out.append({**own, "UiMapID": str(WORLD_UIMAP), "UiMin_0": u0, "UiMax_0": u0 + w,
+                    "UiMin_1": v0, "UiMax_1": v0 + h})
+    return out
+
+
+def ring(bounds, ox, oy, sc):
+    """1002 x 668 mask of a disk on the painted spot, as large as the continent's clickable rectangle allows: highlight()
+    outlines it, a ring round the whirlpool."""
+    L, R, T, B = bounds
+    x0, y0 = world_to_pixel(ox, oy, sc, L, T)
+    x1, y1 = world_to_pixel(ox, oy, sc, R + 1, B + 1)
+    cx, cy, r = (x0 + x1) / 2, (y0 + y1) / 2, min(x1 - x0, y1 - y0) / 2 - 3
+    return bytes((x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2 < r * r for y in range(668) for x in range(1002))
 
 
 def world_to_pixel(ox, oy, sc, tx, ty):
@@ -462,7 +507,7 @@ def main():
         for m, (src, area, holes, oa_label, label) in OA_PASTE.items():
             paste_oa(canvas, oa, src, place[m][:3], area, holes, oa_label, label)
         write_tiles(canvas, os.path.join(wm, "World"), "World", pool)
-        for m, ui in NEW.items():
+        for m, ui in list(NEW.items()) + [(m, p[0]) for m, p in PAINTED.items()]:
             name = CONTINENTS[m][0]
             write_tiles(scaled_1002(art_image(rows, ui, a.cache, a.build)), os.path.join(wm, name), name, pool)
 
@@ -478,7 +523,8 @@ def main():
                   f"y {bounds[m][2]}..{bounds[m][3]}")
         own = owners(canvas, [(tiles[m], *place[m][:3]) for m in CONTINENTS])
         for i, m in enumerate(CONTINENTS):
-            lights.append((m, highlight(bytes(v == i + 1 for v in own), bounds[m], *place[m][:3])))
+            owned = ring(bounds[m], *place[m][:3]) if m in PAINTED else bytes(v == i + 1 for v in own)
+            lights.append((m, highlight(owned, bounds[m], *place[m][:3])))
         jobs = []
         for m, px in lights:
             folder = os.path.join(wm, CONTINENTS[m][0])
@@ -511,7 +557,7 @@ def main():
     rects = {m: (*world_to_pixel(place[m][0], place[m][1], place[m][2], bounds[m][0], bounds[m][2]),
                  *world_to_pixel(place[m][0], place[m][1], place[m][2], bounds[m][1] + 1, bounds[m][3] + 1))
              for m in CONTINENTS}
-    order = [0, 1, 571, 870] + list(NEW)
+    order = [0, 1, 571, 870] + list(NEW) + list(PAINTED)
     for i, m in enumerate(order):
         for n in order[i + 1:]:
             a0, b0 = rects[m], rects[n]
@@ -651,11 +697,21 @@ def write_sql(a, rows, place, bounds, zones):
     # client (WorldMap.cpp, GetWorldPosition) then keeps off it
     added = [(m, ui, CONTINENTS[m][0], place[m][:3], 1) for m, ui in NEW.items()]
     added += [(m, ui, name, (0, 0, 1), 0) for m, (ui, name, _) in COSMIC_ONLY.items()]
-    for m, ui, name, (ox, oy, sc), world in added:
+    # painted continents come after every other row (the zones' too), added later than them
+    painted = [(m, ui, CONTINENTS[m][0], place[m][:3], 1) for m, (ui, _, _) in PAINTED.items()]
+    for row in added + [None] + painted:
+        if row is None:
+            # zone maps of the continents above (F-145..F-148's retail zones)
+            for m, area, folder, (left, right, top, bottom) in zones:
+                wma.append("\n" + block("worldmaparea", next_wma, {"id": next_wma,
+                    "map_id": m, "area_id": area, "area_name": folder, "loc_left": left, "loc_right": right,
+                    "loc_top": top, "loc_bottom": bottom, "display_map_id": -1,
+                    "default_dungeon_floor": 0, "parent_world_map_id": 0}, folder))
+                next_wma += 1
+            continue
+        m, ui, name, (ox, oy, sc), world = row
         L, R, T, B = bounds[m]
-        own = next(r for r in rows["UiMapAssignment"] if int(r["UiMapID"]) == ui and int(r["MapID"]) == m
-                   and float(r["UiMin_0"]) == 0 and float(r["UiMax_0"]) == 1)
-        xmin, ymin, xmax, ymax = (float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
+        _, (xmin, ymin, xmax, ymax) = own_region(rows, ui, m)
         out.append("\n" + block("worldmapcontinent", next_wmc, {"id": next_wmc,
             "map_id": m, "left_boundary": L, "right_boundary": R, "top_boundary": T, "bottom_boundary": B,
             "continent_offset_x": ox, "continent_offset_y": oy, "scale": sc, "taxi_min_x": 0, "taxi_min_y": 0,
@@ -665,13 +721,6 @@ def write_sql(a, rows, place, bounds, zones):
             "loc_top": round(xmax, 2), "loc_bottom": round(xmin, 2), "display_map_id": -1,
             "default_dungeon_floor": 0, "parent_world_map_id": 0}, name))
         next_wmc += 1
-        next_wma += 1
-    # zone maps of the continents above (F-145..F-148's retail zones)
-    for m, area, folder, (left, right, top, bottom) in zones:
-        wma.append("\n" + block("worldmaparea", next_wma, {"id": next_wma,
-            "map_id": m, "area_id": area, "area_name": folder, "loc_left": left, "loc_right": right,
-            "loc_top": top, "loc_bottom": bottom, "display_map_id": -1,
-            "default_dungeon_floor": 0, "parent_world_map_id": 0}, folder))
         next_wma += 1
     for fname, parts in ((f"{TAG}_worldmapcontinent.sql", out), (f"{TAG}_worldmaparea.sql", wma)):
         with open(os.path.join(dbc_dir, fname), "w", encoding="utf-8", newline="\n") as fh:

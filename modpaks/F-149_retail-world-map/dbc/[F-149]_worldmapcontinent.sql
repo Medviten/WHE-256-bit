@@ -77,3 +77,21 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_x` = 0,
   `taxi_max_y` = 0,
   `world_map_id` = 0;
+
+-- TheMaelstrom
+DELETE FROM `worldmapcontinent` WHERE `id` = 17;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 17,
+  `map_id` = 1469,
+  `left_boundary` = 29,
+  `right_boundary` = 30,
+  `top_boundary` = 29,
+  `bottom_boundary` = 30,
+  `continent_offset_x` = 2.64188,
+  `continent_offset_y` = 4.20438,
+  `scale` = 2.5397,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 1;
