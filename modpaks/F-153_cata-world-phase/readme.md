@@ -7,6 +7,8 @@
   Thousand Needles, Azshara, Darkshore, Tanaris, Feralas, Ashenvale, the Barrens, Desolace, Wetlands and Stranglethorn
 - Only the terrain changes: NPCs, quests and everything else stay where they are, and players with the aura still see
   everyone. Minimaps change with it
+- Cataclysm's areas where the tiles have them: 214 AreaTable rows from 4.3 (Calston Estate, Forsaken High Command, the
+  Southern Barrens, ...), flyable as F-006 makes every area. Their subzone names show, and flying mounts stay up
 - The aura lasts until cancelled (right-click) and is kept over logout. Give it with `.aura 153001` (GMs) for now
 
 ### Requirements
@@ -34,7 +36,9 @@ python tools/models/cata_adt_to_wotlk.py src/Kalimdor out/KalimdorCata --cata-db
   --stock-dbc <stock dbc> --effects <client GroundEffectTexture.dbc> --name KalimdorCata    # same for Azeroth
 python tools/models/swap_wdt.py out/KalimdorCata <Open Azeroth's Kalimdor.wdt>             # same for Azeroth
 python tools/models/cata_phase_minimaps.py out client --sql modpaks/F-153_cata-world-phase/dbc/[F-153]_md5translate.sql
-python tools/models/swap_tile_models.py out/AzerothCata out/KalimdorCata --copy models      # models the client lacks
+python tools/models/swap_tile_models.py out/AzerothCata out/KalimdorCata --copy models      # models, textures the client lacks
+python -I -X utf8 tools/races/cata_phase_areas.py <4.3 AreaTable dir> ../References/original-client-dbc modpaks \
+  out/AzerothCata out/KalimdorCata                                                         # [F-153]_areatable.sql
 # server, in the worldserver's DataDir (reads the base map's .map files and dbc/LiquidType.dbc):
 python3 swap_server_maps.py 3153 AzerothCata <DataDir> --base-map 0
 python3 swap_server_maps.py 3154 KalimdorCata <DataDir> --base-map 1
@@ -52,4 +56,7 @@ python3 swap_server_maps.py 3154 KalimdorCata <DataDir> --base-map 1
   patch-CataWorld.MPQ, already in 3.3.5 format: 310 from the Cataclysm downports patch
   (`D:\WoW\Cataclysm_Assets`, Patch-9), 5 from Open Azeroth's Patch-N (`swap_tile_models.py --copy`). Models the
   buildings themselves place (their doodad sets) weren't checked
+- Cataclysm's area ambience and music play only where stock has the same id; the new zones (Southern Barrens,
+  Stranglethorn Vale over Northern Stranglethorn and the Cape) have no world map of their own. Exploring them needs
+  F-135's extended explored-zones field (their area bits are above 4095)
 - Ground effects (grass) Cataclysm added are cleared where GroundEffectTexture.dbc lacks them
