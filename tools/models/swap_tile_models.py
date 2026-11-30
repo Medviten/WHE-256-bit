@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Models and WMOs that terrain swap tiles place but the client doesn't have, and where else they can be found.
+"""Models, WMOs and terrain textures that terrain swap tiles use but the client doesn't have, and where else they can be found.
 
   python -I swap_tile_models.py TILE_DIR [TILE_DIR ...] [--client DATA] [--source DIR ...] [--copy OUT_DIR]
 
-Reads every *.adt's MMDX/MWMO names, and looks each up in the client's archives (Data\\*.MPQ files) and folder
+Reads every *.adt's MMDX/MWMO/MTEX names, and looks each up in the client's archives (Data\\*.MPQ files) and folder
 patches (Data\\*.MPQ folders), as the client would. Missing ones are then looked up (case-insensitively) in each
 --source folder (extracted asset dumps such as D:\\WoW\\Cataclysm_Assets\\Work or D:\\WoW\\Open Azeroth\\Work).
 --copy copies what a source has into OUT_DIR at the same path (an M2 with its .skin files and the textures nothing
@@ -21,7 +21,7 @@ def adt_models(path):
     out, i = set(), 0
     while i + 8 <= len(b):
         tag, size = b[i:i + 4][::-1], struct.unpack_from("<I", b, i + 4)[0]
-        if tag in (b"MMDX", b"MWMO"):
+        if tag in (b"MMDX", b"MWMO", b"MTEX"):  # MTEX: terrain textures, copied as they are
             out |= {n.decode("latin1").replace("/", "\\").lower() for n in b[i + 8:i + 8 + size].split(b"\0") if n}
         i += 8 + size
     return {re.sub(r"\.mdx$", ".m2", n) for n in out}
@@ -56,7 +56,7 @@ def main():
             wanted |= adt_models(f)
     have = client_files(a.client)
     missing = sorted(n for n in wanted if n not in have)
-    print(f"{len(wanted)} models/WMOs placed, {len(missing)} not in the client")
+    print(f"{len(wanted)} models/WMOs/terrain textures used, {len(missing)} not in the client")
 
     index = {}
     for src in a.source:
