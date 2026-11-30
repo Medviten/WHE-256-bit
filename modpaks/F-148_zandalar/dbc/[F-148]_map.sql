@@ -1,7 +1,7 @@
 -- Written once by a scratch script (2026-11-22) for F-145..F-148's terrain-only continents; edit by hand.
 
 -- Zandalar (Battle for Azeroth's map 1642): Open Azeroth's row (F-010) at expansion 2, which a 3.3.5 account may
--- enter (the core refuses expansion 5+), and the Kalimdor loading screen (F-010's id has no LoadingScreens row)
+-- enter (the core refuses expansion 5+); retail's loading screen ([F-148]_loadingscreens.sql)
 DELETE FROM `map` WHERE `id` = 1642;
 INSERT INTO `map` SET
   `id` = 1642,
@@ -16,7 +16,7 @@ INSERT INTO `map` SET
   `desc_0_flags` = 16712188,
   `desc_1_enus` = '',
   `desc_1_flags` = 16712188,
-  `loading_screen_id` = 3,
+  `loading_screen_id` = 552,
   `minimap_icon_scale` = 1,
   `corpse_map_id` = -1,
   `corpse_x` = 0,

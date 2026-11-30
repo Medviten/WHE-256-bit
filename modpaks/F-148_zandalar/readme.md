@@ -6,6 +6,8 @@
   `D:\WoW\Continent Maps\5. Kul Tiras, Zandalar (kultiras, zandalar) - Stable-ish`)
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
   flying (F-006's flags). Zone maps come with F-149
+- Retail's loading screen (`[F-148]_loadingscreens.sql`; `LoadScreenZandalar.blp` and `LoadScreenZandalarWide.blp` in `patch-Zandalar.MPQ`, made by
+  `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (24), e.g. `.tele Zuldazar`, `.tele TempleOfAkunda`, `.tele Ataldazar`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
 

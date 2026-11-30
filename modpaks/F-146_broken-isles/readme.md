@@ -6,6 +6,8 @@
   `D:\WoW\Continent Maps\4. Broken Isles (troll raid) - Stable-ish`)
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
   flying (F-006's flags). Zone maps come with F-149
+- Retail's loading screen (`[F-146]_loadingscreens.sql`; `LoadScreenBrokenIsles.blp` and `LoadScreenBrokenIslesWide.blp` in `patch-BrokenIsles.MPQ`, made by
+  `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (8), e.g. `.tele Azsuna`, `.tele Highmountain`, `.tele Stormheim`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
 
