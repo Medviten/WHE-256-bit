@@ -26,10 +26,10 @@ SET @GilneasAracTrainers = COALESCE(@AllTrainersEnabled, 0) <> 0;
 -- Taming the Beast (Huntsman Blake)
 -- ---------------------------------------------------------------------------
 DELETE FROM `creature_template` WHERE entry BETWEEN 901020 AND 901022;
-INSERT INTO `creature_template` (entry, name, subname, minlevel, maxlevel, faction, unit_flags, flags_extra, RegenHealth) VALUES
-  (901020, 'Vilebrood Skitterer tamed', 'I-384 credit', 1, 1, 35, 33554432, 130, 1),
-  (901021, 'Swamp Crocolisk tamed', 'I-384 credit', 1, 1, 35, 33554432, 130, 1),
-  (901022, 'Blackwald Fox tamed', 'I-384 credit', 1, 1, 35, 33554432, 130, 1);
+INSERT INTO `creature_template` (entry, name, subname, minlevel, maxlevel, faction, unit_flags, flags_extra, RegenHealth, unit_class) VALUES
+  (901020, 'Vilebrood Skitterer tamed', 'I-384 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901021, 'Swamp Crocolisk tamed', 'I-384 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901022, 'Blackwald Fox tamed', 'I-384 credit', 1, 1, 35, 33554432, 130, 1, 1);
 DELETE FROM `creature_template_model` WHERE CreatureID BETWEEN 901020 AND 901022;
 INSERT INTO `creature_template_model` (CreatureID, Idx, CreatureDisplayID, DisplayScale, Probability, VerifiedBuild) VALUES
   (901020, 0, 11686, 1, 1, 0),

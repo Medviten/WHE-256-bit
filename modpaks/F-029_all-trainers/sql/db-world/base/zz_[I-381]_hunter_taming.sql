@@ -16,13 +16,13 @@
 -- ============================================================================
 
 DELETE FROM `creature_template` WHERE entry BETWEEN 901000 AND 901005;
-INSERT INTO `creature_template` (entry, name, subname, minlevel, maxlevel, faction, unit_flags, flags_extra, RegenHealth) VALUES
-  (901000, 'Stonetusk Boar tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1),
-  (901001, 'Forest Spider tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1),
-  (901002, 'Young Forest Bear tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1),
-  (901003, 'Greater Duskbat tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1),
-  (901004, 'Vicious Night Web Spider tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1),
-  (901005, 'Worg tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1);
+INSERT INTO `creature_template` (entry, name, subname, minlevel, maxlevel, faction, unit_flags, flags_extra, RegenHealth, unit_class) VALUES
+  (901000, 'Stonetusk Boar tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901001, 'Forest Spider tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901002, 'Young Forest Bear tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901003, 'Greater Duskbat tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901004, 'Vicious Night Web Spider tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1, 1),
+  (901005, 'Worg tamed', 'I-381 credit', 1, 1, 35, 33554432, 130, 1, 1);
 DELETE FROM `creature_template_model` WHERE CreatureID BETWEEN 901000 AND 901005;
 INSERT INTO `creature_template_model` (CreatureID, Idx, CreatureDisplayID, DisplayScale, Probability, VerifiedBuild) VALUES
   (901000, 0, 11686, 1, 1, 0),
