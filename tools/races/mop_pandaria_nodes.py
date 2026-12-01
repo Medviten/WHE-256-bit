@@ -23,7 +23,7 @@ import argparse, collections, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cata_items import sql_value, ITEM_TEMPLATE_COLUMNS, display_sql  # noqa: E402
-from cata_gilneas_port import insert, in_list  # noqa: E402
+from cata_gilneas_port import insert, in_list, go_rotation  # noqa: E402
 from mop_items import MopItems  # noqa: E402
 from mop_wandering_isle_port import MOP_DBC, STOCK_DBC, MODPAKS, dbc_ids, config_range  # noqa: E402
 import cata406_dbc_port as c406  # noqa: E402
@@ -146,8 +146,8 @@ def main():
     for r in sorted(db["gameobject"], key=lambda r: int(r["guid"])):
         if int(r["map"]) == MAP and int(r["id"]) in nodes:
             spawns.append([GUID_BASE + len(spawns), int(r["id"]), MAP, 0, 0, 1, 1] +
-                          [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation", "rotation0",
-                                                 "rotation1", "rotation2", "rotation3")] +
+                          [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation")] +
+                          go_rotation(r["orientation"], r["rotation0"], r["rotation1"], r["rotation2"], r["rotation3"]) +
                           [int(r["spawntimesecs"]), 255, 1, "", 0, "F-133 Pandaria gathering node"])
 
     ports = sorted(i for i in item_ids if i not in stock_items)

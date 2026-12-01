@@ -38,7 +38,7 @@ from cata_items import sql_value, ITEM_TEMPLATE_COLUMNS, DISPLAY_COLUMNS, displa
 from mop_items import MopItems  # noqa: E402
 from mop_loot import LootFill, killable, gold  # noqa: E402
 from mop_spells import MopSpells  # noqa: E402
-from cata_gilneas_port import insert, in_list, MODEL_COLUMNS, MODEL_FLOATS, modpak_spells, go_rotation, go_icon  # noqa: E402
+from cata_gilneas_port import insert, in_list, MODEL_COLUMNS, MODEL_FLOATS, modpak_spells, go_rotation, go_icon, unit_quat  # noqa: E402
 import cata406_dbc_port as c406  # noqa: E402
 
 REFS = os.path.normpath(os.path.join(HERE, "..", "..", "..", "References"))
@@ -946,8 +946,8 @@ class Port:
             if guid not in gkept:
                 continue
             # MoP's quest invisibility types (up to 30) need the core patch's 32 types (stock 12)
-            ga.append([guid, r["parent_rotation0"], r["parent_rotation1"], r["parent_rotation2"], r["parent_rotation3"],
-                       r["invisibilityType"] or 0, r["invisibilityValue"] or 0])
+            ga.append([guid] + unit_quat([r["parent_rotation0"], r["parent_rotation1"], r["parent_rotation2"],
+                                          r["parent_rotation3"]]) + [r["invisibilityType"] or 0, r["invisibilityValue"] or 0])
         self.write("40_creature", insert(
             "creature", "guid id map zoneId areaId spawnMask phaseMask equipment_id position_x position_y position_z "
             "orientation spawntimesecs wander_distance currentwaypoint curhealth curmana MovementType npcflag "

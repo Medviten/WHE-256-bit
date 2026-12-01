@@ -26,6 +26,7 @@ What it does to Neltharion's TrinityCore 4.3.4 rows:
   use spells, creatures, items or scripts nothing here has are dropped and listed at the end
 """
 import collections, glob, math, os, re, shutil, struct, sys
+from decimal import Decimal
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -186,12 +187,23 @@ def invisible_displays(dbc_dir):
             if struct.unpack_from("<2I", d, 20 + i * rs)[1] in models} | {INVISIBLE_DISPLAY}
 
 
+def unit_quat(q):
+    """A quaternion scaled to unit length, as Decimals with 7 places: AzerothCore ignores a rotation that is off unit
+    length by more than 1e-5, and sql_value's 4 places (the dumps' own precision) are off by that much."""
+    q = [float(x or 0) for x in q]
+    norm = math.sqrt(sum(x * x for x in q))
+    if not norm:
+        q, norm = [0, 0, 0, 1], 1
+    out = [("%.7f" % (x / norm)).rstrip("0").rstrip(".") for x in q]
+    return [Decimal("0" if s == "-0" else s) for s in out]
+
+
 def go_rotation(o, r0, r1, r2, r3):
     """A spawn's rotation quaternion: the newer cores keep (0, 0, 0, 1) or zeros and turn the object by its
     orientation, AzerothCore turns it by the quaternion, so those become a turn about z by the orientation."""
-    if float(o) and not (float(r0) or float(r1) or float(r2)) and float(r3) in (0, 1):
-        return [0, 0, round(math.sin(float(o) / 2), 6), round(math.cos(float(o) / 2), 6)]
-    return [r0, r1, r2, r3]
+    if not (float(r0 or 0) or float(r1 or 0) or float(r2 or 0)) and float(r3 or 0) in (0, 1):
+        return unit_quat([0, 0, math.sin(float(o or 0) / 2), math.cos(float(o or 0) / 2)])
+    return unit_quat([r0, r1, r2, r3])
 
 
 # The 3.3.5a client's cursor names (Cursor.cpp); Cataclysm added others (openhandglow: an object to use)
