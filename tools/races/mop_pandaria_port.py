@@ -244,7 +244,11 @@ class PandariaPort(wi.Port):
             "creature_model_info", "DisplayID BoundingRadius CombatReach Gender DisplayID_Other_Gender VerifiedBuild".split(),
             info, "DELETE FROM `creature_model_info` WHERE `DisplayID` IN %s;" % in_list(r[0] for r in info)
             if info else None))
-        equip = [[self.entry(r["entry"]), int(r["id"])] + [self.item(int(r["itemEntry%d" % k])) for k in (1, 2, 3)] + [0]
+        # SkyFire has sets numbered 0 (others count from 1), and its spawns' equipment_id 0 means the creature's set;
+        # in AzerothCore 0 is "none": those sets become 1, and the spawns of creatures with a set get 1 (spawns())
+        zero = {int(r["entry"]) for r in self.db["creature_equip_template"] if int(r["id"]) == 0}
+        equip = [[self.entry(r["entry"]), int(r["id"]) + (int(r["entry"]) in zero)]
+                 + [self.item(int(r["itemEntry%d" % k])) for k in (1, 2, 3)] + [0]
                  for r in self.db["creature_equip_template"] if int(r["entry"]) in self.ct]
         self.write("14_creature_equip_template", insert(
             "creature_equip_template", "CreatureID ID ItemID1 ItemID2 ItemID3 VerifiedBuild".split(), equip,
@@ -276,6 +280,7 @@ class PandariaPort(wi.Port):
     def spawns(self):
         c, a = [], []
         guid_of = {}
+        equipped = {int(r["entry"]) for r in self.db["creature_equip_template"] if int(r["entry"]) in self.ct}
         for r in sorted(self.spawn_rows, key=lambda r: int(r["guid"])):
             e = int(r["id"])
             if e not in self.ct and e not in self.stock_creatures and e not in self.f134_entries:
@@ -284,7 +289,8 @@ class PandariaPort(wi.Port):
             guid_of[int(r["guid"])] = g
             if int(r["phaseId"]):
                 dropped["spawns in SkyFire phases (put in the default phase)"].append(r["phaseId"])
-            c.append([g, self.entry(e), MAP, 0, 0, 1, 1, int(r["equipment_id"])] +
+            eq = int(r["equipment_id"])
+            c.append([g, self.entry(e), MAP, 0, 0, 1, 1, 1 if eq == 0 and e in equipped else eq] +
                      [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation")] +
                      [int(r["spawntimesecs"]), float(r["spawndist"]), 0, 0, 0, int(r["MovementType"]) & 1, 0, 0, 0, "",
                       0, 0, "[gen F-133 Pandaria]"])
