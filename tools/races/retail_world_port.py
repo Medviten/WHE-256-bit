@@ -144,7 +144,7 @@ SHADOWCASTER = [(1, (1000, 1000, 1800000, 1800000), 11, (20798, 1), 1, "Out of c
 BOLTCALLER = [(0, (1700, 3700, 4800, 7900), 11, (9532, 64), 2, "In combat (at range) - Cast Lightning Bolt"),
               (2, (5, 30, 0, 0), 11, (6982, 0), 2, "At 30% health - Cast Gust of Wind")]
 CASTERS = {153242: SHADOWCASTER, 161006: SHADOWCASTER, 156821: SHADOWCASTER, 152843: BOLTCALLER}
-SPELL_SCRIPTS = {SPELL_RE_SIZER: "spell_er_re_sizer", SPELL_RIDE_COPTER: "spell_er_ride_copter"}
+SPELL_SCRIPTS = {SPELL_RE_SIZER: "spell_er_re_sizer", SPELL_RIDE_BOAR: "spell_er_ride", SPELL_RIDE_COPTER: "spell_er_ride"}
 ITEM_SPELLS = {170557: SPELL_RE_SIZER, 178051: SPELL_RE_SIZER}    # the Re-Sizers, both factions
 WOWHEAD_GUID = 13790001            # creature / object guids of the spawns placed at Wowhead's points
 # An End to Beginnings' enders, at the cities' arrival points (exiles_reach_start.cpp's Kalecgos sends players there):
