@@ -4,6 +4,7 @@
 ### Features
 - Creates `player_race_template` and `playerbots_race_template` in the world database. The race modpaks add their rows there, so it has to stay first in the manifest
 - Required for any custom race, along with F-026_custom-race-support, whose core patch reads the table
+- Copies the built AreaTrigger.dbc into the world table `areatrigger`, which is where the server reads area triggers from: the modpaks' own triggers (quest exploration objectives, teleports, SmartAI triggers) exist only in the DBC otherwise
 
 ### Adding a race
 Add `sql/db-world/base/[BASE,F-xxx]_player_race_template.sql` to the race's modpak:
