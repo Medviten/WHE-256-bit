@@ -475,6 +475,12 @@ def main():
             "corpse_y": a.dungeon[2] if a.dungeon else 0.0, "time_override": mop_map[14], "expansion": 2,
             "raid_offset": 0, "max_players": 5 if a.dungeon else 0},
             f"{NAME} (Mists of Pandaria's map {MAP})"))
+        # Every map needs a normal-difficulty row, continents too: without one the server skips the map's gameobjects
+        # ("wrong spawn mask ... not supported difficulty modes"). Keyed by the map id (stock's ids end at 753).
+        fh.write("\n" + block("mapdifficulty", MAP, {
+            "id": MAP, "map_id": MAP, "difficulty": 0, "message_enus": "", "message_flags": 16712188,
+            "lockout_duration": 0, "max_players": 5 if a.dungeon else 0, "difficulty_string": ""},
+            f"{NAME}: normal difficulty"))
 
     out, zones = [], {}
     for r in rows:

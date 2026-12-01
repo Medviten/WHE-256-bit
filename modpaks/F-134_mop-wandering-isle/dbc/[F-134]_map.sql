@@ -24,3 +24,15 @@ INSERT INTO `map` SET
   `expansion` = 2,
   `raid_offset` = 0,
   `max_players` = 0;
+
+-- The Wandering Isle: normal difficulty
+DELETE FROM `mapdifficulty` WHERE `id` = 860;
+INSERT INTO `mapdifficulty` SET
+  `id` = 860,
+  `map_id` = 860,
+  `difficulty` = 0,
+  `message_enus` = '',
+  `message_flags` = 16712188,
+  `lockout_duration` = 0,
+  `max_players` = 0,
+  `difficulty_string` = '';

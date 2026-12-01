@@ -24,3 +24,15 @@ INSERT INTO `map` SET
   `expansion` = 2,
   `raid_offset` = 0,
   `max_players` = 0;
+
+-- Exile's Reach: normal difficulty
+DELETE FROM `mapdifficulty` WHERE `id` = 2175;
+INSERT INTO `mapdifficulty` SET
+  `id` = 2175,
+  `map_id` = 2175,
+  `difficulty` = 0,
+  `message_enus` = '',
+  `message_flags` = 16712188,
+  `lockout_duration` = 0,
+  `max_players` = 0,
+  `difficulty_string` = '';
