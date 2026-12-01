@@ -756,7 +756,7 @@ class Port:
             l0, h0 = levels.get(n(r["id"]), (99, 0))
             levels[n(r["id"])] = (min(lo, l0), max(hi, h0))
         givers = {n(r["id"]) for t in ("creature_queststarter", "creature_questender") for r in self.t[t]
-                  if n(r["quest"]) in self.quests}
+                  if n(r["quest"]) in self.quests} | set(self.inferred[0].values()) | set(self.inferred[1].values())
         self.loot = {}
         loot_ids = collections.defaultdict(list)
         for r in self.t["creature_loot_template"]:
@@ -779,8 +779,8 @@ class Port:
                       n(x["GroupId"]), n(x["MinCount"], 1), n(x["MaxCount"], 1), x["Comment"] or ""] for x in rows]
             talk = e in self.talks or e in TALK_ITEMS or e in SCRIPTED_GOSSIP
             npcflag = n(r["npcflag"]) & 0x7FFFFFF | (2 if e in givers else 0) | (1 if talk else 0)
-            if e in SCRIPTED_GOSSIP:
-                npcflag &= ~0x1000000       # no spellclick (retail's vehicles): the client would send that, not gossip
+            # no spellclick but SCRIPTED_CLICK's (retail's vehicles): no npc_spellclick_spells rows, the server strips it
+            npcflag &= ~0x1000000
             if e in SCRIPTED_CLICK:
                 npcflag = 0x1000000
             tmpl.append([e, 0, 0, 0, KILL_CREDITS.get(e, 0), 0, r["name"], r["subname"] or None, r["IconName"] or None, 0, lo, hi, 0,
@@ -1336,12 +1336,14 @@ class Port:
                     last = q
         return starters, enders, prev
 
-    def quest_rows(self):
+    def givers(self):
         self.inferred = self.infer_givers()
         for q, e in self.wh_start.items():             # Wowhead names them: better than the inference
             self.inferred[0][q] = e
         for q, e in self.wh_end.items():
             self.inferred[1][q] = e
+
+    def quest_rows(self):
         qs = in_list(self.quests)
         self.objective_slot = {}
         qt, qa, triggers, involved = [], [], [], []
@@ -1567,6 +1569,7 @@ class Port:
 
     def run(self):
         self.port_items()
+        self.givers()                                   # before creatures(): their quest giver flags
         self.creatures()
         self.ships()
         self.dungeon()

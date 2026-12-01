@@ -236,7 +236,7 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (7748, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 86, 116221, 2, 10, 9450277, 54943, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On Trigger - Cast Area Trigger Dummy Timer Aura C'),
   (7748, 2, 1, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 86, 116219, 2, 10, 9450351, 54567, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On Trigger - Cast Area Trigger Dummy Timer Aura A'),
   (7749, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 86, 116219, 2, 19, 54568, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On Trigger - Cast Area Trigger Dummy Timer Aura A'),
-  (8085, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 85, 122486, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On trigger - self: Cast spell 122486 on Invoker'),
+  (8085, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 134, 122486, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On trigger - self: Cast spell 122486 on Invoker'),
   (53565, 0, 0, 0, 38, 0, 100, 0, 1, 1, 0, 0, 0, 0, 80, 5356500, 2, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Aspiring Trainee - On Data Set 1 1 - Run Script'),
   (53565, 0, 1, 0, 38, 0, 100, 0, 1, 2, 0, 0, 0, 0, 80, 5356501, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Aspiring Trainee - On Data Set 1 2 - Run Script'),
   (54567, 0, 0, 0, 31, 0, 100, 0, 116219, 0, 1000, 1000, 0, 0, 1, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Aysa Cloudsinger - On Spellhit Target - Talk'),

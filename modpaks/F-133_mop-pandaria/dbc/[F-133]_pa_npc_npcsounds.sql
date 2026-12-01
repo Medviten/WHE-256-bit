@@ -443,6 +443,15 @@ INSERT INTO `npcsounds` SET
   `sound_entry_3` = 30096,
   `sound_entry_4` = 0;
 
+-- 678 VO_Lorewalker_Cho_Remote_Greeting, VO_Lorewalker_Cho_Remote_Farewell
+DELETE FROM `npcsounds` WHERE `id` = 678;
+INSERT INTO `npcsounds` SET
+  `id` = 678,
+  `sound_entry_1` = 30098,
+  `sound_entry_2` = 30097,
+  `sound_entry_3` = 0,
+  `sound_entry_4` = 0;
+
 -- 679 VO_DW_MAMA_STORMSTOUT_GREETING, VO_DW_MAMA_STORMSTOUT_FAREWELL, VO_DW_MAMA_STORMSTOUT_PISSED
 DELETE FROM `npcsounds` WHERE `id` = 679;
 INSERT INTO `npcsounds` SET
@@ -560,6 +569,15 @@ INSERT INTO `npcsounds` SET
   `sound_entry_3` = 30938,
   `sound_entry_4` = 0;
 
+-- 696 VO_Mudmug_Greeting, VO_Mudmug_Farewell, VO_Mudmug_Pissed
+DELETE FROM `npcsounds` WHERE `id` = 696;
+INSERT INTO `npcsounds` SET
+  `id` = 696,
+  `sound_entry_1` = 31028,
+  `sound_entry_2` = 31027,
+  `sound_entry_3` = 31029,
+  `sound_entry_4` = 0;
+
 -- 697 VO_Black_Ox_Greeting, VO_Black_Ox_Farewell
 DELETE FROM `npcsounds` WHERE `id` = 697;
 INSERT INTO `npcsounds` SET
@@ -641,6 +659,15 @@ INSERT INTO `npcsounds` SET
   `sound_entry_3` = 29401,
   `sound_entry_4` = 0;
 
+-- 710 VO_Widow_Greenpaw_Greeting, VO_Widow_Greenpaw_Greeting
+DELETE FROM `npcsounds` WHERE `id` = 710;
+INSERT INTO `npcsounds` SET
+  `id` = 710,
+  `sound_entry_1` = 31408,
+  `sound_entry_2` = 31408,
+  `sound_entry_3` = 0,
+  `sound_entry_4` = 0;
+
 -- 711 VO_Shadopan_Priest_Greeting, VO_Shadopan_Priest_Farewell, VO_Shadopan_Priest_Pissed
 DELETE FROM `npcsounds` WHERE `id` = 711;
 INSERT INTO `npcsounds` SET
@@ -648,6 +675,15 @@ INSERT INTO `npcsounds` SET
   `sound_entry_1` = 31462,
   `sound_entry_2` = 31461,
   `sound_entry_3` = 31463,
+  `sound_entry_4` = 0;
+
+-- 712 VO_DW_PARAGON_WAR_GREETING, VO_DW_PARAGON_WAR_FAREWELL, VO_DW_PARAGON_WAR_PISSED
+DELETE FROM `npcsounds` WHERE `id` = 712;
+INSERT INTO `npcsounds` SET
+  `id` = 712,
+  `sound_entry_1` = 31526,
+  `sound_entry_2` = 31525,
+  `sound_entry_3` = 31527,
   `sound_entry_4` = 0;
 
 -- 713 VO_Shokia_Greeting, VO_Shokia_Farewell

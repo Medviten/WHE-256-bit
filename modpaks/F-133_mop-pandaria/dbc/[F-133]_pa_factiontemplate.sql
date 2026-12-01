@@ -835,6 +835,23 @@ INSERT INTO `factiontemplate` SET
   `friends_3` = 0,
   `friends_4` = 0;
 
+DELETE FROM `factiontemplate` WHERE `id` = 2574;
+INSERT INTO `factiontemplate` SET
+  `id` = 2574,
+  `faction` = 974,
+  `flags` = 33,
+  `faction_group` = 8,
+  `friend_group` = 0,
+  `enemy_group` = 1,
+  `enemies_1` = 28,
+  `enemies_2` = 0,
+  `enemies_3` = 0,
+  `enemies_4` = 0,
+  `friends_1` = 974,
+  `friends_2` = 0,
+  `friends_3` = 0,
+  `friends_4` = 0;
+
 DELETE FROM `factiontemplate` WHERE `id` = 2575;
 INSERT INTO `factiontemplate` SET
   `id` = 2575,
@@ -1239,6 +1256,23 @@ INSERT INTO `factiontemplate` SET
   `enemies_3` = 0,
   `enemies_4` = 0,
   `friends_1` = 31,
+  `friends_2` = 0,
+  `friends_3` = 0,
+  `friends_4` = 0;
+
+DELETE FROM `factiontemplate` WHERE `id` = 2635;
+INSERT INTO `factiontemplate` SET
+  `id` = 2635,
+  `faction` = 14,
+  `flags` = 1,
+  `faction_group` = 8,
+  `friend_group` = 0,
+  `enemy_group` = 1,
+  `enemies_1` = 31,
+  `enemies_2` = 0,
+  `enemies_3` = 0,
+  `enemies_4` = 0,
+  `friends_1` = 14,
   `friends_2` = 0,
   `friends_3` = 0,
   `friends_4` = 0;

@@ -31,9 +31,11 @@ CREATURE\FORESTSPRITE\FORESTSPRITE.M2
 CREATURE\FORESTSPRITE\FORESTSPRITE_LOW01.M2
 CREATURE\FORESTSPRITE\SPIKYSPRITE.M2
 CREATURE\FROSTSABRE\SABRECUB.M2
+CREATURE\GARROSH2\GARROSH2.M2
 CREATURE\GIANTREMORA\GIANTREMORA.M2
 CREATURE\GOAT\GOAT.M2
 CREATURE\GOBLINHOTAIRBALLOONVEHICLE\GOBLINHOTAIRBALLOONVEHICLE.M2
+CREATURE\GOBLINMALE_CORRUPTED\GOBLINMALE_CORRUPTED.M2
 CREATURE\GOLDFISH\GOLDFISH.M2
 CREATURE\GREATERSLIME\GREATERSLIME.M2
 CREATURE\GROUPER\GROUPER.M2
@@ -52,6 +54,7 @@ CREATURE\LASHERSUNFLOWER\LASHER_SUNFLOWER.M2
 CREATURE\LEVIATHAN\LEVIATHAN.M2
 CREATURE\LOSTISLES_CARNIVOROUSPLANT\LOSTISLES_CARNIVOROUSPLANT02_CREATURE.M2
 CREATURE\MANTIDTANK\MANTIDTANK.M2
+CREATURE\MANTIDTANK\MANTIDTANK_DAMAGED.M2
 CREATURE\MANTID\MANTID.M2
 CREATURE\MANTID\MANTID_LOW01.M2
 CREATURE\MANTID\MANTID_LOW03.M2
@@ -97,10 +100,13 @@ CREATURE\RINGWORM\RINGWORM.M2
 CREATURE\SABERWORG\SPECTRALSABERWORG.M2
 CREATURE\SEAGULL\SEAGULL.M2
 CREATURE\SEASNAKE\SEASNAKE.M2
+CREATURE\SHABOSS\SHABOSS.M2
 CREATURE\SHABOSS_ANGER\SHABOSS_ANGER.M2
+CREATURE\SHABOSS_DOUBT\SHABOSS_DOUBT.M2
 CREATURE\SHAHAUNT\SHAHAUNT.M2
 CREATURE\SHALESPIDER\SHALESPIDER.M2
 CREATURE\SHAMEDIUM\SHAMEDIUM.M2
+CREATURE\SHAMEDIUM\SHAMEDIUM02.M2
 CREATURE\SHAMEDIUM\SHAMEDIUM03.M2
 CREATURE\SHAOHAO\SHAOHAO.M2
 CREATURE\SHERPA\SHERPA.M2
@@ -129,6 +135,7 @@ CREATURE\VERMING\VERMING_MELEE.M2
 CREATURE\VERMING\VERMING_TINKERER.M2
 CREATURE\WARPSTALKER\WARPSTALKER_LOW.M2
 CREATURE\WATERDRAGON\WATERDRAGON.M2
+CREATURE\WATERSPIRITSMALL\WATERSPIRITSMALL.M2
 CREATURE\WATERSPIRITSMALL\WATERSPIRITSMALLLESSER.M2
 CREATURE\WATERSTRIDER\WATERSTRIDER.M2
 CREATURE\WATERSTRIDER\WATERSTRIDERMOUNT_NOSADDLE.M2
@@ -176,6 +183,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-25549.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25551.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25611.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25623.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-25677.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25689.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25692.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25726.blp
@@ -201,6 +209,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-25842.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25843.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25866.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25873.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-25881.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25882.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25883.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-25885.blp
@@ -240,6 +249,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-26076.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26078.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26080.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26081.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-26088.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26089.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26090.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26091.blp
@@ -405,8 +415,12 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-26604.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26605.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26608.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26610.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-26611.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-26612.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-26615.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26617.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26618.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-26619.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26623.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26625.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-26628.blp
@@ -578,6 +592,9 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-27013.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27014.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27015.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27016.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27017.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27018.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27020.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27029.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27034.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27035.blp
@@ -621,6 +638,10 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-27104.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27106.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27107.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27108.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27109.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27110.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27111.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27112.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27114.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27115.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27116.blp
@@ -704,6 +725,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-27333.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27335.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27336.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27337.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27338.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27385.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27387.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27390.blp
@@ -744,6 +766,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-27461.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27471.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27472.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27473.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27481.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27483.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27484.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27485.blp
@@ -773,6 +796,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-27574.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27582.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27583.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27630.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27748.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27749.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27750.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27751.blp
@@ -848,6 +872,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-27852.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27853.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27854.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27855.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-27857.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27862.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27863.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-27864.blp
@@ -950,6 +975,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28014.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28016.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28018.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28025.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28026.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28028.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28036.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28040.blp
@@ -967,6 +993,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28062.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28063.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28065.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28066.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28067.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28070.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28071.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28079.blp
@@ -992,6 +1019,10 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28109.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28110.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28111.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28112.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28113.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28114.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28115.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28116.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28117.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28118.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28119.blp
@@ -1091,6 +1122,9 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28276.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28277.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28278.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28279.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28282.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28283.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28284.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28285.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28286.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28287.blp
@@ -1171,6 +1205,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28435.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28436.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28437.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28438.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28445.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28446.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28447.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28448.blp
@@ -1212,6 +1247,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28501.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28502.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28503.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28504.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28507.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28515.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28516.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28518.blp
@@ -1227,6 +1263,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28540.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28541.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28542.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28553.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28554.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28555.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28556.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28557.blp
@@ -1302,7 +1339,10 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28711.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28712.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28724.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28725.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28740.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28748.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28749.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28750.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28754.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28755.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28810.blp
@@ -1322,6 +1362,7 @@ Textures\BakedNpcTextures\CreatureDisplayExtra-28896.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28899.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28906.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28938.blp
+Textures\BakedNpcTextures\CreatureDisplayExtra-28940.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28945.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28946.blp
 Textures\BakedNpcTextures\CreatureDisplayExtra-28947.blp
@@ -1438,10 +1479,12 @@ WORLD\EXPANSION02\DOODADS\FURBOLGS\FB_BEEHIVE.M2
 WORLD\EXPANSION02\DOODADS\GENERIC\ARGENTCRUSADE\ARGENTCRUSADE_BRICK_01.M2
 WORLD\EXPANSION02\DOODADS\GENERIC\ARGENTCRUSADE\ARGENTCRUSADE_BRICK_02.M2
 WORLD\EXPANSION02\DOODADS\GENERIC\ARGENTCRUSADE\BANNERS\TOURNAMENT_BANNER_HUMAN01.M2
+WORLD\EXPANSION02\DOODADS\GENERIC\HUMAN\HU_CANNON_01.M2
 WORLD\EXPANSION03\DOODADS\DEEPHOLM\MINERALS\DEEPHOLM_MINERALCRYSTAL01_CHALK.MDX
 WORLD\EXPANSION03\DOODADS\GENERIC\CLICKABLE_BOX.M2
 WORLD\EXPANSION03\DOODADS\GENERIC\HORDE_TASKBOARD_PILLARS.MDX
 WORLD\EXPANSION03\DOODADS\WORGEN\ITEMS\WORGEN_CANDLE.MDX
+WORLD\EXPANSION04\DOODADS\BEDROLL_01.MDX
 WORLD\EXPANSION04\DOODADS\HOZU\TOTEM\HZ_TOTEM_FERALHOZU.MDX
 WORLD\EXPANSION04\DOODADS\HOZU\TOTEM\HZ_TOTEM_MOUNTAINHOZU_01.MDX
 WORLD\EXPANSION04\DOODADS\JINYU\JINYU_BASKET_01.MDX
@@ -1449,8 +1492,10 @@ WORLD\EXPANSION04\DOODADS\KUNLAISUMMIT\KLS_TUMBLEWEED.M2
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_CAGE_1.MDX
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_CATAPULT.M2
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_CELLTOWER_GEMMED_01.MDX
+WORLD\EXPANSION04\DOODADS\MANTID\MANTID_CELLTOWER_UNGEMMED_01.MDX
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_CRATE.M2
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_EGG_SINGLE03.MDX
+WORLD\EXPANSION04\DOODADS\MANTID\MANTID_FEEDINGDEVICE.MDX
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_SAP_EXTRACT_EMP.M2
 WORLD\EXPANSION04\DOODADS\MANTID\MANTID_WARWAGON.M2
 WORLD\EXPANSION04\DOODADS\MOGU\MOGU_CANNON.M2
@@ -1464,6 +1509,7 @@ WORLD\EXPANSION04\DOODADS\MOGU\MOGU_STATUE_02BROKEN_BASE.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\ALCHEMY\PA_ALCHEMY_15.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\BALANCEPOST\PA_BALANCE_POST_02.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\BANNER\PA_BANNER_FLAGS_01.M2
+WORLD\EXPANSION04\DOODADS\PANDAREN\BARREL\PA_BARREL_01.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\BASKET\PA_BASKET_RURAL_01.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\BOAT\PA_BOAT_01.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\BREWFATHER\PA_BREWFATHER_01STONE.MDX
@@ -1493,11 +1539,15 @@ WORLD\EXPANSION04\DOODADS\PANDAREN\MUGS\PA_MUG_BAMBOO_03.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\MUGS\PA_MUG_BAMBOO_04.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\MUGS\PA_MUG_BAMBOO_05.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\PA_RAFT_1.MDX
+WORLD\EXPANSION04\DOODADS\PANDAREN\PLAYERFARM\PA_FARMSOIL_TILLED.M2
+WORLD\EXPANSION04\DOODADS\PANDAREN\PLAYERFARM\PA_FARMSOIL_UNTILLED.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\RAKE\PA_HOE_01.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\RITUAL_STONE\PA_RITUAL_STONE_01.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\RITUAL_STONE\PA_RITUAL_STONE_02.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\RUGS\PA_RUGS_01.MDX
+WORLD\EXPANSION04\DOODADS\PANDAREN\SCROLL\PA_SCROLL_04.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\SCROLL\PA_SCROLL_10.MDX
+WORLD\EXPANSION04\DOODADS\PANDAREN\SHRINE_MED\PA_SHRINE_MED_01.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\SHRINE_MED\PA_SHRINE_MED_02.MDX
 WORLD\EXPANSION04\DOODADS\PANDAREN\SHRINE_PROPS\PA_APPLE_01.M2
 WORLD\EXPANSION04\DOODADS\PANDAREN\SHRINE_PROPS\PA_RICEBOWL_01.MDX
@@ -1505,6 +1555,7 @@ WORLD\EXPANSION04\DOODADS\TOWNLONG\MZ_AMBERPIECE01.M2
 WORLD\EXPANSION04\DOODADS\TURTLEZONE\LEAFYBUSH\TU_LEAFYBUSH10.MDX
 WORLD\EXPANSION04\DOODADS\TURTLEZONE\LEAFYBUSH\TU_LEAFYBUSH11.MDX
 WORLD\EXPANSION04\DOODADS\VALLEYOFFOURWINDS\CLOUDS\VFW_CLOUDS01_DARK.M2
+WORLD\EXPANSION04\DOODADS\VALLEYOFFOURWINDS\FARMCROPS\V4W_FARMCROPS_20.M2
 WORLD\EXPANSION04\DOODADS\VALLEYOFFOURWINDS\FARMCROPS\V4W_FARMCROPS_30_UPROOTED.M2
 WORLD\EXPANSION04\DOODADS\YAKMEN\YAKMEN_SIEGEWEAPON_01.M2
 WORLD\GENERIC\ACTIVEDOODADS\CHRISTMAS\SNOWBALLMOUND01.M2
@@ -1512,13 +1563,17 @@ WORLD\GENERIC\DWARF\PASSIVE DOODADS\PLATTERS\PLATTERGOLDORNATE01.M2
 WORLD\GENERIC\GOBLIN\PASSIVEDOODADS\BATTLEMAPS\GOBLIN_BATTLEMAP_01.M2
 WORLD\GENERIC\GOBLIN\PASSIVEDOODADS\LOSTISLES\GOBLINCUP_01.M2
 WORLD\GENERIC\GOBLIN\PASSIVEDOODADS\LOSTISLES\GOBLINCUP_02.M2
+WORLD\GENERIC\GOBLIN\PASSIVEDOODADS\LOSTISLES\GOBLIN_CRATE_06.M2
 WORLD\GENERIC\HUMAN\PASSIVE DOODADS\BALLANDCHAIN\BALLANDCHAIN01.M2
 WORLD\GENERIC\HUMAN\PASSIVE DOODADS\CANNON\CANNON03.M2
 WORLD\GENERIC\ORC\PASSIVE DOODADS\WANTEDPOSTERS\WANTEDPOSTERSTUCK01.M2
+WORLD\GENERIC\PASSIVEDOODADS\GRAYSTONE\GRAYSTONE01.M2
+WORLD\GENERIC\PASSIVEDOODADS\GRAYSTONE\GRAYSTONE02.M2
 WORLD\GOOBER\G_BOMBWAGON.M2
 WORLD\GOOBER\G_FIREWORKLAUNCHER01.M2
 WORLD\GOOBER\G_MORTAR.M2
 WORLD\GOOBER\G_SPIKETRAP.M2
+WORLD\KALIMDOR\UNGORO\PASSIVEDOODADS\TREXFOOTPRINT\TREXFOOTPRINT.M2
 WORLD\OUTLAND\PASSIVEDOODADS\CAMPFIRE\OUTLANDDEADCAMPFIRE.M2
 WORLD\SKILLACTIVATED\TRADESKILLNODES\BUSH_FOOLSCAP.MDX
 WORLD\SKILLACTIVATED\TRADESKILLNODES\BUSH_GOLDENLOTUS.MDX
@@ -1534,7 +1589,9 @@ WORLD\SKILLACTIVATED\TRADESKILLNODES\MANTICYTE_MININGNODE_RICH.MDX
 WORLD\SKILLACTIVATED\TRADESKILLNODES\TRILLIUM_MININGNODE_NORMAL.MDX
 World\Generic\Human\Passive Doodads\Weapons&Armor\HumanArrow.mdx
 world\azeroth\bootybay\passivedoodad\deadfish\fishdeadpurple.MDX
+world\expansion01\doodads\terokkar\webs\terokkarweb01.mdx
 world\expansion02\doodads\furbolgs\fb_beehive.mdx
+world\expansion03\doodads\worgen\items\worgen_warning_sign01.mdx
 world\expansion04\doodads\pandaren\books\pa_book_wooden_01.mdx
 world\expansion04\doodads\pandaren\books\pa_book_wooden_05.mdx
 world\expansion04\doodads\pandaren\cookware\pa_bowl_01.mdx

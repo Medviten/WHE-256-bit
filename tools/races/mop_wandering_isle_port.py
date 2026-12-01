@@ -34,7 +34,7 @@ import argparse, collections, glob, os, re, struct, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from tc_sql_load import load, rows  # noqa: E402
-from cata_items import sql_value, ITEM_TEMPLATE_COLUMNS, DISPLAY_COLUMNS, display_sql  # noqa: E402
+from cata_items import sql_value, ITEM_TEMPLATE_COLUMNS, DISPLAY_COLUMNS, display_sql, fit_item  # noqa: E402
 from mop_items import MopItems  # noqa: E402
 from mop_loot import LootFill, killable, gold  # noqa: E402
 from mop_spells import MopSpells  # noqa: E402
@@ -157,6 +157,14 @@ LINEN_CLOTH = 2589
 WI_SKINS = [(2318, 100, 1, 2), (2934, 50, 1, 1)]     # Light Leather; Ruined Leather Scraps
 
 dropped = collections.defaultdict(list)
+
+
+def item_limits(factions):
+    """What items here may name: (factions, skill lines, locks, bag family bits, page texts) of stock and the other
+    modpaks."""
+    return (factions, dbc_ids("SkillLine") | taken("skillline", "id"), dbc_ids("Lock") | taken("lock", "id"),
+            sum(1 << (b - 1) for b in dbc_ids("ItemBagFamily") if b),
+            base_ids("page_text") | taken("page_text", "ID") | {0})
 
 
 def dbc_ids(name, base=STOCK_DBC):
@@ -641,6 +649,11 @@ class Port:
             gossip.setdefault(r["CreatureID"], self.menu[r["MenuID"]])
         tmpl, movement = [], []
         addon_by_entry = {r["entry"]: r for r in self.t("creature_template_addon")}
+        # the spell click flag without npc_spellclick_spells rows: the server strips it (and logs each)
+        clickers = {r["npc_entry"] for r in self.t("npc_spellclick_spells") if self.spell_ok(r["spell_id"])}
+        # and the quest giver flag for those the quest relations name (some lack it in the TC import)
+        givers = {r["id"] for t in ("creature_queststarter", "creature_questender") for r in self.t(t)
+                  if r["quest"] in self.quests} | {e for rel in EXTRA_RELATIONS.values() for e, q in rel}
         for e, r in sorted(self.ct.items()):
             d = self.diff.get(e, {})
             script = r["ScriptName"] or ""
@@ -656,7 +669,8 @@ class Port:
                 dropped["vehicle ids the 5.4.8 client lacks"].append("%d %d" % (e, r["VehicleId"]))
             tmpl.append([self.entry(e), 0, 0, 0, self.entry(r["KillCredit1"]), self.entry(r["KillCredit2"]), r["name"],
                          r["subname"] or None, r["IconName"] or None, gossip.get(e, 0), num(d.get("MinLevel"), 1),
-                         num(d.get("MaxLevel"), 1), 0, self.faction(r["faction"]), num(r["npcflag"]) & 0x7FFFFFF,
+                         num(d.get("MaxLevel"), 1), 0, self.faction(r["faction"]),
+                         num(r["npcflag"]) & 0x7FFFFFF & ~(0 if e in clickers else 0x1000000) | (2 if e in givers else 0),
                          r["speed_walk"], r["speed_run"], 1, 1, 18, r["Classification"], r["dmgschool"],
                          num(d.get("DamageModifier"), 1), r["BaseAttackTime"] or 2000, r["RangeAttackTime"] or 2000,
                          r["BaseVariance"] or 1, r["RangeVariance"] or 1, r["unit_class"] or 1, num(r["unit_flags"]),
@@ -753,7 +767,7 @@ class Port:
             self.vehicles[mid] = 0
             return 0
         new = mid if mid not in self.taken_vehicles else VEHICLE_BASE + len(self.out_vehicles)
-        row = list(r[:2]) + list(r[3:])
+        row = list(r) if len(r) == 40 else list(r[:2]) + list(r[3:])    # 4.0.6a's Vehicle has 3.3.5a's 40 fields
         seats = []
         for sid in row[6:14]:
             if sid and sid not in self.stock_seats:
@@ -795,7 +809,8 @@ class Port:
             text += [c406.block(table, k, c, comment) for k, (c, comment) in sorted(rows_.items())]
             self.files[os.path.join("dbc", DBC_PREFIX + "npc_" + table + ".sql")] = "\n".join(text)
 
-    def write_vehicles(self):
+    def write_vehicles(self, what="MoP vehicles (5.4.8) of the island's carts, poles, balloon, draft and sailor rescue",
+                       seats="Their seats (5.4.8)"):
         if not getattr(self, "out_vehicles", None):
             return
         import json
@@ -817,9 +832,8 @@ class Port:
             conv = {"float": c406.f32, "string": dbc.s, "uint32": c406.u32}
             return [{c: conv.get(t, lambda v: v)(v) for (c, t), v in zip(cols, r)} for r in data]
 
-        self.write_dbc("vehicle", rows_("vehicle", self.out_vehicles, self.vdbc),
-                       "MoP vehicles (5.4.8) of the island's carts, poles, balloon, draft and sailor rescue")
-        self.write_dbc("vehicleseat", rows_("vehicleseat", self.out_seats, self.sdbc), "Their seats (5.4.8)")
+        self.write_dbc("vehicle", rows_("vehicle", self.out_vehicles, self.vdbc), what)
+        self.write_dbc("vehicleseat", rows_("vehicleseat", self.out_seats, self.sdbc), seats)
 
     @staticmethod
     def bytes1(a):
@@ -1256,6 +1270,10 @@ class Port:
                     c.append([self.entry(r["npc_entry"]), self.spell_ok(r["spell_id"]), r["cast_flags"], r["user_type"]])
                 else:
                     dropped["spell clicks of spells nothing has"].append("%d %d" % (r["npc_entry"], r["spell_id"]))
+        # AzerothCore spawns a vehicle's accessories only when it has spell clicks: the stock ride row (no click flag,
+        # so players still can't board) for those without
+        c += [[e, 46598, 1, 0] for e in sorted({self.entry(r["entry"]) for r in self.t("vehicle_template_accessory")
+                                                 if r["entry"] in self.ct} - {r[0] for r in c})]
         self.write("56_npc_spellclick_spells", insert("npc_spellclick_spells", "npc_entry spell_id cast_flags user_type"
                                                       .split(), c, "DELETE FROM `npc_spellclick_spells` WHERE "
                                                       "`npc_entry` IN %s;" % in_list({r[0] for r in c}) if c else None))
@@ -1293,6 +1311,8 @@ class Port:
             if not e:
                 continue
             ev, a = r["event_type"], r["action_type"]
+            if r["source_type"] == 2 and a == 85:
+                a = 134                 # an area trigger has no self to cast: AzerothCore's invoker cast (the player)
             ep = [num(r["event_param%d" % i]) for i in range(1, 5)]
             p = [num(r["action_param%d" % i]) for i in range(1, 7)]
             tt, tp = r["target_type"], [num(r["target_param%d" % i]) for i in range(1, 5)]
@@ -1513,11 +1533,10 @@ class Port:
     def client_rows(self):
         ports = sorted(c for c, i in self.item_ids.items() if i)
         tmpl = [self.items.template(c, c) for c in ports]
+        limits = item_limits(self.stock_factions)
         for t in tmpl:
             t["AllowableRace"] = self.race_mask(t["AllowableRace"])[0] or -1
-            for n in range(1, 6):
-                if t["spellid_%d" % n]:
-                    t["spellid_%d" % n] = self.spell_ok(t["spellid_%d" % n]) or 0
+            fit_item(t, self.spell_ok, *limits)
             if t["entry"] == 80212:
                 # The Master's Flame: 29408's accept casts its flame instead (see the quest addon rows)
                 t["spellid_1"], t["spelltrigger_1"] = 0, 0

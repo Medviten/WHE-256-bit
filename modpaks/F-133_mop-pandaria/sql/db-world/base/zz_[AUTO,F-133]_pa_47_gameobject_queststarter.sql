@@ -4,6 +4,7 @@ DELETE FROM `gameobject_queststarter` WHERE `quest` IN (29548, 29553, 29555, 295
 INSERT INTO `gameobject_queststarter` (`id`, `quest`) VALUES
   (209845, 29889),
   (212181, 29743),
+  (212389, 31068),
   (213767, 31315),
   (213973, 31010),
   (214562, 31661),

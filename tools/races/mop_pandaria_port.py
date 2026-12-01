@@ -51,7 +51,8 @@ wi.MENU_BASE = 1330000
 wi.TEXT_BASE = 1330000
 CREATURE_GUID = 13500001
 LEVEL_SHIFT = 10
-NPCFLAG_MASK = 0x3FFFFFF          # 3.3.5a's npc flags (MoP adds 0x4000000 and up)
+NPCFLAG_MASK = 0x3FFFFFF          # 3.3.5a's npc flags (MoP adds 0x4000000 and up); trainer and spell click (no
+                                  # npc_spellclick_spells ported, so the server would strip it) are cleared
 TABLES = {"creature", "creature_template", "creature_addon", "creature_template_addon", "creature_equip_template",
           "creature_model_info", "creature_text", "npc_vendor", "gossip_menu", "gossip_menu_option", "npc_text",
           "quest_template", "quest_objective", "quest_poi", "quest_poi_points", "creature_queststarter",
@@ -63,6 +64,11 @@ WINDWOOL_CLOTH = 72988
 PANDARIA_SKINS = [(72120, 100, 1, 3), (72162, 5, 1, 1)]   # Exotic Leather; Sha-Touched Leather
 GAMEOBJECT_GUID = 13600000        # the nodes (mop_pandaria_nodes.py) have 13500000-13599999
 dropped = wi.dropped
+
+
+def creature_type(t):
+    """3.3.5a's types end at 13 (gas cloud): MoP's wild pets (14) become critters, the rest not specified."""
+    return t if t <= 13 else 8 if t == 14 else 10
 
 
 def level(v):
@@ -114,6 +120,18 @@ class PandariaPort(wi.Port):
         self.ct = {e: templates[e] for e in sorted(used) if e in templates and e not in self.stock_creatures
                    and e not in self.f134_entries}
         self.spawn_rows = spawns
+        self.select_quests()
+        # and, without spawns, the creatures quests name (kill credits, ...) and those the ported ones credit
+        credits = lambda rows: {int(r["KillCredit%d" % k] or 0) for r in rows for k in (1, 2)}
+        want = {int(o["objectId"]) for v in self.objectives.values() for o in v if o["type"] in ("0", "3")}
+        want |= credits(self.ct.values())
+        while want:
+            new = {e: templates[e] for e in want if e in templates and e not in self.ct
+                   and e not in self.stock_creatures and e not in self.f134_entries}
+            self.ct.update(new)
+            want = credits(new.values())
+        self.ct = dict(sorted(self.ct.items()))
+        self.known_creatures = set(self.ct) | self.stock_creatures | self.f134_entries
         self.entry_map = {}
         for e in self.ct:
             if e in self.taken_entries:
@@ -122,7 +140,6 @@ class PandariaPort(wi.Port):
         self.bakes, self.models, self.belt_displays, self.gender = set(), set(), set(), {}
         menus = sorted({int(r["gossip_menu_id"]) for r in self.ct.values() if int(r["gossip_menu_id"])})
         self.menu = {m: wi.MENU_BASE + i for i, m in enumerate(menus)}
-        self.select_quests()
 
     # ---- what the quest stage takes -----------------------------------------------------------------------------
     def select_quests(self):
@@ -163,7 +180,8 @@ class PandariaPort(wi.Port):
             {int(o["objectId"]) for v in self.objectives.values() for o in v if o["type"] == "2"}
         want_go |= {e for e in go if e in gt and gt[e]["type"] == "3" and int(gt[e]["data1"]) in go_loot}
         self.stock_gameobjects = wi.base_ids("gameobject_template")
-        self.got = {e: gt[e] for e in sorted(want_go & go) if e in gt and e not in self.stock_gameobjects}
+        # objectives' objects without a spawn here too (a spell or script places them)
+        self.got = {e: gt[e] for e in sorted(want_go) if e in gt and e not in self.stock_gameobjects}
         clash = sorted(set(self.got) & wi.taken("gameobject_template", "entry"))
         if clash:
             sys.exit("gameobject entries another modpak uses: %s" % clash)
@@ -175,6 +193,9 @@ class PandariaPort(wi.Port):
     def entry(self, e):
         e = int(e)
         return self.entry_map.get(e, e)
+
+    def start_outfits(self, displays):
+        """The Pandaren starting outfits are F-134's (the Wandering Isle is where they start)."""
 
     # ---- creatures --------------------------------------------------------------------------------------------
     def creatures(self):
@@ -188,13 +209,15 @@ class PandariaPort(wi.Port):
                 dropped["SmartAI (not ported yet)"].append(e)
             family = wi.pet_family(n(r, "family"), self.stock_families)
             vehicle = self.vehicle(n(r, "VehicleId"))
-            tmpl.append([self.entry(e), 0, 0, 0, self.entry(r["KillCredit1"]), self.entry(r["KillCredit2"]), r["name"],
+            credit = [self.entry(c) if c in self.known_creatures else 0
+                      for c in (n(r, "KillCredit1"), n(r, "KillCredit2"))]
+            tmpl.append([self.entry(e), 0, 0, 0] + credit + [r["name"],
                          r["subname"] or None, r["IconName"] or None, self.menu.get(n(r, "gossip_menu_id"), 0),
                          level(r["minlevel"]), level(r["maxlevel"]), min(n(r, "exp"), 2), self.faction(n(r, "faction_A")),
-                         n(r, "npcflag") & NPCFLAG_MASK & ~0x10, f(r, "speed_walk"), f(r, "speed_run"), 1, 1, 18,
+                         n(r, "npcflag") & NPCFLAG_MASK & ~0x1000010, f(r, "speed_walk"), f(r, "speed_run"), 1, 1, 18,
                          n(r, "npc_rank"), n(r, "dmgschool"), f(r, "dmg_multiplier"), n(r, "baseattacktime", 2000) or 2000,
                          n(r, "rangeattacktime", 2000) or 2000, 1, 1, n(r, "unit_class", 1) or 1, n(r, "unit_flags"),
-                         n(r, "unit_flags2") & 0x3FFFF, 0, family, n(r, "type"), n(r, "type_flags") & 0xFFFFF,
+                         n(r, "unit_flags2") & 0x3FFFF, 0, family, creature_type(n(r, "type")), n(r, "type_flags") & 0xFFFFF,
                          self.entry(e) if self.loot_rows.get(e) else 0, 0, self.entry(e) if self.skin_rows.get(e) else 0,
                          0, vehicle] + list(self.gold.get(e, (n(r, "mingold"), n(r, "maxgold")))) +
                         ["", n(r, "MovementType") & 1, f(r, "HoverHeight"),
@@ -371,10 +394,21 @@ class PandariaPort(wi.Port):
     def quests_(self):
         n = lambda r, k: int(float(r[k])) if r.get(k) not in (None, "") else 0
         it = self.item
+        # quest log headers 3.3.5a can show: stock sorts (negative), stock and the modpaks' areas (this one's too)
+        import re
+        areas = wi.dbc_ids("AreaTable") | wi.taken("areatable", "id") | {
+            int(x) for p in glob.glob(os.path.join(self.dest, "dbc", "*areatable*.sql"))
+            for x in re.findall(r"`id` = (\d+)", open(p, encoding="utf8").read())}
+        sorts = wi.dbc_ids("QuestSort")
+        zone = lambda z: z if (z < 0 and -z in sorts) or (z > 0 and z in areas) else 0
+        # links to quests that aren't ported (outside Pandaria's spawns) or anywhere else
+        known = set(self.quests) | wi.base_ids("quest_template") | wi.taken("quest_template", "ID")
+        link = lambda v: v if abs(v) in known else 0
         qt, qa, offer, req, details = [], [], [], [], []
         for q, s in self.quests.items():
             row = [q, n(s, "Method"), level(s["Level"]) if n(s, "Level") > 0 else n(s, "Level"), level(s["MinLevel"]),
-                   n(s, "ZoneOrSort"), n(s, "Type"), n(s, "SuggestedPlayers"), 0, 0, 0, 0, n(s, "NextQuestIdChain"),
+                   zone(n(s, "ZoneOrSort")), n(s, "Type"), n(s, "SuggestedPlayers"), 0, 0, 0, 0,
+                   link(n(s, "NextQuestIdChain")),
                    n(s, "RewardXPId"), n(s, "RewardMoney"), 0,
                    self.spell_ok(n(s, "RewardSpell")) or 0, self.spell_ok(n(s, "RewardSpellCast")) or 0,
                    n(s, "RewardHonor"), 0, it(n(s, "SourceItemId")), n(s, "Flags") & 0xFFFFF, 0]
@@ -413,7 +447,10 @@ class PandariaPort(wi.Port):
                     npc.append((-obj, amount))
                     texts.append(o["description"] or "")
                 elif t == 1:
-                    items.append((it(obj), amount))
+                    if it(obj):
+                        items.append((it(obj), amount))
+                    else:                                       # nothing has the item: no objective, not a stuck one
+                        dropped["quest item objectives of items nothing has"].append("%d %d" % (q, obj))
                 else:
                     dropped["quest objective types 3.3.5a lacks (currency, spell, reputation, pet battle, ...)"].append(
                         "%d type %d" % (q, t))
@@ -431,7 +468,7 @@ class PandariaPort(wi.Port):
             rep = [f if f in self.stock_factions else 0 for f in rep]
             qa.append([q, level(s["MaxLevel"]) if n(s, "MaxLevel") else 0,
                        classes & wi.CLASS_MASK if classes & wi.CLASS_MASK else classes, self.spell_ok(src) or 0,
-                       n(s, "PrevQuestId"), n(s, "NextQuestId"), n(s, "ExclusiveGroup"), 0, n(s, "RewardMailTemplateId"),
+                       link(n(s, "PrevQuestId")), link(n(s, "NextQuestId")), n(s, "ExclusiveGroup"), 0, n(s, "RewardMailTemplateId"),
                        n(s, "RewardMailDelay"), n(s, "RequiredSkillId"), n(s, "RequiredSkillPoints"), rep[0], rep[1],
                        n(s, "RequiredMinRepValue") if rep[0] else 0, n(s, "RequiredMaxRepValue") if rep[1] else 0,
                        1 if n(s, "SourceItemId") else 0, n(s, "SpecialFlags") & 0xF])

@@ -4,7 +4,7 @@ DELETE FROM `quest_template_addon` WHERE `ID` IN (13972, 13978, 13984, 13994, 14
 INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`) VALUES
   (13972, 0, 0, 0, 0, 13978, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (13978, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
-  (13984, 0, 0, 0, 0, 14000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
+  (13984, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (13994, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (14002, 0, 0, 0, 0, 14015, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0),
   (14015, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
@@ -82,7 +82,7 @@ INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `Sourc
   (14412, 0, 0, 0, 14403, 0, -14404, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (14415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (14416, 0, 0, 0, 14406, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
-  (14434, 0, 0, 0, 26706, 28517, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
+  (14434, 0, 0, 0, 26706, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (14463, 0, 0, 0, 14416, 0, 14402, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (14465, 0, 0, 0, 0, 14466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
   (14466, 0, 0, 0, 14465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),

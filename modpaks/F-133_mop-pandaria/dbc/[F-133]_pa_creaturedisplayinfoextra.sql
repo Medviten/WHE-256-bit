@@ -602,6 +602,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-25623.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25677;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 25677,
+  `race` = 1,
+  `gender` = 0,
+  `skin_color` = 1,
+  `face_type` = 4,
+  `hair_style` = 1,
+  `hair_color` = 0,
+  `facial_hair` = 2,
+  `helm_id` = 103447,
+  `shoulders_id` = 0,
+  `shirt_id` = 103449,
+  `chest_id` = 10552,
+  `belt_id` = 10383,
+  `legs_id` = 2018,
+  `boots_id` = 4027,
+  `wrists_id` = 3377,
+  `gloves_id` = 1796,
+  `tabard_id` = 21337,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-25677.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25689;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25689,
@@ -625,6 +649,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 26056,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-25689.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27338;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27338,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 10,
+  `face_type` = 7,
+  `hair_style` = 8,
+  `hair_color` = 10,
+  `facial_hair` = 4,
+  `helm_id` = 1170,
+  `shoulders_id` = 0,
+  `shirt_id` = 109736,
+  `chest_id` = 108193,
+  `belt_id` = 0,
+  `legs_id` = 111070,
+  `boots_id` = 15643,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27338.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27080;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -1298,6 +1346,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-25882.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25881;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 25881,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 0,
+  `face_type` = 16,
+  `hair_style` = 13,
+  `hair_color` = 0,
+  `facial_hair` = 11,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 104996,
+  `chest_id` = 15433,
+  `belt_id` = 104545,
+  `legs_id` = 9049,
+  `boots_id` = 0,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-25881.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25885;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25885,
@@ -1850,6 +1922,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-26001.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28507;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28507,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 6,
+  `face_type` = 19,
+  `hair_style` = 13,
+  `hair_color` = 6,
+  `facial_hair` = 21,
+  `helm_id` = 0,
+  `shoulders_id` = 117292,
+  `shirt_id` = 0,
+  `chest_id` = 107485,
+  `belt_id` = 107489,
+  `legs_id` = 107800,
+  `boots_id` = 107804,
+  `wrists_id` = 107488,
+  `gloves_id` = 107486,
+  `tabard_id` = 0,
+  `cape_id` = 110900,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28507.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25989;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25989,
@@ -2281,6 +2377,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-26080.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26088;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 26088,
+  `race` = @NeutralPandaren,
+  `gender` = 1,
+  `skin_color` = 10,
+  `face_type` = 9,
+  `hair_style` = 14,
+  `hair_color` = 10,
+  `facial_hair` = 0,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 105514,
+  `chest_id` = 0,
+  `belt_id` = 105332,
+  `legs_id` = 105264,
+  `boots_id` = 105267,
+  `wrists_id` = 105262,
+  `gloves_id` = 105265,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-26088.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26089;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -6361,6 +6481,126 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-26617.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26611;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 26611,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 0,
+  `face_type` = 8,
+  `hair_style` = 13,
+  `hair_color` = 0,
+  `facial_hair` = 15,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 108084,
+  `belt_id` = 65443,
+  `legs_id` = 108085,
+  `boots_id` = 65444,
+  `wrists_id` = 65445,
+  `gloves_id` = 106056,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-26611.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26612;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 26612,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 1,
+  `face_type` = 11,
+  `hair_style` = 7,
+  `hair_color` = 1,
+  `facial_hair` = 16,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 39185,
+  `belt_id` = 0,
+  `legs_id` = 62587,
+  `boots_id` = 107202,
+  `wrists_id` = 0,
+  `gloves_id` = 107163,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-26612.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26619;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 26619,
+  `race` = 1,
+  `gender` = 1,
+  `skin_color` = 1,
+  `face_type` = 3,
+  `hair_style` = 20,
+  `hair_color` = 6,
+  `facial_hair` = 1,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 108094,
+  `belt_id` = 108095,
+  `legs_id` = 105271,
+  `boots_id` = 105274,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-26619.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27857;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27857,
+  `race` = 10,
+  `gender` = 0,
+  `skin_color` = 9,
+  `face_type` = 6,
+  `hair_style` = 13,
+  `hair_color` = 2,
+  `facial_hair` = 15,
+  `helm_id` = 0,
+  `shoulders_id` = 112842,
+  `shirt_id` = 104964,
+  `chest_id` = 104554,
+  `belt_id` = 104552,
+  `legs_id` = 104965,
+  `boots_id` = 104966,
+  `wrists_id` = 104556,
+  `gloves_id` = 104967,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27857.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26615;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 26615,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 3,
+  `face_type` = 3,
+  `hair_style` = 12,
+  `hair_color` = 3,
+  `facial_hair` = 18,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 49068,
+  `chest_id` = 49068,
+  `belt_id` = 0,
+  `legs_id` = 49108,
+  `boots_id` = 14295,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-26615.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 26623;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -10850,6 +11090,54 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-27014.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27018;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27018,
+  `race` = @NeutralPandaren,
+  `gender` = 1,
+  `skin_color` = 0,
+  `face_type` = 5,
+  `hair_style` = 5,
+  `hair_color` = 8,
+  `facial_hair` = 0,
+  `helm_id` = 109575,
+  `shoulders_id` = 0,
+  `shirt_id` = 108092,
+  `chest_id` = 107477,
+  `belt_id` = 107476,
+  `legs_id` = 107479,
+  `boots_id` = 107803,
+  `wrists_id` = 107480,
+  `gloves_id` = 107478,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27018.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27017;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27017,
+  `race` = @NeutralPandaren,
+  `gender` = 1,
+  `skin_color` = 0,
+  `face_type` = 10,
+  `hair_style` = 12,
+  `hair_color` = 8,
+  `facial_hair` = 0,
+  `helm_id` = 0,
+  `shoulders_id` = 11274,
+  `shirt_id` = 0,
+  `chest_id` = 109574,
+  `belt_id` = 105129,
+  `legs_id` = 8301,
+  `boots_id` = 0,
+  `wrists_id` = 16566,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27017.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27016;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 27016,
@@ -10873,6 +11161,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-27016.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27020;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27020,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 11,
+  `face_type` = 14,
+  `hair_style` = 11,
+  `hair_color` = 11,
+  `facial_hair` = 30,
+  `helm_id` = 18322,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 15433,
+  `belt_id` = 65940,
+  `legs_id` = 49108,
+  `boots_id` = 109584,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27020.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27029;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -11785,6 +12097,102 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 27752,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-27108.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27109;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27109,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 3,
+  `face_type` = 4,
+  `hair_style` = 1,
+  `hair_color` = 3,
+  `facial_hair` = 2,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 18838,
+  `chest_id` = 13671,
+  `belt_id` = 109827,
+  `legs_id` = 29457,
+  `boots_id` = 22372,
+  `wrists_id` = 0,
+  `gloves_id` = 18853,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27109.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27110;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27110,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 0,
+  `face_type` = 2,
+  `hair_style` = 5,
+  `hair_color` = 0,
+  `facial_hair` = 7,
+  `helm_id` = 0,
+  `shoulders_id` = 112842,
+  `shirt_id` = 104959,
+  `chest_id` = 16575,
+  `belt_id` = 109829,
+  `legs_id` = 17160,
+  `boots_id` = 105194,
+  `wrists_id` = 104543,
+  `gloves_id` = 104540,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27110.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27111;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27111,
+  `race` = @NeutralPandaren,
+  `gender` = 1,
+  `skin_color` = 1,
+  `face_type` = 3,
+  `hair_style` = 4,
+  `hair_color` = 9,
+  `facial_hair` = 0,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 18838,
+  `chest_id` = 13671,
+  `belt_id` = 109827,
+  `legs_id` = 29457,
+  `boots_id` = 22372,
+  `wrists_id` = 0,
+  `gloves_id` = 18853,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27111.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27112;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27112,
+  `race` = @NeutralPandaren,
+  `gender` = 1,
+  `skin_color` = 2,
+  `face_type` = 16,
+  `hair_style` = 0,
+  `hair_color` = 10,
+  `facial_hair` = 0,
+  `helm_id` = 0,
+  `shoulders_id` = 112842,
+  `shirt_id` = 104959,
+  `chest_id` = 16575,
+  `belt_id` = 109829,
+  `legs_id` = 17160,
+  `boots_id` = 105194,
+  `wrists_id` = 104543,
+  `gloves_id` = 104540,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27112.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27114;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -14930,6 +15338,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-27322.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27481;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27481,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 9,
+  `face_type` = 20,
+  `hair_style` = 17,
+  `hair_color` = 9,
+  `facial_hair` = 13,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 10719,
+  `belt_id` = 6103,
+  `legs_id` = 25296,
+  `boots_id` = 104553,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27481.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27483;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 27483,
@@ -15745,6 +16177,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-27630.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27748;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 27748,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 1,
+  `face_type` = 12,
+  `hair_style` = 5,
+  `hair_color` = 1,
+  `facial_hair` = 14,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 104971,
+  `chest_id` = 104972,
+  `belt_id` = 105134,
+  `legs_id` = 104879,
+  `boots_id` = 104878,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-27748.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27749;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -19514,6 +19970,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28036.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28026;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28026,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 6,
+  `face_type` = 11,
+  `hair_style` = 1,
+  `hair_color` = 6,
+  `facial_hair` = 4,
+  `helm_id` = 108897,
+  `shoulders_id` = 0,
+  `shirt_id` = 105379,
+  `chest_id` = 104550,
+  `belt_id` = 104545,
+  `legs_id` = 104622,
+  `boots_id` = 105436,
+  `wrists_id` = 104548,
+  `gloves_id` = 104621,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28026.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28040;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28040,
@@ -19993,6 +20473,102 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28080.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28113;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28113,
+  `race` = 1,
+  `gender` = 0,
+  `skin_color` = 3,
+  `face_type` = 11,
+  `hair_style` = 1,
+  `hair_color` = 4,
+  `facial_hair` = 0,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 57506,
+  `chest_id` = 7223,
+  `belt_id` = 7224,
+  `legs_id` = 7225,
+  `boots_id` = 7255,
+  `wrists_id` = 9133,
+  `gloves_id` = 7698,
+  `tabard_id` = 6255,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28113.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28114;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28114,
+  `race` = 1,
+  `gender` = 1,
+  `skin_color` = 3,
+  `face_type` = 9,
+  `hair_style` = 8,
+  `hair_color` = 1,
+  `facial_hair` = 0,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 57506,
+  `chest_id` = 7223,
+  `belt_id` = 7224,
+  `legs_id` = 7225,
+  `boots_id` = 7255,
+  `wrists_id` = 9133,
+  `gloves_id` = 7698,
+  `tabard_id` = 6255,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28114.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28115;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28115,
+  `race` = 3,
+  `gender` = 0,
+  `skin_color` = 3,
+  `face_type` = 4,
+  `hair_style` = 3,
+  `hair_color` = 3,
+  `facial_hair` = 7,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 57506,
+  `chest_id` = 7223,
+  `belt_id` = 7224,
+  `legs_id` = 7225,
+  `boots_id` = 7255,
+  `wrists_id` = 9133,
+  `gloves_id` = 7698,
+  `tabard_id` = 6255,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28115.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28116;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28116,
+  `race` = 4,
+  `gender` = 0,
+  `skin_color` = 3,
+  `face_type` = 1,
+  `hair_style` = 2,
+  `hair_color` = 2,
+  `facial_hair` = 1,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 57506,
+  `chest_id` = 7223,
+  `belt_id` = 7224,
+  `legs_id` = 7225,
+  `boots_id` = 7255,
+  `wrists_id` = 9133,
+  `gloves_id` = 7698,
+  `tabard_id` = 6255,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28116.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28107;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -22154,6 +22730,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28203.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28067;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28067,
+  `race` = 1,
+  `gender` = 0,
+  `skin_color` = 1,
+  `face_type` = 6,
+  `hair_style` = 2,
+  `hair_color` = 9,
+  `facial_hair` = 4,
+  `helm_id` = 0,
+  `shoulders_id` = 60774,
+  `shirt_id` = 60775,
+  `chest_id` = 60776,
+  `belt_id` = 70828,
+  `legs_id` = 61359,
+  `boots_id` = 70829,
+  `wrists_id` = 60780,
+  `gloves_id` = 63324,
+  `tabard_id` = 0,
+  `cape_id` = 111259,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28067.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28205;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28205,
@@ -22921,6 +23521,78 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28279.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28282;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28282,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 13,
+  `face_type` = 11,
+  `hair_style` = 16,
+  `hair_color` = 13,
+  `facial_hair` = 34,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 9450,
+  `belt_id` = 108460,
+  `legs_id` = 108341,
+  `boots_id` = 108337,
+  `wrists_id` = 0,
+  `gloves_id` = 108359,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28282.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28283;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28283,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 7,
+  `face_type` = 8,
+  `hair_style` = 4,
+  `hair_color` = 7,
+  `facial_hair` = 20,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 9450,
+  `belt_id` = 108460,
+  `legs_id` = 108341,
+  `boots_id` = 108337,
+  `wrists_id` = 0,
+  `gloves_id` = 108359,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28283.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28284;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28284,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 5,
+  `face_type` = 2,
+  `hair_style` = 1,
+  `hair_color` = 5,
+  `facial_hair` = 14,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 9450,
+  `belt_id` = 108460,
+  `legs_id` = 108341,
+  `boots_id` = 108337,
+  `wrists_id` = 0,
+  `gloves_id` = 108359,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28284.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28285;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -24842,6 +25514,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28438.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28445;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28445,
+  `race` = 10,
+  `gender` = 1,
+  `skin_color` = 1,
+  `face_type` = 1,
+  `hair_style` = 2,
+  `hair_color` = 0,
+  `facial_hair` = 20,
+  `helm_id` = 0,
+  `shoulders_id` = 0,
+  `shirt_id` = 0,
+  `chest_id` = 9172,
+  `belt_id` = 0,
+  `legs_id` = 9187,
+  `boots_id` = 12257,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28445.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28446;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28446,
@@ -26402,6 +27098,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28553.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28554;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28554,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 3,
+  `face_type` = 1,
+  `hair_style` = 0,
+  `hair_color` = 3,
+  `facial_hair` = 0,
+  `helm_id` = 117578,
+  `shoulders_id` = 0,
+  `shirt_id` = 108326,
+  `chest_id` = 108327,
+  `belt_id` = 117651,
+  `legs_id` = 108329,
+  `boots_id` = 108330,
+  `wrists_id` = 0,
+  `gloves_id` = 108331,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28554.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28558;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28558,
@@ -26497,6 +27217,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28560.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28507;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28507,
+  `race` = @NeutralPandaren,
+  `gender` = 0,
+  `skin_color` = 6,
+  `face_type` = 19,
+  `hair_style` = 13,
+  `hair_color` = 6,
+  `facial_hair` = 21,
+  `helm_id` = 0,
+  `shoulders_id` = 117292,
+  `shirt_id` = 0,
+  `chest_id` = 107485,
+  `belt_id` = 107489,
+  `legs_id` = 107800,
+  `boots_id` = 107804,
+  `wrists_id` = 107488,
+  `gloves_id` = 107486,
+  `tabard_id` = 0,
+  `cape_id` = 110900,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28507.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28587;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -27626,6 +28370,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28725.blp';
 
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28740;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28740,
+  `race` = 10,
+  `gender` = 0,
+  `skin_color` = 0,
+  `face_type` = 3,
+  `hair_style` = 0,
+  `hair_color` = 2,
+  `facial_hair` = 5,
+  `helm_id` = 0,
+  `shoulders_id` = 118266,
+  `shirt_id` = 58173,
+  `chest_id` = 118267,
+  `belt_id` = 48206,
+  `legs_id` = 105060,
+  `boots_id` = 48208,
+  `wrists_id` = 58176,
+  `gloves_id` = 58177,
+  `tabard_id` = 0,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28740.blp';
+
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28748;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28748,
@@ -27649,6 +28417,54 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 0,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28748.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28749;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28749,
+  `race` = @Worgen,
+  `gender` = 0,
+  `skin_color` = 2,
+  `face_type` = 1,
+  `hair_style` = 4,
+  `hair_color` = 2,
+  `facial_hair` = 1,
+  `helm_id` = 0,
+  `shoulders_id` = 7541,
+  `shirt_id` = 68642,
+  `chest_id` = 106720,
+  `belt_id` = 7224,
+  `legs_id` = 7225,
+  `boots_id` = 69292,
+  `wrists_id` = 0,
+  `gloves_id` = 7698,
+  `tabard_id` = 25982,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28749.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28750;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28750,
+  `race` = 1,
+  `gender` = 1,
+  `skin_color` = 0,
+  `face_type` = 1,
+  `hair_style` = 4,
+  `hair_color` = 2,
+  `facial_hair` = 2,
+  `helm_id` = 0,
+  `shoulders_id` = 7541,
+  `shirt_id` = 47465,
+  `chest_id` = 3454,
+  `belt_id` = 7224,
+  `legs_id` = 7225,
+  `boots_id` = 7255,
+  `wrists_id` = 0,
+  `gloves_id` = 0,
+  `tabard_id` = 58382,
+  `cape_id` = 0,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28750.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28754;
 INSERT INTO `creaturedisplayinfoextra` SET
@@ -28609,6 +29425,30 @@ INSERT INTO `creaturedisplayinfoextra` SET
   `cape_id` = 102208,
   `can_equip` = 0,
   `texture` = 'CreatureDisplayExtra-28938.blp';
+
+DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28940;
+INSERT INTO `creaturedisplayinfoextra` SET
+  `id` = 28940,
+  `race` = 7,
+  `gender` = 0,
+  `skin_color` = 0,
+  `face_type` = 6,
+  `hair_style` = 12,
+  `hair_color` = 1,
+  `facial_hair` = 5,
+  `helm_id` = 115342,
+  `shoulders_id` = 65873,
+  `shirt_id` = 114490,
+  `chest_id` = 60767,
+  `belt_id` = 36821,
+  `legs_id` = 42363,
+  `boots_id` = 45522,
+  `wrists_id` = 60771,
+  `gloves_id` = 118834,
+  `tabard_id` = 21337,
+  `cape_id` = 60224,
+  `can_equip` = 0,
+  `texture` = 'CreatureDisplayExtra-28940.blp';
 
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28945;
 INSERT INTO `creaturedisplayinfoextra` SET

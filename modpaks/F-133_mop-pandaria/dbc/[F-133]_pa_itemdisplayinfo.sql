@@ -5686,6 +5686,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 68360;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 68360,
+  `left_model` = 'sword_1h_cataclysm_b_02.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'sword_1h_cataclysm_b_02red',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_sword_1h_cataclysm_b_02',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 8,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 68373;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 68373,
@@ -6943,6 +6971,62 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_leg_texture` = 'robe_a_01maroon_belt_lu',
   `lower_leg_texture` = '',
   `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 70828;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 70828,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_belt_03',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 11,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = 'plate_argentalliance_d_01warrior_belt_tl',
+  `upper_leg_texture` = 'plate_argentalliance_d_01warrior_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 70829;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 70829,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_boots_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 11,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = 'plate_argentalliance_d_01warrior_boot_ll',
+  `foot_texture` = 'plate_argentalliance_d_01warrior_boot_fo',
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
@@ -12126,6 +12210,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 79916;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 79916,
+  `left_model` = 'thrown_1h_cataclysm_c_01.mdx',
+  `right_model` = 'thrown_1h_cataclysm_c_01.mdx',
+  `left_model_texture` = 'thrown_1h_cataclysm_c_01gold',
+  `right_model_texture` = 'thrown_1h_cataclysm_c_01gold',
+  `icon_1` = 'inv_throwingchakrum_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 98,
+  `group_sound_index` = 8,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 79959;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 79959,
@@ -15934,6 +16046,62 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 103447;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 103447,
+  `left_model` = 'helm_leather_b_06.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'helm_leather_b_01black',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 103449;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 103449,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'leather_b_01black_sleeve_au',
+  `lower_arm_texture` = 'leather_b_01black_bracer_al',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'leather_b_01black_chest_tu',
+  `lower_torso_texture` = 'leather_b_01black_chest_tl',
+  `upper_leg_texture` = 'plate_b_01stormwind_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 103506;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 103506,
@@ -19658,6 +19826,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 104996;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 104996,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'cloth_b_02green_sleeve_au',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'cloth_b_02green_chest_tu',
+  `lower_torso_texture` = 'cloth_b_02green_chest_tl',
+  `upper_leg_texture` = 'cloth_b_02green_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 104997;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 104997,
@@ -20018,6 +20214,34 @@ INSERT INTO `itemdisplayinfo` SET
   `lower_torso_texture` = 'leather_b_04green_chest_tl',
   `upper_leg_texture` = 'leather_b_04green_belt_lu',
   `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 105060;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 105060,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'robe_sunwell_d_01_pant_lu',
+  `lower_leg_texture` = 'robe_sunwell_d_01_pant_ll',
   `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
@@ -20722,6 +20946,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 105194;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 105194,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_boots_09',
+  `icon_2` = '',
+  `geoset_group_1` = 1,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = 'leather_panprog_b_01blue_boot_ll',
+  `foot_texture` = 'leather_panprog_b_01blue_boot_fo',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 105215;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 105215,
@@ -21110,6 +21362,34 @@ INSERT INTO `itemdisplayinfo` SET
   `lower_torso_texture` = '',
   `upper_leg_texture` = '',
   `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 105271;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 105271,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_pants_robe_panprog_b_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'robe_panprog_b_01white_pant_lu',
+  `lower_leg_texture` = 'robe_panprog_b_01white_pant_ll',
   `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
@@ -22346,6 +22626,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 105613;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 105613,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_misc_crystalepic2',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 24,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 105614;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 105614,
@@ -22902,6 +23210,34 @@ INSERT INTO `itemdisplayinfo` SET
   `lower_torso_texture` = '',
   `upper_leg_texture` = 'robe_panprog_b_01white_robe_lu',
   `lower_leg_texture` = 'robe_panprog_b_01white_robe_ll',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 106056;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 106056,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_gauntlets_robe_raidpriest_j_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = 'robe_raidpriest_k_01black_glove_al',
+  `hands_texture` = 'robe_raidpriest_k_01black_glove_ha',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
   `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
@@ -26294,6 +26630,90 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 107145;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 107145,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_jewelry_ring_99',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 14,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 107146;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 107146,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_crown_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 8,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 107147;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 107147,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_jewelry_ring_100',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 8,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 107160;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 107160,
@@ -26314,6 +26734,34 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_arm_texture` = '',
   `lower_arm_texture` = 'plate_panda_b_01blue_bracer_al',
   `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 107163;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 107163,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_gauntlets_28',
+  `icon_2` = '',
+  `geoset_group_1` = 3,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 11,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = 'plate_panda_b_01blue_glove_al',
+  `hands_texture` = 'plate_panda_b_01blue_glove_ha',
   `upper_torso_texture` = '',
   `lower_torso_texture` = '',
   `upper_leg_texture` = '',
@@ -26459,6 +26907,34 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_leg_texture` = 'plate_panda_b_01gold_pant_lu',
   `lower_leg_texture` = 'plate_panda_b_01gold_pant_ll',
   `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 107202;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 107202,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_boot_plate_panda_b_01',
+  `icon_2` = '',
+  `geoset_group_1` = 1,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 11,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = 'plate_panda_b_01blue_boot_ll',
+  `foot_texture` = 'plate_panda_b_01blue_boot_fo',
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
@@ -30130,6 +30606,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 107800;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 107800,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_pants_leather_09',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'leather_panda_b_02_indigo_pant_lu',
+  `lower_leg_texture` = 'leather_panda_b_02_indigo_pant_ll',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 107803;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 107803,
@@ -32174,6 +32678,62 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 108084;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 108084,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'cloth_b_02red_chest_tu',
+  `lower_torso_texture` = 'cloth_b_02red_chest_tl',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 108085;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 108085,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'robe_raidpriest_k_01black_robe_lu',
+  `lower_leg_texture` = 'robe_raidpriest_k_01black_robe_ll',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 108086;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 108086,
@@ -32255,6 +32815,62 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_leg_texture` = '',
   `lower_leg_texture` = 'leather_panda_b_01red_boot_ll',
   `foot_texture` = 'leather_panda_b_01red_boot_fo',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 108094;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 108094,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 2,
+  `geoset_group_2` = 1,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'robe_panprog_b_01white_sleeve_au',
+  `lower_arm_texture` = 'robe_panprog_b_01white_sleeve_al',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'robe_panprog_b_01white_chest_tu',
+  `lower_torso_texture` = 'robe_panprog_b_01white_chest_tl',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 108095;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 108095,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'cloth_panda_b_02_white_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
@@ -32952,6 +33568,34 @@ INSERT INTO `itemdisplayinfo` SET
   `hands_texture` = 'leather_panda_b_02_black_glove_ha',
   `upper_torso_texture` = '',
   `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 108193;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 108193,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_chest_leather_panprog_b_01',
+  `icon_2` = '',
+  `geoset_group_1` = 1,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'robe_c_04teal_sleeve_au',
+  `lower_arm_texture` = 'robe_c_04blue_sleeve_al',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'robe_c_04teal_chest_tu',
+  `lower_torso_texture` = 'robe_c_04teal_chest_tl',
   `upper_leg_texture` = '',
   `lower_leg_texture` = '',
   `foot_texture` = '',
@@ -38978,6 +39622,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 109497;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 109497,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_chest_leather_dungeonleather_c_06',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'leather_dungeonleather_c_06_sleeve_au',
+  `lower_arm_texture` = 'leather_dungeonleather_c_06_sleeve_al',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'leather_dungeonleather_c_06_chest_tu',
+  `lower_torso_texture` = 'leather_dungeonleather_c_06_chest_tl',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 109499;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 109499,
@@ -39759,6 +40431,90 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_leg_texture` = '',
   `lower_leg_texture` = '',
   `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 109574;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 109574,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'leather_b_01yellow_sleeve_au',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'leather_b_01yellow_chest_tu',
+  `lower_torso_texture` = 'leather_b_01yellow_chest_tl',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 109575;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 109575,
+  `left_model` = 'helm_leather_panda_b_02.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'helm_leather_panda_b_02_crimson',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 248,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 109584;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 109584,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 4,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = 'leather_b_01_boot_ll',
+  `foot_texture` = 'leather_b_01_boot_fo',
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
@@ -41778,6 +42534,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 109829;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 109829,
+  `left_model` = 'buckle_panstart_a_01.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'buckle_panda_a_02green',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'leather_panprog_b_01blue_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 109843;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 109843,
@@ -43094,6 +43878,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 110011;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 110011,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_belt_plate_dungeonplate_c_07',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 11,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'plate_dungeonplate_c_07light_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 110013;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 110013,
@@ -43763,6 +44575,34 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_leg_texture` = '',
   `lower_leg_texture` = 'plate_raidpaladin_f_01red_boot_ll',
   `foot_texture` = 'plate_raidpaladin_f_01red_boot_fo',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 110390;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 110390,
+  `left_model` = 'mace_1h_pandung_c_02.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'mace_1h_pandung_c_02green',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_mace_1h_pandung_c_02',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 12,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
@@ -45110,6 +45950,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 110900;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 110900,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = 'cape_panprog_b_02white',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_cape_panprog_b_02',
+  `icon_2` = '',
+  `geoset_group_1` = 1,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 110985;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 110985,
@@ -45274,6 +46142,34 @@ INSERT INTO `itemdisplayinfo` SET
   `lower_torso_texture` = '',
   `upper_leg_texture` = '',
   `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 111070;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 111070,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 1,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = 'robe_c_04teal_pant_lu',
+  `lower_leg_texture` = 'robe_c_04teal_pant_ll',
   `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
@@ -48778,6 +49674,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 111506;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 111506,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'trade_archaeology_mithrilnecklace',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 14,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 111543;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 111543,
@@ -49157,6 +50081,34 @@ INSERT INTO `itemdisplayinfo` SET
   `flags` = 0,
   `spell_visual_id` = 0,
   `group_sound_index` = 8,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 111659;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 111659,
+  `left_model` = 'staff_2h_pandung_c_01.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'staff_2h_pandung_c_01blue',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_staff_2h_pandung_c_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 13,
   `helmet_geoset_male` = 0,
   `helmet_geoset_female` = 0,
   `upper_arm_texture` = '',
@@ -54770,6 +55722,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 112729;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 112729,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_misc_food_vendor_jadesquash',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 16,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 112756;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 112756,
@@ -56221,6 +57201,34 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_torso_texture` = '',
   `lower_torso_texture` = 'robe_panprog_b_01green_belt_tl',
   `upper_leg_texture` = 'robe_panprog_b_01green_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 112842;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 112842,
+  `left_model` = 'lshoulder_leather_panda_b_02.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'shoulder_leather_panda_b_02_crimson',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
   `lower_leg_texture` = '',
   `foot_texture` = '',
   `item_visual` = 0,
@@ -58214,6 +59222,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 113170;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 113170,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_glove_mail_dungeonmail_c_06',
+  `icon_2` = '',
+  `geoset_group_1` = 1,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 10,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = 'mail_dungeonmail_c_06_gold_glove_al',
+  `hands_texture` = 'mail_dungeonmail_c_06_gold_glove_ha',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 113172;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 113172,
@@ -58261,6 +59297,62 @@ INSERT INTO `itemdisplayinfo` SET
   `helmet_geoset_female` = 0,
   `upper_arm_texture` = '',
   `lower_arm_texture` = 'mail_dungeonmail_c_06_gold_bracer_al',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 113180;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 113180,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_glove_mail_dungeonmail_c_06',
+  `icon_2` = '',
+  `geoset_group_1` = 1,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 10,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = 'mail_dungeonmail_c_06_jade_glove_al',
+  `hands_texture` = 'mail_dungeonmail_c_06_jade_glove_ha',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 113183;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 113183,
+  `left_model` = 'lshoulder_mail_dungeonmail_c_06.mdx',
+  `right_model` = 'rshoulder_mail_dungeonmail_c_06.mdx',
+  `left_model_texture` = 'shoulder_mail_dungeonmail_c_06_jade',
+  `right_model_texture` = 'shoulder_mail_dungeonmail_c_06_jade',
+  `icon_1` = 'inv_shoulder_mail_dungeonmail_c_06',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 10,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
   `hands_texture` = '',
   `upper_torso_texture` = '',
   `lower_torso_texture` = '',
@@ -61869,6 +62961,34 @@ INSERT INTO `itemdisplayinfo` SET
   `flags` = 0,
   `spell_visual_id` = 0,
   `group_sound_index` = 21,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 113949;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 113949,
+  `left_model` = 'axe_1h_pandung_c_01.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'axe_1h_pandung_c_01purple',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_axe_1h_pandung_c_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 8,
   `helmet_geoset_male` = 0,
   `helmet_geoset_female` = 0,
   `upper_arm_texture` = '',
@@ -68966,6 +70086,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 115342;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 115342,
+  `left_model` = 'helm_goggles_pandariatradeskill_d_01.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'helm_goggles_pandariatradeskill_d_01yellow',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_helmet_goggles_pandariatradeskill_d_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 115490;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 115490,
@@ -69814,6 +70962,34 @@ INSERT INTO `itemdisplayinfo` SET
   `left_model_texture` = 'cape_pandaria_c_04dark',
   `right_model_texture` = '',
   `icon_1` = 'inv_cape_pandaria_c_04',
+  `icon_2` = '',
+  `geoset_group_1` = 9,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 7,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 115959;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 115959,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = 'cape_pandaria_c_01',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_cape_pandaria_c_01',
   `icon_2` = '',
   `geoset_group_1` = 9,
   `geoset_group_2` = 0,
@@ -73362,6 +74538,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 117292;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 117292,
+  `left_model` = 'lshoulder_leather_panda_b_02.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'shoulder_leather_panda_b_02_indigo',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 117354;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 117354,
@@ -76582,6 +77786,62 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 118266;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 118266,
+  `left_model` = 'lshoulder_plate_sunwell_c_01.mdx',
+  `right_model` = 'rshoulder_plate_sunwell_c_01.mdx',
+  `left_model_texture` = 'shoulder_plate_sunwell_c_01green',
+  `right_model_texture` = 'shoulder_plate_sunwell_c_01green',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 118267;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 118267,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 1,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = 'robe_sunwell_d_01_sleeve_au',
+  `lower_arm_texture` = 'robe_sunwell_d_01_sleeve_al',
+  `hands_texture` = '',
+  `upper_torso_texture` = 'robe_sunwell_d_01_chest_tu',
+  `lower_torso_texture` = 'robe_sunwell_d_01_chest_tl',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 118280;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 118280,
@@ -78034,6 +79294,34 @@ INSERT INTO `itemdisplayinfo` SET
   `lower_torso_texture` = '',
   `upper_leg_texture` = 'plate_raidpaladin_m_01white_pant_lu',
   `lower_leg_texture` = 'plate_raidpaladin_m_01white_pant_ll',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 118834;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 118834,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = '',
+  `icon_2` = '',
+  `geoset_group_1` = 2,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 0,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = 'cloth_c_01black_sleeve_al',
+  `hands_texture` = 'leather_a_05black_glove_ha',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
   `foot_texture` = '',
   `item_visual` = 0,
   `particle_colour_id` = 0;
@@ -84605,6 +85893,34 @@ INSERT INTO `itemdisplayinfo` SET
   `flags` = 0,
   `spell_visual_id` = 0,
   `group_sound_index` = 9,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 121589;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 121589,
+  `left_model` = 'offhand_zulaman_d_01.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'offhand_zulaman_d_01',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_offhand_zulaman_d_01',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 21,
   `helmet_geoset_male` = 0,
   `helmet_geoset_female` = 0,
   `upper_arm_texture` = '',
@@ -92425,6 +93741,34 @@ INSERT INTO `itemdisplayinfo` SET
   `upper_torso_texture` = '',
   `lower_torso_texture` = 'cloth_raidmage_n_01_purple_belt_tl',
   `upper_leg_texture` = 'cloth_raidmage_n_01_purple_belt_lu',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 124568;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 124568,
+  `left_model` = 'axe_2h_orgrimmarraid_d_01.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'axe_2h_orgrimmarraid_d_01purple',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_axe_04',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 9,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
   `lower_leg_texture` = '',
   `foot_texture` = '',
   `item_visual` = 0,
@@ -102594,6 +103938,34 @@ INSERT INTO `itemdisplayinfo` SET
   `item_visual` = 0,
   `particle_colour_id` = 0;
 
+DELETE FROM `itemdisplayinfo` WHERE `id` = 127675;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 127675,
+  `left_model` = '',
+  `right_model` = '',
+  `left_model_texture` = '',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_misc_lockbox_1',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 0,
+  `group_sound_index` = 12,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 0;
+
 DELETE FROM `itemdisplayinfo` WHERE `id` = 129112;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 129112,
@@ -102989,6 +104361,34 @@ INSERT INTO `itemdisplayinfo` SET
 DELETE FROM `itemdisplayinfo` WHERE `id` = 300013;
 INSERT INTO `itemdisplayinfo` SET
   `id` = 300013,
+  `left_model` = 'wand_1h_zulaman_d_02.mdx',
+  `right_model` = '',
+  `left_model_texture` = 'wand_1h_zulaman_d_02',
+  `right_model_texture` = '',
+  `icon_1` = 'inv_wand_23',
+  `icon_2` = '',
+  `geoset_group_1` = 0,
+  `geoset_group_2` = 0,
+  `geoset_group_3` = 0,
+  `flags` = 0,
+  `spell_visual_id` = 226,
+  `group_sound_index` = 12,
+  `helmet_geoset_male` = 0,
+  `helmet_geoset_female` = 0,
+  `upper_arm_texture` = '',
+  `lower_arm_texture` = '',
+  `hands_texture` = '',
+  `upper_torso_texture` = '',
+  `lower_torso_texture` = '',
+  `upper_leg_texture` = '',
+  `lower_leg_texture` = '',
+  `foot_texture` = '',
+  `item_visual` = 0,
+  `particle_colour_id` = 107;
+
+DELETE FROM `itemdisplayinfo` WHERE `id` = 300014;
+INSERT INTO `itemdisplayinfo` SET
+  `id` = 300014,
   `left_model` = 'stave_2h_ulduarraid_d_04.mdx',
   `right_model` = '',
   `left_model_texture` = 'stave_2h_ulduarraid_d_04_blue',

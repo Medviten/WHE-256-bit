@@ -31,7 +31,7 @@ from decimal import Decimal
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from cata_zone_extract import values  # noqa: E402
-from cata_items import CataItems, display_sql, sql_value, ITEM_TEMPLATE_COLUMNS  # noqa: E402
+from cata_items import CataItems, display_sql, sql_value, fit_item, ITEM_TEMPLATE_COLUMNS  # noqa: E402
 import cata406_dbc_port as c406  # noqa: E402
 
 CATA_DBC = "D:/GitHub/References/Cataclysm/Cataclysm_data/dbc"
@@ -305,6 +305,22 @@ class Port:
         self.spells = set()                               # Cataclysm spells to port
 
     # ---- ids --------------------------------------------------------------------------------------------------
+    def vehicle(self, vid):
+        """Vehicle id for a Cataclysm one: stock's, or the 4.0.6a row and its seats in 3.3.5a's layout, by F-134's code
+        (the ids must be free: moving them would need F-134's id range)."""
+        import mop_wandering_isle_port as wi
+        if not hasattr(self, "vdbc"):
+            self.vdbc = c406.Dbc(os.path.join(CATA_DBC, "Vehicle.dbc"))
+            self.sdbc = c406.Dbc(os.path.join(CATA_DBC, "VehicleSeat.dbc"))
+            self.stock_vehicles, self.stock_seats, self.vehicles = dbc_ids("Vehicle"), dbc_ids("VehicleSeat"), {}
+            self.out_vehicles, self.out_seats, self.seat_map = [], [], {}
+            wi.TAG, self.taken_vehicles, self.taken_seats = TAG, wi.taken("vehicle", "id"), wi.taken("vehicleseat", "id")
+        new = wi.Port.vehicle(self, vid)
+        if new and new != vid or any(v and v != k for k, v in self.seat_map.items()):
+            sys.exit("vehicle %s or one of its seats is another modpak's id" % vid)
+        return new
+
+
     def spell_ok(self, sid):
         sid = SPELL_SUBSTITUTES.get(sid, sid)
         return sid if (not sid or sid in self.stock_spells or sid in self.spells or sid in FIXED_SPELLS) else None
@@ -477,6 +493,8 @@ class Port:
 
     # ---- creatures ------------------------------------------------------------------------------------------
     def creatures(self):
+        # the spell click flag without npc_spellclick_spells rows: the server strips it (and logs each)
+        clickers = {r["npc_entry"] for r in self.t["npc_spellclick_spells"] if self.spell_ok(r["spell_id"])}
         T = self.t
         ai = {r["entryorguid"] for r in T["smart_scripts"] if r["source_type"] == 0 and r["entryorguid"] > 0}
         tmpl, models, movement, model_info, equip = [], [], [], [], []
@@ -505,12 +523,14 @@ class Port:
             tmpl.append([e, r["difficulty_entry_1"], r["difficulty_entry_2"], r["difficulty_entry_3"],
                          r["KillCredit1"], r["KillCredit2"], r["name"], r["subname"] or None, r["IconName"] or None,
                          self.menu.get(r["gossip_menu_id"], 0), r["minlevel"], r["maxlevel"], min(r["exp"], 2),
-                         self.faction(FACTION_FIX.get(r["entry"], r["faction_A"])), r["npcflag"], r["speed_walk"], r["speed_run"], r["speed_swim"],
+                         self.faction(FACTION_FIX.get(r["entry"], r["faction_A"])),
+                         r["npcflag"] & ~(0 if r["entry"] in clickers else 0x1000000), r["speed_walk"] if r["speed_walk"] >= 0.01 else 1,
+                         r["speed_run"] if r["speed_run"] >= 0.01 else 1.14286, r["speed_swim"],
                          r["speed_fly"], 18, r["rank"], r["dmgschool"], r["dmg_multiplier"] or 1,
                          r["baseattacktime"] or 2000, r["rangeattacktime"] or 2000, 1, 1, r["unit_class"] or 1,
                          r["unit_flags"], r["unit_flags2"], r["dynamicflags"], FAMILY_MAP.get(r["family"], r["family"]), r["type"],
                          r["type_flags"], r["lootid"], r["pickpocketloot"], r["skinloot"], r["PetSpellDataId"],
-                         r["VehicleId"], r["mingold"], r["maxgold"], aname, r["MovementType"],
+                         self.vehicle(r["VehicleId"]), r["mingold"], r["maxgold"], aname, r["MovementType"],
                          r["HoverHeight"], r["Health_mod"], r["Mana_mod"], r["Armor_mod"], 1, r["RacialLeader"],
                          0, r["RegenHealth"], 0, flags_extra, script, 0])
             idx = 0
@@ -813,6 +833,11 @@ class Port:
     def quests_(self):
         T = self.t
         qt, addon, offer, req = [], [], [], []
+        # links to quests neither ported nor anywhere else (Neltharion's later Gilneas quests)
+        import mop_wandering_isle_port as wi
+        wi.TAG = TAG
+        known = self.quests | STOCK_QUESTS | wi.base_ids("quest_template") | wi.taken("quest_template", "ID")
+        link = lambda v: v if abs(v) in known else 0
         for s in sorted(T["quest_template"], key=lambda r: r["Id"]):
             q = s["Id"]
             if q in STOCK_QUESTS:
@@ -820,7 +845,7 @@ class Port:
             races = self.race_mask(s["RequiredRaces"])
             it = self.item
             row = [q, s["Method"], s["Level"], s["MinLevel"], s["ZoneOrSort"], s["Type"], s["SuggestedPlayers"],
-                   0, 0, 0, 0, s["NextQuestIdChain"], s["RewardXPId"], s["RewardOrRequiredMoney"],
+                   0, 0, 0, 0, link(s["NextQuestIdChain"]), s["RewardXPId"], s["RewardOrRequiredMoney"],
                    # TrinityCore 4.3.4's RewardSpell (shown, cast when RewardSpellCast is 0) and RewardSpellCast
                    # are AzerothCore's RewardDisplaySpell and RewardSpell
                    s["RewardMoneyMaxLevel"], self.spell_ok(s["RewardSpell"]) or 0,
@@ -850,7 +875,8 @@ class Port:
                 if cast and s["RequiredNpcOrGo%d" % n] > 0:
                     self.cast_credit.append((q, cast, s["RequiredNpcOrGo%d" % n]))
             addon.append([q, s["MaxLevel"], s["RequiredClasses"], self.spell_ok(s["SourceSpellId"]) or 0,
-                          s["PrevQuestId"], s["NextQuestId"], s["ExclusiveGroup"], 0, s["RewardMailTemplateId"],
+                          link(s["PrevQuestId"]), link(s["NextQuestId"]), s["ExclusiveGroup"], 0,
+                          s["RewardMailTemplateId"],
                           s["RewardMailDelay"], s["RequiredSkillId"], s["RequiredSkillPoints"],
                           s["RequiredMinRepFaction"], s["RequiredMaxRepFaction"], s["RequiredMinRepValue"],
                           s["RequiredMaxRepValue"], s["SourceItemCount"], s["SpecialFlags"] & 0xF])
@@ -931,6 +957,10 @@ class Port:
         c = [[r["npc_entry"], self.spell_ok(r["spell_id"]), r["cast_flags"], r["user_type"]]
              for r in self.t["npc_spellclick_spells"] if r["npc_entry"] in self.entries]
         c = [r for r in c if r[1]]
+        # AzerothCore spawns a vehicle's accessories only when it has spell clicks: the stock ride row (no click flag,
+        # so players still can't board) for those without
+        c += [[e, 46598, 1, 0] for e in sorted({r["entry"] for r in self.t["vehicle_template_accessory"]
+                                                 if r["entry"] in self.entries} - {r[0] for r in c})]
         self.write("56_npc_spellclick_spells", insert("npc_spellclick_spells", "npc_entry spell_id cast_flags user_type"
                                                       .split(), c, "DELETE FROM `npc_spellclick_spells` WHERE "
                                                       "`npc_entry` IN %s;" % in_list({r[0] for r in c}) if c else None))
@@ -1111,8 +1141,12 @@ class Port:
     def client_rows(self):
         ports = sorted(c for c, i in self.item_ids.items() if i)
         tmpl = [self.items.template(c, self.item_ids[c]) for c in ports]
+        import mop_wandering_isle_port as wi
+        wi.TAG = TAG
+        limits = wi.item_limits(dbc_ids("Faction"))
         for t in tmpl:                                   # race masks to the config.sql words
             t["AllowableRace"] = self.race_mask(t["AllowableRace"])[0] or -1
+            fit_item(t, self.spell_ok, *limits)
         cols = [c for c in ITEM_TEMPLATE_COLUMNS]
         self.write("05_item_template", insert(
             "item_template", cols, [[t[c] for c in cols] for t in tmpl],
@@ -1162,6 +1196,9 @@ class Port:
         self.conditions()
         self.phasing()
         self.client_rows()
+        import mop_wandering_isle_port as wi
+        wi.Port.write_vehicles(self, "Cataclysm vehicles (4.0.6a) of the zone's horses, catapults, cannons and carts",
+                               "Their seats (4.0.6a)")
         # creatures that got credit rows need SmartAI
         if self.cast_credit_npcs:
             self.write("66_cast_credit_ai", "UPDATE `creature_template` SET `AIName` = 'SmartAI' WHERE `entry` IN %s;\n"

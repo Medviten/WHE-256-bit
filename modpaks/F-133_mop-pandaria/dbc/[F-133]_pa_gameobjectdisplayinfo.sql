@@ -128,6 +128,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 6.2404,
   `geo_box_max_z` = 44.1623;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9528;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 9528,
+  `model_name` = 'world\\expansion03\\doodads\\worgen\\items\\worgen_warning_sign01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.1432,
+  `geo_box_min_y` = -0.5158,
+  `geo_box_min_z` = -0.0058,
+  `geo_box_max_x` = 0.2344,
+  `geo_box_max_y` = 0.5796,
+  `geo_box_max_z` = 1.2879;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10966;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 10966,
@@ -611,6 +632,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0,
   `geo_box_max_z` = 0;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11506;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 11506,
+  `model_name` = 'WORLD\\EXPANSION04\\DOODADS\\PANDAREN\\SHRINE_MED\\PA_SHRINE_MED_01.MDX',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.9952,
+  `geo_box_min_y` = -1.9086,
+  `geo_box_min_z` = -0.9743,
+  `geo_box_max_x` = 1.822,
+  `geo_box_max_y` = 1.9086,
+  `geo_box_max_z` = 5.2058;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11562;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 11562,
@@ -657,6 +699,27 @@ DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11608;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 11608,
   `model_name` = 'SPELLS\\SPELL_2H_OUTLANDRAIDSHIELD.MDX',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = 0,
+  `geo_box_min_y` = 0,
+  `geo_box_min_z` = 0,
+  `geo_box_max_x` = 0,
+  `geo_box_max_y` = 0,
+  `geo_box_max_z` = 0;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11606;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 11606,
+  `model_name` = 'WORLD\\EXPANSION04\\DOODADS\\BEDROLL_01.MDX',
   `sound_1` = 0,
   `sound_2` = 0,
   `sound_3` = 0,
@@ -736,6 +799,48 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 1.0635,
   `geo_box_max_y` = 1.6905,
   `geo_box_max_z` = 6.038;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11213;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 11213,
+  `model_name` = 'WORLD\\EXPANSION04\\DOODADS\\PANDAREN\\SCROLL\\PA_SCROLL_04.MDX',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.1554,
+  `geo_box_min_y` = -0.4899,
+  `geo_box_min_z` = -0.1337,
+  `geo_box_max_x` = 0.1554,
+  `geo_box_max_y` = 0.4887,
+  `geo_box_max_z` = 0.1337;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10415;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 10415,
+  `model_name` = 'world\\expansion01\\doodads\\terokkar\\webs\\terokkarweb01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = 0,
+  `geo_box_min_y` = 0,
+  `geo_box_min_z` = 0,
+  `geo_box_max_x` = 0,
+  `geo_box_max_y` = 0,
+  `geo_box_max_z` = 0;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11783;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -1073,6 +1178,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0,
   `geo_box_max_z` = 0;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 11972;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 11972,
+  `model_name` = 'WORLD\\EXPANSION04\\DOODADS\\MANTID\\MANTID_CELLTOWER_UNGEMMED_01.MDX',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.2963,
+  `geo_box_min_y` = -1.2963,
+  `geo_box_min_z` = -0.417,
+  `geo_box_max_x` = 1.2963,
+  `geo_box_max_y` = 1.2963,
+  `geo_box_max_z` = 7.3877;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 12103;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 12103,
@@ -1324,6 +1450,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0,
   `geo_box_max_y` = 0,
   `geo_box_max_z` = 0;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 12991;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 12991,
+  `model_name` = 'WORLD\\EXPANSION04\\DOODADS\\MANTID\\MANTID_FEEDINGDEVICE.MDX',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.7787,
+  `geo_box_min_y` = -0.775,
+  `geo_box_min_z` = -0.1056,
+  `geo_box_max_x` = 0.7787,
+  `geo_box_max_y` = 0.775,
+  `geo_box_max_z` = 3.3274;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10014;
 INSERT INTO `gameobjectdisplayinfo` SET

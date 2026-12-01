@@ -315,6 +315,39 @@ class CataItems:
         return row
 
 
+def fit_item(t, spell_ok, factions, skills, locks, bags, pages=None):
+    """An item_template row (dict) cut to what 3.3.5a has, as AzerothCore's item check wants it: spells nothing has; a
+    recipe (spell 1 the generic learn, 483 / 55884) as use + learn (triggers 0 and 6) of a taught spell that exists,
+    else no spells; other items without the learn trigger (6) or triggers past it; and requirements and bag bits
+    naming what's lacking."""
+    learn = t["spellid_1"] in (483, 55884)
+    for n in range(1, 6):
+        if t["spellid_%d" % n]:
+            t["spellid_%d" % n] = spell_ok(t["spellid_%d" % n]) or 0
+    if learn and t["spellid_2"] and t["spellid_2"] not in (483, 55884):
+        t["spelltrigger_1"], t["spelltrigger_2"] = 0, 6
+        for n in range(3, 6):
+            t["spellid_%d" % n], t["spelltrigger_%d" % n] = 0, 0
+    elif learn:                                          # the taught spell isn't ported
+        for n in range(1, 6):
+            t["spellid_%d" % n], t["spelltrigger_%d" % n] = 0, 0
+    else:
+        for n in range(1, 6):
+            if t["spelltrigger_%d" % n] >= 6:
+                t["spellid_%d" % n], t["spelltrigger_%d" % n] = 0, 0
+    if t["RequiredReputationFaction"] not in factions:
+        t["RequiredReputationFaction"], t["RequiredReputationRank"] = 0, 0
+    if t["RequiredSkill"] not in skills:
+        t["RequiredSkill"], t["RequiredSkillRank"] = 0, 0
+    if t["requiredspell"] and not spell_ok(t["requiredspell"]):
+        t["requiredspell"] = 0
+    if t["lockid"] not in locks:
+        t["lockid"] = 0
+    t["BagFamily"] &= bags
+    if pages is not None and t["PageText"] not in pages:
+        t["PageText"] = 0
+
+
 def sql_value(v):
     if v is None:
         return "NULL"

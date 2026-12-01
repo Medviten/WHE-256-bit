@@ -2652,6 +2652,46 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 30097 VO_Lorewalker_Cho_Remote_Farewell
+DELETE FROM `soundentries` WHERE `id` = 30097;
+INSERT INTO `soundentries` SET
+  `id` = 30097,
+  `sound_type` = 17,
+  `name` = 'VO_Lorewalker_Cho_Remote_Farewell',
+  `file_1` = 'vo_lorewalker_cho_remote_farewell_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_lorewalker_cho_remote_farewell_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_lorewalker_cho_remote_farewell_03.ogg',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\lorewalkercho',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 30098 VO_Lorewalker_Cho_Remote_Greeting
+DELETE FROM `soundentries` WHERE `id` = 30098;
+INSERT INTO `soundentries` SET
+  `id` = 30098,
+  `sound_type` = 17,
+  `name` = 'VO_Lorewalker_Cho_Remote_Greeting',
+  `file_1` = 'vo_lorewalker_cho_remote_greeting_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_lorewalker_cho_remote_greeting_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_lorewalker_cho_remote_greeting_03.ogg',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\lorewalkercho',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 30211 VO_DW_MAMA_STORMSTOUT_FAREWELL
 DELETE FROM `soundentries` WHERE `id` = 30211;
 INSERT INTO `soundentries` SET
@@ -3534,6 +3574,68 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 31027 VO_Mudmug_Farewell
+DELETE FROM `soundentries` WHERE `id` = 31027;
+INSERT INTO `soundentries` SET
+  `id` = 31027,
+  `sound_type` = 17,
+  `name` = 'VO_Mudmug_Farewell',
+  `file_1` = 'vo_mudmug_farewell_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_mudmug_farewell_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_mudmug_farewell_03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_mudmug_farewell_04.ogg',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\creature\\mudmug',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 31028 VO_Mudmug_Greeting
+DELETE FROM `soundentries` WHERE `id` = 31028;
+INSERT INTO `soundentries` SET
+  `id` = 31028,
+  `sound_type` = 17,
+  `name` = 'VO_Mudmug_Greeting',
+  `file_1` = 'vo_mudmug_greeting_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_mudmug_greeting_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_mudmug_greeting_03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_mudmug_greeting_04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_mudmug_greeting_05.ogg',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\creature\\mudmug',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 31029 VO_Mudmug_Pissed
+DELETE FROM `soundentries` WHERE `id` = 31029;
+INSERT INTO `soundentries` SET
+  `id` = 31029,
+  `sound_type` = 17,
+  `name` = 'VO_Mudmug_Pissed',
+  `file_1` = 'vo_mudmug_pissed_01.ogg',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\creature\\mudmug',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 31045 VO_Black_Ox_Farewell
 DELETE FROM `soundentries` WHERE `id` = 31045;
 INSERT INTO `soundentries` SET
@@ -3896,6 +3998,28 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 31408 VO_Widow_Greenpaw_Greeting
+DELETE FROM `soundentries` WHERE `id` = 31408;
+INSERT INTO `soundentries` SET
+  `id` = 31408,
+  `sound_type` = 17,
+  `name` = 'VO_Widow_Greenpaw_Greeting',
+  `file_1` = 'vo_widow_greenpaw_greeting_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_widow_greenpaw_greeting_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_widow_greenpaw_greeting_03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_widow_greenpaw_greeting_04.ogg',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\creature\\widowgreenpaw',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 31461 VO_Shadopan_Priest_Farewell
 DELETE FROM `soundentries` WHERE `id` = 31461;
 INSERT INTO `soundentries` SET
@@ -3961,6 +4085,74 @@ INSERT INTO `soundentries` SET
   `file_6` = 'vo_shadopan_priest_pissed_06.ogg',
   `frequency_6` = 1,
   `base_dir` = 'sound\\creature\\yaliasagewhisper',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 31525 VO_DW_PARAGON_WAR_FAREWELL
+DELETE FROM `soundentries` WHERE `id` = 31525;
+INSERT INTO `soundentries` SET
+  `id` = 31525,
+  `sound_type` = 17,
+  `name` = 'VO_DW_PARAGON_WAR_FAREWELL',
+  `file_1` = 'vo_dw_paragon_war_farewell_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_dw_paragon_war_farewell_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_dw_paragon_war_farewell_03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_dw_paragon_war_farewell_04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_dw_paragon_war_farewell_05.ogg',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\creature\\paragonwarrior',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 31526 VO_DW_PARAGON_WAR_GREETING
+DELETE FROM `soundentries` WHERE `id` = 31526;
+INSERT INTO `soundentries` SET
+  `id` = 31526,
+  `sound_type` = 17,
+  `name` = 'VO_DW_PARAGON_WAR_GREETING',
+  `file_1` = 'vo_dw_paragon_war_greeting_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_dw_paragon_war_greeting_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_dw_paragon_war_greeting_03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_dw_paragon_war_greeting_04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_dw_paragon_war_greeting_05.ogg',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\creature\\paragonwarrior',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 31527 VO_DW_PARAGON_WAR_PISSED
+DELETE FROM `soundentries` WHERE `id` = 31527;
+INSERT INTO `soundentries` SET
+  `id` = 31527,
+  `sound_type` = 17,
+  `name` = 'VO_DW_PARAGON_WAR_PISSED',
+  `file_1` = 'vo_dw_paragon_war_pissed_01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_dw_paragon_war_pissed_02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_dw_paragon_war_pissed_03.ogg',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\paragonwarrior',
   `volume` = 0.8,
   `flags` = 0,
   `min_distance` = 8,
