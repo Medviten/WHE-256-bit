@@ -530,7 +530,8 @@ class Port:
                          r["baseattacktime"] or 2000, r["rangeattacktime"] or 2000, 1, 1, r["unit_class"] or 1,
                          r["unit_flags"], r["unit_flags2"], r["dynamicflags"], FAMILY_MAP.get(r["family"], r["family"]), r["type"],
                          r["type_flags"], r["lootid"], r["pickpocketloot"], r["skinloot"], r["PetSpellDataId"],
-                         self.vehicle(r["VehicleId"]), r["mingold"], r["maxgold"], aname, r["MovementType"],
+                         self.vehicle(r["VehicleId"]), r["mingold"], r["maxgold"], aname,
+                         0 if r["MovementType"] == 2 and r["entry"] not in self.walkers()[1] else r["MovementType"],
                          r["HoverHeight"], r["Health_mod"], r["Mana_mod"], r["Armor_mod"], 1, r["RacialLeader"],
                          0, r["RegenHealth"], 0, flags_extra, script, 0])
             idx = 0
@@ -621,6 +622,12 @@ class Port:
                 dropped["auras of spells nothing has"].append("%s on %s" % (a, where))
         return " ".join(keep) or None
 
+    def walkers(self):
+        """(spawn guids, template entries) with a waypoint path: waypoint movement without one makes AzerothCore log
+        an error on every spawn and summon, and the creature stands anyway."""
+        return ({r["guid"] for r in self.t["creature_addon"] if self.path(r["path_id"])},
+                {r["entry"] for r in self.t["creature_template_addon"] if self.path(r["path_id"])})
+
     def path(self, p):
         if not p:
             return 0
@@ -710,6 +717,7 @@ class Port:
     def spawns(self):
         T = self.t
         c, a = [], []
+        walkers = self.walkers()
         for r in sorted(T["creature"], key=lambda r: r["guid"]):
             e = r["id"]
             if e not in self.known_creatures:
@@ -718,6 +726,8 @@ class Port:
             eq = 0 if q < 0 or e in STOCK_CREATURES else (self.equip_ids.get((e, q), 0) if q > 0 else
                                                           (1 if any(k[0] == e for k in self.equip_ids) else 0))
             mt = r["MovementType"]
+            if mt == 2 and r["guid"] not in walkers[0] and e not in walkers[1]:
+                mt = 0                                   # waypoint movement without a path (Neltharion's too)
             c.append([self.cguid[r["guid"]], e, 0, 0, 0, 1, r["phaseMask"], eq, r["position_x"], r["position_y"],
                       r["position_z"], r["orientation"], r["spawntimesecs"], r["spawndist"], 0, 1, 0, mt, 0, 0, 0,
                       "", 0, 1, "[gen F-130 Gilneas]"])
@@ -978,6 +988,7 @@ class Port:
     # ---- SmartAI and conditions -----------------------------------------------------------------------------
     def smart(self):
         out = []
+        own_texts = {(r["entry"], r["groupid"]) for r in self.t["creature_text"]}
         for r in self.t["smart_scripts"]:
             st, e = r["source_type"], r["entryorguid"]
             if st == 0 and e < 0:
@@ -1020,6 +1031,10 @@ class Port:
             if ev == 62:                                 # gossip select (menu, option)
                 ep[0] = self.menu.get(ep[0], ep[0])
             tt, tp = r["target_type"], [r["target_param%d" % i] for i in range(1, 5)]
+            if a == 1 and tt == 7 and st == 0 and (e, p[0]) in own_texts:
+                # talk to the invoker in its own words: AzerothCore (as TrinityCore) makes a creature target the talker
+                # unless useTalkTarget is set; Greymane's barricade lines were said by the guards who walked by
+                p[2] = 1
             if tt == 10:                                 # creature guid
                 tp[0] = self.cguid.get(tp[0], tp[0])
             elif tt == 14:                               # gameobject guid

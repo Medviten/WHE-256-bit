@@ -919,6 +919,9 @@ class Port:
     # ---- spawns -----------------------------------------------------------------------------------------------
     def spawns(self):
         c, a = [], []
+        # waypoint movement without a path: AzerothCore logs it and the creature stands anyway
+        walk_spawn = {r["guid"] for r in self.t("creature_addon") if r["PathId"]}
+        walk_tmpl = {r["entry"] for r in self.t("creature_template_addon") if r["PathId"]}
         for r in sorted(self.t("creature"), key=lambda r: r["guid"]):
             if r["id"] not in self.ct and r["id"] not in self.stock_creatures:
                 dropped["spawns of creatures nothing defines"].append(r["id"])
@@ -931,7 +934,9 @@ class Port:
             c.append([self.cguid[r["guid"]], self.entry(r["id"]), MAP, 0, 0, 1,
                       self.phasemask(r["PhaseId"], r["PhaseGroup"]), r["equipment_id"], r["position_x"], r["position_y"],
                       r["position_z"], r["orientation"], r["spawntimesecs"], r["wander_distance"], 0, 1, 0,
-                      r["MovementType"], num(r["npcflag"]) & 0x7FFFFFF, num(r["unit_flags"]), 0,
+                      0 if r["MovementType"] == 2 and r["guid"] not in walk_spawn and r["id"] not in walk_tmpl
+                      else r["MovementType"],
+                      num(r["npcflag"]) & 0x7FFFFFF, num(r["unit_flags"]), 0,
                       r["ScriptName"] if r["ScriptName"] in SCRIPTS else "", 0, 1,
                       "[gen F-134 Wandering Isle]"])
         for r in self.t("creature_addon"):
@@ -1534,9 +1539,13 @@ class Port:
         ports = sorted(c for c, i in self.item_ids.items() if i)
         tmpl = [self.items.template(c, c) for c in ports]
         limits = item_limits(self.stock_factions)
+        # an item's spell must be stock's or ported here: config.sql's reserved ids (other modpaks' racials, ...) that
+        # happen to equal a MoP spell id are other spells
+        stock = dbc_ids("Spell")
+        item_spell = lambda s: s if s in stock else self.spell_map.get(s)
         for t in tmpl:
             t["AllowableRace"] = self.race_mask(t["AllowableRace"])[0] or -1
-            fit_item(t, self.spell_ok, *limits)
+            fit_item(t, item_spell, *limits)
             if t["entry"] == 80212:
                 # The Master's Flame: 29408's accept casts its flame instead (see the quest addon rows)
                 t["spellid_1"], t["spelltrigger_1"] = 0, 0
