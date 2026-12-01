@@ -579,7 +579,7 @@ index 0000000000000000000000000000000000000000..9499b92a90c3dfce0ccb513ba5c1d0fa
 + * so no race id is needed. */
 +enum WorgenCurse
 +{
-+    SPELL_HUMAN_FORM_MALE           = 68995,  // @SpellHumanFormMale: with F-063 the one Human Form, for both genders
++    SPELL_HUMAN_FORM_MALE           = 14999010, // @SpellHumanFormMale: with F-063 the one Human Form, for both genders
 +    SPELL_HUMAN_FORM_FEMALE         = 110020, // @SpellHumanFormFemale: the female transform without F-063 (which deletes it)
 +    SPELL_TWO_FORMS                 = 68996,  // @SpellTwoFormsMale
 +    ZONE_GILNEAS                    = 4714,

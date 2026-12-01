@@ -27,7 +27,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import new_race_modpaks as nrm   # noqa: E402
 
 MODPAKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'modpaks')
-SPELL_BASE, SLA_BASE, ICON_BASE = 81000, 31600, 4400
+# The racials keep CoA's own spell ids (14000xxx, 15001xxx; the helpers 8xxxxx): any lower slot that looks vacant is a
+# retail spell's id, and a later port of that spell collides with it (81040, Exile's Will, was a MoP item's spell).
+SLA_BASE, ICON_BASE = 31600, 4400
 BEGIN, END = '-- >>> CoA Custom 1.9 racials (tools/races/coa_racials.py) >>>', '-- <<< CoA Custom 1.9 racials <<<'
 README = '### CoA Custom 1.9 racials'
 
@@ -322,10 +324,8 @@ class Plan:
         if missing:
             raise SystemExit('spells in neither the client Spell.dbc nor the v12 SQL: %s' % missing)
         self.new_id, self.var = {}, {}
-        next_id = SPELL_BASE
         for sid in sorted(HELPERS):
-            self.new_id[sid], self.var[sid] = next_id, '@CoAHelper' + HELPERS[sid]
-            next_id += 1
+            self.new_id[sid], self.var[sid] = sid, '@CoAHelper' + HELPERS[sid]
         keys = {}
         for race, fnum, key, active, name, why in TARGETS:
             keys.setdefault(race, key)
@@ -335,8 +335,7 @@ class Plan:
             for sid in self.racials[race]:
                 taken = [self.slot[s] for s in self.racials[race] if s in self.slot]
                 self.slot[sid] = sid % 10 if sid % 10 not in taken else max(taken) + 1
-                self.new_id[sid], self.var[sid] = next_id, '@CoA%sRacial%d' % (keys[race], self.slot[sid])
-                next_id += 1
+                self.new_id[sid], self.var[sid] = sid, '@CoA%sRacial%d' % (keys[race], self.slot[sid])
         self.sla = {}   # (spell, race key) -> (SkillLineAbility id, variable)
         next_sla = SLA_BASE
         for race in order:
@@ -534,8 +533,8 @@ def readme(folder, plan, sids, race, name, active, why, tag):
 
 def write_config(plan):
     path = os.path.join(MODPAKS, 'config.sql')
-    lines = ['-- CoA Custom 1.9 racials (Ilusixn\'s CoA race files): spells in vacant slots from %d, SkillLineAbility from %d,'
-             % (SPELL_BASE, SLA_BASE), '-- spell icons from %d. The comment gives the CoA spell id.' % ICON_BASE]
+    lines = ['-- CoA Custom 1.9 racials (Ilusixn\'s CoA race files): spells under CoA\'s own ids, SkillLineAbility from %d,'
+             % SLA_BASE, '-- spell icons from %d. The comment gives the CoA spell id.' % ICON_BASE]
     for sid in sorted(plan.new_id, key=plan.new_id.get):
         lines.append(('SET ' + plan.var[sid]).ljust(63) + '= %8d; -- %s (CoA %d)' % (plan.new_id[sid], plan.name(sid), sid))
     for sid, key in sorted(plan.sla, key=lambda s: plan.sla[s][0]):

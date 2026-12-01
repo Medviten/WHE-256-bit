@@ -117,18 +117,18 @@ INSERT IGNORE INTO `playercreateinfo_spell_custom` (`racemask`, `classmask`, `Sp
 (@DraeneiMask, @DeathKnightMask,                                                          59545, 'Gift of the Naaru', @DraeneiMask_2),
 (@DraeneiMask, @ShamanMask,                                                               59547, 'Gift of the Naaru', @DraeneiMask_2),
 (@DraeneiMask, @MageMask,                                                                 59548, 'Gift of the Naaru', @DraeneiMask_2),
-(@DraeneiMask, @WarlockMask,                                                              80871, 'Gift of the Naaru', @DraeneiMask_2), -- ARAC
-(@DraeneiMask, @DruidMask,                                                                80869, 'Gift of the Naaru', @DraeneiMask_2), -- ARAC
+(@DraeneiMask, @WarlockMask,                                                              @SpellGiftOfTheNaaruWarlock, 'Gift of the Naaru', @DraeneiMask_2), -- ARAC
+(@DraeneiMask, @DruidMask,                                                                @SpellGiftOfTheNaaruDruid, 'Gift of the Naaru', @DraeneiMask_2), -- ARAC
 (@DraeneiMask, @WarriorMask,                                                              59221, 'Shadow Resistance', @DraeneiMask_2),
 (@DraeneiMask, @PaladinMask,                                                              59535, 'Shadow Resistance', @DraeneiMask_2),
 (@DraeneiMask, @HunterMask,                                                               59536, 'Shadow Resistance', @DraeneiMask_2),
-(@DraeneiMask, @RogueMask,                                                                80873, 'Shadow Resistance', @DraeneiMask_2), -- ARAC
+(@DraeneiMask, @RogueMask,                                                                @SpellShadowResistanceRogue, 'Shadow Resistance', @DraeneiMask_2), -- ARAC
 (@DraeneiMask, @PriestMask,                                                               59538, 'Shadow Resistance', @DraeneiMask_2),
 (@DraeneiMask, @DeathKnightMask,                                                          59539, 'Shadow Resistance', @DraeneiMask_2),
 (@DraeneiMask, @ShamanMask,                                                               59540, 'Shadow Resistance', @DraeneiMask_2),
 (@DraeneiMask, @MageMask,                                                                 59541, 'Shadow Resistance', @DraeneiMask_2),
-(@DraeneiMask, @WarlockMask,                                                              80874, 'Shadow Resistance', @DraeneiMask_2), -- ARAC
-(@DraeneiMask, @DruidMask,                                                                80872, 'Shadow Resistance', @DraeneiMask_2), -- ARAC
+(@DraeneiMask, @WarlockMask,                                                              @SpellShadowResistanceWarlock, 'Shadow Resistance', @DraeneiMask_2), -- ARAC
+(@DraeneiMask, @DruidMask,                                                                @SpellShadowResistanceDruid, 'Shadow Resistance', @DraeneiMask_2), -- ARAC
 (@DraeneiMask, @WarriorMask | @PaladinMask | @HunterMask | @DeathKnightMask | @RogueMask,  6562, 'Heroic Presence', @DraeneiMask_2),
 (@DraeneiMask, @PriestMask  | @ShamanMask  | @MageMask   | @WarlockMask     | @DruidMask, 28878, 'Heroic Presence', @DraeneiMask_2),
 

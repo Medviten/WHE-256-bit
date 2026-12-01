@@ -4,7 +4,7 @@ UPDATE `spell` SET `effect_apply_aura_name_1` = @SPELL_AURA_ALTERED_FORM, `effec
 
 -- Human Form, the permanent human look F-130 (Gilneas start) gives Worgen until Last Stand's cutscene, is the same
 -- altered form aura, so they look like their own characters as humans rather than a Gilnean NPC. Like Two Forms it no
--- longer depends on gender: @HumanFormMale (68995) is the one Human Form, and the female one is deleted below
+-- longer depends on gender: @HumanFormMale (config.sql) is the one Human Form, and the female one is deleted below
 UPDATE `spell` SET `effect_apply_aura_name_1` = @SPELL_AURA_ALTERED_FORM, `effect_misc_value_a_1` = 0
 WHERE `id` = @HumanFormMale;
 
