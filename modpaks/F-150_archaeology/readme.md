@@ -21,6 +21,11 @@
   before get their racials back at login and keep 794 as Archaeology (it can be unlearnt)
 - WHE-common's icons (`patch-A.MPQ/Interface/Icons`, from the Cataclysm client)
 
+### Core patch
+`patches/core/item-required-skill.patch`: AzerothCore takes an item's `RequiredSkill` only below `MAX_SKILL_TYPE`
+(789), so it dropped Archaeology (794) from the MoP and Cataclysm items that need it, with an error each. The patch
+checks that SkillLine.dbc has the skill instead. No setting; build-patch.sh includes it while F-150 is in the manifest.
+
 ### Known Issues
 - Not playable yet: no server side (dig sites, Survey, finds, solving) and no client UI (Archaeology frame, dig sites
   on the world map)
