@@ -10,6 +10,11 @@
 
 ### Requirements
 - mod-ah-bot, with its `mod_auctionhousebot` table in the world database. Without it, the SQL fails
+- When build-dbc.sh rebuilds the world database from a dump (`EXTRA_SQL_DUMPS`), the dump must have the table: the
+  module only creates it when the worldserver starts, after the deploy. Add the module's tables to the dump with
+  `updates` rows for `mod_auctionhousebot.sql`, `auctionhousebot_professionItems.sql` and
+  `z_filter_disabled_and_trash.sql` (state `MODULE`, empty hash). With `Updates.AllowRehash = 1` the updater then only
+  records their hashes instead of running the module's SQL, whose `DROP TABLE` would undo this modpak
 
 ### World SQL
 - `sql/db-world/base/[F-154]_ahbot_auction_count.sql` sets `minitems` and `maxitems` to 5000 for the Alliance (2),
