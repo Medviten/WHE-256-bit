@@ -19,7 +19,7 @@ What goes where (3.3.5a layout as in Blizzard's and Open Azeroth's own tiles):
   slime), and an instance whose vertex data doesn't fit its format becomes depth-only (format 2, no data)
 - each MCNK: the root's 128-byte header with its offsets redone, then MCVT, MCCV, MCNR (written as 435 bytes plus
   13 padding bytes, as 3.3.5a does), MCLY, MCRF (the _obj0 chunk's MCRD doodad refs then MCRW map object refs),
-  MCSH, MCAL, MCLQ (if the root has one) and MCSE. _tex0's MCMT is dropped. Cataclysm's high-res holes (flag
+  MCSH (only if _tex0 has shadow data), MCAL, MCLQ (if the root has one) and MCSE. _tex0's MCMT is dropped. Cataclysm's high-res holes (flag
   0x10000, 8 bytes where 3.3.5a keeps the MCVT and MCNR offsets) become low-res holes: a 2 x 2 group of them that
   is all holes makes its low-res hole, as Zeppelin-Craft's server map builder does.
 - Later tiles (MoP Classic, retail) name textures and models by file id: _tex0 has MDID instead of MTEX, and _obj0
@@ -251,7 +251,11 @@ def convert(root_path, tex_path, obj_path, liquids, effects=None, names=None, mi
         put("MCNR", normals[:448].ljust(448, b"\0"), 435)
         put("MCLY", bytes(mcly))
         put("MCRF", doodads + objects)
-        put("MCSH", ts.get("MCSH", b""))
+        # no empty MCSH, as 3.3.5a's own tiles: the client points its shadow map at any MCSH and QueryShadow reads
+        # 512 bytes there, past the file buffer's end in a tile's last chunk (crash flying over the Dragon Isles)
+        shadow = ts.get("MCSH", b"")
+        if shadow:
+            put("MCSH", shadow)
         put("MCAL", ts.get("MCAL", b""))
         if "MCLQ" in rs:
             put("MCLQ", rs["MCLQ"])
@@ -267,8 +271,9 @@ def convert(root_path, tex_path, obj_path, liquids, effects=None, names=None, mi
         field(8, offsets["MCRF"])
         field(9, offsets["MCAL"])
         field(10, len(ts.get("MCAL", b"")) + 8)               # sizeAlpha, as 3.3.5a stores it (with the header)
-        field(11, offsets["MCSH"])
-        field(12, len(ts.get("MCSH", b"")))                   # sizeShadow
+        field(11, offsets.get("MCSH", 0))
+        field(12, len(shadow))                                # sizeShadow
+        field(0, (struct.unpack_from("<I", header, 0)[0] & ~1) | (1 if shadow else 0))  # flag 1: has MCSH
         field(14, len(objects) // 4)                          # nMapObjRefs
         field(22, offsets["MCSE"])
         field(23, len(rs.get("MCSE", b"")) // 28)             # nSndEmitters (28-byte entries)
