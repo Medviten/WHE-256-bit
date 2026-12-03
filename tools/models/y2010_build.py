@@ -5,10 +5,11 @@
 
 DATA_DIR is a client's Data folder with the stock archives and WHE's required patches. The patch holds:
   - the stock copy of every file WHE's required patches replace with their own (character and creature models,
-    helmets, sounds, icons, login-screen textures), when it differs from stock;
+    helmets, sounds, icons, the race icons of character creation, login-screen textures), when it differs from stock;
   - stock CharBaseInfo.dbc, so only the stock race and class pairs can be created;
-  - WHE-common's Optional/patch-Y2010.MPQ files (Y2010_CharacterCreate.lua: only the ten stock race buttons) and a
-    GlueXML.toc copied from WHE-common's patch-A.MPQ with that file appended, so rebuild after the toc changes.
+  - WHE-common's Optional/patch-Y2010.MPQ files: the stock character create and select screens, changed only under
+    the hood (stock races on their stock buttons, a list that scrolls past ten characters);
+  - WHE-common patch-A.MPQ's GlueXML.toc without WHE's *_CharacterCreate.lua hooks, so rebuild after it changes.
 Optional patches (MoP, Exile's Reach, Open Azeroth seas and music) are left alone: a purist leaves them off.
 Terrain, buildings, maps, DBCs and FrameXML are not reverted either: the realms' server data depends on them.
 The name sorts after every WHE and Open Azeroth patch, so its files win."""
@@ -19,7 +20,8 @@ from mpq_unpack import Archive  # noqa: E402
 
 STOCK = ["patch-3.mpq", r"enUS\patch-enUS-3.MPQ", r"enUS\base-enUS.MPQ"]
 REQUIRED = ["patch-WHE.MPQ", "patch-WHE-assets.MPQ", "patch-WHE-sounds.MPQ", "patch-OA-maps.MPQ"]
-REVERT = ("character\\", "creature\\", "item\\objectcomponents\\", "sound\\", "interface\\icons\\", "interface\\glues\\models\\")
+REVERT = ("character\\", "creature\\", "item\\objectcomponents\\", "sound\\", "interface\\icons\\", "interface\\glues\\models\\",
+          "interface\\glues\\charactercreate\\")
 
 
 def read_stock(archives, name):
@@ -69,8 +71,8 @@ def main():
             stream.write(data)
 
     toc_path = os.path.join(args.whe_common, "patch-A.MPQ", "Interface", "GlueXML", "GlueXML.toc")
-    toc = open(toc_path, "rb").read().rstrip(b"\r\n")
-    write("Interface\\GlueXML\\GlueXML.toc", toc + b"\r\nY2010_CharacterCreate.lua\r\n")
+    toc = [line for line in open(toc_path, "rb").read().splitlines() if not line.strip().lower().endswith(b"_charactercreate.lua")]
+    write("Interface\\GlueXML\\GlueXML.toc", b"\r\n".join(toc) + b"\r\n")
     charbase = read_stock(stock, "DBFilesClient\\CharBaseInfo.dbc")
     if charbase is None:
         sys.exit("No stock CharBaseInfo.dbc in " + ", ".join(STOCK))
