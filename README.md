@@ -61,7 +61,7 @@ The project uses **`patch-A.MPQ`** as its primary client patch, but you can of c
 
 It contains the client-side files required by the custom races, including modified DBC files and other race-related client data. It also modifies the interface files to accept spaces in names (though you need the [mod-two-names] module to make use of it, along with F-088_mod-two-names) and to accept more than 10 characters per realm (set `CharactersPerRealm` and `CharactersPerAccount` in worldserver.conf; the 256-bit core and client both allow it). To accommodate the latter, a scroll bar is added to the character selection frame (and the create new character button is moved outside of the frame so it's always visible).
 
-On the other hand, `patch-J.MPQ` is entirely optional. It is intended to reverse as many of my changes as possible, client-side only, for purist users who still want to play on their friends' modified servers.
+On the other hand, `patch-Y2010.MPQ` is entirely optional. It reverses as many of my changes as possible, client-side only, for purist users who still want to play on their friends' modified servers: only the ten stock races can be created, and custom-race models, helmets, sounds and icons go back to their stock look. Build it with `tools/models/y2010_build.py <client Data folder> <out>/patch-Y2010.MPQ` (its own files are in WHE-common's `Optional/patch-Y2010.MPQ`). It leaves terrain, DBCs and server features alone, and the optional patches (MoP, Exile's Reach, Open Azeroth seas and music) too: leave those off instead. The launcher lists it on its Patches page with a switch on Home, since it is not meant to stay on all the time.
 
 ---
 
