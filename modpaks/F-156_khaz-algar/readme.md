@@ -1,0 +1,42 @@
+# mod-worgoblin-high-elf
+## F-156_khaz-algar
+
+### Features
+- Khaz Algar (The War Within) as two visitable maps: the surface, map 2552 (`KhazAlgar`: the Isle of Dorn), and the
+  underground, map 2601 (`KhazAlgarUnderground`: the Ringing Deeps, Hallowfall, Azj-Kahet): retail 12.1.5.70961's
+  1023 and 855 tiles, converted to 3.3.5a
+- Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
+  flying (F-006's flags)
+- Retail's loading screen, one for both maps (`[F-156]_loadingscreens.sql`; `LoadScreenKhazAlgar.blp` and
+  `LoadScreenKhazAlgarWide.blp` in `patch-KhazAlgar.MPQ`, made by `tools/models/retail_loading_screens.py`, which
+  composites retail's picture and logo)
+- `.tele` targets from TrinityCore's retail TDB (41), e.g. `.tele Dornogal`, `.tele IsleOfDorn`, `.tele TheRingingDeeps`,
+  `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects,
+  quests, flight paths, graveyards, lights, music, world map or minimap. The two maps aren't connected here: use `.tele`
+
+### Setup
+- Client: WHE-common's `patch-KhazAlgar.MPQ` (tiles in `World/Maps/KhazAlgar` and `World/Maps/KhazAlgarUnderground`, terrain
+  textures, WMOs and doodads). Copy it into the client's Data folder as `patch-KhazAlgar.MPQ`; don't link it (see F-134:
+  reading art through a link from a USB disk hangs loads)
+- Server: maps 2552's and 2601's `.map` files and empty `2552.vmtree` and `2601.vmtree` in the worldserver's DataDir,
+  built from those tiles:
+  `python tools/models/swap_server_maps.py 2552 <WHE-common>/patch-KhazAlgar.MPQ/World/Maps/KhazAlgar <DATA_DIR> --new-map`
+  and `python tools/models/swap_server_maps.py 2601 <WHE-common>/patch-KhazAlgar.MPQ/World/Maps/KhazAlgarUnderground <DATA_DIR> --new-map`
+  (`<DATA_DIR>/dbc` holds `LiquidType.dbc`). Copy `maps/2552*.map`, `maps/2601*.map` and the two vmtrees to the
+  server. No mmaps
+- Keep it after F-010 in the manifest, as F-145..F-148
+
+### Considerations
+- Tiles: downloaded from wago.tools (`tools/models/wago_folder.py world/maps/2552/ <dir> --version 12.1.5.70961`, and
+  2601, without the `_obj1`/`_lod` ADTs) and converted with `tools/models/cata_adt_to_wotlk.py` as F-155's
+  (`--name KhazAlgar` / `--name KhazAlgarUnderground`). `D:\WoW\Continent Maps`' Patch-T has only 288 of the surface's
+  1023 tiles, and its underground differs from retail's in places, so retail's were converted here
+- Art: as F-155's (`tools/models/mop_assets.py modpaks/F-156_khaz-algar <stage> --common-out <WHE-common>/patch-KhazAlgar.MPQ
+  --version 12.1.5.70961 --tiles ...`, once for each map's tiles into the same stage, then the fix-ups and `--install`)
+- Areas: `tools/races/retail_zones_port.py ... --map 2552 --tag F-156 --name "Khaz Algar" --also 2601=<underground tiles>`,
+  from wago.tools' AreaTable of 12.1.5.70961. The underground's tiles name area 14748 "Khaz Algar", which retail puts
+  on map 2584; here it is on 2601. Area bits above 4095 need a core from 2026-11-23 on to count as explored
+- The vmtrees are empty, so nothing blocks line of sight and the server doesn't know the buildings' floors: a `.tele` target on a floor
+  stands on it only client-side
+- Not ported to the 32-bit flavour

@@ -13,7 +13,9 @@ As run (from the WHE-256-bit root, the tiles unpacked with tools/models/mpq_unpa
   python -I -X utf8 tools/races/retail_zones_port.py AreaTable.csv ../References/original-client-dbc
       <unpacked Patch-6>/World/maps/draenor modpaks modpaks/F-145_draenor --map 1116 --tag F-145 --name Draenor
   (F-146: --map 1220 --tag F-146 --name "Broken Isles", Patch-7's "troll raid"; F-147: 1643 "Kul Tiras" and F-148:
-  1642 Zandalar, Patch-8's kultiras and zandalar)
+  1642 Zandalar, Patch-8's kultiras and zandalar; F-155: 2444 "Dragon Isles" and F-156: 2552 "Khaz Algar" with
+  --also 2601=<its KhazAlgarUnderground tiles>, both converted from retail by tools/models/cata_adt_to_wotlk.py)
+--also MAP=ADT_DIR (repeatable): another map whose areas go into the same file (a modpak with two maps).
 
 Writes MODPAK/dbc/[TAG]_areatable.sql: every area the tiles' chunks name, and the zones above them, keeping retail's
 ids (the tiles name them; retail's ids are unique across expansions, so they don't clash with the other retail ports).
@@ -42,25 +44,29 @@ def main():
     p.add_argument("--map", type=int, required=True)
     p.add_argument("--tag", required=True)
     p.add_argument("--name", required=True)
+    p.add_argument("--also", action="append", default=[], metavar="MAP=ADT_DIR")
     a = p.parse_args()
     TAG = f"[{a.tag}]"
     retail = {int(r["ID"]): r for r in csv.DictReader(open(a.areatable_csv, encoding="utf-8"))}
     stock = Dbc(os.path.join(a.stock_dbc, "AreaTable.dbc"))
 
     parent = lambda i: int(retail[i]["ParentAreaID"])
-    ids = set()
-    for area in {c[0] for c in chunks(a.adt_dir)} - {0}:
-        if area not in retail:
-            sys.exit(f"area {area} isn't in {a.areatable_csv}")
-        while area and area not in ids:
-            ids.add(area)
-            area = parent(area) if parent(area) in retail else 0
+    ids, maps = set(), {}
+    for map_id, adt_dir in [(a.map, a.adt_dir)] + [(int(m), d) for m, d in (x.split("=", 1) for x in a.also)]:
+        for area in {c[0] for c in chunks(adt_dir)} - {0}:
+            if area not in retail:
+                sys.exit(f"area {area} isn't in {a.areatable_csv}")
+            while area and area not in ids:
+                ids.add(area)
+                maps[area] = map_id
+                area = parent(area) if parent(area) in retail else 0
     clash = sorted(i for i in ids if i in stock.rows)
     if clash:
         sys.exit(f"stock AreaTable already has ids {clash}")
-    other = sorted(i for i in ids if int(retail[i]["ContinentID"]) != a.map)
+    other = sorted(i for i in ids if int(retail[i]["ContinentID"]) != maps[i])
     if other:
-        sys.exit(f"areas {other} belong to other maps")
+        # retail's own tiles do this (Khaz Algar's underground names 14748 "Khaz Algar", map 2584): the tiles' map wins
+        print(f"areas {other} are on other maps in retail; kept on the map whose tiles name them")
 
     def zone(i):
         while parent(i) in ids:
@@ -74,7 +80,7 @@ def main():
         r = retail[i]
         z = zone(i)
         out.append(block("areatable", i, {
-            "id": i, "map_id": a.map, "zone_id": 0 if z == i else z, "area_bit": next(free),
+            "id": i, "map_id": maps[i], "zone_id": 0 if z == i else z, "area_bit": next(free),
             "flags": (int(r["Flags_0"]) & KEEP_FLAGS) | FLYABLE, "sound_provider_pref": 0,
             "sound_provider_pref_underwater": 0, "ambience": 0, "zone_music": 0, "zone_music_intro": 0,
             "exploration_level": 80, "name_enus": r["AreaName_lang"], "name_flags": 16712190,
@@ -84,7 +90,7 @@ def main():
             f"{r['AreaName_lang']}" + ("" if z == i else f" ({retail[z]['AreaName_lang']})")))
     os.makedirs(os.path.join(a.modpak, "dbc"), exist_ok=True)
     with open(os.path.join(a.modpak, "dbc", f"{TAG}_areatable.sql"), "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(HEADER + f"-- {a.name} (map {a.map}): retail's areas, as the tiles name them\n" + "\n".join(out))
+        fh.write(HEADER + f"-- {a.name} (map {', '.join(str(m) for m in sorted(set(maps.values())))}): retail's areas, as the tiles name them\n" + "\n".join(out))
     print(f"{a.name}: {len(ids)} areas, {sum(zone(i) == i for i in ids)} zones")
 
 
