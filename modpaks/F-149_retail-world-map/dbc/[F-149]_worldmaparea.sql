@@ -2,9 +2,9 @@
 
 
 -- BrokenIsles
-DELETE FROM `worldmaparea` WHERE `id` = 31773;
+DELETE FROM `worldmaparea` WHERE `id` = 619;
 INSERT INTO `worldmaparea` SET
-  `id` = 31773,
+  `id` = 619,
   `map_id` = 1220,
   `area_id` = 0,
   `area_name` = 'BrokenIsles',
@@ -17,9 +17,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- KulTiras
-DELETE FROM `worldmaparea` WHERE `id` = 31774;
+DELETE FROM `worldmaparea` WHERE `id` = 876;
 INSERT INTO `worldmaparea` SET
-  `id` = 31774,
+  `id` = 876,
   `map_id` = 1643,
   `area_id` = 0,
   `area_name` = 'KulTiras',
@@ -32,9 +32,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Zandalar
-DELETE FROM `worldmaparea` WHERE `id` = 31775;
+DELETE FROM `worldmaparea` WHERE `id` = 875;
 INSERT INTO `worldmaparea` SET
-  `id` = 31775,
+  `id` = 875,
   `map_id` = 1642,
   `area_id` = 0,
   `area_name` = 'Zandalar',
@@ -47,9 +47,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- DragonIsles
-DELETE FROM `worldmaparea` WHERE `id` = 31776;
+DELETE FROM `worldmaparea` WHERE `id` = 1978;
 INSERT INTO `worldmaparea` SET
-  `id` = 31776,
+  `id` = 1978,
   `map_id` = 2444,
   `area_id` = 0,
   `area_name` = 'DragonIsles',
@@ -62,9 +62,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- KhazAlgar
-DELETE FROM `worldmaparea` WHERE `id` = 31777;
+DELETE FROM `worldmaparea` WHERE `id` = 2274;
 INSERT INTO `worldmaparea` SET
-  `id` = 31777,
+  `id` = 2274,
   `map_id` = 2552,
   `area_id` = 0,
   `area_name` = 'KhazAlgar',
@@ -77,9 +77,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Draenor
-DELETE FROM `worldmaparea` WHERE `id` = 31778;
+DELETE FROM `worldmaparea` WHERE `id` = 572;
 INSERT INTO `worldmaparea` SET
-  `id` = 31778,
+  `id` = 572,
   `map_id` = 1116,
   `area_id` = 0,
   `area_name` = 'Draenor',
@@ -92,9 +92,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- KhazAlgarUnderground
-DELETE FROM `worldmaparea` WHERE `id` = 31779;
+DELETE FROM `worldmaparea` WHERE `id` = 22274;
 INSERT INTO `worldmaparea` SET
-  `id` = 31779,
+  `id` = 22274,
   `map_id` = 2601,
   `area_id` = 0,
   `area_name` = 'KhazAlgarUnderground',
@@ -107,9 +107,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Azsuna
-DELETE FROM `worldmaparea` WHERE `id` = 31780;
+DELETE FROM `worldmaparea` WHERE `id` = 630;
 INSERT INTO `worldmaparea` SET
-  `id` = 31780,
+  `id` = 630,
   `map_id` = 1220,
   `area_id` = 7334,
   `area_name` = 'Azsuna',
@@ -122,9 +122,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Stormheim
-DELETE FROM `worldmaparea` WHERE `id` = 31781;
+DELETE FROM `worldmaparea` WHERE `id` = 634;
 INSERT INTO `worldmaparea` SET
-  `id` = 31781,
+  `id` = 634,
   `map_id` = 1220,
   `area_id` = 7541,
   `area_name` = 'Stormheim',
@@ -137,9 +137,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Valsharah
-DELETE FROM `worldmaparea` WHERE `id` = 31782;
+DELETE FROM `worldmaparea` WHERE `id` = 641;
 INSERT INTO `worldmaparea` SET
-  `id` = 31782,
+  `id` = 641,
   `map_id` = 1220,
   `area_id` = 7558,
   `area_name` = 'Valsharah',
@@ -152,9 +152,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- BrokenShore
-DELETE FROM `worldmaparea` WHERE `id` = 31783;
+DELETE FROM `worldmaparea` WHERE `id` = 646;
 INSERT INTO `worldmaparea` SET
-  `id` = 31783,
+  `id` = 646,
   `map_id` = 1220,
   `area_id` = 7543,
   `area_name` = 'BrokenShore',
@@ -167,9 +167,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Highmountain
-DELETE FROM `worldmaparea` WHERE `id` = 31784;
+DELETE FROM `worldmaparea` WHERE `id` = 650;
 INSERT INTO `worldmaparea` SET
-  `id` = 31784,
+  `id` = 650,
   `map_id` = 1220,
   `area_id` = 7503,
   `area_name` = 'Highmountain',
@@ -182,9 +182,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Suramar
-DELETE FROM `worldmaparea` WHERE `id` = 31785;
+DELETE FROM `worldmaparea` WHERE `id` = 20680;
 INSERT INTO `worldmaparea` SET
-  `id` = 31785,
+  `id` = 20680,
   `map_id` = 1220,
   `area_id` = 7637,
   `area_name` = 'Suramar',
@@ -197,9 +197,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- EyeofAzshara
-DELETE FROM `worldmaparea` WHERE `id` = 31786;
+DELETE FROM `worldmaparea` WHERE `id` = 790;
 INSERT INTO `worldmaparea` SET
-  `id` = 31786,
+  `id` = 790,
   `map_id` = 1220,
   `area_id` = 7578,
   `area_name` = 'EyeofAzshara',
@@ -212,9 +212,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TiragardeSound
-DELETE FROM `worldmaparea` WHERE `id` = 31787;
+DELETE FROM `worldmaparea` WHERE `id` = 895;
 INSERT INTO `worldmaparea` SET
-  `id` = 31787,
+  `id` = 895,
   `map_id` = 1643,
   `area_id` = 8567,
   `area_name` = 'TiragardeSound',
@@ -227,9 +227,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Drustvar
-DELETE FROM `worldmaparea` WHERE `id` = 31788;
+DELETE FROM `worldmaparea` WHERE `id` = 896;
 INSERT INTO `worldmaparea` SET
-  `id` = 31788,
+  `id` = 896,
   `map_id` = 1643,
   `area_id` = 8721,
   `area_name` = 'Drustvar',
@@ -242,9 +242,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- StormsongValley
-DELETE FROM `worldmaparea` WHERE `id` = 31789;
+DELETE FROM `worldmaparea` WHERE `id` = 942;
 INSERT INTO `worldmaparea` SET
-  `id` = 31789,
+  `id` = 942,
   `map_id` = 1643,
   `area_id` = 9042,
   `area_name` = 'StormsongValley',
@@ -257,9 +257,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TolDagor
-DELETE FROM `worldmaparea` WHERE `id` = 31790;
+DELETE FROM `worldmaparea` WHERE `id` = 1169;
 INSERT INTO `worldmaparea` SET
-  `id` = 31790,
+  `id` = 1169,
   `map_id` = 1643,
   `area_id` = 8978,
   `area_name` = 'TolDagor',
@@ -272,9 +272,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- MechagonIsland
-DELETE FROM `worldmaparea` WHERE `id` = 31791;
+DELETE FROM `worldmaparea` WHERE `id` = 1462;
 INSERT INTO `worldmaparea` SET
-  `id` = 31791,
+  `id` = 1462,
   `map_id` = 1643,
   `area_id` = 10290,
   `area_name` = 'MechagonIsland',
@@ -287,9 +287,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Zuldazar
-DELETE FROM `worldmaparea` WHERE `id` = 31792;
+DELETE FROM `worldmaparea` WHERE `id` = 20862;
 INSERT INTO `worldmaparea` SET
-  `id` = 31792,
+  `id` = 20862,
   `map_id` = 1642,
   `area_id` = 8499,
   `area_name` = 'Zuldazar',
@@ -302,9 +302,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Nazmir
-DELETE FROM `worldmaparea` WHERE `id` = 31793;
+DELETE FROM `worldmaparea` WHERE `id` = 863;
 INSERT INTO `worldmaparea` SET
-  `id` = 31793,
+  `id` = 863,
   `map_id` = 1642,
   `area_id` = 8500,
   `area_name` = 'Nazmir',
@@ -317,9 +317,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Voldun
-DELETE FROM `worldmaparea` WHERE `id` = 31794;
+DELETE FROM `worldmaparea` WHERE `id` = 20864;
 INSERT INTO `worldmaparea` SET
-  `id` = 31794,
+  `id` = 20864,
   `map_id` = 1642,
   `area_id` = 8501,
   `area_name` = 'Voldun',
@@ -332,9 +332,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TheWakingShores
-DELETE FROM `worldmaparea` WHERE `id` = 31795;
+DELETE FROM `worldmaparea` WHERE `id` = 2022;
 INSERT INTO `worldmaparea` SET
-  `id` = 31795,
+  `id` = 2022,
   `map_id` = 2444,
   `area_id` = 13644,
   `area_name` = 'TheWakingShores',
@@ -347,9 +347,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- OhnahranPlains
-DELETE FROM `worldmaparea` WHERE `id` = 31796;
+DELETE FROM `worldmaparea` WHERE `id` = 2023;
 INSERT INTO `worldmaparea` SET
-  `id` = 31796,
+  `id` = 2023,
   `map_id` = 2444,
   `area_id` = 13645,
   `area_name` = 'OhnahranPlains',
@@ -362,9 +362,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TheAzureSpan
-DELETE FROM `worldmaparea` WHERE `id` = 31797;
+DELETE FROM `worldmaparea` WHERE `id` = 2024;
 INSERT INTO `worldmaparea` SET
-  `id` = 31797,
+  `id` = 2024,
   `map_id` = 2444,
   `area_id` = 13646,
   `area_name` = 'TheAzureSpan',
@@ -377,9 +377,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Thaldraszus
-DELETE FROM `worldmaparea` WHERE `id` = 31798;
+DELETE FROM `worldmaparea` WHERE `id` = 2025;
 INSERT INTO `worldmaparea` SET
-  `id` = 31798,
+  `id` = 2025,
   `map_id` = 2444,
   `area_id` = 13647,
   `area_name` = 'Thaldraszus',
@@ -392,9 +392,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TheForbiddenReach
-DELETE FROM `worldmaparea` WHERE `id` = 31799;
+DELETE FROM `worldmaparea` WHERE `id` = 2151;
 INSERT INTO `worldmaparea` SET
-  `id` = 31799,
+  `id` = 2151,
   `map_id` = 2444,
   `area_id` = 14433,
   `area_name` = 'TheForbiddenReach',
@@ -407,9 +407,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Amirdrassil
-DELETE FROM `worldmaparea` WHERE `id` = 31800;
+DELETE FROM `worldmaparea` WHERE `id` = 2239;
 INSERT INTO `worldmaparea` SET
-  `id` = 31800,
+  `id` = 2239,
   `map_id` = 2444,
   `area_id` = 15105,
   `area_name` = 'Amirdrassil',
@@ -422,9 +422,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- IsleofDorn
-DELETE FROM `worldmaparea` WHERE `id` = 31801;
+DELETE FROM `worldmaparea` WHERE `id` = 2248;
 INSERT INTO `worldmaparea` SET
-  `id` = 31801,
+  `id` = 2248,
   `map_id` = 2552,
   `area_id` = 14717,
   `area_name` = 'IsleofDorn',
@@ -437,9 +437,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- FrostfireRidge
-DELETE FROM `worldmaparea` WHERE `id` = 31802;
+DELETE FROM `worldmaparea` WHERE `id` = 20525;
 INSERT INTO `worldmaparea` SET
-  `id` = 31802,
+  `id` = 20525,
   `map_id` = 1116,
   `area_id` = 6720,
   `area_name` = 'FrostfireRidge',
@@ -452,9 +452,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TanaanJungle
-DELETE FROM `worldmaparea` WHERE `id` = 31803;
+DELETE FROM `worldmaparea` WHERE `id` = 20534;
 INSERT INTO `worldmaparea` SET
-  `id` = 31803,
+  `id` = 20534,
   `map_id` = 1116,
   `area_id` = 6723,
   `area_name` = 'TanaanJungle',
@@ -467,9 +467,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Talador
-DELETE FROM `worldmaparea` WHERE `id` = 31804;
+DELETE FROM `worldmaparea` WHERE `id` = 20535;
 INSERT INTO `worldmaparea` SET
-  `id` = 31804,
+  `id` = 20535,
   `map_id` = 1116,
   `area_id` = 6662,
   `area_name` = 'Talador',
@@ -482,9 +482,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- ShadowmoonValleyDraenor
-DELETE FROM `worldmaparea` WHERE `id` = 31805;
+DELETE FROM `worldmaparea` WHERE `id` = 20539;
 INSERT INTO `worldmaparea` SET
-  `id` = 31805,
+  `id` = 20539,
   `map_id` = 1116,
   `area_id` = 6719,
   `area_name` = 'ShadowmoonValleyDraenor',
@@ -497,9 +497,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- SpiresofArak
-DELETE FROM `worldmaparea` WHERE `id` = 31806;
+DELETE FROM `worldmaparea` WHERE `id` = 20542;
 INSERT INTO `worldmaparea` SET
-  `id` = 31806,
+  `id` = 20542,
   `map_id` = 1116,
   `area_id` = 6722,
   `area_name` = 'SpiresofArak',
@@ -512,9 +512,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Gorgrond
-DELETE FROM `worldmaparea` WHERE `id` = 31807;
+DELETE FROM `worldmaparea` WHERE `id` = 20543;
 INSERT INTO `worldmaparea` SET
-  `id` = 31807,
+  `id` = 20543,
   `map_id` = 1116,
   `area_id` = 6721,
   `area_name` = 'Gorgrond',
@@ -527,9 +527,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- NagrandDraenor
-DELETE FROM `worldmaparea` WHERE `id` = 31808;
+DELETE FROM `worldmaparea` WHERE `id` = 550;
 INSERT INTO `worldmaparea` SET
-  `id` = 31808,
+  `id` = 550,
   `map_id` = 1116,
   `area_id` = 6755,
   `area_name` = 'NagrandDraenor',
@@ -542,9 +542,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Ashran
-DELETE FROM `worldmaparea` WHERE `id` = 31809;
+DELETE FROM `worldmaparea` WHERE `id` = 588;
 INSERT INTO `worldmaparea` SET
-  `id` = 31809,
+  `id` = 588,
   `map_id` = 1116,
   `area_id` = 6941,
   `area_name` = 'Ashran',
@@ -557,9 +557,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TheRingingDeeps
-DELETE FROM `worldmaparea` WHERE `id` = 31810;
+DELETE FROM `worldmaparea` WHERE `id` = 2214;
 INSERT INTO `worldmaparea` SET
-  `id` = 31810,
+  `id` = 2214,
   `map_id` = 2601,
   `area_id` = 14795,
   `area_name` = 'TheRingingDeeps',
@@ -572,9 +572,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Hallowfall
-DELETE FROM `worldmaparea` WHERE `id` = 31811;
+DELETE FROM `worldmaparea` WHERE `id` = 2215;
 INSERT INTO `worldmaparea` SET
-  `id` = 31811,
+  `id` = 2215,
   `map_id` = 2601,
   `area_id` = 14838,
   `area_name` = 'Hallowfall',
@@ -587,9 +587,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- AzjKahet
-DELETE FROM `worldmaparea` WHERE `id` = 31812;
+DELETE FROM `worldmaparea` WHERE `id` = 2255;
 INSERT INTO `worldmaparea` SET
-  `id` = 31812,
+  `id` = 2255,
   `map_id` = 2601,
   `area_id` = 14752,
   `area_name` = 'AzjKahet',
@@ -602,9 +602,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- AzjKahetLower
-DELETE FROM `worldmaparea` WHERE `id` = 31813;
+DELETE FROM `worldmaparea` WHERE `id` = 2256;
 INSERT INTO `worldmaparea` SET
-  `id` = 31813,
+  `id` = 2256,
   `map_id` = 2601,
   `area_id` = 14765,
   `area_name` = 'AzjKahetLower',
@@ -617,9 +617,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TheMaelstrom
-DELETE FROM `worldmaparea` WHERE `id` = 31814;
+DELETE FROM `worldmaparea` WHERE `id` = 20726;
 INSERT INTO `worldmaparea` SET
-  `id` = 31814,
+  `id` = 20726,
   `map_id` = 1469,
   `area_id` = 0,
   `area_name` = 'TheMaelstrom',

@@ -22,11 +22,13 @@ F-146..F-148 tiles' WDTs): which tiles exist bounds the clickable rectangles and
 - New continents (the Broken Isles, Kul Tiras, Zandalar, the Dragon Isles, Khaz Algar's surface): a continent
   WorldMapArea row each (map coordinates from their own UiMap's UiMapAssignment) and retail's continent art as
   <name>1..12.
-  Their WorldMapArea ids come after every other row's, so the existing continents keep their indices (FrameXML's
-  WORLDMAP_OUTLAND_ID is 3).
+  WorldMapArea ids (continents' and zones') are retail's UiMap ids, or RETAIL_ID_SHIFT + it where the id is taken
+  (stock 3.3.5, Cata/MoP ids in other modpaks, or Khaz Algar's surface and underground sharing UiMap 2274). The
+  client orders continents by id: all are above Northrend's 485, so the stock four keep their indices (FrameXML's
+  WORLDMAP_OUTLAND_ID is 3); later ones (Pandaria) move, which only Draenor's button cares about (found by name).
 - Painted continents (PAINTED: the Maelstrom, map 1469): retail draws them but places no map there, so their own
   UiMap's region is set on the painting by hand, then placed as the others. A continent row and art as the new
-  continents' (written after every other row, so no id moves); the highlight is a ring round the painting.
+  continents'; the highlight is a ring round the painting.
 - Cosmic map (UiMap 946): its art as Cosmic1..12, and a highlight for each UiMapLink button the FrameXML has
   (Cosmic-<name>-Highlight, stretched over the button: the art inside the button's ellipse). The buttons' rectangles
   are printed, for F-149's WorldMapFrame.xml.
@@ -73,6 +75,7 @@ PAINTED = {1469: (726, (462, 320), 80)}
 COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt"),
                2601: (2274, "KhazAlgarUnderground", "KhazAlgarUnderground.wdt")}
 COSMIC_UIMAP = 946
+RETAIL_ID_SHIFT = 20000  # a WorldMapArea id is its UiMap id, or this + it where that id is taken
 # the Cosmic map's buttons (UiMapLink children): UiMap -> highlight name (Interface\WorldMap\Cosmic\Cosmic-<name>-Highlight)
 COSMIC_LINKS = {947: "Azeroth", 101: "Outland", 572: "Draenor"}
 # Open Azeroth's own World art draws its Eastern Kingdoms and Kalimdor, at F-010's WorldMapContinent placement:
@@ -663,7 +666,8 @@ def zone_maps(rows, a, wm, pool, taken_names):
                         s = (sy * w + int((i + 0.5) / 512 * w)) * 4
                         tex[(j * 512 + i) * 4:(j * 512 + i) * 4 + 4] = px[s:s + 4]
                 pool.map(_write_highlight, [(os.path.join(wm, folder, f"{folder}Highlight.blp"), bytes(tex))])
-            out.append((m, int(own["AreaID"]), folder, (round(ymax, 2), round(ymin, 2), round(xmax, 2), round(xmin, 2))))
+            out.append((m, int(own["AreaID"]), folder, (round(ymax, 2), round(ymin, 2), round(xmax, 2), round(xmin, 2)),
+                        ui))
             print(f"zone {z['Name_lang']} (UiMap {ui}, area {own['AreaID']}): {folder}" + ("" if fdid else ", no highlight"))
         # the .zmp: 128 x 128 area ids over the whole map (half a tile each, rows by world x, columns by world y),
         # each the area most of the cell's chunks have (chunks() gives their centres)
@@ -700,7 +704,15 @@ def write_sql(a, rows, place, bounds, zones):
     stock_wma = Dbc(os.path.join(a.stock_dbc, "WorldMapArea.dbc")).records
     wmc_ids = {r[0] for r in stock_wmc} | taken_ids(a.modpaks, "worldmapcontinent", TAG)
     wma_ids = {r[0] for r in stock_wma} | taken_ids(a.modpaks, "worldmaparea", TAG)
-    next_wmc, next_wma = max(wmc_ids) + 1, max(wma_ids) + 1
+    next_wmc = max(wmc_ids) + 1
+
+    def wma_id(ui):
+        # retail's UiMap id where free; else (a stock or Cata/MoP id, or a UiMap two maps share) RETAIL_ID_SHIFT + it
+        i = ui if ui not in wma_ids else RETAIL_ID_SHIFT + ui
+        if i in wma_ids:
+            raise SystemExit(f"UiMap {ui}: WorldMapArea ids {ui} and {i} are both taken")
+        wma_ids.add(i)
+        return i
 
     out = [HEADER, "-- Retail's placement of the continents on the World map, to match retail's World map art\n"]
     for m in (0, 1, 571, 870):
@@ -714,17 +726,17 @@ def write_sql(a, rows, place, bounds, zones):
     # client (WorldMap.cpp, GetWorldPosition) then keeps off it
     added = [(m, ui, CONTINENTS[m][0], place[m][:3], 1) for m, ui in NEW.items()]
     added += [(m, ui, name, (0, 0, 1), 0) for m, (ui, name, _) in COSMIC_ONLY.items()]
-    # painted continents come after every other row (the zones' too), added later than them
+    # painted continents last (the Maelstrom's UiMap 726 is F-080's id, so it gets 20726: after the World map's others)
     painted = [(m, ui, CONTINENTS[m][0], place[m][:3], 1) for m, (ui, _, _) in PAINTED.items()]
     for row in added + [None] + painted:
         if row is None:
             # zone maps of the continents above (F-145..F-148's retail zones)
-            for m, area, folder, (left, right, top, bottom) in zones:
-                wma.append("\n" + block("worldmaparea", next_wma, {"id": next_wma,
+            for m, area, folder, (left, right, top, bottom), ui in zones:
+                i = wma_id(ui)
+                wma.append("\n" + block("worldmaparea", i, {"id": i,
                     "map_id": m, "area_id": area, "area_name": folder, "loc_left": left, "loc_right": right,
                     "loc_top": top, "loc_bottom": bottom, "display_map_id": -1,
                     "default_dungeon_floor": 0, "parent_world_map_id": 0}, folder))
-                next_wma += 1
             continue
         m, ui, name, (ox, oy, sc), world = row
         L, R, T, B = bounds[m]
@@ -733,12 +745,12 @@ def write_sql(a, rows, place, bounds, zones):
             "map_id": m, "left_boundary": L, "right_boundary": R, "top_boundary": T, "bottom_boundary": B,
             "continent_offset_x": ox, "continent_offset_y": oy, "scale": sc, "taxi_min_x": 0, "taxi_min_y": 0,
             "taxi_max_x": 0, "taxi_max_y": 0, "world_map_id": world}, name))
-        wma.append("\n" + block("worldmaparea", next_wma, {"id": next_wma,
+        i = wma_id(ui)
+        wma.append("\n" + block("worldmaparea", i, {"id": i,
             "map_id": m, "area_id": 0, "area_name": name, "loc_left": round(ymax, 2), "loc_right": round(ymin, 2),
             "loc_top": round(xmax, 2), "loc_bottom": round(xmin, 2), "display_map_id": -1,
             "default_dungeon_floor": 0, "parent_world_map_id": 0}, name))
         next_wmc += 1
-        next_wma += 1
     for fname, parts in ((f"{TAG}_worldmapcontinent.sql", out), (f"{TAG}_worldmaparea.sql", wma)):
         with open(os.path.join(dbc_dir, fname), "w", encoding="utf-8", newline="\n") as fh:
             fh.write("".join(parts))
