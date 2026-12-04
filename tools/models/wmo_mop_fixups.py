@@ -21,7 +21,9 @@ WMO Water.
 Legion+ render batches (MOBA) keep their material id as a uint16 at 0x0A, flag 0x02 set, and leave the int16 bounding
 box (0x00-0x0B) zero; the 3.3.5 client reads the material from byte 0x17 (so every batch drew material 0, one texture
 over a whole building) and culls batches by that box. Such batches get the material at 0x17, flag 0x02 cleared and a
-box around their vertices (MOVI/MOVT). Material ids above 255 can't fit and are reported. Safe to rerun."""
+box around their vertices (MOVI/MOVT). Material ids above 255 can't fit and are reported. Batches with flag 0x02 and a
+real box come from wotlkconv, which rebuilds the box over the material id when the source has MPY2 (Dragon Isles,
+Exile's Reach): their material is taken from their triangles' MOPY instead (it matches retail's). Safe to rerun."""
 import glob, math, os, struct, sys
 
 LIMIT = 128
@@ -66,15 +68,25 @@ def patch(path):
         if b'ABOM' in sub:
             bo, bn = sub[b'ABOM']
             for b in range(bo, bo + bn - 23, 24):
-                # A batch with flag 0x02 and a real box (ER's npedungeon_spiderdungeon02, brokenboataft02) has its
-                # box's max Z at 0x0A, not a material: reading it as one gave ids past MOMT and crashed the client.
-                if not d[b + 22] & 0x2 or any(d[b:b + 10]):
+                if not d[b + 22] & 0x2:
+                    continue
+                start, count = struct.unpack_from('<IH', d, b + 12)
+                if any(d[b:b + 10]):
+                    # wotlkconv's box: max Z sits at 0x0A (reading it as a material crashed the client on ER's
+                    # npedungeon_spiderdungeon02); the batch's triangles still name its material.
+                    mo = sub.get(b'YPOM', (None,))[0]
+                    mats = {d[mo + 2 * t + 1] for t in range(start // 3, (start + count) // 3)} - {255} if mo else set()
+                    if len(mats) != 1:
+                        print('%s: batch with materials %s left as is' % (path, sorted(mats)))
+                        continue
+                    d[b + 22] &= ~0x2 & 0xFF
+                    d[b + 23] = mats.pop()
+                    changed += 1
                     continue
                 mat = struct.unpack_from('<H', d, b + 0x0A)[0]
                 if mat > 255:
                     print('%s: batch material %d > 255, left as is' % (path, mat))
                     continue
-                start, count = struct.unpack_from('<IH', d, b + 12)
                 io, vo = sub[b'IVOM'][0], sub[b'TVOM'][0]
                 idx = struct.unpack_from('<%dH' % count, d, io + start * 2)
                 pts = [struct.unpack_from('<3f', d, vo + i * 12) for i in idx] or [(0.0, 0.0, 0.0)]
