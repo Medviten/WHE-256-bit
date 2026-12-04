@@ -234,6 +234,13 @@ FALLBACK_DISPLAYS = {92803: 17578}   # Hrun the Exiled: a dressed skeleton -> st
 # retail race -> the stock race whose look a dressed NPC borrows (allied races, Pandaren, Worgen ...)
 STOCK_RACE = {22: 1, 24: 1, 25: 1, 26: 1, 27: 4, 28: 6, 29: 10, 30: 11, 31: 8, 32: 1, 34: 3, 35: 9, 36: 2, 37: 7}
 CLASS_MASK = 0x5FF               # 3.3.5a's classes; Monk (512) is F-100's Hero here, DH and Evoker don't exist
+# TDB leaves most class quests' AllowableClasses 0 (retail restricts them by PlayerCondition): Wowhead's class, by
+# title (both factions' copies share it). Without it everyone is offered them, and infer_givers chains them together
+CLASS_QUESTS = {"Hjalmar's Final Execution": 1, "A Warrior's End": 1, "A Paladin's Service": 2, "The Divine's Shield": 2,
+                "A Hunter's Trap": 4, "Hunting the Stalker": 4, "The Art of Taming": 4, "The Deadliest of Poisons": 8,
+                "A Rogue's End": 8, "Resurrecting the Recruits": 16, "A Priest's End": 16, "A Shaman's Duty": 64,
+                "A Mage's Knowledge": 128, "The Best Way to Use Sheep": 128, "A Warlock's Bargain": 256,
+                "A Monk's Focus": 512, "One Last Spar": 512, "A Druid's Form": 1024}
 ALLIANCE, HORDE = 469, 67
 HORDE_QUESTS = set(range(59926, 60175)) - {60168} | {85679}
 NEUTRAL_QUESTS = {66349}         # Training Rock: both factions
@@ -246,10 +253,10 @@ GO_TYPES = {2, 3, 5, 10}
 # TrinityCore's TDB names the givers of only 30 of the island's quests. The rest are inferred (infer_givers): the
 # ender is the faction's quest giver standing within GIVER_RANGE of retail's turn-in marker (quest_poi objective -1),
 # the starter the ender of the quest before it in the faction's quest lines (QuestLineXQuest; class quests follow
-# the last quest for everyone), which also becomes its PrevQuestID
+# their class's previous one in the same line, or the last quest for everyone), which also becomes its PrevQuestID
 GIVER_RANGE = 25.0
-# quests no data links: quest -> PrevQuestID (A Shaman's Duty, Horde: as the Alliance's 59002 follows 59352)
-PREV_QUESTS = {59969: 59954}
+# quests no data links: quest -> PrevQuestID
+PREV_QUESTS = {}
 QUEST_LINES = {ALLIANCE: (5366, 5367), HORDE: (5369, 5370)}
 TEAM_NAMES = {ALLIANCE: {"Captain Garrick", "Henry Garrick", "Kee-La", "Bjorn Stouthands", "Alaria", "Austin Huxworth",
                          "Lindie Springstock", "Meredy Huntswell", "Quartermaster Richter", "Private Cole",
@@ -547,6 +554,8 @@ class Port:
             q = n(r["ID"])
             if n(r["QuestSortID"]) != self.a.zone:
                 continue
+            if r["LogTitle"] in CLASS_QUESTS and not n(addon.get(q, {}).get("AllowableClasses")):
+                addon.setdefault(q, {})["AllowableClasses"] = str(CLASS_QUESTS[r["LogTitle"]])
             classes = n(addon.get(q, {}).get("AllowableClasses"))
             if classes and not classes & CLASS_MASK:
                 self.dropped["quests only for classes 3.3.5a lacks (Monk, Demon Hunter, Evoker)"].append(q)
@@ -1325,14 +1334,21 @@ class Port:
         for r in table(self.a.csv_dir, "QuestLineXQuest").values():
             order[n(r["QuestLineID"])].append((n(r["OrderIndex"]), n(r["QuestID"])))
         for team, lines in QUEST_LINES.items():
-            chain = [q for line in lines for _, q in sorted(order[line]) if q in self.quests]
-            last = None
-            for q in chain:
+            # (line, quest); retail's lines mix the class quests in among the rest
+            chain = [(line, q) for line in lines for _, q in sorted(order[line]) if q in self.quests]
+            last, last_class = None, {}
+            for line, q in chain:
                 classes = n(self.qaddon.get(q, {}).get("AllowableClasses"))
-                if last and not rel["creature_queststarter"].get(q) and q not in starters and ender(last):
-                    starters[q] = ender(last)
-                    prev[q] = last
-                if not classes:
+                # a class quest follows its class's previous one in the same line, or the last quest for everyone
+                before = last_class.get((line, classes)) or last
+                if before and not rel["creature_queststarter"].get(q) and q not in starters and ender(before):
+                    starters[q] = ender(before)
+                    prev[q] = before
+                elif classes and (line, classes) in last_class:
+                    prev[q] = before            # the class's next quest, whoever gives it
+                if classes:
+                    last_class[(line, classes)] = q
+                else:
                     last = q
         return starters, enders, prev
 
