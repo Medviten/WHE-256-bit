@@ -100,6 +100,38 @@ def creature_needs(client):
     return out
 
 
+def new_display_rows(a):
+    """(id, row dict) for each display of the built ItemDisplayInfo.dbc that stock lacks or has different."""
+    import struct
+    names = ('id', 'left_model', 'right_model', 'left_model_texture', 'right_model_texture', 'icon_1', 'icon_2') + \
+        ('g1', 'g2', 'g3', 'flags', 'visual', 'sound', 'hm', 'hf') + tuple(REGIONS) + ('item_visual', 'particle')
+    strings = set(range(1, 7)) | set(range(15, 23))
+
+    def rows(path):
+        d = open(path, 'rb').read()
+        _, n, fields, size, _ = struct.unpack('<4s4I', d[:20])
+        table = 20 + n * size
+        out = {}
+        for i in range(n):
+            raw = struct.unpack_from('<%dI' % fields, d, 20 + i * size)
+            out[raw[0]] = {k: (d[table + v:d.index(b'\x00', table + v)].decode('latin1') if j in strings else v)
+                           for j, (k, v) in enumerate(zip(names, raw))}
+        return out
+    stock = rows(a.stock_dbc)
+    built = rows(os.path.join(a.client, 'patch-WHE.%s.MPQ' % a.realm, 'DBFilesClient', 'ItemDisplayInfo.dbc'))
+    return [(i, r) for i, r in sorted(built.items()) if stock.get(i) != r]
+
+
+def modpak_wanted(a):
+    sql = ''.join(open(p, encoding='utf-8').read() for p in glob.glob(os.path.join(F013, 'dbc', '*itemdisplayinfo*.sql')))
+    wanted = []
+    for block in re.findall(r"INSERT INTO `itemdisplayinfo` SET(.*?);", sql, re.S):
+        row = dict(re.findall(r"`(\w+)` = '?([^',\n]*)'?", block))
+        wanted += [(int(row['id']), what, candidates) for what, candidates in needs(row)]
+    return wanted + creature_needs(a.client)
+
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--client', default='C:/Users/Medviten/Desktop/WowSquished-256-bit/Data')
@@ -108,12 +140,17 @@ def main():
     ap.add_argument('--copy', action='store_true')
     ap.add_argument('--modpak', help='modpak folder whose dbc/ and sql/ to check (default F-013)')
     ap.add_argument('--art', help="the 4.3.4 client's art.MPQ, a second source after Zeppelin")
+    ap.add_argument('--all-new', action='store_true',
+                    help="check every row of the client's built ItemDisplayInfo.dbc that stock lacks or changes, not one modpak's SQL")
+    ap.add_argument('--stock-dbc', default='D:/GitHub/References/original-client-dbc/ItemDisplayInfo.dbc')
+    ap.add_argument('--realm', default='256-bit', help='realm patch (patch-WHE.<realm>.MPQ) whose built DBC --all-new reads')
     ap.add_argument('--stage', default='D:/wow-scratch/cata434/items-src', help='where --art models go for conversion')
     a = ap.parse_args()
     global F013
     F013 = a.modpak or F013
     local = {}
-    for root in [a.common] + [os.path.join(a.client, p) for p in ('patch-WHE.MPQ', 'patch-C.MPQ', 'patch-B.MPQ', 'patch-A.MPQ')]:
+    # every patch folder the client has (patch-MoP.MPQ, patch-ER.MPQ, ...), not only the lettered ones
+    for root in [a.common] + sorted(p for p in glob.glob(os.path.join(a.client, 'patch*.[mM][pP][qQ]')) if os.path.isdir(p)):
         for k, v in tree(root).items():
             local.setdefault(k, v)
     archives = [Archive(p) for p in glob.glob(os.path.join(a.client, '*.[mM][pP][qQ]'))
@@ -140,13 +177,18 @@ def main():
         for entry, name, display in re.findall(r"`entry` = (\d+),.*?`name` = '(.*?)',\s*\n.*?`displayid` = (\d+)",
                                                open(path, encoding='utf-8').read(), re.S):
             items[int(display)].append('%s %s' % (entry, name))
-    sql = ''.join(open(p, encoding='utf-8').read() for p in glob.glob(os.path.join(F013, 'dbc', '*itemdisplayinfo*.sql')))
-    wanted = []
-    for block in re.findall(r"INSERT INTO `itemdisplayinfo` SET(.*?);", sql, re.S):
-        row = dict(re.findall(r"`(\w+)` = '?([^',\n]*)'?", block))
-        wanted += [(int(row['id']), what, candidates) for what, candidates in needs(row)]
-    wanted += creature_needs(a.client)
+    if a.all_new:
+        import struct
+        d = open(os.path.join(a.client, 'patch-WHE.%s.MPQ' % a.realm, 'DBFilesClient', 'Item.dbc'), 'rb').read()
+        _, n, fields, size, _ = struct.unpack('<4s4I', d[:20])
+        for i in range(n):
+            row = struct.unpack_from('<%dI' % fields, d, 20 + i * size)
+            items[row[5]].append(str(row[0]))
+        wanted =[(row[0], what, candidates) for row in new_display_rows(a) for what, candidates in needs(row[1])]
+    else:
+        wanted = modpak_wanted(a)
     copied, lost = 0, collections.defaultdict(list)
+
     def art_models(candidates):
         """art.MPQ's .m2s with any race suffix and their skins for a model's candidate paths."""
         return [n for k, n in art_names.items() for c in candidates
