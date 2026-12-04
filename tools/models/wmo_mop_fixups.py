@@ -21,7 +21,7 @@ WMO Water.
 Legion+ render batches (MOBA) keep their material id as a uint16 at 0x0A, flag 0x02 set, and leave the int16 bounding
 box (0x00-0x0B) zero; the 3.3.5 client reads the material from byte 0x17 (so every batch drew material 0, one texture
 over a whole building) and culls batches by that box. Such batches get the material at 0x17, flag 0x02 cleared and a
-box around their vertices (MOVI/MOVT). Material ids above 255 can't fit and are reported. Batches with flag 0x02 and a
+box around their vertices (MOVI/MOVT). Material ids above 255 can't fit a byte: those batches keep flag 0x02 and their 16-bit id, which wowdecomp-256-bit's client reads (stock clients don't). Batches with flag 0x02 and a
 real box come from wotlkconv, which rebuilds the box over the material id when the source has MPY2 (Dragon Isles,
 Exile's Reach): their material is taken from their triangles' MOPY instead (it matches retail's). Safe to rerun."""
 import glob, math, os, struct, sys
@@ -85,7 +85,7 @@ def patch(path):
                     continue
                 mat = struct.unpack_from('<H', d, b + 0x0A)[0]
                 if mat > 255:
-                    print('%s: batch material %d > 255, left as is' % (path, mat))
+                    print('%s: batch material %d > 255 kept 16-bit (needs wowdecomp-256-bit)' % (path, mat))
                     continue
                 io, vo = sub[b'IVOM'][0], sub[b'TVOM'][0]
                 idx = struct.unpack_from('<%dH' % count, d, io + start * 2)
