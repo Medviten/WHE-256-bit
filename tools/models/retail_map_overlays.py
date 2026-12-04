@@ -12,10 +12,15 @@ same NAME and OUT); this writes:
   pieces numbered as 3.3.5a's WorldMapFrame asks for them (row-major from 1). The client takes the last row's and
   column's file size as the smallest power of two, at least 16, holding the rest of the texture; retail stores
   them at least 32, so such pieces are cropped to the client's size (re-encoded as palettized BLP2).
-- MODPAK/dbc/[TAG]_worldmaparea.sql: the zone's WorldMapArea row, id = the UiMap id (as F-149's), bounds from its
+- MODPAK/dbc/[TAG]_NAME_worldmaparea.sql: the zone's WorldMapArea row, id = the UiMap id, or 20000 + it where that's taken
+  (as F-149's), bounds from its
   UiMapAssignment on --map.
-- MODPAK/dbc/[TAG]_worldmapoverlay.sql: the overlays, with retail's ids, sizes, offsets and hit rectangles (3.3.5a
+- MODPAK/dbc/[TAG]_NAME_worldmapoverlay.sql: the overlays, with retail's ids, sizes, offsets and hit rectangles (3.3.5a
   reads the same 1002 x 668 coordinates).
+
+A larger layout (style 5, 3840 x 2560: Nazjatar, F-160) has its overlays, offsets and hit rectangles scaled to
+1002 x 668 with the art (retail_map_art.py); retail leaves its hit rectangles 0, so the texture's rectangle is used
+(also needs UiMapArt and UiMapArtStyleLayer CSVs).
 
 Ids taken by stock 3.3.5a or another modpak stop the script."""
 import argparse, csv, glob, os, re, struct, sys
@@ -24,7 +29,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from retail_fetch import API, get  # noqa: E402
 from maghar_modern_prep import write_blp  # noqa: E402
 from mop_map_art import read_rgba  # noqa: E402
-from retail_world_map import Dbc  # noqa: E402
+from retail_world_map import RETAIL_ID_SHIFT, Dbc, decode, fetch  # noqa: E402
+from maghar_modern_prep import crop_scale  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -43,6 +49,35 @@ def client_size(total, index):
     while size < rest:
         size *= 2
     return size
+
+
+def scaled_pieces(o, tiles, scale, dest, tex, version):
+    """A larger layout's overlay: its retail pieces stitched, scaled by `scale` and cut as the client asks; returns the
+    number of pieces written."""
+    w, h = int(o["TextureWidth"]), int(o["TextureHeight"])
+    full = bytearray(w * h * 4)
+    for t in tiles:
+        path = os.path.join(dest, f"_{t['FileDataID']}.tmp")
+        open(path, "wb").write(fetch(f"{API}/casc/{t['FileDataID']}?download&version={version}"))
+        tw, th, px = decode(path)
+        os.remove(path)
+        x0, y0 = int(t["ColIndex"]) * 256, int(t["RowIndex"]) * 256
+        for y in range(min(th, h - y0)):
+            n = min(tw, w - x0) * 4
+            full[((y0 + y) * w + x0) * 4:((y0 + y) * w + x0) * 4 + n] = px[y * tw * 4:y * tw * 4 + n]
+    sw, sh = max(1, round(w * scale)), max(1, round(h * scale))
+    small = crop_scale(full, w, 0, 0, w, h, sw, sh)
+    across, down = (sw + 255) // 256, (sh + 255) // 256
+    for row in range(down):
+        for col in range(across):
+            cw, ch = client_size(sw, col), client_size(sh, row)
+            piece = bytearray(cw * ch * 4)  # transparent past the texture's edge
+            x0, y0 = col * 256, row * 256
+            n = min(cw, sw - x0) * 4
+            for y in range(min(ch, sh - y0)):
+                piece[y * cw * 4:y * cw * 4 + n] = small[((y0 + y) * sw + x0) * 4:((y0 + y) * sw + x0) * 4 + n]
+            write_blp(os.path.join(dest, f"{tex}{row * across + col + 1}.blp"), cw, ch, piece)
+    return across * down
 
 
 def taken(table_name, own_tag, stock):
@@ -77,6 +112,10 @@ def main():
                if r["UiMapID"] == a.uimap and int(r["MapID"]) == a.map and float(r["UiMin_0"]) == 0
                and float(r["UiMax_0"]) == 1)
     xmin, ymin, xmax, ymax = (float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
+    style = next(r["UiMapArtStyleID"] for r in table(a.csv_dir, "UiMapArt", a.version) if r["ID"] == art)
+    layer = next(r for r in table(a.csv_dir, "UiMapArtStyleLayer", a.version)
+                 if r["UiMapArtStyleID"] == style and r["LayerIndex"] == "0")
+    scale = 1002 / int(layer["LayerWidth"])  # 1 for style 1; a larger layout's overlays are scaled down with its art
     overlays = sorted((r for r in table(a.csv_dir, "WorldMapOverlay", a.version) if r["UiMapArtID"] == art),
                       key=lambda r: int(r["ID"]))
     pieces = {}
@@ -88,9 +127,11 @@ def main():
         print("overlays without pieces, left out:", ", ".join(bare))
     overlays = [r for r in overlays if r["ID"] in pieces]
 
-    wma_id = int(a.uimap)
-    if wma_id in taken("worldmaparea", a.tag, os.path.join(a.stock_dbc, "WorldMapArea.dbc")):
-        sys.exit(f"WorldMapArea id {wma_id} is taken")
+    # the UiMap id where free, else RETAIL_ID_SHIFT + it (F-149's rule)
+    busy_wma = taken("worldmaparea", a.tag, os.path.join(a.stock_dbc, "WorldMapArea.dbc"))
+    wma_id = next((i for i in (int(a.uimap), RETAIL_ID_SHIFT + int(a.uimap)) if i not in busy_wma), None)
+    if wma_id is None:
+        sys.exit(f"WorldMapArea ids {a.uimap} and {RETAIL_ID_SHIFT + int(a.uimap)} are taken")
     busy = taken("worldmapoverlay", a.tag, os.path.join(a.stock_dbc, "WorldMapOverlay.dbc"))
     clash = [r["ID"] for r in overlays if int(r["ID"]) in busy]
     if clash:
@@ -106,8 +147,16 @@ def main():
         assert tex.lower() not in names, tex
         names.add(tex.lower())
         w, h = int(o["TextureWidth"]), int(o["TextureHeight"])
+        ox, oy = int(o["OffsetX"]), int(o["OffsetY"])
+        hit = [int(o[k]) for k in ("HitRectTop", "HitRectLeft", "HitRectBottom", "HitRectRight")]
+        if scale != 1:
+            cropped += scaled_pieces(o, pieces[o["ID"]], scale, dest, tex, a.version)
+            w, h, ox, oy = max(1, round(w * scale)), max(1, round(h * scale)), round(ox * scale), round(oy * scale)
+            hit = [round(v * scale) for v in hit]
+        if not any(hit):  # retail's newer maps leave them 0: the texture's rectangle, for the area name on hover
+            hit = [oy, ox, oy + h, ox + w]
         across = (w + 255) // 256
-        for t in pieces[o["ID"]]:
+        for t in pieces[o["ID"]] if scale == 1 else ():
             row, col = int(t["RowIndex"]), int(t["ColIndex"])
             target = os.path.join(dest, f"{tex}{row * across + col + 1}.blp")
             data = get(f"{API}/casc/{t['FileDataID']}?download&version={a.version}")
@@ -128,9 +177,8 @@ def main():
             "id": int(o["ID"]), "map_area_id": wma_id, "area_id_1": int(o["AreaID_0"]), "area_id_2": int(o["AreaID_1"]),
             "area_id_3": int(o["AreaID_2"]), "area_id_4": int(o["AreaID_3"]), "map_point_x": 0, "map_point_y": 0,
             "texture_name": tex, "texture_width": w, "texture_height": h,
-            "offset_x": int(o["OffsetX"]), "offset_y": int(o["OffsetY"]),
-            "hit_rect_top": int(o["HitRectTop"]), "hit_rect_left": int(o["HitRectLeft"]),
-            "hit_rect_bottom": int(o["HitRectBottom"]), "hit_rect_right": int(o["HitRectRight"])},
+            "offset_x": ox, "offset_y": oy,
+            "hit_rect_top": hit[0], "hit_rect_left": hit[1], "hit_rect_bottom": hit[2], "hit_rect_right": hit[3]},
             areas.get(area, tex)))
 
     head = f"-- Generated by tools/models/retail_map_overlays.py from {a.version}'s UiMap {a.uimap}: change the script, not this file.\n"
@@ -140,10 +188,10 @@ def main():
         "loc_bottom": round(xmin, 2), "display_map_id": -1, "default_dungeon_floor": 0, "parent_world_map_id": 0},
         a.name)
     dbc = os.path.join(a.modpak, "dbc")
-    open(os.path.join(dbc, f"[{a.tag}]_worldmaparea.sql"), "w", encoding="utf-8", newline="\n").write(head + wma)
-    open(os.path.join(dbc, f"[{a.tag}]_worldmapoverlay.sql"), "w", encoding="utf-8", newline="\n").write(head + "".join(sql))
+    open(os.path.join(dbc, f"[{a.tag}]_{a.name}_worldmaparea.sql"), "w", encoding="utf-8", newline="\n").write(head + wma)
+    open(os.path.join(dbc, f"[{a.tag}]_{a.name}_worldmapoverlay.sql"), "w", encoding="utf-8", newline="\n").write(head + "".join(sql))
     print(f"{a.name}: WorldMapArea {wma_id}, {len(overlays)} overlays, {sum(len(pieces[o['ID']]) for o in overlays)} "
-          f"pieces ({cropped} cropped to the client's size)")
+          f"pieces ({cropped} cropped or scaled to the client's size)")
 
 
 if __name__ == "__main__":

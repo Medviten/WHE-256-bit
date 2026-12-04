@@ -6,11 +6,15 @@
 CSV_DIR holds wago.tools' UiMapXMapArt, UiMapArt and UiMapArtTile exports of --version. A zone map of art style 1
 (1002 x 668 in 4 x 3 tiles of 256, UiMapArtStyleLayer 1) is laid out as 3.3.5a's WorldMapArea art, so its tiles
 are saved as they are: row r, column c -> OUT/Interface/WorldMap/NAME/NAME<r * 4 + c + 1>.blp, the files the client
-asks for the WorldMapArea named NAME (tools/races/retail_map_port.py). Files already in OUT are kept."""
+asks for the WorldMapArea named NAME (tools/races/retail_map_port.py). Files already in OUT are kept. A larger
+layout (style 5, 3840 x 2560: Nazjatar, F-160) is stitched and scaled to 1002 x 668 instead (needs
+UiMapArtStyleLayer.csv too; the stitched tiles are cached in CSV_DIR/tiles)."""
 import argparse, csv, os, sys
+from multiprocessing import Pool
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from retail_fetch import API, get  # noqa: E402
+from retail_world_map import art_image, scaled_1002, write_tiles  # noqa: E402
 
 
 def table(csv_dir, name):
@@ -30,10 +34,16 @@ def main():
     if len(arts) != 1:
         sys.exit(f"UiMap {a.uimap} has art {arts}, not one")
     style = next(r["UiMapArtStyleID"] for r in table(a.csv_dir, "UiMapArt") if r["ID"] == arts[0])
-    if style != "1":
-        sys.exit(f"art {arts[0]} has style {style}, not 3.3.5a's 4 x 3 layout")
-    tiles = [r for r in table(a.csv_dir, "UiMapArtTile") if r["UiMapArtID"] == arts[0] and r["LayerIndex"] == "0"]
     dest = os.path.join(a.out, "Interface", "WorldMap", a.name)
+    if style != "1":
+        # a larger layout (style 5: 3840 x 2560, BfA on): stitched and scaled to 1002 x 668, as F-149's World art
+        rows = {t: table(a.csv_dir, t) for t in ("UiMapXMapArt", "UiMapArt", "UiMapArtStyleLayer", "UiMapArtTile")}
+        canvas = scaled_1002(art_image(rows, int(a.uimap), a.csv_dir, a.version))
+        with Pool() as pool:
+            write_tiles(canvas, dest, a.name, pool)
+        print(f"art {arts[0]} (style {style}) scaled into 12 tiles in {dest}")
+        return
+    tiles = [r for r in table(a.csv_dir, "UiMapArtTile") if r["UiMapArtID"] == arts[0] and r["LayerIndex"] == "0"]
     os.makedirs(dest, exist_ok=True)
     done = 0
     for r in tiles:

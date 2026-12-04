@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retail's loading screens for the retail continents (F-145..F-148, F-155, F-156; F-157 from Forever), as 3.3.5a LoadingScreens rows and BLPs.
+"""Retail's loading screens for the retail continents (F-145..F-148, F-155, F-156, F-158..F-160; F-157 from Forever), as 3.3.5a LoadingScreens rows and BLPs.
 
   python -I retail_loading_screens.py MODPAKS_DIR WHE_COMMON [--build 12.1.5.70961] [--cache DIR] [--maps 2444,2552]
 
@@ -10,7 +10,7 @@ row has them; rows with only a 16:9 image get it centre-cropped to each aspect. 
 picture and a logo, no plain images) are composited (skin()) and fitted whole into each aspect, black-padded. Retail stores all of them
 stretched, as stock does (4:3 and 16:10 in 1024x1024, 16:9 in 2048x1024). Both become 1024x1024 DXT1 with mips,
 as the stock screens, in WHE_COMMON/<patch>/Interface/Glues/LoadingScreens. Writes [F-14x]_loadingscreens.sql into
-each modpak's dbc folder with retail's LoadingScreens id (360, 411, 551, 552, 603, 626, Forever's 687: free in stock and F-010); the modpak's
+each modpak's dbc folder with retail's LoadingScreens id (360, 411, 551, 552, 603, 626, 346, 432, 571, Forever's 687: free in stock and F-010); the modpak's
 [F-14x]_map.sql points loading_screen_id at it."""
 import argparse, csv, io, os, struct, sys
 from multiprocessing import Pool
@@ -29,6 +29,9 @@ MAPS = {1116: ("F-145_draenor", "F-145", "patch-Draenor.MPQ", "Draenor"),
         # Khaz Algar's surface and underground maps share retail's screen 626 (one row, one pair of images)
         2552: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar"),
         2601: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar"),
+        1064: ("F-158_isle-of-thunder", "F-158", "patch-IsleOfThunder.MPQ", "IsleOfThunder"),
+        1669: ("F-159_argus", "F-159", "patch-Argus.MPQ", "Argus"),
+        1718: ("F-160_nazjatar", "F-160", "patch-Nazjatar.MPQ", "Nazjatar"),
         # Forever's (wowf), not retail's: run with --build 1.60.1.71139 --maps 2991
         2991: ("F-157_zephras-isle", "F-157", "patch-ZephrasIsle.MPQ", "ZephrasIsle")}
 SIZE = 1024
@@ -189,7 +192,9 @@ def main():
             jobs[os.path.join(folder, f"LoadScreen{stem}Wide.blp")] = contain(picture, WIDE)
         else:
             narrow = (image(a.cache, narrow), NARROW) if narrow else (image(a.cache, wide169), 16 / 9)
-            wide = (image(a.cache, wide), WIDE) if wide else (image(a.cache, wide169), 16 / 9)
+            # older screens (346) has only the 4:3 image: the wide one is cropped from it
+            wide = ((image(a.cache, wide), WIDE) if wide else (image(a.cache, wide169), 16 / 9) if wide169
+                    else narrow)
             jobs[os.path.join(folder, f"LoadScreen{stem}.blp")] = fit(*narrow, NARROW)
             jobs[os.path.join(folder, f"LoadScreen{stem}Wide.blp")] = fit(*wide, WIDE)
         sql = os.path.join(a.modpaks, modpak, "dbc", f"[{tag}]_loadingscreens.sql")
