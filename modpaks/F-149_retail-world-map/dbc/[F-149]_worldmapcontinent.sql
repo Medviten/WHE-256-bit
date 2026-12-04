@@ -60,10 +60,46 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_y` = 0,
   `world_map_id` = 1;
 
--- Draenor
+-- DragonIsles
 DELETE FROM `worldmapcontinent` WHERE `id` = 16;
 INSERT INTO `worldmapcontinent` SET
   `id` = 16,
+  `map_id` = 2444,
+  `left_boundary` = 7,
+  `right_boundary` = 49,
+  `top_boundary` = 15,
+  `bottom_boundary` = 49,
+  `continent_offset_x` = 17.0743,
+  `continent_offset_y` = -12.0609,
+  `scale` = 0.2998,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 1;
+
+-- KhazAlgar
+DELETE FROM `worldmapcontinent` WHERE `id` = 17;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 17,
+  `map_id` = 2552,
+  `left_boundary` = 29,
+  `right_boundary` = 44,
+  `top_boundary` = 22,
+  `bottom_boundary` = 32,
+  `continent_offset_x` = -15.1407,
+  `continent_offset_y` = 15.6081,
+  `scale` = 0.4065,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 1;
+
+-- Draenor
+DELETE FROM `worldmapcontinent` WHERE `id` = 18;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 18,
   `map_id` = 1116,
   `left_boundary` = 10,
   `right_boundary` = 46,
@@ -78,10 +114,28 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_y` = 0,
   `world_map_id` = 0;
 
--- TheMaelstrom
-DELETE FROM `worldmapcontinent` WHERE `id` = 17;
+-- KhazAlgarUnderground
+DELETE FROM `worldmapcontinent` WHERE `id` = 19;
 INSERT INTO `worldmapcontinent` SET
-  `id` = 17,
+  `id` = 19,
+  `map_id` = 2601,
+  `left_boundary` = 14,
+  `right_boundary` = 45,
+  `top_boundary` = 12,
+  `bottom_boundary` = 43,
+  `continent_offset_x` = 0,
+  `continent_offset_y` = 0,
+  `scale` = 1,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 0;
+
+-- TheMaelstrom
+DELETE FROM `worldmapcontinent` WHERE `id` = 20;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 20,
   `map_id` = 1469,
   `left_boundary` = 29,
   `right_boundary` = 30,

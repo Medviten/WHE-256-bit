@@ -7,14 +7,18 @@
   Kul Tiras and Zandalar are retail's. Each is clickable and outlined on hover where the art draws it
 - Retail's Cosmic map: Azeroth, Outland and Draenor are clickable (retail's button rectangles), Shadowlands is only
   drawn. Zooming out of Draenor goes to the Cosmic map, as from Outland
-- Continent maps for the Broken Isles, Kul Tiras, Zandalar and Draenor (retail's continent art), with retail's zone maps
+- Continent maps for the Broken Isles, Kul Tiras, Zandalar, the Dragon Isles, Khaz Algar and Draenor (retail's
+  continent art), with retail's zone maps
   (art and hover highlights; Tol Dagor has no highlight in retail). Clicking a zone opens it; the player shows on the
   zone map. No explored-area overlays or subzone names on hover yet
 - The Maelstrom (map 1469, The Heart of Azeroth: F-010's teleport map, `.tele Maelstrom`) is on the whirlpool between
   the Broken Isles and Zandalar: clickable (a ring outlines it on hover), retail's map of it as its continent map, and
   the player shows on the whirlpool while there. Where its rectangle meets Zandalar's (the whirlpool's lower right
   corner), Zandalar wins
-- The Dragon Isles, Khaz Algar and the other retail islands are only drawn: they have no terrain here
+- Khaz Algar's underground (map 2601: the Ringing Deeps, Hallowfall, Azj-Kahet) has its own continent map (retail's
+  Khaz Algar art, its zones clickable) but isn't on the World map, like Draenor: it shows while you're there. Retail
+  draws Khaz Algar's surface and underground on one map; the 3.3.5 client has one map per continent
+- Any other retail islands on the art are only drawn: they have no terrain here
 
 ### Setup
 - Client files: the art and the changed `Interface/FrameXML/WorldMapFrame.xml` and `.lua` are in WHE-common's
@@ -30,7 +34,7 @@ git apply --ignore-space-change --ignore-whitespace retail-cosmic-map.patch
 
 - Client build from 2026-11-23 on: older clients draw a player in Draenor as a dot on the World map (they keep only
   Outland off it)
-- Needs F-145, F-146, F-147 and F-148 (their maps and zones; their zone versions from 2026-11-25) and F-010 (Open Azeroth's Eastern Kingdoms and Kalimdor, which the
+- Needs F-145, F-146, F-147, F-148, F-155 and F-156 (their maps and zones; their zone versions from 2026-11-25) and F-010 (Open Azeroth's Eastern Kingdoms and Kalimdor, which the
   art matches). With F-133, Pandaria is clickable too. Keep it after F-133 in the manifest
 
 ### Considerations

@@ -2,9 +2,9 @@
 
 
 -- BrokenIsles
-DELETE FROM `worldmaparea` WHERE `id` = 10001;
+DELETE FROM `worldmaparea` WHERE `id` = 31773;
 INSERT INTO `worldmaparea` SET
-  `id` = 10001,
+  `id` = 31773,
   `map_id` = 1220,
   `area_id` = 0,
   `area_name` = 'BrokenIsles',
@@ -17,9 +17,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- KulTiras
-DELETE FROM `worldmaparea` WHERE `id` = 10002;
+DELETE FROM `worldmaparea` WHERE `id` = 31774;
 INSERT INTO `worldmaparea` SET
-  `id` = 10002,
+  `id` = 31774,
   `map_id` = 1643,
   `area_id` = 0,
   `area_name` = 'KulTiras',
@@ -32,9 +32,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Zandalar
-DELETE FROM `worldmaparea` WHERE `id` = 10003;
+DELETE FROM `worldmaparea` WHERE `id` = 31775;
 INSERT INTO `worldmaparea` SET
-  `id` = 10003,
+  `id` = 31775,
   `map_id` = 1642,
   `area_id` = 0,
   `area_name` = 'Zandalar',
@@ -46,10 +46,40 @@ INSERT INTO `worldmaparea` SET
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
 
--- Draenor
-DELETE FROM `worldmaparea` WHERE `id` = 10004;
+-- DragonIsles
+DELETE FROM `worldmaparea` WHERE `id` = 31776;
 INSERT INTO `worldmaparea` SET
-  `id` = 10004,
+  `id` = 31776,
+  `map_id` = 2444,
+  `area_id` = 0,
+  `area_name` = 'DragonIsles',
+  `loc_left` = 13339.6,
+  `loc_right` = -12135.4,
+  `loc_top` = 8435.42,
+  `loc_bottom` = -8547.92,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- KhazAlgar
+DELETE FROM `worldmaparea` WHERE `id` = 31777;
+INSERT INTO `worldmaparea` SET
+  `id` = 31777,
+  `map_id` = 2552,
+  `area_id` = 0,
+  `area_name` = 'KhazAlgar',
+  `loc_left` = 11200.3,
+  `loc_right` = -7875.26,
+  `loc_top` = 5269.43,
+  `loc_bottom` = -7506.18,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- Draenor
+DELETE FROM `worldmaparea` WHERE `id` = 31778;
+INSERT INTO `worldmaparea` SET
+  `id` = 31778,
   `map_id` = 1116,
   `area_id` = 0,
   `area_name` = 'Draenor',
@@ -61,10 +91,25 @@ INSERT INTO `worldmaparea` SET
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
 
--- Azsuna
-DELETE FROM `worldmaparea` WHERE `id` = 10005;
+-- KhazAlgarUnderground
+DELETE FROM `worldmaparea` WHERE `id` = 31779;
 INSERT INTO `worldmaparea` SET
-  `id` = 10005,
+  `id` = 31779,
+  `map_id` = 2601,
+  `area_id` = 0,
+  `area_name` = 'KhazAlgarUnderground',
+  `loc_left` = 8524.4,
+  `loc_right` = -12824.8,
+  `loc_top` = 9782.25,
+  `loc_bottom` = -4450.56,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- Azsuna
+DELETE FROM `worldmaparea` WHERE `id` = 31780;
+INSERT INTO `worldmaparea` SET
+  `id` = 31780,
   `map_id` = 1220,
   `area_id` = 7334,
   `area_name` = 'Azsuna',
@@ -77,9 +122,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Stormheim
-DELETE FROM `worldmaparea` WHERE `id` = 10006;
+DELETE FROM `worldmaparea` WHERE `id` = 31781;
 INSERT INTO `worldmaparea` SET
-  `id` = 10006,
+  `id` = 31781,
   `map_id` = 1220,
   `area_id` = 7541,
   `area_name` = 'Stormheim',
@@ -92,9 +137,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Valsharah
-DELETE FROM `worldmaparea` WHERE `id` = 10007;
+DELETE FROM `worldmaparea` WHERE `id` = 31782;
 INSERT INTO `worldmaparea` SET
-  `id` = 10007,
+  `id` = 31782,
   `map_id` = 1220,
   `area_id` = 7558,
   `area_name` = 'Valsharah',
@@ -107,9 +152,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- BrokenShore
-DELETE FROM `worldmaparea` WHERE `id` = 10008;
+DELETE FROM `worldmaparea` WHERE `id` = 31783;
 INSERT INTO `worldmaparea` SET
-  `id` = 10008,
+  `id` = 31783,
   `map_id` = 1220,
   `area_id` = 7543,
   `area_name` = 'BrokenShore',
@@ -122,9 +167,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Highmountain
-DELETE FROM `worldmaparea` WHERE `id` = 10009;
+DELETE FROM `worldmaparea` WHERE `id` = 31784;
 INSERT INTO `worldmaparea` SET
-  `id` = 10009,
+  `id` = 31784,
   `map_id` = 1220,
   `area_id` = 7503,
   `area_name` = 'Highmountain',
@@ -137,9 +182,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Suramar
-DELETE FROM `worldmaparea` WHERE `id` = 10010;
+DELETE FROM `worldmaparea` WHERE `id` = 31785;
 INSERT INTO `worldmaparea` SET
-  `id` = 10010,
+  `id` = 31785,
   `map_id` = 1220,
   `area_id` = 7637,
   `area_name` = 'Suramar',
@@ -152,9 +197,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- EyeofAzshara
-DELETE FROM `worldmaparea` WHERE `id` = 10011;
+DELETE FROM `worldmaparea` WHERE `id` = 31786;
 INSERT INTO `worldmaparea` SET
-  `id` = 10011,
+  `id` = 31786,
   `map_id` = 1220,
   `area_id` = 7578,
   `area_name` = 'EyeofAzshara',
@@ -167,9 +212,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TiragardeSound
-DELETE FROM `worldmaparea` WHERE `id` = 10012;
+DELETE FROM `worldmaparea` WHERE `id` = 31787;
 INSERT INTO `worldmaparea` SET
-  `id` = 10012,
+  `id` = 31787,
   `map_id` = 1643,
   `area_id` = 8567,
   `area_name` = 'TiragardeSound',
@@ -182,9 +227,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Drustvar
-DELETE FROM `worldmaparea` WHERE `id` = 10013;
+DELETE FROM `worldmaparea` WHERE `id` = 31788;
 INSERT INTO `worldmaparea` SET
-  `id` = 10013,
+  `id` = 31788,
   `map_id` = 1643,
   `area_id` = 8721,
   `area_name` = 'Drustvar',
@@ -197,9 +242,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- StormsongValley
-DELETE FROM `worldmaparea` WHERE `id` = 10014;
+DELETE FROM `worldmaparea` WHERE `id` = 31789;
 INSERT INTO `worldmaparea` SET
-  `id` = 10014,
+  `id` = 31789,
   `map_id` = 1643,
   `area_id` = 9042,
   `area_name` = 'StormsongValley',
@@ -212,9 +257,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TolDagor
-DELETE FROM `worldmaparea` WHERE `id` = 10015;
+DELETE FROM `worldmaparea` WHERE `id` = 31790;
 INSERT INTO `worldmaparea` SET
-  `id` = 10015,
+  `id` = 31790,
   `map_id` = 1643,
   `area_id` = 8978,
   `area_name` = 'TolDagor',
@@ -227,9 +272,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- MechagonIsland
-DELETE FROM `worldmaparea` WHERE `id` = 10016;
+DELETE FROM `worldmaparea` WHERE `id` = 31791;
 INSERT INTO `worldmaparea` SET
-  `id` = 10016,
+  `id` = 31791,
   `map_id` = 1643,
   `area_id` = 10290,
   `area_name` = 'MechagonIsland',
@@ -242,9 +287,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Zuldazar
-DELETE FROM `worldmaparea` WHERE `id` = 10017;
+DELETE FROM `worldmaparea` WHERE `id` = 31792;
 INSERT INTO `worldmaparea` SET
-  `id` = 10017,
+  `id` = 31792,
   `map_id` = 1642,
   `area_id` = 8499,
   `area_name` = 'Zuldazar',
@@ -257,9 +302,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Nazmir
-DELETE FROM `worldmaparea` WHERE `id` = 10018;
+DELETE FROM `worldmaparea` WHERE `id` = 31793;
 INSERT INTO `worldmaparea` SET
-  `id` = 10018,
+  `id` = 31793,
   `map_id` = 1642,
   `area_id` = 8500,
   `area_name` = 'Nazmir',
@@ -272,9 +317,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Voldun
-DELETE FROM `worldmaparea` WHERE `id` = 10019;
+DELETE FROM `worldmaparea` WHERE `id` = 31794;
 INSERT INTO `worldmaparea` SET
-  `id` = 10019,
+  `id` = 31794,
   `map_id` = 1642,
   `area_id` = 8501,
   `area_name` = 'Voldun',
@@ -286,10 +331,115 @@ INSERT INTO `worldmaparea` SET
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
 
--- FrostfireRidge
-DELETE FROM `worldmaparea` WHERE `id` = 10020;
+-- TheWakingShores
+DELETE FROM `worldmaparea` WHERE `id` = 31795;
 INSERT INTO `worldmaparea` SET
-  `id` = 10020,
+  `id` = 31795,
+  `map_id` = 2444,
+  `area_id` = 13644,
+  `area_name` = 'TheWakingShores',
+  `loc_left` = 4656.25,
+  `loc_right` = -3325,
+  `loc_top` = 5372.92,
+  `loc_bottom` = 52.08,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- OhnahranPlains
+DELETE FROM `worldmaparea` WHERE `id` = 31796;
+INSERT INTO `worldmaparea` SET
+  `id` = 31796,
+  `map_id` = 2444,
+  `area_id` = 13645,
+  `area_name` = 'OhnahranPlains',
+  `loc_left` = 6822.92,
+  `loc_right` = -754.17,
+  `loc_top` = 1422.92,
+  `loc_bottom` = -3629.17,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- TheAzureSpan
+DELETE FROM `worldmaparea` WHERE `id` = 31797;
+INSERT INTO `worldmaparea` SET
+  `id` = 31797,
+  `map_id` = 2444,
+  `area_id` = 13646,
+  `area_name` = 'TheAzureSpan',
+  `loc_left` = 5493.75,
+  `loc_right` = -5393.75,
+  `loc_top` = -927.08,
+  `loc_bottom` = -8185.42,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- Thaldraszus
+DELETE FROM `worldmaparea` WHERE `id` = 31798;
+INSERT INTO `worldmaparea` SET
+  `id` = 31798,
+  `map_id` = 2444,
+  `area_id` = 13647,
+  `area_name` = 'Thaldraszus',
+  `loc_left` = 3118.75,
+  `loc_right` = -7006.25,
+  `loc_top` = 4206.25,
+  `loc_bottom` = -2543.75,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- TheForbiddenReach
+DELETE FROM `worldmaparea` WHERE `id` = 31799;
+INSERT INTO `worldmaparea` SET
+  `id` = 31799,
+  `map_id` = 2444,
+  `area_id` = 14433,
+  `area_name` = 'TheForbiddenReach',
+  `loc_left` = -933.33,
+  `loc_right` = -5485.42,
+  `loc_top` = 8204.17,
+  `loc_bottom` = 5168.75,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- Amirdrassil
+DELETE FROM `worldmaparea` WHERE `id` = 31800;
+INSERT INTO `worldmaparea` SET
+  `id` = 31800,
+  `map_id` = 2444,
+  `area_id` = 15105,
+  `area_name` = 'Amirdrassil',
+  `loc_left` = 9162.5,
+  `loc_right` = 4997.92,
+  `loc_top` = -166.67,
+  `loc_bottom` = -2943.75,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- IsleofDorn
+DELETE FROM `worldmaparea` WHERE `id` = 31801;
+INSERT INTO `worldmaparea` SET
+  `id` = 31801,
+  `map_id` = 2552,
+  `area_id` = 14717,
+  `area_name` = 'IsleofDorn',
+  `loc_left` = 1662.5,
+  `loc_right` = -6883.33,
+  `loc_top` = 5141.67,
+  `loc_bottom` = -556.25,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- FrostfireRidge
+DELETE FROM `worldmaparea` WHERE `id` = 31802;
+INSERT INTO `worldmaparea` SET
+  `id` = 31802,
   `map_id` = 1116,
   `area_id` = 6720,
   `area_name` = 'FrostfireRidge',
@@ -302,9 +452,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- TanaanJungle
-DELETE FROM `worldmaparea` WHERE `id` = 10021;
+DELETE FROM `worldmaparea` WHERE `id` = 31803;
 INSERT INTO `worldmaparea` SET
-  `id` = 10021,
+  `id` = 31803,
   `map_id` = 1116,
   `area_id` = 6723,
   `area_name` = 'TanaanJungle',
@@ -317,9 +467,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Talador
-DELETE FROM `worldmaparea` WHERE `id` = 10022;
+DELETE FROM `worldmaparea` WHERE `id` = 31804;
 INSERT INTO `worldmaparea` SET
-  `id` = 10022,
+  `id` = 31804,
   `map_id` = 1116,
   `area_id` = 6662,
   `area_name` = 'Talador',
@@ -332,9 +482,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- ShadowmoonValleyDraenor
-DELETE FROM `worldmaparea` WHERE `id` = 10023;
+DELETE FROM `worldmaparea` WHERE `id` = 31805;
 INSERT INTO `worldmaparea` SET
-  `id` = 10023,
+  `id` = 31805,
   `map_id` = 1116,
   `area_id` = 6719,
   `area_name` = 'ShadowmoonValleyDraenor',
@@ -347,9 +497,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- SpiresofArak
-DELETE FROM `worldmaparea` WHERE `id` = 10024;
+DELETE FROM `worldmaparea` WHERE `id` = 31806;
 INSERT INTO `worldmaparea` SET
-  `id` = 10024,
+  `id` = 31806,
   `map_id` = 1116,
   `area_id` = 6722,
   `area_name` = 'SpiresofArak',
@@ -362,9 +512,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Gorgrond
-DELETE FROM `worldmaparea` WHERE `id` = 10025;
+DELETE FROM `worldmaparea` WHERE `id` = 31807;
 INSERT INTO `worldmaparea` SET
-  `id` = 10025,
+  `id` = 31807,
   `map_id` = 1116,
   `area_id` = 6721,
   `area_name` = 'Gorgrond',
@@ -377,9 +527,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- NagrandDraenor
-DELETE FROM `worldmaparea` WHERE `id` = 10026;
+DELETE FROM `worldmaparea` WHERE `id` = 31808;
 INSERT INTO `worldmaparea` SET
-  `id` = 10026,
+  `id` = 31808,
   `map_id` = 1116,
   `area_id` = 6755,
   `area_name` = 'NagrandDraenor',
@@ -392,9 +542,9 @@ INSERT INTO `worldmaparea` SET
   `parent_world_map_id` = 0;
 
 -- Ashran
-DELETE FROM `worldmaparea` WHERE `id` = 10027;
+DELETE FROM `worldmaparea` WHERE `id` = 31809;
 INSERT INTO `worldmaparea` SET
-  `id` = 10027,
+  `id` = 31809,
   `map_id` = 1116,
   `area_id` = 6941,
   `area_name` = 'Ashran',
@@ -406,10 +556,70 @@ INSERT INTO `worldmaparea` SET
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
 
--- TheMaelstrom
-DELETE FROM `worldmaparea` WHERE `id` = 10028;
+-- TheRingingDeeps
+DELETE FROM `worldmaparea` WHERE `id` = 31810;
 INSERT INTO `worldmaparea` SET
-  `id` = 10028,
+  `id` = 31810,
+  `map_id` = 2601,
+  `area_id` = 14795,
+  `area_name` = 'TheRingingDeeps',
+  `loc_left` = 350,
+  `loc_right` = -6864.58,
+  `loc_top` = 3831.25,
+  `loc_bottom` = -979.17,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- Hallowfall
+DELETE FROM `worldmaparea` WHERE `id` = 31811;
+INSERT INTO `worldmaparea` SET
+  `id` = 31811,
+  `map_id` = 2601,
+  `area_id` = 14838,
+  `area_name` = 'Hallowfall',
+  `loc_left` = 4397.92,
+  `loc_right` = -3902.08,
+  `loc_top` = 4939.58,
+  `loc_bottom` = -593.75,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- AzjKahet
+DELETE FROM `worldmaparea` WHERE `id` = 31812;
+INSERT INTO `worldmaparea` SET
+  `id` = 31812,
+  `map_id` = 2601,
+  `area_id` = 14752,
+  `area_name` = 'AzjKahet',
+  `loc_left` = 2472.92,
+  `loc_right` = -4408.33,
+  `loc_top` = 1550,
+  `loc_bottom` = -3037.5,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- AzjKahetLower
+DELETE FROM `worldmaparea` WHERE `id` = 31813;
+INSERT INTO `worldmaparea` SET
+  `id` = 31813,
+  `map_id` = 2601,
+  `area_id` = 14765,
+  `area_name` = 'AzjKahetLower',
+  `loc_left` = 2472.92,
+  `loc_right` = -4408.33,
+  `loc_top` = 1550,
+  `loc_bottom` = -3037.5,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
+-- TheMaelstrom
+DELETE FROM `worldmaparea` WHERE `id` = 31814;
+INSERT INTO `worldmaparea` SET
+  `id` = 31814,
   `map_id` = 1469,
   `area_id` = 0,
   `area_name` = 'TheMaelstrom',

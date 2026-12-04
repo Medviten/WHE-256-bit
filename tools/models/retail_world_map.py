@@ -19,21 +19,23 @@ F-146..F-148 tiles' WDTs): which tiles exist bounds the clickable rectangles and
 - Highlights (<continent>Highlight): drawn from the World art itself, the land pixels whose position falls on one of
   the continent's tiles, at a third of their brightness (the World map adds the highlight over the art). Placed as
   Script_UpdateMapHighlight draws them: the boundaries' rectangle, over the top-left part of the texture its aspect gives.
-- New continents (the Broken Isles, Kul Tiras, Zandalar): a continent WorldMapArea row each (map coordinates from their
-  own UiMap's UiMapAssignment) and retail's continent art as <name>1..12. No zones: F-146..F-148 have one zone each.
+- New continents (the Broken Isles, Kul Tiras, Zandalar, the Dragon Isles, Khaz Algar's surface): a continent
+  WorldMapArea row each (map coordinates from their own UiMap's UiMapAssignment) and retail's continent art as
+  <name>1..12.
   Their WorldMapArea ids come after every other row's, so the existing continents keep their indices (FrameXML's
   WORLDMAP_OUTLAND_ID is 3).
 - Painted continents (PAINTED: the Maelstrom, map 1469): retail draws them but places no map there, so their own
   UiMap's region is set on the painting by hand, then placed as the others. A continent row and art as the new
   continents' (written after every other row, so no id moves); the highlight is a ring round the painting.
-- The Dragon Isles and Khaz Algar are only drawn: there's no terrain for them yet.
 - Cosmic map (UiMap 946): its art as Cosmic1..12, and a highlight for each UiMapLink button the FrameXML has
   (Cosmic-<name>-Highlight, stretched over the button: the art inside the button's ellipse). The buttons' rectangles
   are printed, for F-149's WorldMapFrame.xml.
 - Cosmic-only continents (Draenor, as Outland): continent art, a WorldMapArea row and a WorldMapContinent row with
-  world map id 0, so the World map neither clicks nor shows them.
-- Zone maps of the new continents (F-145..F-148 have retail's zones, tools/races/retail_zones_port.py): each zone
-  UiMap under the continent's gets its art (<Zone>1..12; a name stock or another modpak uses gets the continent's
+  world map id 0, so the World map neither clicks nor shows them. Khaz Algar's underground (map 2601) is one too:
+  retail draws it on the same continent map (UiMap 2274) as the surface (2552), which the World map clicks, so the
+  underground gets that art again and its own zones, shown while a player is down there.
+- Zone maps of the new continents (F-145..F-148, F-155, F-156 have retail's zones,
+  tools/races/retail_zones_port.py): each zone UiMap under the continent's that retail assigns to the map gets its art (<Zone>1..12; a name stock or another modpak uses gets the continent's
   name added, as ShadowmoonValleyDraenor), retail's highlight file stretched as Script_UpdateMapHighlight draws it, and
   a WorldMapArea row. The continent map finds the zone under the cursor in <Continent>.zmp, 128 x 128 area ids over the
   whole map, made from the area ids of WHE-common's tiles (ZONE_TILES).
@@ -57,9 +59,10 @@ WORLD_UIMAP = 947
 CONTINENTS = {0: ("Azeroth", "Azeroth.wdt"), 1: ("Kalimdor", "Kalimdor.wdt"), 571: ("Northrend", "Northrend.wdt"),
               870: ("Pandaria", "HawaiiMainLand.wdt"), 1220: ("BrokenIsles", "troll raid.wdt"),
               1643: ("KulTiras", "kultiras.wdt"), 1642: ("Zandalar", "zandalar.wdt"),
-              1469: ("TheMaelstrom", "MaelstromShaman.wdt")}
+              1469: ("TheMaelstrom", "MaelstromShaman.wdt"), 2444: ("DragonIsles", "DragonIsles.wdt"),
+              2552: ("KhazAlgar", "KhazAlgar.wdt")}
 # the continents this modpak adds: map id -> their own UiMap
-NEW = {1220: 619, 1643: 876, 1642: 875}
+NEW = {1220: 619, 1643: 876, 1642: 875, 2444: 1978, 2552: 2274}
 # continents retail's World art paints but places nowhere (no UiMapAssignment on UiMap 947): map id -> (their own
 # UiMap, the painted centre in pixels of the 1002 x 668 art, the width in pixels their own UiMap's region gets there).
 # The Maelstrom (map 1469, The Heart of Azeroth) goes on the whirlpool between the Broken Isles and Zandalar, a
@@ -67,7 +70,8 @@ NEW = {1220: 619, 1643: 876, 1642: 875}
 # MaelstromShaman, stays Open Azeroth's); the highlight is a ring round the whirlpool
 PAINTED = {1469: (726, (462, 320), 80)}
 # continents reached from the Cosmic map only, as Outland: map id -> (their own UiMap, folder name, WDT)
-COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt")}
+COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt"),
+               2601: (2274, "KhazAlgarUnderground", "KhazAlgarUnderground.wdt")}
 COSMIC_UIMAP = 946
 # the Cosmic map's buttons (UiMapLink children): UiMap -> highlight name (Interface\WorldMap\Cosmic\Cosmic-<name>-Highlight)
 COSMIC_LINKS = {947: "Azeroth", 101: "Outland", 572: "Draenor"}
@@ -84,7 +88,9 @@ TABLES = ("UiMapAssignment", "UiMapXMapArt", "UiMapArt", "UiMapArtStyleLayer", "
 # where WHE-common ships the tiles of the continents this modpak adds zone maps to (F-145..F-148's real zones): their
 # MCNK area ids make the continent's .zmp, the grid the continent map clicks zones by
 ZONE_TILES = {1116: "patch-Draenor.MPQ/World/Maps/Draenor", 1220: "patch-BrokenIsles.MPQ/World/Maps/Troll Raid",
-              1643: "patch-KulTiras.MPQ/World/Maps/KulTiras", 1642: "patch-Zandalar.MPQ/World/Maps/Zandalar"}
+              1643: "patch-KulTiras.MPQ/World/Maps/KulTiras", 1642: "patch-Zandalar.MPQ/World/Maps/Zandalar",
+              2444: "patch-DragonIsles.MPQ/World/Maps/DragonIsles", 2552: "patch-KhazAlgar.MPQ/World/Maps/KhazAlgar",
+              2601: "patch-KhazAlgar.MPQ/World/Maps/KhazAlgarUnderground"}
 UIMAP_ZONE = "3"
 HEADER = "-- Generated by tools/models/retail_world_map.py: change the script, not this file.\n\n"
 
@@ -211,10 +217,19 @@ def placement(rows, maps):
 
 
 def own_region(rows, ui, m):
-    """(xmin, ymin, xmax, ymax): map m's world region on its own UiMap ui (the one spanning the whole map art)."""
-    own = next(r for r in rows["UiMapAssignment"] if int(r["UiMapID"]) == ui and int(r["MapID"]) == m
-               and float(r["UiMin_0"]) == 0 and float(r["UiMax_0"]) == 1)
-    return own, tuple(float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
+    """(xmin, ymin, xmax, ymax): map m's world region on its own UiMap ui (the one spanning the whole map art). When
+    the art holds several maps (Khaz Algar: 2552 and 2601), each covers part of it: its region is then extended
+    to the art's edges (art x runs along world y from ymax, art y along world x from xmax)."""
+    mine = [r for r in rows["UiMapAssignment"] if int(r["UiMapID"]) == ui and int(r["MapID"]) == m]
+    own = next((r for r in mine if float(r["UiMin_0"]) == 0 and float(r["UiMax_0"]) == 1), None)
+    if own:
+        return own, tuple(float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
+    own = max(mine, key=lambda r: float(r["UiMax_0"]) - float(r["UiMin_0"]))
+    f = {k: float(v) for k, v in own.items() if k.startswith(("UiM", "Region"))}
+    sy = (f["Region_4"] - f["Region_1"]) / (f["UiMax_0"] - f["UiMin_0"])   # world y per art width
+    sx = (f["Region_3"] - f["Region_0"]) / (f["UiMax_1"] - f["UiMin_1"])   # world x per art height
+    ymax, xmax = f["Region_4"] + f["UiMin_0"] * sy, f["Region_3"] + f["UiMin_1"] * sx
+    return own, (xmax - sx, ymax - sy, xmax, ymax)
 
 
 def painted_regions(rows):
@@ -622,8 +637,10 @@ def zone_maps(rows, a, wm, pool, taken_names):
         zones = [r for r in rows["UiMap"] if int(r["ParentUiMapID"]) == cont_ui and r["Type"] == UIMAP_ZONE]
         for z in sorted(zones, key=lambda r: int(r["ID"])):
             ui = int(z["ID"])
-            own = next(r for r in rows["UiMapAssignment"] if int(r["UiMapID"]) == ui and int(r["MapID"]) == m
-                       and float(r["UiMin_0"]) == 0 and float(r["UiMax_0"]) == 1)
+            own = next((r for r in rows["UiMapAssignment"] if int(r["UiMapID"]) == ui and int(r["MapID"]) == m
+                        and float(r["UiMin_0"]) == 0 and float(r["UiMax_0"]) == 1), None)
+            if own is None:
+                continue  # on another map (Khaz Algar's surface vs underground) or none (Zaralek Cavern)
             xmin, ymin, xmax, ymax = (float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
             folder = "".join(ch for ch in z["Name_lang"] if ch.isalnum())
             if folder.lower() in taken_names:
