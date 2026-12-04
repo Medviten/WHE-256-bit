@@ -8,11 +8,12 @@
   Shen'dar Village, the Sanctum of Storms...): zone text, exploration and flying (F-006's flags)
 - Forever's loading screen (`[F-157]_loadingscreens.sql`, id 687; `LoadScreenZephrasIsle.blp` and
   `LoadScreenZephrasIsleWide.blp` in `patch-ZephrasIsle.MPQ`, made by `tools/models/retail_loading_screens.py`)
-- Forever's minimap
+- Forever's minimap, and its zone map (UiMap 2521: WorldMapArea 2521, the parchment art and its 15 explored-area
+  overlays with Forever's ids 5520-5534)
 - `.tele` targets (7): `.tele ZephrasIsle` (= Valanaar), `.tele ThendalVillage`, `.tele ShendarVillage`,
   `.tele FalaathVillage`, `.tele SanctumOfStorms`, `.tele RuinsOfBanaethal`
 - Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no creatures, objects, quests, flight paths,
-  graveyards, lights, music or world map
+  graveyards, lights or music
 
 ### Setup
 - Client: WHE-common's `patch-ZephrasIsle.MPQ` (tiles in `World/Maps/ZephrasIsle`, minimap in
@@ -32,6 +33,11 @@
 - Areas: `tools/races/retail_zones_port.py <Forever's AreaTable CSV> ... --map 2991 --tag F-157 --name "Zephras Isle"`
   (https://wago.tools/db2/AreaTable/csv?build=1.60.1.71139). Area bits above 4095 need a core from 2026-11-23 on to
   count as explored
+- World map: `tools/models/retail_map_art.py <csv dir> 2521 ZephrasIsle <WHE-common>/patch-ZephrasIsle.MPQ --version
+  1.60.1.71139`, then `tools/models/retail_map_overlays.py <csv dir> modpaks/F-157_zephras-isle
+  <WHE-common>/patch-ZephrasIsle.MPQ --uimap 2521 --map 2991 --name ZephrasIsle --tag F-157` (its docstring lists the
+  tables). Forever files the zone map under the World map but doesn't draw it there, so it has no continent: zooming out
+  leaves the island. Forever's five hover-only overlays (no texture: area names on hover) are left out
 - `.tele` targets: Forever has no server data, so they were placed on the terrain at the middle of each area; the
   Valanaar Skydocks and Rohashi Spires stand on floors or over holes and were left out
 - The `2991.vmtree` is empty, so nothing blocks line of sight and the server doesn't know the buildings' floors
