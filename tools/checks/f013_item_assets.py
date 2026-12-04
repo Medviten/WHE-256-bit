@@ -5,7 +5,7 @@ Zeppelin's goblin-start items use Cataclysm icons, armour textures and models. I
 when they are in WHE-common (or stock). An item whose files are missing shows no icon and paints nothing when worn.
 
 For each row of the modpak's dbc/*itemdisplayinfo*.sql (F-013's by default, --modpak for another) this looks up the icon, the models (any ObjectComponents
-folder; head models with any race suffix) and textures, and the armour textures (any of _U, _M, _F) in WHE-common, the
+folder; head models with any race suffix) and textures, and the armour textures (_U, or both _M and _F) in WHE-common, the
 client's patch folders and its MPQs (enUS ones included). With --copy, what is missing but in Zeppelin's extracted
 client files (ZEPPELIN/Work, the output of extracting its patches) is copied to WHE-common under the client's path.
 With --art (the 4.3.4 client's art.MPQ), what Zeppelin lacks comes from there: textures and icons to WHE-common, models
@@ -54,9 +54,11 @@ def needs(row):
             out.append(('texture ' + t, [B.join(('Item', 'ObjectComponents', d, t + '.blp')) for d in MODEL_DIRS]))
     for k, region in REGIONS.items():
         t = row.get(k, '')
-        if t:
-            out.append((region + ' ' + t, [B.join(('Item', 'TextureComponents', region, t + s + '.blp'))
-                                           for s in ('_U', '_M', '_F')]))
+        # the client tries _U, then the wearer's sex: each sex needs _U or its own file
+        for sex in ('_M', '_F'):
+            if t:
+                out.append((region + ' ' + t + sex, [B.join(('Item', 'TextureComponents', region, t + s + '.blp'))
+                                                     for s in ('_U', sex)]))
     return out
 
 
