@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retail's loading screens for the retail continents (F-145..F-148, F-155, F-156), as 3.3.5a LoadingScreens rows and BLPs.
+"""Retail's loading screens for the retail continents (F-145..F-148, F-155, F-156; F-157 from Forever), as 3.3.5a LoadingScreens rows and BLPs.
 
   python -I retail_loading_screens.py MODPAKS_DIR WHE_COMMON [--build 12.1.5.70961] [--cache DIR] [--maps 2444,2552]
 
@@ -10,7 +10,7 @@ row has them; rows with only a 16:9 image get it centre-cropped to each aspect. 
 picture and a logo, no plain images) are composited (skin()) and fitted whole into each aspect, black-padded. Retail stores all of them
 stretched, as stock does (4:3 and 16:10 in 1024x1024, 16:9 in 2048x1024). Both become 1024x1024 DXT1 with mips,
 as the stock screens, in WHE_COMMON/<patch>/Interface/Glues/LoadingScreens. Writes [F-14x]_loadingscreens.sql into
-each modpak's dbc folder with retail's LoadingScreens id (360, 411, 551, 552, 603, 626: free in stock and F-010); the modpak's
+each modpak's dbc folder with retail's LoadingScreens id (360, 411, 551, 552, 603, 626, Forever's 687: free in stock and F-010); the modpak's
 [F-14x]_map.sql points loading_screen_id at it."""
 import argparse, csv, io, os, struct, sys
 from multiprocessing import Pool
@@ -28,8 +28,11 @@ MAPS = {1116: ("F-145_draenor", "F-145", "patch-Draenor.MPQ", "Draenor"),
         2444: ("F-155_dragon-isles", "F-155", "patch-DragonIsles.MPQ", "DragonIsles"),
         # Khaz Algar's surface and underground maps share retail's screen 626 (one row, one pair of images)
         2552: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar"),
-        2601: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar")}
+        2601: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar"),
+        # Forever's (wowf), not retail's: run with --build 1.60.1.71139 --maps 2991
+        2991: ("F-157_zephras-isle", "F-157", "patch-ZephrasIsle.MPQ", "ZephrasIsle")}
 SIZE = 1024
+BUILD = None  # --build: images are fetched at it (Forever's aren't in retail)
 NARROW, WIDE = 4 / 3, 1.6
 
 
@@ -43,7 +46,7 @@ def table(cache, name, build):
 def image(cache, fdid):
     path = os.path.join(cache, f"{fdid}.blp")
     if not os.path.exists(path):
-        data = get(f"{API}/casc/{fdid}?download")
+        data = get(f"{API}/casc/{fdid}?download&version={BUILD}")
         if not data or data[:4] != b"BLP2":
             raise SystemExit(f"file {fdid} isn't a BLP2")
         open(path, "wb").write(data)
@@ -163,6 +166,8 @@ def main():
     ap.add_argument("--cache", default=os.path.join(os.environ.get("TEMP", "."), "retail-loadscreens"))
     ap.add_argument("--maps", help="comma-separated map ids (default: all of MAPS)")
     a = ap.parse_args()
+    global BUILD
+    BUILD = a.build
     os.makedirs(a.cache, exist_ok=True)
     maps, screens = table(a.cache, "Map", a.build), table(a.cache, "LoadingScreens", a.build)
     wanted = {int(m) for m in a.maps.split(",")} if a.maps else set(MAPS)
