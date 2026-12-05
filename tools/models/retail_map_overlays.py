@@ -23,12 +23,14 @@ A larger layout (style 5, 3840 x 2560: Nazjatar, F-160) has its overlays, offset
 (also needs UiMapArt and UiMapArtStyleLayer CSVs).
 
 Ids taken by stock 3.3.5a or another modpak stop the script."""
-import argparse, csv, glob, os, re, struct, sys
+import argparse, collections, csv, glob, os, re, struct, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from retail_fetch import API, get  # noqa: E402
 from maghar_modern_prep import write_blp  # noqa: E402
 from mop_map_art import read_rgba  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "races"))
+from mop_map_port import chunks  # noqa: E402
 from retail_world_map import RETAIL_ID_SHIFT, Dbc, decode, fetch  # noqa: E402
 from maghar_modern_prep import crop_scale  # noqa: E402
 
@@ -80,6 +82,18 @@ def scaled_pieces(o, tiles, scale, dest, tex, version):
     return across * down
 
 
+def terrain_areas(terrain, ox, oy, w, h, bounds, zone):
+    """Areas of the chunks under an overlay's rectangle (pixels of the 1002 x 668 map, whose top left is the zone map's
+    xmax, ymax): the most common subzone, then any others with at least a quarter as many chunks, up to four."""
+    xmin, ymin, xmax, ymax = bounds
+    x_hi, x_lo = xmax - oy / 668 * (xmax - xmin), xmax - (oy + h) / 668 * (xmax - xmin)
+    y_hi, y_lo = ymax - ox / 1002 * (ymax - ymin), ymax - (ox + w) / 1002 * (ymax - ymin)
+    count = collections.Counter(area for area, x, y, _, _ in terrain
+                                if x_lo <= x <= x_hi and y_lo <= y <= y_hi and area not in (0, zone))
+    top = count.most_common(4)
+    return [area for area, n in top if n * 4 >= top[0][1]] if top else []
+
+
 def taken(table_name, own_tag, stock):
     ids = {r[0] for r in Dbc(stock).records}
     for f in glob.glob(os.path.join(HERE, "..", "..", "modpaks", "*", "dbc", f"*{table_name}*.sql")):
@@ -104,6 +118,7 @@ def main():
     p.add_argument("--tag", required=True)
     p.add_argument("--version", default="1.60.1.71139")
     p.add_argument("--stock-dbc", default=os.path.join(HERE, "..", "..", "..", "References", "original-client-dbc"))
+    p.add_argument("--tiles", help="the map's converted tiles: overlays retail gives no area get the subzones there")
     a = p.parse_args()
 
     art = next(r["UiMapArtID"] for r in table(a.csv_dir, "UiMapXMapArt", a.version)
@@ -112,6 +127,8 @@ def main():
                if r["UiMapID"] == a.uimap and int(r["MapID"]) == a.map and float(r["UiMin_0"]) == 0
                and float(r["UiMax_0"]) == 1)
     xmin, ymin, xmax, ymax = (float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4"))
+    terrain = chunks(a.tiles) if a.tiles else []
+    derived = []
     style = next(r["UiMapArtStyleID"] for r in table(a.csv_dir, "UiMapArt", a.version) if r["ID"] == art)
     layer = next(r for r in table(a.csv_dir, "UiMapArtStyleLayer", a.version)
                  if r["UiMapArtStyleID"] == style and r["LayerIndex"] == "0")
@@ -173,9 +190,13 @@ def main():
             crop = b"".join(bytes(px[y * fw * 4:(y * fw + cw) * 4]) for y in range(ch))
             write_blp(target, cw, ch, crop)
             cropped += 1
+        ids = [int(o["AreaID_%d" % k]) for k in range(4)]
+        if not any(ids) and terrain:   # retail names no area (the Isle of Thunder): the subzones the tiles put there
+            ids = (terrain_areas(terrain, ox, oy, w, h, (xmin, ymin, xmax, ymax), int(own["AreaID"])) + [0] * 4)[:4]
+            derived.append("%s %s" % (o["ID"], ids))
         sql.append(block("worldmapoverlay", {
-            "id": int(o["ID"]), "map_area_id": wma_id, "area_id_1": int(o["AreaID_0"]), "area_id_2": int(o["AreaID_1"]),
-            "area_id_3": int(o["AreaID_2"]), "area_id_4": int(o["AreaID_3"]), "map_point_x": 0, "map_point_y": 0,
+            "id": int(o["ID"]), "map_area_id": wma_id, "area_id_1": ids[0], "area_id_2": ids[1],
+            "area_id_3": ids[2], "area_id_4": ids[3], "map_point_x": 0, "map_point_y": 0,
             "texture_name": tex, "texture_width": w, "texture_height": h,
             "offset_x": ox, "offset_y": oy,
             "hit_rect_top": hit[0], "hit_rect_left": hit[1], "hit_rect_bottom": hit[2], "hit_rect_right": hit[3]},
@@ -192,6 +213,8 @@ def main():
     open(os.path.join(dbc, f"[{a.tag}]_{a.name}_worldmapoverlay.sql"), "w", encoding="utf-8", newline="\n").write(head + "".join(sql))
     print(f"{a.name}: WorldMapArea {wma_id}, {len(overlays)} overlays, {sum(len(pieces[o['ID']]) for o in overlays)} "
           f"pieces ({cropped} cropped or scaled to the client's size)")
+    if derived:
+        print(f"areas from the tiles for {len(derived)} overlays retail gives none: {'; '.join(derived)}")
 
 
 if __name__ == "__main__":

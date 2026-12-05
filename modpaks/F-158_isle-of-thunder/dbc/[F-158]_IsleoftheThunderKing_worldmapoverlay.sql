@@ -5,10 +5,10 @@ DELETE FROM `worldmapoverlay` WHERE `id` = 3564;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3564,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6579,
+  `area_id_2` = 6580,
+  `area_id_3` = 6724,
+  `area_id_4` = 6576,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3564',
@@ -16,20 +16,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 290,
   `offset_x` = 256,
   `offset_y` = 378,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 378,
+  `hit_rect_left` = 256,
+  `hit_rect_bottom` = 668,
+  `hit_rect_right` = 746;
 
 -- Overlay3565
 DELETE FROM `worldmapoverlay` WHERE `id` = 3565;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3565,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6725,
+  `area_id_2` = 6578,
+  `area_id_3` = 6584,
+  `area_id_4` = 6676,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3565',
@@ -37,20 +37,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 325,
   `offset_x` = 183,
   `offset_y` = 95,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 95,
+  `hit_rect_left` = 183,
+  `hit_rect_bottom` = 420,
+  `hit_rect_right` = 461;
 
 -- Overlay3566
 DELETE FROM `worldmapoverlay` WHERE `id` = 3566;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3566,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3566',
@@ -58,20 +58,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3567
 DELETE FROM `worldmapoverlay` WHERE `id` = 3567;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3567,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3567',
@@ -79,20 +79,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3568
 DELETE FROM `worldmapoverlay` WHERE `id` = 3568;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3568,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3568',
@@ -100,20 +100,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3569
 DELETE FROM `worldmapoverlay` WHERE `id` = 3569;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3569,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3569',
@@ -121,20 +121,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3570
 DELETE FROM `worldmapoverlay` WHERE `id` = 3570;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3570,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3570',
@@ -142,20 +142,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3571
 DELETE FROM `worldmapoverlay` WHERE `id` = 3571;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3571,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3571',
@@ -163,20 +163,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3572
 DELETE FROM `worldmapoverlay` WHERE `id` = 3572;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3572,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3572',
@@ -184,20 +184,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3573
 DELETE FROM `worldmapoverlay` WHERE `id` = 3573;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3573,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6576,
+  `area_id_2` = 6591,
+  `area_id_3` = 6586,
+  `area_id_4` = 6587,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3573',
@@ -205,20 +205,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 429,
   `offset_x` = 396,
   `offset_y` = 9,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 9,
+  `hit_rect_left` = 396,
+  `hit_rect_bottom` = 438,
+  `hit_rect_right` = 842;
 
 -- Overlay3584
 DELETE FROM `worldmapoverlay` WHERE `id` = 3584;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3584,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6725,
+  `area_id_2` = 6578,
+  `area_id_3` = 6584,
+  `area_id_4` = 6676,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3584',
@@ -226,20 +226,20 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 325,
   `offset_x` = 183,
   `offset_y` = 95,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 95,
+  `hit_rect_left` = 183,
+  `hit_rect_bottom` = 420,
+  `hit_rect_right` = 461;
 
 -- Overlay3585
 DELETE FROM `worldmapoverlay` WHERE `id` = 3585;
 INSERT INTO `worldmapoverlay` SET
   `id` = 3585,
   `map_area_id` = 20504,
-  `area_id_1` = 0,
-  `area_id_2` = 0,
-  `area_id_3` = 0,
-  `area_id_4` = 0,
+  `area_id_1` = 6579,
+  `area_id_2` = 6580,
+  `area_id_3` = 6724,
+  `area_id_4` = 6576,
   `map_point_x` = 0,
   `map_point_y` = 0,
   `texture_name` = 'Overlay3585',
@@ -247,7 +247,7 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 290,
   `offset_x` = 256,
   `offset_y` = 378,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 378,
+  `hit_rect_left` = 256,
+  `hit_rect_bottom` = 668,
+  `hit_rect_right` = 746;
