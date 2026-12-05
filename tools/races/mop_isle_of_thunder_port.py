@@ -111,6 +111,19 @@ def dynasty(path, tables):
         if sf in ("creature", "gameobject"):
             r["phaseid"] = r["phasegroup"] = "0"
         out[sf].append(r)
+    # DynastyCore's POIs have no id of their own (several per quest share BlobIndex, which its points name): each gets
+    # the next id of its quest, and the points go to the first POI with their BlobIndex
+    seq, first = collections.Counter(), {}
+    for r in out.get("quest_poi", []):
+        q, blob = r["questid"], r["id"]
+        first.setdefault((q, blob), str(seq[q]))
+        r["id"] = str(seq[q])
+        seq[q] += 1
+    points = {}
+    for r in out.get("quest_poi_points", []):
+        r["id"] = first.get((r["questid"], r["id"]), r["id"])
+        points.setdefault((r["questid"], r["id"], r["idx"]), r)       # a few points are listed twice
+    out["quest_poi_points"] = list(points.values())
     return out
 
 

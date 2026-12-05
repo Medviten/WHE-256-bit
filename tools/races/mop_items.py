@@ -68,6 +68,8 @@ class MopItems(CataItems):
             self.same_suffixes = {i for i, r in mop.items() if i in stock and list(r[3:13]) == list(stock[i][19:29])}
         if group not in self.suffix_map:
             keep = [(s, c) for s, c in self.enchant_groups[group] if s in self.same_suffixes]
+            # each suffix once per group (DynastyCore lists some twice; the table's key is entry + ench)
+            keep = list({s: (s, c) for s, c in reversed(keep)}.values())[::-1]
             self.suffix_map[group] = SUFFIX_BASE + len(self.suffix_map) if keep else 0
             self.suffix_rows += [[self.suffix_map[group], s, c] for s, c in keep]
         return self.suffix_map[group]
