@@ -63,6 +63,9 @@ LOOT_REF_BASE = 1330000           # reference_loot_template entries of the gener
 WINDWOOL_CLOTH = 72988
 PANDARIA_SKINS = [(72120, 100, 1, 3), (72162, 5, 1, 1)]   # Exotic Leather; Sha-Touched Leather
 GAMEOBJECT_GUID = 13600000        # the nodes (mop_pandaria_nodes.py) have 13500000-13599999
+NAME = "Pandaria"                 # in the spawns' Comment ("[gen F-133 Pandaria]")
+SOURCE = "SkyFire 5.4.8's world database"
+OTHER_MODPAKS = ("F-134_mop-wandering-isle",)   # their creatures, displays and quests are left to them
 dropped = wi.dropped
 
 
@@ -80,7 +83,7 @@ class PandariaPort(wi.Port):
     def __init__(self, sfdb_sql, dest, data):
         self.dest, self.data, self.files = dest, data, {}
         self.spell_map, self.vehicles = {}, {}
-        self.db = sfdb(sfdb_sql, TABLES)
+        self.db = LOAD(sfdb_sql, TABLES)
         for rows_ in self.db.values():
             for r in rows_:
                 for k, v in r.items():
@@ -107,12 +110,12 @@ class PandariaPort(wi.Port):
         for r in self.db["item_enchantment_template"]:
             groups[int(r["entry"])].append((int(r["ench"]), float(r["chance"])))
         self.items.enchant_groups = dict(groups)
-        f134 = os.path.join(wi.MODPAKS, "F-134_mop-wandering-isle")
-        self.f134_entries = wi_entries(f134)
+        others = [os.path.join(wi.MODPAKS, m) for m in OTHER_MODPAKS]
+        self.f134_entries = set().union(*map(wi_entries, others))
         self.taken_entries = (wi.config_range("NextCreatureID") | wi.taken("creature_template", "entry")) - self.f134_entries
-        # F-134 writes the same 5.4.8 rows for the displays both use
+        # F-134 (and any other OTHER_MODPAKS) write the same 5.4.8 rows for the displays they share
         self.taken_displays = (wi.config_range("NextDisplayID") | wi.taken("creaturedisplayinfo", "id")) - \
-            wi.modpak_display_ids(f134)
+            set().union(*map(wi.modpak_display_ids, others))
         spawns = [r for r in self.db["creature"] if int(r["map"]) == MAP]
         templates = {int(r["entry"]): r for r in self.db["creature_template"]}
         used = {int(r["id"]) for r in spawns}
@@ -150,7 +153,7 @@ class PandariaPort(wi.Port):
         go = {int(r["id"]) for r in gos}
         qs = {int(r["Id"]): r for r in self.db["quest_template"]}
         rel = lambda t, ids: {int(r["quest"]) for r in self.db[t] if int(r["id"]) in ids}
-        f134 = wi_ids(os.path.join(wi.MODPAKS, "F-134_mop-wandering-isle"), "quest_template", "ID")
+        f134 = set().union(*(wi_ids(os.path.join(wi.MODPAKS, m), "quest_template", "ID") for m in OTHER_MODPAKS))
         self.quests = {q: qs[q] for q in sorted((rel("creature_queststarter", cr) | rel("creature_questender", cr) |
                                                  rel("gameobject_queststarter", go) | rel("gameobject_questender", go))
                                                 & set(qs) - f134)}
@@ -316,7 +319,7 @@ class PandariaPort(wi.Port):
             c.append([g, self.entry(e), MAP, 0, 0, 1, 1, 1 if eq == 0 and e in equipped else eq] +
                      [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation")] +
                      [int(r["spawntimesecs"]), float(r["spawndist"]), 0, 0, 0, int(r["MovementType"]) & 1, 0, 0, 0, "",
-                      0, 0, "[gen F-133 Pandaria]"])
+                      0, 0, "[gen %s %s]" % (TAG, NAME)])
         for r in self.db["creature_addon"]:
             g = guid_of.get(int(r["guid"]))
             if g:
@@ -327,7 +330,7 @@ class PandariaPort(wi.Port):
             "creature", "guid id map zoneId areaId spawnMask phaseMask equipment_id position_x position_y position_z "
             "orientation spawntimesecs wander_distance currentwaypoint curhealth curmana MovementType npcflag "
             "unit_flags dynamicflags ScriptName VerifiedBuild CreateObject Comment".split(), c,
-            "DELETE FROM `creature` WHERE `Comment` LIKE '[gen F-133%';"))
+            "DELETE FROM `creature` WHERE `Comment` LIKE '[gen %s%%';" % TAG))
         self.write("41_creature_addon", insert(
             "creature_addon", "guid path_id mount bytes1 bytes2 emote visibilityDistanceType auras".split(), a,
             "DELETE FROM `creature_addon` WHERE `guid` BETWEEN %d AND %d;" % (CREATURE_GUID, CREATURE_GUID + 99999)))
@@ -583,11 +586,11 @@ class PandariaPort(wi.Port):
         self.write("22_gameobject_questitem", insert(
             "gameobject_questitem", "GameObjectEntry Idx ItemId VerifiedBuild".split(), qi,
             "DELETE FROM `gameobject_questitem` WHERE `GameObjectEntry` IN %s;" % ents))
-        self.write_dbc("gameobjectdisplayinfo", disp, "MoP object displays (5.4.8) of Pandaria's quest objects")
+        self.write_dbc("gameobjectdisplayinfo", disp, "MoP object displays (5.4.8) of %s's quest objects" % NAME)
         sp = [[GAMEOBJECT_GUID + i, int(r["id"]), MAP, 0, 0, 1, 1] +
               [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation")] +
               go_rotation(*(float(r[k]) for k in ("orientation", "rotation0", "rotation1", "rotation2", "rotation3"))) +
-              [int(r["spawntimesecs"]), int(r["animprogress"]), int(r["state"]), "", 0, "[gen F-133 Pandaria]"]
+              [int(r["spawntimesecs"]), int(r["animprogress"]), int(r["state"]), "", 0, "[gen %s %s]" % (TAG, NAME)]
               for i, r in enumerate(self.go_spawns)]
         self.write("42_gameobject", insert(
             "gameobject", "guid id map zoneId areaId spawnMask phaseMask position_x position_y position_z orientation "
@@ -689,7 +692,8 @@ class PandariaPort(wi.Port):
         for old in glob.glob(os.path.join(self.dest, wi.SQL_DIR, wi.SQL_PREFIX + "*.sql")) + \
                 glob.glob(os.path.join(self.dest, "dbc", wi.DBC_PREFIX + "*.sql")):
             os.remove(old)
-        head = "-- Generated by tools/races/mop_pandaria_port.py from SkyFire 5.4.8's world database: change the script, not this file.\n\n"
+        head = "-- Generated by tools/races/%s from %s: change the script, not this file.\n\n" % (
+            os.path.basename(sys.argv[0]), SOURCE)
         for name, sql in self.files.items():
             path = os.path.join(self.dest, name)
             os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -736,6 +740,9 @@ def wi_ids(f134, table, col):
         if m:
             out |= {int(x) for x in m.group(1).split(",")}
     return out
+
+
+LOAD = sfdb                       # the source reader, {table: [row dict]} (mop_isle_of_thunder_port.py swaps it)
 
 
 def rel_ids(rows, quests):

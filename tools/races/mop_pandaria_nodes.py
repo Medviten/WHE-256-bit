@@ -78,6 +78,8 @@ def values(text):
             i += 1
         if i < n and text[i] == ",":
             i += 1
+            while i < n and text[i] in " \t":   # ", " between values (HeidiSQL's dumps; SkyFire's have none)
+                i += 1
         elif i < n and text[i] == ")":
             break
     return out
