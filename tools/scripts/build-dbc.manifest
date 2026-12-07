@@ -141,6 +141,8 @@ F-046_mod-playable-slime-giant
 #F-015_mod-instamount # Off by default
 F-026_custom-race-support # required for any custom race to function correctly
 #F-002_mod-arac # Off by default
+
+# ADDITIONAL MAPS #
 #F-010_patch-open-azeroth # Off by default (requires OA map/camera/vmap files, mmaps recommended, core patch + recompile recommended; keep after F-002, which re-adds the Blood Elf and Draenei starts on map 530 for its move scripts to relocate)
 #F-013_zep-goblin-start # Off by default (Kezan and the Lost Isles; requires F-010 and F-023, a core patch + recompile and client assets, see its readme; keep after F-002, whose extra classes it moves to Kezan too)
 #F-101_zep-custom-icons # Off by default (Zeppelin-Craft's custom item and spell icons, for items and spells that use them; needs the icons from WHE-common)
@@ -161,6 +163,8 @@ F-026_custom-race-support # required for any custom race to function correctly
 #F-159_argus # Off by default (Argus, Legion's map 1669: Krokuun, Eredath, Antoran Wastes; terrain, buildings and doodads, retail's zones, minimap, world maps, no creatures; client files from WHE-common, server map files, see its readme; keep after F-010)
 #F-160_nazjatar # Off by default (Nazjatar, Battle for Azeroth's map 1718: terrain, buildings and doodads, retail's zones, minimap, world map, no creatures; client files from WHE-common, server map files, see its readme; keep after F-010)
 #F-149_retail-world-map # Off by default (retail's World and Cosmic maps with Open Azeroth's Eastern Kingdoms and Kalimdor, Northrend, Pandaria, Draenor, the Broken Isles, Kul Tiras and Zandalar; requires F-010 and F-145..F-148, client files and interface from WHE-common, a client from 2026-11-23 on; keep after F-133 and F-148)
+# END ADDITIONAL MAPS #
+
 #F-130_cata-gilneas-start # Off by default (tentative, untested; the Worgen start in Gilneas, from Neltharion; requires F-010, F-024 and F-027, a core patch + recompile and client assets, see its readme; keep after F-002 and F-013)
 #F-138_gnomey-helper # Off by default (Project Neltharion's Gnomey in Gilneas City, a vendor of free 36-slot bags and other conveniences; not Cataclysm content, formerly in F-130)
 #F-139_cata-flight-paths # Off by default (tentative, untested; Cataclysm's flight paths and flight masters on Open Azeroth's world; requires F-010, a core patch + recompile and WHE-common's assets, see its readme; keep after F-010, F-130 and F-137)
