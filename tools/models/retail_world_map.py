@@ -62,7 +62,7 @@ CONTINENTS = {0: ("Azeroth", "Azeroth.wdt"), 1: ("Kalimdor", "Kalimdor.wdt"), 57
               870: ("Pandaria", "HawaiiMainLand.wdt"), 1220: ("BrokenIsles", "troll raid.wdt"),
               1643: ("KulTiras", "kultiras.wdt"), 1642: ("Zandalar", "zandalar.wdt"),
               1469: ("TheMaelstrom", "MaelstromShaman.wdt"), 2444: ("DragonIsles", "DragonIsles.wdt"),
-              2552: ("KhazAlgar", "KhazAlgar.wdt")}
+              2552: ("KhazAlgar", "KhazAlgar.wdt"), 2694: ("HarandarContinent", "Harandar.wdt")}
 # the continents this modpak adds: map id -> their own UiMap
 NEW = {1220: 619, 1643: 876, 1642: 875, 2444: 1978, 2552: 2274}
 # continents retail's World art paints but places nowhere (no UiMapAssignment on UiMap 947): map id -> (their own
@@ -70,7 +70,12 @@ NEW = {1220: 619, 1643: 876, 1642: 875, 2444: 1978, 2552: 2274}
 # The Maelstrom (map 1469, The Heart of Azeroth) goes on the whirlpool between the Broken Isles and Zandalar, a
 # teleport map of its own (not on Kalimdor), with retail's art of it as its continent map (F-010's zone map,
 # MaelstromShaman, stays Open Azeroth's); the highlight is a ring round the whirlpool
-PAINTED = {1469: (726, (462, 320), 80)}
+# Harandar (map 2694, F-162): retail links it from Quel'Thalas and paints it nowhere; it goes on the open sea off the
+# Eastern Kingdoms' north coast (3.3.5 clicks rectangles, so not over Quel'Thalas), marked by MARKED. Its folder isn't
+# "Harandar", F-162's zone map of it
+PAINTED = {1469: (726, (462, 320), 80), 2694: (2413, (935, 175), 44)}
+# painted continents with nothing painted where they go: their own art, shrunk into a disk there
+MARKED = {2694}
 # continents reached from the Cosmic map only, as Outland: map id -> (their own UiMap, folder name, WDT)
 COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt"),
                2601: (2274, "KhazAlgarUnderground", "KhazAlgarUnderground.wdt")}
@@ -271,6 +276,27 @@ def painted_regions(rows):
         out.append({**own, "UiMapID": str(WORLD_UIMAP), "UiMin_0": u0, "UiMax_0": u0 + w,
                     "UiMin_1": v0, "UiMax_1": v0 + h})
     return out
+
+
+def mark(canvas, art, centre, width):
+    """Shrink art (1024 x 768 RGBA, 1002 x 668 used) into a disk width pixels across at centre on the World canvas,
+    with a dark rim, for a painted continent the World art doesn't draw."""
+    cx, cy = centre
+    r = width / 2
+    for y in range(int(cy - r) - 1, int(cy + r) + 2):
+        for x in range(int(cx - r) - 1, int(cx + r) + 2):
+            d = ((x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2) ** 0.5
+            if d >= r or not (0 <= x < 1002 and 0 <= y < 668):
+                continue
+            k = (y * 1024 + x) * 4
+            if d > r - 1.5:  # rim
+                canvas[k:k + 3] = bytes(c // 3 for c in canvas[k:k + 3])
+                continue
+            # the art's middle 668 x 668 square, so the disk shows the land rather than the parchment's sides
+            u = int(167 + (x + 0.5 - (cx - r)) / (2 * r) * 668)
+            v = int((y + 0.5 - (cy - r)) / (2 * r) * 668)
+            s = (v * 1024 + u) * 4
+            canvas[k:k + 3] = art[s:s + 3]
 
 
 def ring(bounds, ox, oy, sc):
@@ -544,6 +570,9 @@ def main():
                 oa[k:k + 1024] = px[y * 1024:(y + 1) * 1024]
         for m, (src, area, holes, oa_label, label) in OA_PASTE.items():
             paste_oa(canvas, oa, src, place[m][:3], area, holes, oa_label, label)
+        plain = bytearray(canvas)  # owners() reads the art without the markers, so no continent claims one as land
+        for m in MARKED:
+            mark(canvas, scaled_1002(art_image(rows, PAINTED[m][0], a.cache, a.build)), *PAINTED[m][1:])
         write_tiles(canvas, os.path.join(wm, "World"), "World", pool)
         for m, ui in list(NEW.items()) + [(m, p[0]) for m, p in PAINTED.items()]:
             name = CONTINENTS[m][0]
@@ -559,7 +588,7 @@ def main():
             bounds[m] = (min(xs), max(xs), min(ys), max(ys))
             print(f"map {m} ({name}): offset {ox}, {oy}, scale {sc}, tiles x {bounds[m][0]}..{bounds[m][1]}, "
                   f"y {bounds[m][2]}..{bounds[m][3]}")
-        own = owners(canvas, [(tiles[m], *place[m][:3]) for m in CONTINENTS])
+        own = owners(plain, [(tiles[m], *place[m][:3]) for m in CONTINENTS])
         for i, m in enumerate(CONTINENTS):
             owned = ring(bounds[m], *place[m][:3]) if m in PAINTED else bytes(v == i + 1 for v in own)
             lights.append((m, highlight(owned, bounds[m], *place[m][:3])))
