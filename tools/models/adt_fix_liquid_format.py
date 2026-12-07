@@ -7,11 +7,12 @@ cata_adt_to_wotlk.py before it did so).
 The converter took the format from the later client's LiquidObject -> LiquidType -> LiquidMaterial; for Forever's
 Zephras Isle that names format 2 (depth only) over height + depth data. 3.3.5a then draws no water while the server's
 map files (built from the same data) have it: a breath bar on a dry lake bed (Windsong Lake). The format whose size
-matches the data's length (cata_adt_to_wotlk.data_format) is written; nothing moves. Safe to rerun."""
+matches the data's length (cata_adt_to_wotlk.data_format) is written; format 3 (heights, uvs, depths), which 3.3.5a
+lacks, is rewritten as format 0 in its place. Nothing moves. Safe to rerun."""
 import glob, os, struct, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from cata_adt_to_wotlk import data_format, mh2o_offsets  # noqa: E402
+from cata_adt_to_wotlk import data_format, format3_to_0, mh2o_offsets  # noqa: E402
 
 
 def fix(d):
@@ -32,6 +33,9 @@ def fix(d):
             w, h = mh2o[at + 14], mh2o[at + 15]
             data = struct.unpack_from("<I", mh2o, at + 20)[0]
             new = data_format(mh2o, data, w, h, fmt, offs)
+            if new == 3 and data:  # 3.3.5a has no format 3 (heights read as 0): rewrite as format 0
+                format3_to_0(mh2o, data, w, h)
+                new = 0
             if new != fmt:
                 struct.pack_into("<H", mh2o, at + 2, new)
                 changed += 1

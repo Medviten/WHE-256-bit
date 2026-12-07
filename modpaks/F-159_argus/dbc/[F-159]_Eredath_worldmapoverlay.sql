@@ -16,10 +16,10 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 353,
   `offset_x` = 498,
   `offset_y` = 111,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 111,
+  `hit_rect_left` = 498,
+  `hit_rect_bottom` = 464,
+  `hit_rect_right` = 811;
 
 -- Ruins of Oronaar
 DELETE FROM `worldmapoverlay` WHERE `id` = 3869;
@@ -37,10 +37,10 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 310,
   `offset_x` = 278,
   `offset_y` = 284,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 284,
+  `hit_rect_left` = 278,
+  `hit_rect_bottom` = 594,
+  `hit_rect_right` = 543;
 
 -- Azurelight Square
 DELETE FROM `worldmapoverlay` WHERE `id` = 3870;
@@ -58,10 +58,10 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 519,
   `offset_x` = 265,
   `offset_y` = 54,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 54,
+  `hit_rect_left` = 265,
+  `hit_rect_bottom` = 573,
+  `hit_rect_right` = 728;
 
 -- Shadowguard Incursion
 DELETE FROM `worldmapoverlay` WHERE `id` = 3871;
@@ -81,8 +81,8 @@ INSERT INTO `worldmapoverlay` SET
   `offset_y` = 0,
   `hit_rect_top` = 0,
   `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_bottom` = 461,
+  `hit_rect_right` = 498;
 
 -- Triumvirate's End
 DELETE FROM `worldmapoverlay` WHERE `id` = 3872;
@@ -100,10 +100,10 @@ INSERT INTO `worldmapoverlay` SET
   `texture_height` = 264,
   `offset_x` = 410,
   `offset_y` = 375,
-  `hit_rect_top` = 0,
-  `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_top` = 375,
+  `hit_rect_left` = 410,
+  `hit_rect_bottom` = 639,
+  `hit_rect_right` = 694;
 
 -- Arinor Gardens
 DELETE FROM `worldmapoverlay` WHERE `id` = 3873;
@@ -123,5 +123,5 @@ INSERT INTO `worldmapoverlay` SET
   `offset_y` = 0,
   `hit_rect_top` = 0,
   `hit_rect_left` = 0,
-  `hit_rect_bottom` = 0,
-  `hit_rect_right` = 0;
+  `hit_rect_bottom` = 323,
+  `hit_rect_right` = 701;

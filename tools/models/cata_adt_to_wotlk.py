@@ -66,6 +66,14 @@ def data_format(mh2o, data, w, h, fmt, offs=None):
     return next((f for f, size in enumerate(VERTEX_BYTES) if size * n == end - data), fmt)
 
 
+def format3_to_0(mh2o, data, w, h):
+    """Rewrite format 3 vertex data (heights, uvs, depths: 9 bytes a vertex, Cataclysm and later) as format 0 (heights,
+    depths) in place: 3.3.5a's CInstanceVertexData knows only 0-2 and reads 3 as height 0 and depth 0."""
+    n = (w + 1) * (h + 1)
+    heights, depths = bytes(mh2o[data:data + 4 * n]), bytes(mh2o[data + 8 * n:data + 9 * n])
+    mh2o[data:data + 5 * n] = heights + depths
+
+
 class Liquids:
     def __init__(self, cata_dir, stock_dir):
         self.objects = dbc_rows(os.path.join(cata_dir, "LiquidObject.dbc"))      # id, flow dir, speed, type, ...
@@ -95,6 +103,9 @@ class Liquids:
                 # the data's own length decides: the LiquidObject's material can name a format the data isn't in
                 # (Forever's Zephras Isle: format 2, depth only, over height + depth data), which 3.3.5a doesn't draw
                 fmt = data_format(mh2o, data, w, h, fmt, offs)
+                if fmt == 3 and data and data + (w + 1) * (h + 1) * 9 <= size:
+                    format3_to_0(mh2o, data, w, h)
+                    fmt = 0
                 if data and (fmt > 3 or data + (w + 1) * (h + 1) * VERTEX_BYTES[fmt] > size):
                     fmt, data = 2, 0
                 if (ltype, fmt, data) != old:
