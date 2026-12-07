@@ -7,9 +7,9 @@ INSERT INTO `areatrigger_tavern` (`id`, `name`, `faction`) VALUES
 (5905, 'Grim Reaches - Shatterblade Point Inn', 0),
 (5906, 'Grim Reaches - Dun Kithas Inn', 0),
 (5907, 'Gilneas - Shademore Tavern', 0),
-(5910, 'Gillijim\'s Isle - Maul\'ogg Refuge', 0),
-(5911, 'Lapidis Isle - Caelan\'s Rest', 0),
-(5912, 'Tel\'Abim - Tel Co. Basecamp', 0),
+(5910, 'Gillijim''s Isle - Maul''ogg Refuge', 0),
+(5911, 'Lapidis Isle - Caelan''s Rest', 0),
+(5912, 'Tel''Abim - Tel Co. Basecamp', 0),
 (5913, 'Hyjal - Nordanaar Inn', 0),
 (5924, 'Stonetalon Mountains - Bael Hardul Inn', 0),
 (5925, 'Stonetalon Mountains - Powder Town Inn', 0);

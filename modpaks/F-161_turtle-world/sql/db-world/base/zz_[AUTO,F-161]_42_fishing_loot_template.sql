@@ -4,7 +4,7 @@
 DELETE FROM `fishing_loot_template` WHERE `Entry` IN (5121);
 INSERT INTO `fishing_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
 (5121, 6358, 0, 9.6802, 0, 1, 1, 1, 1, 'Oily Blackmouth'),
-(5121, 10096, 0, 0.1155, 0, 1, 1, 1, 1, 'Councillor\'s Cuffs'),
+(5121, 10096, 0, 0.1155, 0, 1, 1, 1, 1, 'Councillor''s Cuffs'),
 (5121, 13443, 0, 0.2889, 0, 1, 1, 1, 1, 'Superior Mana Potion'),
 (5121, 13757, 0, 9.589, 0, 1, 1, 1, 1, 'Lightning Eel'),
 (5121, 13758, 0, 5.4795, 0, 1, 1, 1, 1, 'Raw Redgill'),

@@ -61,7 +61,7 @@ INSERT INTO `pool_template` (`entry`, `max_limit`, `description`) VALUES
 (9109022, 1, 'Small Thorium Vein / Rich Thorium Vein'),
 (9109023, 1, 'Small Thorium Vein / Rich Thorium Vein'),
 (9109024, 1, 'Small Thorium Vein / Rich Thorium Vein'),
-(9109025, 1, 'Tel\'abim Black Lotus'),
+(9109025, 1, 'Tel''abim Black Lotus'),
 (9109026, 90, 'Thorium Veins in Kalimdor Instance 17'),
 (9110001, 1, 'Small Thorium Vein / Rich Thorium Vein'),
 (9110002, 1, 'Small Thorium Vein / Rich Thorium Vein'),

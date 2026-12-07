@@ -182,7 +182,7 @@ def val(v):
     if isinstance(v, str):
         if v.startswith("@") or v.startswith("("):   # config variables / expressions
             return v
-        return "'" + v.replace("\\", "\\\\").replace("'", "\\'").replace("\n", "\\n").replace("\r", "\\r") + "'"
+        return "'" + v.replace("\\", "\\\\").replace("'", "''").replace("\n", "\\n").replace("\r", "\\r") + "'"
     if isinstance(v, float):
         return repr(float("%.7g" % v)) if v == v else "0"
     return str(v)
