@@ -177,8 +177,8 @@ def meta(table):
 
 # ---- SQL -----------------------------------------------------------------------------------------------------------
 def val(v):
-    if v is None:
-        return "NULL"
+    if v is None:   # columns Turtle's partial INSERTs left out: the column's default, as MySQL gave them there
+        return "DEFAULT"
     if isinstance(v, str):
         if v.startswith("@") or v.startswith("("):   # config variables / expressions
             return v
