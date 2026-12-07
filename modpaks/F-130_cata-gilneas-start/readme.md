@@ -14,7 +14,7 @@
 
 ### Worgen racials
 As in Cataclysm, Worgen other than Death Knights start as humans and earn their racials in Gilneas. `dbc/[F-130]_worgen_racials.sql` leaves F-024's racial skill line rows (Viciousness, Aberration, Flayer, Darkflight, Two Forms) to Death Knights, and the core patch:
-- keeps Human Form (F-024's 68995, with F-063 the altered form aura for both genders, so the player looks like their own character; without F-063 the gendered transforms 68995 / 110020) on them until "Last Stand" (14222) is rewarded
+- keeps Human Form (`@SpellHumanFormMale`, 14999010: with F-063 the altered form aura for both genders, so the player looks like their own character; without F-063 the gendered transforms 14999010 / 110020) on them until "Last Stand" (14222) is rewarded
 - on that reward, whose cutscene turns them, removes it and teaches the four racials
 - teaches Two Forms through "Neither Human Nor Beast" (24593, its 72829 forcecasts 72857 Learn Two Forms)
 - turns a Worgen found outside Gilneas without Last Stand (a bot, or a character from before the zone) there, and teaches Two Forms too
