@@ -17,7 +17,8 @@ and nothing else.
 - Custom ones, "Explore <zone>" over all the zone's overlays, for the zones retail never had one for: Gilneas, the Lost
   Isles, Kezan, Tol Barad (F-010), the Wandering Isle (F-134), Exile's Reach (F-137), Zephras Isle (F-157) and the
   Isle of Thunder (F-158); ids from ACHIEVEMENT_BASE, criteria named after the overlays' areas.
-- Criteria ids from CRITERIA_BASE (retail's clash with other modpaks'); retail's Exploration subcategories the
+- Criteria ids that never move: RETAIL_CRITERIA + retail's criteria id (retail's own clash with other modpaks'), a
+  custom achievement's id * 100 + position; retail's Exploration subcategories the
   achievements use (Cataclysm, Pandaria, Draenor, Legion, ...) under stock's Exploration (97); icons: stock's SpellIcon row where stock has the
   icon, else a row with retail's file id (WHE's convention) and the BLP in WHE-common's patch-A.MPQ/Interface/Icons.
 
@@ -36,7 +37,9 @@ MODPAKS = os.path.join(HERE, "..", "..", "modpaks")
 STOCK = os.path.join(HERE, "..", "..", "..", "References", "original-client-dbc")
 LISTFILE = "D:/wow-scratch/listfile/community-listfile.csv"
 ACHIEVEMENT_BASE = 16100
-CRITERIA_BASE = 161000
+# criteria ids stay put when achievements are added (players' progress is kept by criteria id): retail's own criteria
+# id plus RETAIL_CRITERIA; a custom achievement's are its id * 100 + its position (1610001...)
+RETAIL_CRITERIA = 1000000
 FLAGS = 16712190                 # enUS string present
 EXPLORATION = 97                 # stock's Exploration category
 # metas whose zones a modpak lacks, with the zone achievements they need here instead
@@ -164,7 +167,7 @@ def main():
 
     files = collections.defaultdict(lambda: collections.defaultdict(list))   # modpak -> table -> blocks
     used_categories, icons = collections.defaultdict(set), collections.defaultdict(dict)
-    next_crit = [CRITERIA_BASE]
+    used_crits = []
     order = collections.Counter()
     missing = []
 
@@ -175,9 +178,8 @@ def main():
             "desc_enus": desc, "desc_flags": FLAGS, "category": category, "points": points,
             "order_in_category": order[category], "flags": 0, "spell_icon": icon[0], "reward_enus": "",
             "reward_flags": FLAGS, "min_criteria_demand": 0, "linked_achievement": 0}, comment))
-        for k, (ctype, asset, text) in enumerate(crits):
-            cid = next_crit[0]
-            next_crit[0] += 1
+        for k, (ctype, asset, text, cid) in enumerate(crits):
+            used_crits.append(cid)
             files[mod]["achievement_criteria"].append(block("achievement_criteria", {
                 "id": cid, "achievement_id": aid, "type": ctype, "req_asset_id": asset, "req_asset_count": 0,
                 "start_event": 0, "start_asset_id": 0, "fail_event": 0, "fail_asset_id": 0, "desc_enus": text,
@@ -212,7 +214,7 @@ def main():
         for c, text in lv:
             o = int(c["Asset"])
             if o in overlays and overlays[o][0] == mod:
-                crits.append((43, o, text or names.get(overlays[o][2][0], "")))
+                crits.append((43, o, text or names.get(overlays[o][2][0], ""), RETAIL_CRITERIA + int(c["ID"])))
             else:
                 missing.append("%s: overlay %s (%s)" % (r["Title_lang"], o, text))
         achievement(mod, int(r["ID"]), r["Title_lang"], r["Description_lang"], int(r["Category"]), int(r["Points"]),
@@ -229,8 +231,9 @@ def main():
                     r["Title_lang"], sum(n not in zones for n in need), len(need)))
             continue
         mod = collections.Counter(zones[n] for n in need).most_common(1)[0][0]
+        own = {int(c["Asset"]): RETAIL_CRITERIA + int(c["ID"]) for c, _ in lv}
         achievement(mod, int(r["ID"]), r["Title_lang"], r["Description_lang"], int(r["Category"]), int(r["Points"]),
-                    icon_of(r), [(8, n, ach[str(n)]["Title_lang"]) for n in need],
+                    icon_of(r), [(8, n, ach[str(n)]["Title_lang"], own.get(n) or RETAIL_CRITERIA + 900000 + n) for n in need],
                     "retail %s%s" % (r["ID"], " (only the zones the modpaks have)" if int(r["ID"]) in METAS else ""))
     for k, (mod, zone, maps, category, icon) in enumerate(CUSTOM):
         ids = sorted({wma[m][1] for m in maps if m in wma})
@@ -242,7 +245,8 @@ def main():
                 ovs.append(o)
         if not ovs:
             sys.exit("no overlays for %s (%s)" % (zone, maps))
-        crits = [(43, o, names.get(overlays[o][2][0], "Overlay %d" % o)) for o in ovs]
+        crits = [(43, o, names.get(overlays[o][2][0], "Overlay %d" % o), (ACHIEVEMENT_BASE + k) * 100 + n + 1)
+                 for n, o in enumerate(ovs)]
         achievement(mod, ACHIEVEMENT_BASE + k, "Explore " + zone[0].upper() + zone[1:],
                     "Explore %s, revealing the covered areas of the world map." % zone, category, 10, icon_ref(icon),
                     crits, "custom: %d overlays of %s" % (len(ovs), ", ".join(maps)))
@@ -282,7 +286,8 @@ def main():
         print("%s: %d achievements, %d criteria, categories %s, %d icons" % (
             mod, len(files[mod]["achievement"]), len(files[mod]["achievement_criteria"]),
             sorted(used_categories[mod]), len(sic)))
-    print("criteria %d-%d; %d icon BLPs fetched" % (CRITERIA_BASE, next_crit[0] - 1, fetched))
+    assert len(used_crits) == len(set(used_crits)), "criteria ids repeat"
+    print("%d criteria; %d icon BLPs fetched" % (len(used_crits), fetched))
     if missing:
         print("retail criteria left out (no modpak has the overlay) (%d): %s" % (len(missing), "; ".join(missing)))
 
