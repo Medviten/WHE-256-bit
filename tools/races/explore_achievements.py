@@ -3,20 +3,22 @@
 
   python -I -X utf8 explore_achievements.py CSV_DIR [--version 12.1.5.70961] [--common D:/GitHub/WHE-common]
 
-CSV_DIR holds wago.tools' Achievement, Criteria and CriteriaTree exports of --version (<table>-<version>.csv). An
+CSV_DIR holds wago.tools' Achievement, Achievement_Category, AreaTable, Criteria and CriteriaTree exports of --version (<table>-<version>.csv). An
 exploration criterion is "explore this WorldMapOverlay" (type 43) in 3.3.5a as in retail: the server counts it when the
 player has explored one of the overlay's areas, so a zone needs its overlays (the modpaks port them with retail's ids)
 and nothing else.
 
-- Retail's own, where retail has one and the modpak has the overlays: Vashj'ir, Hyjal, Uldum, Twilight Highlands
-  (F-010) with Explore Cataclysm (Deepholm, which no modpak has, left out of it), the seven Pandaria zones with
-  Explore Pandaria (F-133), Argus (F-159), Nazjatar (F-160). Retail's ids, names, descriptions, points, icons and
-  criterion texts; criteria whose overlay no modpak has are left out (listed).
+- Retail's own: every "Explore ..." achievement under retail's Exploration category (not stock's own ids, not the
+  Remix copies) whose overlays a modpak has, in that modpak, with retail's id, name, description, points, icon and
+  criterion texts (criteria whose overlay isn't ported are left out, listed): the Cataclysm zones (F-010), Pandaria
+  (F-133), F-149's Draenor, Broken Isles, Kul Tiras, Zandalar, Dragon Isles and Khaz Algar zones (their overlays from
+  tools/models/retail_zone_overlays.py), Argus (F-159), Nazjatar (F-160). Metas ("Explore Pandaria") come along when
+  all their zones do; METAS lists the ones ported without a zone no modpak has (Explore Cataclysm, no Deepholm).
 - Custom ones, "Explore <zone>" over all the zone's overlays, for the zones retail never had one for: Gilneas, the Lost
   Isles, Kezan, Tol Barad (F-010), the Wandering Isle (F-134), Exile's Reach (F-137), Zephras Isle (F-157) and the
   Isle of Thunder (F-158); ids from ACHIEVEMENT_BASE, criteria named after the overlays' areas.
-- Criteria ids from CRITERIA_BASE (retail's clash with other modpaks'); retail's Exploration categories (Cataclysm,
-  Pandaria, Legion, Battle for Azeroth) under stock's Exploration (97); icons: stock's SpellIcon row where stock has the
+- Criteria ids from CRITERIA_BASE (retail's clash with other modpaks'); retail's Exploration subcategories the
+  achievements use (Cataclysm, Pandaria, Draenor, Legion, ...) under stock's Exploration (97); icons: stock's SpellIcon row where stock has the
   icon, else a row with retail's file id (WHE's convention) and the BLP in WHE-common's patch-A.MPQ/Interface/Icons.
 
 Writes each owning modpak's dbc/[TAG]_explore_<table>.sql (achievement, achievement_criteria, achievement_category,
@@ -37,13 +39,8 @@ ACHIEVEMENT_BASE = 16100
 CRITERIA_BASE = 161000
 FLAGS = 16712190                 # enUS string present
 EXPLORATION = 97                 # stock's Exploration category
-CATEGORIES = {15069: "Cataclysm", 15113: "Pandaria", 15257: "Legion", 15298: "Battle for Azeroth"}
-# (modpak, retail achievement id) ported as they are; metas name the zone achievements they need
-RETAIL = [("F-010_patch-open-azeroth", a) for a in (4825, 4863, 4865, 4866)] + \
-         [("F-133_mop-pandaria", a) for a in (6351, 6969, 6975, 6976, 6977, 6978, 6979)] + \
-         [("F-159_argus", 12069), ("F-160_nazjatar", 13712)]
-METAS = [("F-010_patch-open-azeroth", 4868, (4825, 4863, 4865, 4866)),            # Explore Cataclysm (no Deepholm)
-         ("F-133_mop-pandaria", 6974, (6351, 6969, 6975, 6976, 6977, 6978, 6979))]  # Explore Pandaria
+# metas whose zones a modpak lacks, with the zone achievements they need here instead
+METAS = {4868: (4825, 4863, 4865, 4866)}       # Explore Cataclysm without Deepholm
 # custom: (modpak, name, WorldMapArea names, category, icon: a stock SpellIcon's or a retail file's name)
 CUSTOM = [
     ("F-010_patch-open-azeroth", "Gilneas", ["Gilneas"], 15069, "achievement_zone_gilneas_01"),
@@ -151,6 +148,7 @@ def main():
         return file_of[n], n
 
     ach = {r["ID"]: r for r in csv_rows(a.csv_dir, "Achievement", a.version)}
+    cats = {r["ID"]: r for r in csv_rows(a.csv_dir, "Achievement_Category", a.version)}
     crit = {r["ID"]: r for r in csv_rows(a.csv_dir, "Criteria", a.version)}
     tree = collections.defaultdict(list)
     for r in csv_rows(a.csv_dir, "CriteriaTree", a.version):
@@ -185,30 +183,55 @@ def main():
                 "start_event": 0, "start_asset_id": 0, "fail_event": 0, "fail_asset_id": 0, "desc_enus": text,
                 "desc_flags": FLAGS, "flags": 0, "timer_start_event": 0, "timer_asset_id": 0, "timer_limit": 0,
                 "ui_order": k + 1}, "%s: %s" % (name, text)))
-        if category in CATEGORIES:
+        if category != EXPLORATION:
             used_categories[mod].add(category)
         if icon[0] not in stock_icons:
             if not icon[1]:
                 sys.exit("icon file %d has no listfile name" % icon[0])
             icons[mod][icon[0]] = icon[1]
 
-    for mod, aid in RETAIL:
-        r = ach[str(aid)]
+    # retail's Explore achievements under Exploration (not the Remix copies elsewhere), not stock's own ids (F-153's
+    # Cataclysm-era overlays would otherwise remake stock's old-world ones)
+    stock_ach = {r[0] for r in c406.Dbc(os.path.join(STOCK, "Achievement.dbc")).records}
+    exploration = sorted((r for r in ach.values() if int(r["ID"]) not in stock_ach and (
+        r["Category"] == str(EXPLORATION) or cats.get(r["Category"], {}).get("Parent") == str(EXPLORATION))),
+        key=lambda r: int(r["ID"]))
+    explore = [r for r in exploration if r["Title_lang"].startswith("Explore ")]
+    # the metas are named "<Expansion> Explorer" ("Pandaria Explorer"): any of Exploration's whose criteria are achievements
+    icon_of = lambda r: (int(r["IconFileID"]), name_of.get(int(r["IconFileID"])))
+    zones = {}                                      # retail zone achievement -> its modpak
+    for r in explore:
+        lv = leaves(r["Criteria_tree"])
+        if not lv or any(c["Type"] != "43" for c, _ in lv):
+            continue
+        have = [(c, t) for c, t in lv if int(c["Asset"]) in overlays]
+        if not have:
+            continue
+        mod = collections.Counter(overlays[int(c["Asset"])][0] for c, _ in have).most_common(1)[0][0]
         crits = []
-        for c, text in leaves(r["Criteria_tree"]):
+        for c, text in lv:
             o = int(c["Asset"])
-            if c["Type"] != "43" or o not in overlays:
+            if o in overlays and overlays[o][0] == mod:
+                crits.append((43, o, text or names.get(overlays[o][2][0], "")))
+            else:
                 missing.append("%s: overlay %s (%s)" % (r["Title_lang"], o, text))
-                continue
-            crits.append((43, o, text or names.get(overlays[o][2][0], "")))
-        achievement(mod, aid, r["Title_lang"], r["Description_lang"], int(r["Category"]), int(r["Points"]),
-                    (int(r["IconFileID"]), name_of.get(int(r["IconFileID"]))), crits, "retail %d" % aid)
-    for mod, aid, need in METAS:
-        r = ach[str(aid)]
-        crits = [(8, n, ach[str(n)]["Title_lang"]) for n in need]
-        achievement(mod, aid, r["Title_lang"], r["Description_lang"], int(r["Category"]), int(r["Points"]),
-                    (int(r["IconFileID"]), name_of.get(int(r["IconFileID"]))), crits,
-                    "retail %d (only the zones the modpaks have)" % aid)
+        achievement(mod, int(r["ID"]), r["Title_lang"], r["Description_lang"], int(r["Category"]), int(r["Points"]),
+                    icon_of(r), crits, "retail %s" % r["ID"])
+        zones[int(r["ID"])] = mod
+    for r in exploration:                           # the metas: every zone they need is ported
+        lv = leaves(r["Criteria_tree"])
+        if not lv or any(c["Type"] != "8" for c, _ in lv):
+            continue
+        need = METAS.get(int(r["ID"])) or [int(c["Asset"]) for c, _ in lv]
+        if not all(n in zones for n in need):
+            if any(n in zones for n in need):
+                missing.append("%s: meta left out, %d of its %d zones aren't ported" % (
+                    r["Title_lang"], sum(n not in zones for n in need), len(need)))
+            continue
+        mod = collections.Counter(zones[n] for n in need).most_common(1)[0][0]
+        achievement(mod, int(r["ID"]), r["Title_lang"], r["Description_lang"], int(r["Category"]), int(r["Points"]),
+                    icon_of(r), [(8, n, ach[str(n)]["Title_lang"]) for n in need],
+                    "retail %s%s" % (r["ID"], " (only the zones the modpaks have)" if int(r["ID"]) in METAS else ""))
     for k, (mod, zone, maps, category, icon) in enumerate(CUSTOM):
         ids = sorted({wma[m][1] for m in maps if m in wma})
         ovs, seen = [], set()
@@ -245,11 +268,12 @@ def main():
         dbc = os.path.join(MODPAKS, mod, "dbc")
         for old in glob.glob(os.path.join(dbc, "[[]%s]_explore_*.sql" % tag)):
             os.remove(old)
-        cats = [block("achievement_category", {"id": c, "parent_id": EXPLORATION, "name_enus": CATEGORIES[c],
-                                               "name_flags": FLAGS, "ui_order": 5 + sorted(CATEGORIES).index(c)},
-                      "retail's Exploration category %d" % c) for c in sorted(used_categories[mod])]
+        cats_sql = [block("achievement_category", {"id": c, "parent_id": EXPLORATION,
+                                                   "name_enus": cats[str(c)]["Name_lang"], "name_flags": FLAGS,
+                                                   "ui_order": int(cats[str(c)]["Ui_order"])},
+                          "retail's Exploration category %d" % c) for c in sorted(used_categories[mod])]
         sic = [block("spellicon", {"id": f, "name": "Interface\\Icons\\" + n}, n) for f, n in sorted(icons[mod].items())]
-        for table, blocks in (("achievement_category", cats), ("spellicon", sic),
+        for table, blocks in (("achievement_category", cats_sql), ("spellicon", sic),
                               ("achievement", files[mod]["achievement"]),
                               ("achievement_criteria", files[mod]["achievement_criteria"])):
             if blocks:

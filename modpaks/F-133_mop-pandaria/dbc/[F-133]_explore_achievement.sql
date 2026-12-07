@@ -147,7 +147,7 @@ INSERT INTO `achievement` SET
   `min_criteria_demand` = 0,
   `linked_achievement` = 0;
 
--- retail 6974 (only the zones the modpaks have)
+-- retail 6974
 DELETE FROM `achievement` WHERE `id` = 6974;
 INSERT INTO `achievement` SET
   `id` = 6974,

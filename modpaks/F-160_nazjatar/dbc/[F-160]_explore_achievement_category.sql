@@ -7,4 +7,4 @@ INSERT INTO `achievement_category` SET
   `parent_id` = 97,
   `name_enus` = 'Battle for Azeroth',
   `name_flags` = 16712190,
-  `ui_order` = 8;
+  `ui_order` = 9;

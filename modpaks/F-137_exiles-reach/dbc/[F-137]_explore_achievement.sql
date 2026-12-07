@@ -13,7 +13,7 @@ INSERT INTO `achievement` SET
   `desc_flags` = 16712190,
   `category` = 97,
   `points` = 10,
-  `order_in_category` = 3,
+  `order_in_category` = 8,
   `flags` = 0,
   `spell_icon` = 2578,
   `reward_enus` = '',

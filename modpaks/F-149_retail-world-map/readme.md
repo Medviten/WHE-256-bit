@@ -18,6 +18,9 @@
 - Khaz Algar's underground (map 2601: the Ringing Deeps, Hallowfall, Azj-Kahet) has its own continent map (retail's
   Khaz Algar art, its zones clickable) but isn't on the World map, like Draenor: it shows while you're there. Retail
   draws Khaz Algar's surface and underground on one map; the 3.3.5 client has one map per continent
+- The zone maps' explored areas: retail's overlays (WorldMapOverlay with retail's ids, `[F-149]_<Zone>_worldmapoverlay.sql`)
+  for 31 zones, so the map fog lifts as zones are explored; and retail's exploration achievements for them, with Draenor,
+  Broken Isles, Battle for Azeroth, Dragon Isles and Khaz Algar Explorer (`[F-149]_explore_*.sql`)
 - Any other retail islands on the art are only drawn: they have no terrain here
 
 ### Setup
@@ -53,4 +56,8 @@ git apply --ignore-space-change --ignore-whitespace retail-cosmic-map.patch
   `patch-OA-maps.MPQ`, extracted for the script's `--oa-world`), moved and scaled from F-010's placement to retail's.
   Their labels come along at that scale: smaller than retail's, the Eastern Kingdoms' most
 - Draenor's button finds its continent by the map name "Draenor" (its continent index depends on the realm's modpaks)
+- Overlays: `tools/models/retail_zone_overlays.py <csv dir>` runs retail_map_overlays.py on every zone map here against
+  its own WorldMapArea row; the BfA-and-later zones' art and overlays are scaled from retail's 3840 x 2560. Tol Dagor,
+  Amirdrassil and Ashran have none in retail; hover-only overlays (no texture) are left out. Achievements:
+  `tools/races/explore_achievements.py <csv dir>` (writes every modpak's exploration achievements)
 - Not ported to the 32-bit flavour

@@ -128,14 +128,34 @@ def decode(path):
         px = bytearray(b[off:off + w * h * 4])
         px[0::4], px[2::4] = px[2::4], px[0::4]
         return w, h, px
-    if b[8] == 2 and b[10] == 0 and b[9]:              # DXT1 with 1-bit alpha: read_dxt wants 0 for 8-byte blocks
-        tmp = path + ".dxt1.tmp"
-        open(tmp, "wb").write(b[:9] + b"\0" + b[10:])
-        try:
-            return read_dxt(tmp)
-        finally:
-            os.remove(tmp)
+    if b[8] == 2 and b[10] == 0 and b[9]:              # DXT1 with 1-bit alpha (read_dxt would make it opaque)
+        w, h = struct.unpack_from("<II", b, 12)
+        return w, h, dxt1_alpha(b[struct.unpack_from("<I", b, 20)[0]:], w, h)
     return read_dxt(path) or read_pal(path)
+
+
+def dxt1_alpha(data, w, h):
+    """RGBA of a DXT1 image whose 3-colour blocks (c0 <= c1) mark index 3 transparent: retail's overlay pieces store
+    their empty parts so, which decoded as opaque DXT1 came out as black rectangles over the map."""
+    px = bytearray(w * h * 4)
+    expand = lambda c: ((c >> 11) * 255 // 31, ((c >> 5) & 63) * 255 // 63, (c & 31) * 255 // 31)
+    k = 0
+    for by in range(0, h, 4):
+        for bx in range(0, w, 4):
+            c0, c1, bits = struct.unpack_from("<HHI", data, k)
+            k += 8
+            a, b = expand(c0), expand(c1)
+            if c0 > c1:
+                pal = [a + (255,), b + (255,), tuple((2 * x + y) // 3 for x, y in zip(a, b)) + (255,),
+                       tuple((x + 2 * y) // 3 for x, y in zip(a, b)) + (255,)]
+            else:
+                pal = [a + (255,), b + (255,), tuple((x + y) // 2 for x, y in zip(a, b)) + (255,), (0, 0, 0, 0)]
+            for n in range(16):
+                x, y = bx + n % 4, by + n // 4
+                if x < w and y < h:
+                    o = (y * w + x) * 4
+                    px[o:o + 4] = bytes(pal[(bits >> (2 * n)) & 3])
+    return px
 
 
 def art_image(rows, ui_map, cache, build):

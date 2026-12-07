@@ -1621,9 +1621,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 27;
 
 -- Cataclysm Explorer: Explore Vashj'ir
-DELETE FROM `achievement_criteria` WHERE `id` = 161209;
+DELETE FROM `achievement_criteria` WHERE `id` = 161550;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161209,
+  `id` = 161550,
   `achievement_id` = 4868,
   `type` = 8,
   `req_asset_id` = 4825,
@@ -1641,9 +1641,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 1;
 
 -- Cataclysm Explorer: Explore Hyjal
-DELETE FROM `achievement_criteria` WHERE `id` = 161210;
+DELETE FROM `achievement_criteria` WHERE `id` = 161551;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161210,
+  `id` = 161551,
   `achievement_id` = 4868,
   `type` = 8,
   `req_asset_id` = 4863,
@@ -1661,9 +1661,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 2;
 
 -- Cataclysm Explorer: Explore Uldum
-DELETE FROM `achievement_criteria` WHERE `id` = 161211;
+DELETE FROM `achievement_criteria` WHERE `id` = 161552;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161211,
+  `id` = 161552,
   `achievement_id` = 4868,
   `type` = 8,
   `req_asset_id` = 4865,
@@ -1681,9 +1681,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 3;
 
 -- Cataclysm Explorer: Explore Twilight Highlands
-DELETE FROM `achievement_criteria` WHERE `id` = 161212;
+DELETE FROM `achievement_criteria` WHERE `id` = 161553;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161212,
+  `id` = 161553,
   `achievement_id` = 4868,
   `type` = 8,
   `req_asset_id` = 4866,
@@ -1701,9 +1701,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 4;
 
 -- Explore Gilneas: Crowley Orchard
-DELETE FROM `achievement_criteria` WHERE `id` = 161220;
+DELETE FROM `achievement_criteria` WHERE `id` = 161586;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161220,
+  `id` = 161586,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2776,
@@ -1721,9 +1721,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 1;
 
 -- Explore Gilneas: Duskhaven
-DELETE FROM `achievement_criteria` WHERE `id` = 161221;
+DELETE FROM `achievement_criteria` WHERE `id` = 161587;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161221,
+  `id` = 161587,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2777,
@@ -1741,9 +1741,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 2;
 
 -- Explore Gilneas: Emberstone Mine
-DELETE FROM `achievement_criteria` WHERE `id` = 161222;
+DELETE FROM `achievement_criteria` WHERE `id` = 161588;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161222,
+  `id` = 161588,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2778,
@@ -1761,9 +1761,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 3;
 
 -- Explore Gilneas: Greymane Manor
-DELETE FROM `achievement_criteria` WHERE `id` = 161223;
+DELETE FROM `achievement_criteria` WHERE `id` = 161589;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161223,
+  `id` = 161589,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2779,
@@ -1781,9 +1781,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 4;
 
 -- Explore Gilneas: Hammond Farmstead
-DELETE FROM `achievement_criteria` WHERE `id` = 161224;
+DELETE FROM `achievement_criteria` WHERE `id` = 161590;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161224,
+  `id` = 161590,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2780,
@@ -1801,9 +1801,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 5;
 
 -- Explore Gilneas: Hayward Fishery
-DELETE FROM `achievement_criteria` WHERE `id` = 161225;
+DELETE FROM `achievement_criteria` WHERE `id` = 161591;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161225,
+  `id` = 161591,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2781,
@@ -1821,9 +1821,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 6;
 
 -- Explore Gilneas: Keel Harbor
-DELETE FROM `achievement_criteria` WHERE `id` = 161226;
+DELETE FROM `achievement_criteria` WHERE `id` = 161592;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161226,
+  `id` = 161592,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2782,
@@ -1841,9 +1841,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 7;
 
 -- Explore Gilneas: Koroth's Den
-DELETE FROM `achievement_criteria` WHERE `id` = 161227;
+DELETE FROM `achievement_criteria` WHERE `id` = 161593;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161227,
+  `id` = 161593,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2783,
@@ -1861,9 +1861,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 8;
 
 -- Explore Gilneas: Northern Headlands
-DELETE FROM `achievement_criteria` WHERE `id` = 161228;
+DELETE FROM `achievement_criteria` WHERE `id` = 161594;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161228,
+  `id` = 161594,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2784,
@@ -1881,9 +1881,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 9;
 
 -- Explore Gilneas: Northgate Woods
-DELETE FROM `achievement_criteria` WHERE `id` = 161229;
+DELETE FROM `achievement_criteria` WHERE `id` = 161595;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161229,
+  `id` = 161595,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2785,
@@ -1901,9 +1901,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 10;
 
 -- Explore Gilneas: Stormglen Village
-DELETE FROM `achievement_criteria` WHERE `id` = 161230;
+DELETE FROM `achievement_criteria` WHERE `id` = 161596;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161230,
+  `id` = 161596,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2786,
@@ -1921,9 +1921,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 11;
 
 -- Explore Gilneas: Tempest's Reach
-DELETE FROM `achievement_criteria` WHERE `id` = 161231;
+DELETE FROM `achievement_criteria` WHERE `id` = 161597;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161231,
+  `id` = 161597,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2787,
@@ -1941,9 +1941,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 12;
 
 -- Explore Gilneas: The Blackwald
-DELETE FROM `achievement_criteria` WHERE `id` = 161232;
+DELETE FROM `achievement_criteria` WHERE `id` = 161598;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161232,
+  `id` = 161598,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2788,
@@ -1961,9 +1961,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 13;
 
 -- Explore Gilneas: The Headlands
-DELETE FROM `achievement_criteria` WHERE `id` = 161233;
+DELETE FROM `achievement_criteria` WHERE `id` = 161599;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161233,
+  `id` = 161599,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 2789,
@@ -1981,9 +1981,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 14;
 
 -- Explore Gilneas: Gilneas City
-DELETE FROM `achievement_criteria` WHERE `id` = 161234;
+DELETE FROM `achievement_criteria` WHERE `id` = 161600;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161234,
+  `id` = 161600,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 3028,
@@ -2001,9 +2001,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 15;
 
 -- Explore Gilneas: Aderic's Repose
-DELETE FROM `achievement_criteria` WHERE `id` = 161235;
+DELETE FROM `achievement_criteria` WHERE `id` = 161601;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161235,
+  `id` = 161601,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 3214,
@@ -2021,9 +2021,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 16;
 
 -- Explore Gilneas: Allen Farmstead
-DELETE FROM `achievement_criteria` WHERE `id` = 161236;
+DELETE FROM `achievement_criteria` WHERE `id` = 161602;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161236,
+  `id` = 161602,
   `achievement_id` = 16100,
   `type` = 43,
   `req_asset_id` = 3215,
@@ -2041,9 +2041,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 17;
 
 -- Explore The Lost Isles: Alliance Beachhead
-DELETE FROM `achievement_criteria` WHERE `id` = 161237;
+DELETE FROM `achievement_criteria` WHERE `id` = 161603;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161237,
+  `id` = 161603,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2827,
@@ -2061,9 +2061,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 1;
 
 -- Explore The Lost Isles: Bilgewater Lumber Yard
-DELETE FROM `achievement_criteria` WHERE `id` = 161238;
+DELETE FROM `achievement_criteria` WHERE `id` = 161604;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161238,
+  `id` = 161604,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2828,
@@ -2081,9 +2081,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 2;
 
 -- Explore The Lost Isles: Gallywix Docks
-DELETE FROM `achievement_criteria` WHERE `id` = 161239;
+DELETE FROM `achievement_criteria` WHERE `id` = 161605;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161239,
+  `id` = 161605,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2829,
@@ -2101,9 +2101,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 3;
 
 -- Explore The Lost Isles: Horde Base Camp
-DELETE FROM `achievement_criteria` WHERE `id` = 161240;
+DELETE FROM `achievement_criteria` WHERE `id` = 161606;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161240,
+  `id` = 161606,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2830,
@@ -2121,9 +2121,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 4;
 
 -- Explore The Lost Isles: KTC Oil Platform
-DELETE FROM `achievement_criteria` WHERE `id` = 161241;
+DELETE FROM `achievement_criteria` WHERE `id` = 161607;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161241,
+  `id` = 161607,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2831,
@@ -2141,9 +2141,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 5;
 
 -- Explore The Lost Isles: Landing Site
-DELETE FROM `achievement_criteria` WHERE `id` = 161242;
+DELETE FROM `achievement_criteria` WHERE `id` = 161608;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161242,
+  `id` = 161608,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2832,
@@ -2161,9 +2161,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 6;
 
 -- Explore The Lost Isles: Oomlot Village
-DELETE FROM `achievement_criteria` WHERE `id` = 161243;
+DELETE FROM `achievement_criteria` WHERE `id` = 161609;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161243,
+  `id` = 161609,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2834,
@@ -2181,9 +2181,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 7;
 
 -- Explore The Lost Isles: Oostan
-DELETE FROM `achievement_criteria` WHERE `id` = 161244;
+DELETE FROM `achievement_criteria` WHERE `id` = 161610;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161244,
+  `id` = 161610,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2835,
@@ -2201,9 +2201,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 8;
 
 -- Explore The Lost Isles: Raptor Rise
-DELETE FROM `achievement_criteria` WHERE `id` = 161245;
+DELETE FROM `achievement_criteria` WHERE `id` = 161611;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161245,
+  `id` = 161611,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2836,
@@ -2221,9 +2221,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 9;
 
 -- Explore The Lost Isles: Ruins of Vashj'elan
-DELETE FROM `achievement_criteria` WHERE `id` = 161246;
+DELETE FROM `achievement_criteria` WHERE `id` = 161612;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161246,
+  `id` = 161612,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2837,
@@ -2241,9 +2241,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 10;
 
 -- Explore The Lost Isles: Scorched Gully
-DELETE FROM `achievement_criteria` WHERE `id` = 161247;
+DELETE FROM `achievement_criteria` WHERE `id` = 161613;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161247,
+  `id` = 161613,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2838,
@@ -2261,9 +2261,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 11;
 
 -- Explore The Lost Isles: Shipwreck Shore
-DELETE FROM `achievement_criteria` WHERE `id` = 161248;
+DELETE FROM `achievement_criteria` WHERE `id` = 161614;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161248,
+  `id` = 161614,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2839,
@@ -2281,9 +2281,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 12;
 
 -- Explore The Lost Isles: Sky Falls
-DELETE FROM `achievement_criteria` WHERE `id` = 161249;
+DELETE FROM `achievement_criteria` WHERE `id` = 161615;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161249,
+  `id` = 161615,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2840,
@@ -2301,9 +2301,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 13;
 
 -- Explore The Lost Isles: The Savage Glen
-DELETE FROM `achievement_criteria` WHERE `id` = 161250;
+DELETE FROM `achievement_criteria` WHERE `id` = 161616;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161250,
+  `id` = 161616,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2841,
@@ -2321,9 +2321,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 14;
 
 -- Explore The Lost Isles: The Slave Pits
-DELETE FROM `achievement_criteria` WHERE `id` = 161251;
+DELETE FROM `achievement_criteria` WHERE `id` = 161617;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161251,
+  `id` = 161617,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2842,
@@ -2341,9 +2341,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 15;
 
 -- Explore The Lost Isles: Warchief's Lookout
-DELETE FROM `achievement_criteria` WHERE `id` = 161252;
+DELETE FROM `achievement_criteria` WHERE `id` = 161618;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161252,
+  `id` = 161618,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 2843,
@@ -2361,9 +2361,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 16;
 
 -- Explore The Lost Isles: Volcanoth's Lair
-DELETE FROM `achievement_criteria` WHERE `id` = 161253;
+DELETE FROM `achievement_criteria` WHERE `id` = 161619;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161253,
+  `id` = 161619,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 3003,
@@ -2381,9 +2381,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 17;
 
 -- Explore The Lost Isles: Wild Overlook
-DELETE FROM `achievement_criteria` WHERE `id` = 161254;
+DELETE FROM `achievement_criteria` WHERE `id` = 161620;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161254,
+  `id` = 161620,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 3218,
@@ -2401,9 +2401,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 18;
 
 -- Explore The Lost Isles: Gallywix Labor Mine
-DELETE FROM `achievement_criteria` WHERE `id` = 161255;
+DELETE FROM `achievement_criteria` WHERE `id` = 161621;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161255,
+  `id` = 161621,
   `achievement_id` = 16101,
   `type` = 43,
   `req_asset_id` = 3219,
@@ -2421,9 +2421,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 19;
 
 -- Explore Kezan: Bilgewater Port
-DELETE FROM `achievement_criteria` WHERE `id` = 161256;
+DELETE FROM `achievement_criteria` WHERE `id` = 161622;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161256,
+  `id` = 161622,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2818,
@@ -2441,9 +2441,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 1;
 
 -- Explore Kezan: Drudgetown
-DELETE FROM `achievement_criteria` WHERE `id` = 161257;
+DELETE FROM `achievement_criteria` WHERE `id` = 161623;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161257,
+  `id` = 161623,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2819,
@@ -2461,9 +2461,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 2;
 
 -- Explore Kezan: First Bank of Kezan
-DELETE FROM `achievement_criteria` WHERE `id` = 161258;
+DELETE FROM `achievement_criteria` WHERE `id` = 161624;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161258,
+  `id` = 161624,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2820,
@@ -2481,9 +2481,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 3;
 
 -- Explore Kezan: Gallywix's Villa
-DELETE FROM `achievement_criteria` WHERE `id` = 161259;
+DELETE FROM `achievement_criteria` WHERE `id` = 161625;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161259,
+  `id` = 161625,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2821,
@@ -2501,9 +2501,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 4;
 
 -- Explore Kezan: Kaja'mine
-DELETE FROM `achievement_criteria` WHERE `id` = 161260;
+DELETE FROM `achievement_criteria` WHERE `id` = 161626;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161260,
+  `id` = 161626,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2822,
@@ -2521,9 +2521,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 5;
 
 -- Explore Kezan: Kajaro Field
-DELETE FROM `achievement_criteria` WHERE `id` = 161261;
+DELETE FROM `achievement_criteria` WHERE `id` = 161627;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161261,
+  `id` = 161627,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2823,
@@ -2541,9 +2541,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 6;
 
 -- Explore Kezan: KTC Headquarters
-DELETE FROM `achievement_criteria` WHERE `id` = 161262;
+DELETE FROM `achievement_criteria` WHERE `id` = 161628;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161262,
+  `id` = 161628,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2824,
@@ -2561,9 +2561,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 7;
 
 -- Explore Kezan: Swindle Street
-DELETE FROM `achievement_criteria` WHERE `id` = 161263;
+DELETE FROM `achievement_criteria` WHERE `id` = 161629;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161263,
+  `id` = 161629,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2825,
@@ -2581,9 +2581,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 8;
 
 -- Explore Kezan: The Slick
-DELETE FROM `achievement_criteria` WHERE `id` = 161264;
+DELETE FROM `achievement_criteria` WHERE `id` = 161630;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161264,
+  `id` = 161630,
   `achievement_id` = 16102,
   `type` = 43,
   `req_asset_id` = 2826,
@@ -2601,9 +2601,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 9;
 
 -- Explore Tol Barad: Hellscream's Grasp
-DELETE FROM `achievement_criteria` WHERE `id` = 161265;
+DELETE FROM `achievement_criteria` WHERE `id` = 161631;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161265,
+  `id` = 161631,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 2878,
@@ -2621,9 +2621,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 1;
 
 -- Explore Tol Barad: Baradin Base Camp
-DELETE FROM `achievement_criteria` WHERE `id` = 161266;
+DELETE FROM `achievement_criteria` WHERE `id` = 161632;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161266,
+  `id` = 161632,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 2879,
@@ -2641,9 +2641,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 2;
 
 -- Explore Tol Barad: D-Block
-DELETE FROM `achievement_criteria` WHERE `id` = 161267;
+DELETE FROM `achievement_criteria` WHERE `id` = 161633;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161267,
+  `id` = 161633,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 2880,
@@ -2661,9 +2661,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 3;
 
 -- Explore Tol Barad: Cursed Depths
-DELETE FROM `achievement_criteria` WHERE `id` = 161268;
+DELETE FROM `achievement_criteria` WHERE `id` = 161634;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161268,
+  `id` = 161634,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 2881,
@@ -2681,9 +2681,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 4;
 
 -- Explore Tol Barad: The Hole
-DELETE FROM `achievement_criteria` WHERE `id` = 161269;
+DELETE FROM `achievement_criteria` WHERE `id` = 161635;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161269,
+  `id` = 161635,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 2882,
@@ -2701,9 +2701,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 5;
 
 -- Explore Tol Barad: The Restless Front
-DELETE FROM `achievement_criteria` WHERE `id` = 161270;
+DELETE FROM `achievement_criteria` WHERE `id` = 161636;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161270,
+  `id` = 161636,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3225,
@@ -2721,9 +2721,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 6;
 
 -- Explore Tol Barad: Forgotten Hill
-DELETE FROM `achievement_criteria` WHERE `id` = 161271;
+DELETE FROM `achievement_criteria` WHERE `id` = 161637;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161271,
+  `id` = 161637,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3226,
@@ -2741,9 +2741,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 7;
 
 -- Explore Tol Barad: Farson Hold
-DELETE FROM `achievement_criteria` WHERE `id` = 161272;
+DELETE FROM `achievement_criteria` WHERE `id` = 161638;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161272,
+  `id` = 161638,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3227,
@@ -2761,9 +2761,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 8;
 
 -- Explore Tol Barad: The Darkwood
-DELETE FROM `achievement_criteria` WHERE `id` = 161273;
+DELETE FROM `achievement_criteria` WHERE `id` = 161639;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161273,
+  `id` = 161639,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3228,
@@ -2781,9 +2781,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 9;
 
 -- Explore Tol Barad: Rustberg Village
-DELETE FROM `achievement_criteria` WHERE `id` = 161274;
+DELETE FROM `achievement_criteria` WHERE `id` = 161640;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161274,
+  `id` = 161640,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3229,
@@ -2801,9 +2801,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 10;
 
 -- Explore Tol Barad: Largo's Overlook
-DELETE FROM `achievement_criteria` WHERE `id` = 161275;
+DELETE FROM `achievement_criteria` WHERE `id` = 161641;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161275,
+  `id` = 161641,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3230,
@@ -2821,9 +2821,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 11;
 
 -- Explore Tol Barad: Wellson Shipyard
-DELETE FROM `achievement_criteria` WHERE `id` = 161276;
+DELETE FROM `achievement_criteria` WHERE `id` = 161642;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161276,
+  `id` = 161642,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3231,
@@ -2841,9 +2841,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 12;
 
 -- Explore Tol Barad: Cape of Lost Hope
-DELETE FROM `achievement_criteria` WHERE `id` = 161277;
+DELETE FROM `achievement_criteria` WHERE `id` = 161643;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161277,
+  `id` = 161643,
   `achievement_id` = 16103,
   `type` = 43,
   `req_asset_id` = 3232,

@@ -1981,9 +1981,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 11;
 
 -- Pandaria Explorer: Explore Jade Forest
-DELETE FROM `achievement_criteria` WHERE `id` = 161213;
+DELETE FROM `achievement_criteria` WHERE `id` = 161554;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161213,
+  `id` = 161554,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6351,
@@ -2001,9 +2001,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 1;
 
 -- Pandaria Explorer: Explore Valley of the Four Winds
-DELETE FROM `achievement_criteria` WHERE `id` = 161214;
+DELETE FROM `achievement_criteria` WHERE `id` = 161555;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161214,
+  `id` = 161555,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6969,
@@ -2021,9 +2021,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 2;
 
 -- Pandaria Explorer: Explore Krasarang Wilds
-DELETE FROM `achievement_criteria` WHERE `id` = 161215;
+DELETE FROM `achievement_criteria` WHERE `id` = 161556;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161215,
+  `id` = 161556,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6975,
@@ -2041,9 +2041,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 3;
 
 -- Pandaria Explorer: Explore Kun-Lai Summit
-DELETE FROM `achievement_criteria` WHERE `id` = 161216;
+DELETE FROM `achievement_criteria` WHERE `id` = 161557;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161216,
+  `id` = 161557,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6976,
@@ -2061,9 +2061,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 4;
 
 -- Pandaria Explorer: Explore Townlong Steppes
-DELETE FROM `achievement_criteria` WHERE `id` = 161217;
+DELETE FROM `achievement_criteria` WHERE `id` = 161558;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161217,
+  `id` = 161558,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6977,
@@ -2081,9 +2081,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 5;
 
 -- Pandaria Explorer: Explore Dread Wastes
-DELETE FROM `achievement_criteria` WHERE `id` = 161218;
+DELETE FROM `achievement_criteria` WHERE `id` = 161559;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161218,
+  `id` = 161559,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6978,
@@ -2101,9 +2101,9 @@ INSERT INTO `achievement_criteria` SET
   `ui_order` = 6;
 
 -- Pandaria Explorer: Explore Vale of Eternal Blossoms
-DELETE FROM `achievement_criteria` WHERE `id` = 161219;
+DELETE FROM `achievement_criteria` WHERE `id` = 161560;
 INSERT INTO `achievement_criteria` SET
-  `id` = 161219,
+  `id` = 161560,
   `achievement_id` = 6974,
   `type` = 8,
   `req_asset_id` = 6979,
