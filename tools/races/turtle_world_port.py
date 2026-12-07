@@ -176,12 +176,16 @@ def meta(table):
 
 
 # ---- SQL -----------------------------------------------------------------------------------------------------------
+class Expr(str):
+    """SQL written as it is (config variables, race mask expressions); every other string is quoted."""
+
+
 def val(v):
     if v is None:   # columns Turtle's partial INSERTs left out: the column's default, as MySQL gave them there
         return "DEFAULT"
+    if isinstance(v, Expr):
+        return v
     if isinstance(v, str):
-        if v.startswith("@") or v.startswith("("):   # config variables / expressions
-            return v
         return "'" + v.replace("\\", "\\\\").replace("'", "''").replace("\n", "\\n").replace("\r", "\\r") + "'"
     if isinstance(v, float):
         return repr(float("%.7g" % v)) if v == v else "0"
@@ -430,7 +434,7 @@ INSERT INTO `spell` SET
                     names = [SINGLE_RACE[b + 1] for b in range(11) if m & (1 << b) and b + 1 in SINGLE_RACE]
                     w1 = " | ".join("@%sMask" % x for x in names) or "0"
                     w2 = " | ".join("@%sMask_2" % x for x in names) or "0"
-                expr = lambda w: int(w) if w.lstrip("-").isdigit() else ("(%s)" % w if " " in w else w)
+                expr = lambda w: int(w) if w.lstrip("-").isdigit() else Expr("(%s)" % w if " " in w else w)
                 row["reputation_race_mask_%d" % n] = expr(w1)
                 row["reputation_race_mask_%d_2" % n] = expr(w2)
                 row["reputation_class_mask_%d" % n] = r["ReputationClassMask_%d" % n]
@@ -583,14 +587,14 @@ INSERT INTO `spell` SET
         if m in (0, -1) or m == 1791:
             return m if m in (0, -1) else (-1 if item else 0)
         if m in RACE_MASKS:
-            return RACE_MASKS[m][0]
+            return Expr(RACE_MASKS[m][0])
         names = [SINGLE_RACE[b + 1] for b in range(11) if m & (1 << b) and b + 1 in SINGLE_RACE]
-        return "(%s)" % " | ".join("@%sMask" % x for x in names) if names else m
+        return Expr("(%s)" % " | ".join("@%sMask" % x for x in names)) if names else m
 
     def race_mask2(self, m):
-        if not isinstance(m, str):
+        if not isinstance(m, Expr):
             return 0
-        return m.replace("Mask", "Mask_2")
+        return Expr(m.replace("Mask", "Mask_2"))
 
     SMART_ACTION_CREATURE = {3, 12, 33, 36, 43}     # morph to / summon / killed monster / update template / mount to
     SMART_ACTION_ITEM = {56, 57}                     # add / remove item
