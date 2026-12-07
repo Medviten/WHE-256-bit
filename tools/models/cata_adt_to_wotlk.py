@@ -204,6 +204,39 @@ def wotlk_wdl(d):
     return head + chunk("MAOF", struct.pack("<4096I", *offsets)) + bytes(body)
 
 
+def alpha_coverage(mcal, offset, flags):
+    """Sum of a layer's 64 x 64 alpha map (MCAL at offset; flag 0x200: run-length compressed, else 4096 bytes)."""
+    if not flags & 0x100:
+        return 0
+    if not flags & 0x200:
+        return sum(mcal[offset:offset + 4096])
+    total, done, i = 0, 0, offset
+    while done < 4096 and i < len(mcal):
+        b = mcal[i]
+        n = b & 0x7F
+        if b & 0x80:                                          # fill: the next byte n times
+            total += mcal[i + 1] * n if i + 1 < len(mcal) else 0
+            i += 2
+        else:                                                 # copy: the next n bytes
+            total += sum(mcal[i + 1:i + 1 + n])
+            i += 1 + n
+        done += n
+    return total
+
+
+def cap_layers(mcly, mcal):
+    """At most 4 MCLY entries, which is all 3.3.5a holds: retail tiles (Midnight, Forever) paint up to 7, and the
+    client's terrain code keeps layers in 4-slot arrays (a stack array among them), so more overwrites memory and the
+    client dies without a crash log. Keeps the base layer and the 3 upper layers covering the most ground, in their
+    order; dropped layers show the ones below them. MCAL stays as is: each entry names its own alpha offset."""
+    entries = [bytes(mcly[k:k + 16]) for k in range(0, len(mcly), 16)]
+    if len(entries) <= 4:
+        return mcly
+    upper = sorted(range(1, len(entries)), reverse=True,
+                   key=lambda k: alpha_coverage(mcal, *struct.unpack_from("<2I", entries[k], 4)[::-1]))[:3]
+    return bytearray(b"".join(entries[k] for k in [0] + sorted(upper)))
+
+
 def convert(root_path, tex_path, obj_path, liquids, effects=None, names=None, missing=None):
     root, root_mcnk = top(open(root_path, "rb").read())
     tex, tex_mcnk = top(open(tex_path, "rb").read())
@@ -229,7 +262,7 @@ def convert(root_path, tex_path, obj_path, liquids, effects=None, names=None, mi
             struct.pack_into("<I", header, 0, struct.unpack_from("<I", header, 0)[0] & ~0x10000)
             struct.pack_into("<H", header, 0x3C, low)
         rs, ts, os_ = sub(r, MCNK_HEADER), sub(t), sub(o)
-        mcly = bytearray(ts.get("MCLY", b""))
+        mcly = cap_layers(bytearray(ts.get("MCLY", b"")), ts.get("MCAL", b""))
         if effects is not None:
             for k in range(0, len(mcly), 16):
                 effect = struct.unpack_from("<I", mcly, k + 12)[0]
