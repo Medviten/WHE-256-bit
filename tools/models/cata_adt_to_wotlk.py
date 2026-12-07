@@ -43,6 +43,29 @@ def dbc_rows(path):
     return {r[0]: r for r in (struct.unpack_from(f"<{f}i", d, 20 + i * size) for i in range(n))}
 
 
+def mh2o_offsets(mh2o):
+    """Every offset an MH2O's headers and instances point at, sorted: where each block of data ends."""
+    offs = {len(mh2o)}
+    for k in range(256):
+        first, count, attrs = struct.unpack_from("<3I", mh2o, k * 12)
+        offs |= {first, attrs}
+        for n in range(count):
+            exists, data = struct.unpack_from("<II", mh2o, first + n * 24 + 16)
+            offs |= {exists, data}
+    return sorted(offs - {0})
+
+
+def data_format(mh2o, data, w, h, fmt, offs=None):
+    """The vertex format an instance's data (at offset data, (w + 1) x (h + 1) vertices) is in, from its length up to
+    the next offset: the format whose size matches exactly, else fmt."""
+    if not data:
+        return fmt
+    offs = offs or mh2o_offsets(mh2o)
+    end = next((o for o in offs if o > data), len(mh2o))
+    n = (w + 1) * (h + 1)
+    return next((f for f, size in enumerate(VERTEX_BYTES) if size * n == end - data), fmt)
+
+
 class Liquids:
     def __init__(self, cata_dir, stock_dir):
         self.objects = dbc_rows(os.path.join(cata_dir, "LiquidObject.dbc"))      # id, flow dir, speed, type, ...
@@ -54,6 +77,7 @@ class Liquids:
     def fix(self, mh2o):
         """Rewrite the MH2O instances 3.3.5a can't read, in place."""
         size = len(mh2o)
+        offs = mh2o_offsets(mh2o)
         for k in range(256):
             first, count, _ = struct.unpack_from("<3I", mh2o, k * 12)
             for n in range(count):
@@ -68,6 +92,9 @@ class Liquids:
                 if ltype not in self.stock:
                     kind = self.types.get(ltype)
                     ltype = STOCK_KIND.get(kind[3] if kind else 0, 1)
+                # the data's own length decides: the LiquidObject's material can name a format the data isn't in
+                # (Forever's Zephras Isle: format 2, depth only, over height + depth data), which 3.3.5a doesn't draw
+                fmt = data_format(mh2o, data, w, h, fmt, offs)
                 if data and (fmt > 3 or data + (w + 1) * (h + 1) * VERTEX_BYTES[fmt] > size):
                     fmt, data = 2, 0
                 if (ltype, fmt, data) != old:

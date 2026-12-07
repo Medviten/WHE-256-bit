@@ -35,6 +35,7 @@
   12.1.5.70961. Area bits above 4095 need a core from 2026-11-23 on to count as explored
 - World map: `tools/models/retail_map_art.py <csv dir> 2413 Harandar <WHE-common>/patch-Harandar.MPQ`, then
   `tools/models/retail_map_overlays.py` (its docstring lists the tables). Retail files Harandar under Quel'Thalas
-  (UiMap 2537); here it has no continent, so zooming out leaves it
+  (UiMap 2537); with F-149 it's a painted continent on the World map (a disk off the Eastern Kingdoms' north
+  coast), so zooming out goes there
 - The `2694.vmtree` is empty, so nothing blocks line of sight and the server doesn't know the buildings' floors
 - Not ported to the 32-bit flavour

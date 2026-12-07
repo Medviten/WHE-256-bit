@@ -28,7 +28,6 @@ import argparse, collections, csv, glob, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from retail_fetch import API, get  # noqa: E402
 from maghar_modern_prep import write_blp  # noqa: E402
-from mop_map_art import read_rgba  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "races"))
 from mop_map_port import chunks  # noqa: E402
 from retail_world_map import RETAIL_ID_SHIFT, Dbc, decode, fetch  # noqa: E402
@@ -194,7 +193,9 @@ def main():
             assert fw >= cw and fh >= ch, (o["ID"], row, col, fw, fh, cw, ch)
             tmp = target + ".src"
             open(tmp, "wb").write(data)
-            _, _, px = read_rgba(tmp)
+            # decode, not mop_map_art.read_rgba: that reads DXT1's 1-bit alpha as opaque, so the piece's transparent
+            # pixels came out black (bars on Zephras Isle's map past ThendalGrove's and ShendarVillage's last pieces)
+            _, _, px = decode(tmp)
             os.remove(tmp)
             crop = b"".join(bytes(px[y * fw * 4:(y * fw + cw) * 4]) for y in range(ch))
             write_blp(target, cw, ch, crop)
