@@ -13,6 +13,9 @@
   Vault (35), entered by their area triggers
 - Turtle's reputations (Dalaran, Theramore, Silvermoon Remnant, Revantusk Trolls, Kul Tiras, Durotar Labor Union,
   Earthen Ring, Draenei Exiles, Wardens of Time), flight paths, area names, buildings, sounds and object models
+- The world map changes with the phase: Turtle's maps of the Eastern Kingdoms and Kalimdor and of the zones it redrew
+  or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
+  explored-area overlays
 - The aura lasts until cancelled (right-click) and is kept over logout. Give it with `.aura 14999017` (GMs) for now
 
 ### Requirements
@@ -20,14 +23,16 @@
 - F-152_terrain-phasing (its core patch, table and a client that draws swaps), with `TerrainPhasing.Enable = 1`
 - The client files: [WHE-common](https://github.com/Medviten/WHE-common)'s `patch-TurtleWorld.MPQ` (put it in the
   client's `Data`, as a folder or packed): the swap maps `World/Maps/AzerothTurtle` and `World/Maps/KalimdorTurtle`,
-  Turtle's own maps, their minimaps, and the models, buildings, textures and sounds the client lacks
+  Turtle's own maps, their minimaps, world map art, and the models, buildings, textures and sounds the client lacks
+- For the world maps, a client from 2026-11-30 on (wowdecomp-256-bit: phase versions of WorldMapArea rows)
 - The server's terrain in its `maps/`: the swap maps 3161 and 3162 and Turtle's maps (see below)
 - Exploring Turtle's areas needs F-135's extended explored-zones field (their area bits are 16100 and up)
 
 ### Building it
 ```
 # the module's SQL and client tables -> this modpak; the id moves for the client tool
-python -I -X utf8 tools/races/turtle_world_port.py <mod-turtle-content> --remap D:/wow-scratch/turtle/remap.json
+python -I -X utf8 tools/races/turtle_world_port.py <mod-turtle-content> --remap D:/wow-scratch/turtle/remap.json \
+  --art-out <WHE-common>/patch-TurtleWorld.MPQ                     # also the world map art
 # patch-y (extracted) -> WHE-common/patch-TurtleWorld.MPQ, minimap md5translate rows
 python -I -X utf8 tools/models/turtle_client.py "<mod-turtle-content>/client/Extracted MPQ files" \
   <WHE-common>/patch-TurtleWorld.MPQ D:/wow-scratch/turtle/remap.json \
@@ -56,8 +61,9 @@ python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln,
   area triggers 5900-5932, graveyards 1900-1921
 
 ### Known Issues
-- Not tried in game yet. The world maps aren't done: Turtle's zone maps and WorldMapArea rows aren't ported (the
-  world map shows Open Azeroth's zones in the phase)
+- Not tried in game yet
+- World maps as F-153's (WorldMapArea 16100 + Turtle's id, overlays 161000 + Turtle's id): only the continent the
+  player is on shows Turtle's maps; Crescent Grove and Frostmane Hollow have no world map art in Turtle's patch
 - The server keeps the base tiles' areas under the swap (as F-153): in the phase, Turtle's new zones are the base
   map's area for the server (zone-wide graveyards, weather and exploration of them don't work there); the client shows
   Turtle's

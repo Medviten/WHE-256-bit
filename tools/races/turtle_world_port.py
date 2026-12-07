@@ -23,11 +23,12 @@ Kingdoms' and Kalimdor's terrain for everyone. Here the terrain is a terrain swa
 
 --remap writes the id moves the client tool (tools/models/turtle_client.py) needs: area ids for the tiles' MCNKs.
 """
-import argparse, collections, glob, json, os, re, sqlite3, struct, sys
+import argparse, collections, glob, json, os, re, shutil, sqlite3, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import tc_sql_load as L  # noqa: E402
+from mop_map_port import taken_ids  # noqa: E402
 
 TAG = "F-161"
 PHASE = 0x20000000
@@ -37,6 +38,7 @@ SKIP_MAPS = {36, 43, 209}
 CREATURE_BASE, LOOT_BASE, ITEM_BASE = 1610000, 1615000, 1610000
 AREA_BASE, AREA_BIT_BASE = 16100, 16100
 WMOAREA_BASE, PATHNODE_BASE, PATH_BASE = 1610000, 1610000, 16100
+WMA_BASE, OVERLAY_BASE = 16100, 161000   # + Turtle's WorldMapArea / WorldMapOverlay ids
 REP_INDEX_BASE = 189                   # WHE's race factions take 105-188 (config.sql)
 FLYABLE = 0x4400                       # F-006's flags on every outdoor area
 STOCK_DBC = os.path.join(HERE, "..", "..", "..", "References", "original-client-dbc")
@@ -730,8 +732,87 @@ INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `prio
 """ % (TAG, PHASE, SPELL, PHASE, SWAP_MAPS[0][0], SWAP_MAPS[1][0], PHASE, SWAP_MAPS[0][0], TAG, PHASE,
        SWAP_MAPS[1][0], TAG)
 
-    def run(self, remap_out):
+    # ---- world maps --------------------------------------------------------------------------------------------
+    def world_maps(self, art_out):
+        """Phase versions (as F-153's: rows on the swap maps with display map 0 / 1, which the client shows while
+        the swap is set) of the continents and of every zone Turtle redrew or added there; Turtle's own maps' rows
+        as they are. Every Turtle row's id is WMA_BASE + Turtle's, every overlay's OVERLAY_BASE + Turtle's. With
+        ART_OUT, the art: Interface/WorldMap/<name>/ -> <name>Turtle/ (files starting with the name renamed with
+        it) for the phase versions, the continents' <name>.zmp with its area ids moved."""
+        y = os.path.join(self.client, "DBFilesClient")
+        wma, ovl = Dbc(os.path.join(y, "WorldMapArea.dbc")), Dbc(os.path.join(y, "WorldMapOverlay.dbc"))
+        stock = Dbc(os.path.join(STOCK_DBC, "WorldMapArea.dbc"))
+        art_dir = os.path.join(self.client, "Interface", "WorldMap")
+        art = {f.lower(): f for f in os.listdir(art_dir) if os.path.isdir(os.path.join(art_dir, f))}
+        new_id, phase = {}, set()
+        for r in wma.records:
+            name = wma.s(r[3])
+            if r[1] in SWAP_MAPS and r[8] == -1 and (r[0] >= 2000 or r[0] in stock.rows and name.lower() in art):
+                phase.add(r[0])
+            elif r[0] >= 2000:                  # Turtle's own maps (below 2000: the base client's rows)
+                pass
+            else:
+                continue
+            new_id[r[0]] = WMA_BASE + r[0]
+        taken = taken_ids(os.path.dirname(os.path.abspath(self.modpak)), "worldmaparea", TAG) | set(stock.rows)
+        assert not taken & set(new_id.values()), sorted(taken & set(new_id.values()))
+        out = []
+        for r in wma.records:
+            if r[0] not in new_id:
+                continue
+            name = wma.s(r[3])
+            f = lambda i: struct.unpack("<f", struct.pack("<i", r[i]))[0]
+            ph = r[0] in phase
+            out.append({"id": new_id[r[0]], "map_id": SWAP_MAPS[r[1]][0] if ph else r[1], "area_id": self.a(r[2]),
+                        "area_name": name + "Turtle" if ph else name, "loc_left": f(4), "loc_right": f(5),
+                        "loc_top": f(6), "loc_bottom": f(7), "display_map_id": r[1] if ph else r[8],
+                        "default_dungeon_floor": r[9], "parent_world_map_id": new_id.get(r[10], 0)})
+        self.write_dbc("worldmaparea", out, "Turtle's world maps: phase versions (maps %d/%d, display map 0/1) of the "
+                       "continents and the zones Turtle redrew or added, and its own maps' (ids %d + Turtle's)" % (
+                           SWAP_MAPS[0][0], SWAP_MAPS[1][0], WMA_BASE))
+        ov = []
+        for o in ovl.records:
+            if o[1] not in new_id:
+                continue
+            row = {c: v for (c, _), v in zip(meta("worldmapoverlay"), o)}
+            row.update(id=OVERLAY_BASE + o[0], map_area_id=new_id[o[1]], texture_name=ovl.s(o[8]),
+                       **{"area_id_%d" % k: self.a(o[1 + k]) for k in range(1, 5)})
+            row["map_point_x"] = struct.unpack("<f", struct.pack("<i", o[6]))[0]
+            row["map_point_y"] = struct.unpack("<f", struct.pack("<i", o[7]))[0]
+            ov.append(row)
+        taken = taken_ids(os.path.dirname(os.path.abspath(self.modpak)), "worldmapoverlay", TAG)
+        assert not taken & {r["id"] for r in ov}, "overlay ids taken"
+        self.write_dbc("worldmapoverlay", ov, "Turtle's explored-area overlays of those maps (ids %d + Turtle's)" %
+                       OVERLAY_BASE)
+        if not art_out:
+            return
+        n = 0
+        for r in wma.records:
+            if r[0] not in new_id:
+                continue
+            name = wma.s(r[3])
+            src = art.get(name.lower())
+            if not src:
+                continue
+            dst_name = name + "Turtle" if r[0] in phase else name
+            dst = os.path.join(art_out, "Interface", "WorldMap", dst_name)
+            os.makedirs(dst, exist_ok=True)
+            for f in os.listdir(os.path.join(art_dir, src)):
+                g = dst_name + f[len(name):] if r[0] in phase and f.lower().startswith(name.lower()) else f
+                shutil.copyfile(os.path.join(art_dir, src, f), os.path.join(dst, g))
+                n += 1
+            zmp = os.path.join(art_dir, name + ".zmp")
+            if os.path.isfile(zmp):              # the continents' zone hover map: 128 x 128 area ids
+                d = open(zmp, "rb").read()
+                ids = struct.unpack("<%dI" % (len(d) // 4), d)
+                open(os.path.join(art_out, "Interface", "WorldMap", dst_name + ".zmp"), "wb").write(
+                    struct.pack("<%dI" % len(ids), *(self.A.get(i, i) for i in ids)))
+                n += 1
+        print("%d world map files -> %s" % (n, art_out))
+
+    def run(self, remap_out, art_out=None):
         self.client_tables()
+        self.world_maps(art_out)
         self.world()
         for rel, text in self.files.items():
             path = os.path.join(self.modpak, *rel.split("/"))
@@ -748,8 +829,9 @@ def main():
     p.add_argument("module")
     p.add_argument("--modpak", default=os.path.join(HERE, "..", "..", "modpaks", "F-161_turtle-world"))
     p.add_argument("--remap")
+    p.add_argument("--art-out", help="WHE-common/patch-TurtleWorld.MPQ: writes the world map art there")
     a = p.parse_args()
-    Port(a.module, a.modpak).run(a.remap)
+    Port(a.module, a.modpak).run(a.remap, a.art_out)
 
 
 if __name__ == "__main__":
