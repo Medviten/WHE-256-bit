@@ -2,7 +2,11 @@
 ## F-158_isle-of-thunder
 
 ### Features
-- The Isle of Thunder (Mists of Pandaria's map 1064, `MoguIslandDailyArea`) as a visitable map: retail 12.1.5.70961's 64 tiles, converted to 3.3.5a
+- The Isle of Thunder (Mists of Pandaria's map 1064, `MoguIslandDailyArea`): retail 12.1.5.70961's 64 tiles, converted to 3.3.5a,
+  placed on Pandaria (map 870) where they lie on retail's map 1064: they replace MoP's stand-in island off Townlong
+  Steppes (a walled-off "South Seas" islet with a low-detail Mogu'shan Vaults building), so the island is reached by
+  flying or swimming from Pandaria. 63 tiles (columns 18-25, rows 15-22; Pandaria's own 25_22 is kept, as the
+  island's has no land and doesn't meet Pandaria's sea floor). The NPCs, quests, teles, zones and zone map are on map 870
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
   flying (F-006's flags)
 - Retail's loading screen (`[F-158]_loadingscreens.sql`; `LoadScreenIsleOfThunder.blp` and `LoadScreenIsleOfThunderWide.blp` in
@@ -21,16 +25,23 @@
   account) and retail's loading screen
 
 ### Setup
-- Client: WHE-common's `patch-IsleOfThunder.MPQ` (tiles in `World/Maps/MoguIslandDailyArea`, minimap in `Textures/Minimap/MoguIslandDailyArea`, art,
-  loading screen, world map). Copy it into the client's Data folder as `patch-IsleOfThunder.MPQ`; don't link it (see F-134:
+- Client: WHE-common's `modpaks/F-158_isle-of-thunder` (the island's tiles in Pandaria's grid, `World/Maps/HawaiiMainland`, with
+  Pandaria's WDT and WDL that list them, and their minimaps in `textures/Minimap/HawaiiMainLand`), copied into the realm
+  patch by deploy-dbc.sh, which outranks `patch-MoP.MPQ`'s Pandaria minimaps; and WHE-common's `patch-IsleOfThunder.MPQ`
+  (art, loading screen, world map; map 1064's own tiles in `World/Maps/MoguIslandDailyArea` are no longer used). Copy it into the client's Data folder as `patch-IsleOfThunder.MPQ`; don't link it (see F-134:
   reading art through a link from a USB disk hangs loads)
-- Server: map 1064's `.map` files and an empty `1064.vmtree` in the worldserver's DataDir, built from those tiles:
-  `python tools/models/swap_server_maps.py 1064 <WHE-common>/patch-IsleOfThunder.MPQ/World/Maps/MoguIslandDailyArea <DATA_DIR> --new-map`
-  (`<DATA_DIR>/dbc` holds `LiquidType.dbc`). Copy `maps/1064*.map` and `vmaps/1064.vmtree` to the server. No mmaps
+- Server: map 870's `.map` files for the island's tiles, built from them into an empty folder:
+  `python tools/models/swap_server_maps.py 870 <WHE-common>/modpaks/F-158_isle-of-thunder/World/Maps/HawaiiMainland <DIR> --new-map`
+  (`<DIR>/dbc` holds `LiquidType.dbc`). Copy `<DIR>/maps/870*.map` (63) over the server's; not the empty `870.vmtree`. No mmaps
 - Needs F-133 (Pandaria): the Pandaria NPCs and quests the island shares, and the MoP NPC art in `patch-MoP.MPQ`.
   Keep it after F-010 and F-133 in the manifest (its Map row replaces F-010's)
 
 ### Considerations
+- On Pandaria: `tools/models/adt_move.py <patch-IsleOfThunder.MPQ>/World/Maps/MoguIslandDailyArea MoguIslandDailyArea <dir>
+  HawaiiMainland 0 0 0` (renamed only: same place, retail's placement ids don't clash with Pandaria's), tile 25_22
+  deleted, then `tools/models/map_add_tiles.py <Pandaria's WDT+WDL from Patch-5> <dir>` for the WDT and WDL. The zones,
+  zone map and teles are map 1064's generated with map 870 (`--map 870` for retail_zones_port.py and
+  retail_map_overlays.py); the NPC port writes map 870 (`pp.OUT_MAP`) and draws its quest POIs on WorldMapArea 20504
 - Tiles: downloaded from wago.tools (`tools/models/wago_folder.py "world/maps/moguislanddailyarea/" <dir> --version 12.1.5.70961`,
   without the `_obj1`/`_lod` ADTs) and converted with `tools/models/cata_adt_to_wotlk.py ... --name MoguIslandDailyArea --wdt` as
   F-155's. Minimap: `tools/models/mop_minimaps.py <tiles> MoguIslandDailyArea <WHE-common>/patch-IsleOfThunder.MPQ --source "moguislanddailyarea"
@@ -42,7 +53,7 @@
   12.1.5.70961. Area bits above 4095 need a core from 2026-11-23 on to count as explored
 - World map: `tools/models/retail_map_art.py <csv dir> <UiMap> <name> <WHE-common>/patch-IsleOfThunder.MPQ`, then
   `tools/models/retail_map_overlays.py` (its docstring lists the tables) for UiMap 504 IsleoftheThunderKing
-- The `1064.vmtree` is empty, so nothing blocks line of sight and the server doesn't know the buildings' floors: a
+- Pandaria's `870.vmtree` is empty, so nothing blocks line of sight and the server doesn't know the buildings' floors: a
   creature or `.tele` target on a floor stands on it only client-side
 - NPCs: `python -I -X utf8 tools/races/mop_isle_of_thunder_port.py <DynastyDBv1.sql>`
   (https://github.com/TheGhostGroup/DynastyCore/releases, 1.0): mop_pandaria_port.py (F-133) with a DynastyCore reader;

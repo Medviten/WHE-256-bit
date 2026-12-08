@@ -41,6 +41,8 @@ from mop_loot import LootFill, killable, gold  # noqa: E402
 import cata406_dbc_port as c406  # noqa: E402
 
 MAP, TAG = 870, "F-133"
+OUT_MAP = None      # the map the spawns and quest POIs are written on, if not MAP (F-158 moves 1064 onto 870)
+WMA_MOVED = {910: 857}  # quest POI WorldMapArea ids drawn on another map
 # point the island port's module constants at F-133
 wi.TAG = TAG
 wi.SQL_PREFIX = "zz_[AUTO,%s]_pa_" % TAG
@@ -316,7 +318,7 @@ class PandariaPort(wi.Port):
             if int(r["phaseId"]):
                 dropped["spawns in SkyFire phases (put in the default phase)"].append(r["phaseId"])
             eq = int(r["equipment_id"])
-            c.append([g, self.entry(e), MAP, 0, 0, 1, 1, 1 if eq == 0 and e in equipped else eq] +
+            c.append([g, self.entry(e), OUT_MAP or MAP, 0, 0, 1, 1, 1 if eq == 0 and e in equipped else eq] +
                      [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation")] +
                      [int(r["spawntimesecs"]), float(r["spawndist"]), 0, 0, 0, int(r["MovementType"]) & 1, 0, 0, 0, "",
                       0, 0, "[gen %s %s]" % (TAG, NAME)])
@@ -428,7 +430,7 @@ class PandariaPort(wi.Port):
             if title and title not in self.stock_titles:
                 dropped["title rewards 3.3.5a lacks"].append("%d title %d" % (q, title))
                 title = 0
-            row += [n(s, "PointMapId"), float(s["PointX"]), float(s["PointY"]), n(s, "PointOption"), title,
+            row += [(OUT_MAP or MAP) if n(s, "PointMapId") == MAP else n(s, "PointMapId"), float(s["PointX"]), float(s["PointY"]), n(s, "PointOption"), title,
                     n(s, "RewardTalents"), n(s, "RewardArenaPoints")]
             for k in range(1, 6):
                 f = n(s, "RewardFactionId%d" % k)
@@ -516,8 +518,9 @@ class PandariaPort(wi.Port):
             "quest_details", "ID Emote1 Emote2 Emote3 Emote4 EmoteDelay1 EmoteDelay2 EmoteDelay3 EmoteDelay4 "
             "VerifiedBuild".split(), details, "DELETE FROM `quest_details` WHERE `ID` IN %s;" % qs))
         # 910 is MoP 5.1's phased Krasarang (Krasarang_terrain1), drawn here as the one Krasarang map
-        wma = lambda w: {910: 857}.get(w, w)
-        poi = [[int(r["questId"]), int(r["id"]), int(r["objIndex"]), int(r["mapid"]), wma(int(r["WorldMapAreaId"])),
+        wma = lambda w: WMA_MOVED.get(w, w)
+        out = lambda m: (OUT_MAP or MAP) if m == MAP else m
+        poi = [[int(r["questId"]), int(r["id"]), int(r["objIndex"]), out(int(r["mapid"])), wma(int(r["WorldMapAreaId"])),
                 int(r["FloorId"]), int(r["unk3"]), int(r["unk4"]), 0]
                for r in self.db["quest_poi"] if int(r["questId"]) in self.quests]
         pts = [[int(r["questId"]), int(r["id"]), int(r["idx"]), int(r["x"]), int(r["y"]), 0]
@@ -587,7 +590,7 @@ class PandariaPort(wi.Port):
             "gameobject_questitem", "GameObjectEntry Idx ItemId VerifiedBuild".split(), qi,
             "DELETE FROM `gameobject_questitem` WHERE `GameObjectEntry` IN %s;" % ents))
         self.write_dbc("gameobjectdisplayinfo", disp, "MoP object displays (5.4.8) of %s's quest objects" % NAME)
-        sp = [[GAMEOBJECT_GUID + i, int(r["id"]), MAP, 0, 0, 1, 1] +
+        sp = [[GAMEOBJECT_GUID + i, int(r["id"]), OUT_MAP or MAP, 0, 0, 1, 1] +
               [float(r[k]) for k in ("position_x", "position_y", "position_z", "orientation")] +
               go_rotation(*(float(r[k]) for k in ("orientation", "rotation0", "rotation1", "rotation2", "rotation3"))) +
               [int(r["spawntimesecs"]), int(r["animprogress"]), int(r["state"]), "", 0, "[gen %s %s]" % (TAG, NAME)]

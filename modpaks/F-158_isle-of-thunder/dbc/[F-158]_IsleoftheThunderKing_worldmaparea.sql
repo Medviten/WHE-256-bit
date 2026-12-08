@@ -4,7 +4,7 @@
 DELETE FROM `worldmaparea` WHERE `id` = 20504;
 INSERT INTO `worldmaparea` SET
   `id` = 20504,
-  `map_id` = 1064,
+  `map_id` = 870,
   `area_id` = 6507,
   `area_name` = 'IsleoftheThunderKing',
   `loc_left` = 7654.17,

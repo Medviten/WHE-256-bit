@@ -29,6 +29,10 @@ import mop_items  # noqa: E402
 from mop_pandaria_nodes import values  # noqa: E402
 
 pp.MAP, pp.TAG, pp.NAME = 1064, "F-158", "Isle of Thunder"
+# the island replaces the stand-in island on Pandaria (map 870) at the same coordinates; its zone map is
+# WorldMapArea 20504 (retail UiMap 504), not MoP's 928
+pp.OUT_MAP = 870
+pp.WMA_MOVED = {928: 20504}
 pp.SOURCE = "DynastyCore's world database (WoD 6.2.3, release 1.0)"
 pp.OTHER_MODPAKS = ("F-134_mop-wandering-isle", "F-133_mop-pandaria")
 wi.TAG = pp.TAG
