@@ -73,7 +73,11 @@ PANDAREN_BITS = (1 << 23) | (1 << 24) | (1 << 25)
 # take that faction's Pandaren quests and get the Pandaren starting outfit. Mogu (F-117) and Jinyu (F-124) are
 # Alliance, Hozen (F-064) Horde; their masks are 0 while their modpak is off, which leaves the quests Pandaren-only
 WI_KIN = {"AlliancePandaren": ("Mogu", "Jinyu"), "HordePandaren": ("Hozen",)}
-EXTRA_RACES = {9: "@Goblin", 22: "@Worgen", 24: "@NeutralPandaren", 25: "@AlliancePandaren", 26: "@HordePandaren"}
+# MoP's NPC races 12-21 go to F-008's moved ids: their own ids belong to playable races (F-049 Forest Troll = 18, ...)
+EXTRA_RACES = {9: "@Goblin", 12: "@NPCFelOrc", 13: "@NPCNaga", 14: "@NPCBroken", 15: "@NPCSkeleton", 16: "@NPCVrykul",
+               17: "@NPCTuskarr", 18: "@NPCForestTroll", 19: "@NPCTaunka", 20: "@NPCNorthrendSkeleton",
+               21: "@NPCIceTroll", 22: "@Worgen", 24: "@NeutralPandaren", 25: "@AlliancePandaren",
+               26: "@HordePandaren"}
 CLASS_MASK = 0x5FF            # the 3.3.5a classes (1-9, 11); MoP's Monk (512) is left to F-100's class 10 rules
 # ARAC classes MoP's Pandaren couldn't be take a MoP class's outfit (the same Trainee's set; the donor picks the
 # preview weapon, matching CLASS_PHASE_EXTRA's weapon racks: paladin the warrior's sword, druid the monk's staff).

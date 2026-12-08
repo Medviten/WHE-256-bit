@@ -10997,7 +10997,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28356;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28356,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 4,
@@ -11021,7 +11021,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28355;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28355,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 2,
@@ -14093,7 +14093,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27319;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 27319,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 3,
@@ -14117,7 +14117,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 27323;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 27323,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 2,
@@ -24005,7 +24005,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28314;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28314,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 7,
   `face_type` = 0,
@@ -24053,7 +24053,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28317;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28317,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 7,
   `face_type` = 0,
@@ -24125,7 +24125,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28329;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28329,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -24149,7 +24149,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 28330;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 28330,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 1,
