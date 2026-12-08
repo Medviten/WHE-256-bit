@@ -9,7 +9,8 @@
 - The minimum auction deposit is 1 copper instead of 1 silver (core patch; `AuctionHouse.MinimumDeposit = 100` restores stock)
 - Every player can use `.gps` (world SQL)
 - A worldserver.conf setting `DBCDir` for the DBC folder, so realms with different DBCs can share one DataDir (core patch; blank keeps `DataDir/dbc`)
-- No DBC changes and nothing applied by build-dbc.sh, only the core patches and one world SQL file
+- `/follow` works on NPCs, friendly, neutral and hostile (client patch)
+- No DBC changes and nothing applied by build-dbc.sh, only the core patches, one client patch and one world SQL file
 
 ### Core patches
 build-patch.sh includes the patches in combined-core.patch while F-089 is in the manifest. To leave one out, delete it from `patches/core`.
@@ -19,6 +20,13 @@ build-patch.sh includes the patches in combined-core.patch while F-089 is in the
 - `patches/core/auction-min-deposit.patch` adds the worldserver.conf setting `AuctionHouse.MinimumDeposit`, in copper, with default 1. Stock raises every auction deposit below 1 silver to 1 silver, so a stack of cheap items costs more to list than it sells for. The setting is scaled by `Rate.Auction.Deposit` like the deposit itself. The client's auction window shows its own 1 silver minimum: a client with the matching change (wowdecomp-256-bit from 2026-11-30 on) shows the real deposit, an older one shows 1 silver for deposits below that. Set it to 100 for stock behaviour.
 - `patches/core/dbc-dir.patch` adds the worldserver.conf setting `DBCDir`, with default "" (blank). The server reads its DBCs from there instead of `DataDir/dbc`; everything else in DataDir (maps, vmaps, mmaps, Cameras) stays shared. Realms whose only difference is their DBCs can then use one DataDir: give each realm its own `DBCDir`, and point build-dbc.sh's `SERVER_DBC` for that realm at the same folder. Blank keeps stock behaviour.
 - `patches/core/bloodworms-defensive.patch` fixes a stock bug: Bloodworms were meant to be defensive since 2017, but the guardian setup made them aggressive again right after, so they attacked any hostile creature in aggro range. They still attack the death knight's target and whatever attacks them or the death knight. No setting.
+
+### Client patch
+`patches/client/follow-npcs.patch` applies to the original wowdecomp (moostigre's);
+[wowdecomp-256-bit](https://github.com/Medviten/wowdecomp-256-bit) already includes it. It changes
+`CGUnit_C::IsValidFollowTarget` in `WoW/Source/Object/ObjectClient/Unit_C.cpp` only: the stock client lets you follow
+players only, and only friendly ones of your own faction. With the patch any NPC can be followed, hostile ones included;
+the rules for players are unchanged. The server needs no change, as following is client-side movement.
 
 ### World SQL
 - `sql/db-world/base/[F-089]_gps_command.sql` sets the `command` table's security for `gps` to 0, so every player can use `.gps`. The core already gives players its RBAC permission (505), but the table row (security 1, moderator) overrides it when commands load. The command shows the position, map, zone and area ids of you or your target; with nothing selected, `.gps <name>` also shows where any online player is, so players can find each other anywhere. Delete the file on a server where that matters.
