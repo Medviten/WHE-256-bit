@@ -1,11 +1,15 @@
 -- skillraceclassinfo: 0 inserts, 104 updates, 0 deletes
 
 -- Changed values
--- Maybe this is sufficient?
+-- Skills a base race of the faction has go to the faction's custom races. Not languages (SkillLine category 10):
+-- a race's own language would go to the whole faction (Goblins started with Thalassian). Custom races get the
+-- faction language from the lists below
 UPDATE `skillraceclassinfo` SET `race_mask` = `race_mask` | @AllianceMask,
-    `race_mask_2` = `race_mask_2` | @AllianceMask_2 WHERE `race_mask` & @BaseAllianceMask;
+    `race_mask_2` = `race_mask_2` | @AllianceMask_2 WHERE `race_mask` & @BaseAllianceMask
+    AND `skill_id` NOT IN (SELECT `id` FROM `skillline` WHERE `category` = 10);
 UPDATE `skillraceclassinfo` SET `race_mask` = `race_mask` | @HordeMask,
-    `race_mask_2` = `race_mask_2` | @HordeMask_2 WHERE `race_mask` & @BaseHordeMask;
+    `race_mask_2` = `race_mask_2` | @HordeMask_2 WHERE `race_mask` & @BaseHordeMask
+    AND `skill_id` NOT IN (SELECT `id` FROM `skillline` WHERE `category` = 10);
 
 -- Alliance
 UPDATE `skillraceclassinfo` SET `race_mask` = `race_mask` | @AllianceMask,
