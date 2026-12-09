@@ -32,8 +32,8 @@ build writes into OUT_DIR:
   client/   World\\Maps\\<Dir>\\ (generated tiles, .wdt, .wdl, .seamless) and World\\Maps\\SeamlessOcean.txt; pack it
             with mpq_build.py into Data\\patch-Seamless.MPQ (flat ocean packs to ~6 KB a tile)
   server.sh copies the sea maps' server grids from the continents' and the templates' grids (run in the maps folder)
-and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql and sql/db-world/[F-164]_seamless_ocean.sql (rules and
-sea maps). LANDTILES.json: every server grid's highest ground (landtiles.py on the server's maps folder)."""
+and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql, sql/db-world/[F-164]_seamless_ocean.sql (rules and
+sea maps) and sql/db-world/[F-164]_terrain_swap_phase.sql (the continents' terrain swaps on their seas). LANDTILES.json: every server grid's highest ground (landtiles.py on the server's maps folder)."""
 import argparse, json, os, re, struct, sys
 from collections import deque
 
@@ -434,7 +434,29 @@ def build(a, atlas, tiles):
         "ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\nDELETE FROM `seamless_ocean_sea`;\n"
         "INSERT INTO `seamless_ocean_sea` (`map`) VALUES %s;\n"
         % (",\n".join(rows), ", ".join("(%d)" % f.map_id for f in frames)))
+    write_swap_sql(a.modpak, [(f.map_id, f.continent) for f in frames if f.continent is not None])
     print("%d generated tiles, %d handoff rules, %d sea maps" % (count, len(rules), len(frames)))
+
+
+def write_swap_sql(modpak, seas):
+    """A continent's map-wide terrain swaps (F-152's terrain_swap_phase: F-153's Cataclysm world, F-161's Turtle World)
+    apply on its sea map too: the sea shares the continent's grid, and the server sends a map's swaps after each
+    handoff. SEAS: (sea map, continent) pairs. Copied at deploy time, so F-164 must come after those modpaks."""
+    sqld = os.path.join(modpak, "sql", "db-world")
+    os.makedirs(sqld, exist_ok=True)
+    open(os.path.join(sqld, "[%s]_terrain_swap_phase.sql" % TAG), "w", newline="\n").write(
+        HEADER + "-- The continents' map-wide terrain swaps (F-152) on their sea maps, so a swap (the Cataclysm world "
+        "aura's...) stays on over the sea\n"
+        "CREATE TABLE IF NOT EXISTS `terrain_swap_phase` (\n"
+        "  `map_id` INT UNSIGNED NOT NULL,\n  `phasemask` INT UNSIGNED NOT NULL,\n"
+        "  `terrainswapmap` INT UNSIGNED NOT NULL,\n  `priority` TINYINT UNSIGNED NOT NULL DEFAULT 0,\n"
+        "  `comment` VARCHAR(255) NOT NULL DEFAULT '',\n  PRIMARY KEY (`map_id`, `phasemask`, `terrainswapmap`)\n"
+        ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='WHE F-152 map-wide terrain swaps by phase';\n"
+        "DELETE FROM `terrain_swap_phase` WHERE `map_id` IN (%s);\n%s" % (
+            ", ".join(str(sea) for sea, _ in seas), "".join(
+                "INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) "
+                "SELECT %d, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) "
+                "FROM `terrain_swap_phase` WHERE `map_id` = %d;\n" % (sea, continent) for sea, continent in seas)))
 
 
 def plan(atlas, tiles):
