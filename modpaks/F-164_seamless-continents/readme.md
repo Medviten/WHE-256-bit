@@ -7,13 +7,13 @@
   (870), the Broken Isles (1220), Zandalar (1642), Kul Tiras (1643), the Dragon Isles (2444) and Khaz Algar (2552)
 - Each continent sits where it lies on retail's world map (scale 0.32), Kul Tiras three tiles further north, with at
   least five tiles of sea between coasts (`tools/models/seamless_atlas.py`, the layout in
-  `D:\wow-scratch\seamless\atlas.png`). Harandar (F-162) is left out
+  `D:\wow-scratch\seamless\atlas.png`). Harandar (F-162) comes with the Eastern Kingdoms, on whose grid it lies
 - 19 sea maps (Map rows 9000-9018): one per continent (9000-9008, in continent id order) sharing its continent's grid,
   plus ten open-sea maps (9009-9018) filling the rest of the ocean. A sea tile belongs to the nearest continent's sea
   (by tile distance to its land), else to an open sea. Each continent's sea copies its own deepest ocean tile (its
   area, light and water); the open seas copy the Eastern Kingdoms' and light like its sea (light rows 9009-9018)
 - Crossing a seam hands the player over to the next map in the server (`Map::SeamlessTransfer`, `seamless_ocean_boundary`:
-  18,370 rules, a 50-yard margin); the client keeps the terrain, light and objects loaded and only shifts coordinates
+  19,018 rules, a 50-yard margin); the client keeps the terrain, light and objects loaded and only shifts coordinates
 - Fatigue is off on the sea maps (`seamless_ocean_sea`) and stays on in the continents' own deep water
 - Map-wide terrain swaps stay on at sea: `[F-164]_terrain_swap_phase.sql` copies each continent's F-152 rows (F-153's
   Cataclysm world, F-161's Turtle World) to its sea map, as the sea shares the continent's grid; the server sends a

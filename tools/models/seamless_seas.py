@@ -173,7 +173,8 @@ def boundary_rules(atlas, tiles, owner, land, frames, by_key):
         for t, kind in f.plan.items():
             if kind == "overlap":
                 o, ot = target(by_key, owner, f, t)
-                dest = o.continent if o.plan.get(ot) == "coast" else o.map_id
+                # the continent where the target is its coast or its land (land at its frame's edge: F-162's Harandar)
+                dest = o.map_id if o.plan.get(ot) in ("sea", "ocean") or o.continent is None else o.continent
                 dx, dy = ((t[1] - ot[1]) * TILE, (t[0] - ot[0]) * TILE)
                 rules[(f.map_id, t[0], t[1])] = (dest, STREAM, dx, dy)
             elif kind == "coast":
