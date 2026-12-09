@@ -25,17 +25,18 @@ FROM creature_template;
 SELECT 'g' AS t, id, map, zoneId, position_x, position_y FROM gameobject;
 SELECT 'gt' AS t, entry, name, type, Data1 FROM gameobject_template;
 
--- Items and loot only for what quests ask for or start from
+-- Items and loot only for what quests ask for or start from. The loot queries read the item list from a derived
+-- table: a bare IN (... UNION ...) is rerun for every loot row (hours on a full world DB), the derived one is built once
 SELECT 'i' AS t, entry, name, class, subclass, Flags, ItemLevel, RequiredLevel, startquest FROM item_template
 WHERE startquest > 0 OR entry IN (SELECT StartItem FROM quest_template)
     OR entry IN (SELECT RequiredItemId1 FROM quest_template) OR entry IN (SELECT RequiredItemId2 FROM quest_template)
     OR entry IN (SELECT RequiredItemId3 FROM quest_template) OR entry IN (SELECT RequiredItemId4 FROM quest_template)
     OR entry IN (SELECT RequiredItemId5 FROM quest_template) OR entry IN (SELECT RequiredItemId6 FROM quest_template);
-SELECT 'cl' AS t, Entry, Item FROM creature_loot_template WHERE Reference = 0 AND Item IN (
-    SELECT RequiredItemId1 FROM quest_template UNION SELECT RequiredItemId2 FROM quest_template
+SELECT 'cl' AS t, Entry, Item FROM creature_loot_template WHERE Reference = 0 AND Item IN (SELECT item FROM (
+    SELECT RequiredItemId1 AS item FROM quest_template UNION SELECT RequiredItemId2 FROM quest_template
     UNION SELECT RequiredItemId3 FROM quest_template UNION SELECT RequiredItemId4 FROM quest_template
-    UNION SELECT RequiredItemId5 FROM quest_template UNION SELECT RequiredItemId6 FROM quest_template);
-SELECT 'gl' AS t, Entry, Item FROM gameobject_loot_template WHERE Reference = 0 AND Item IN (
-    SELECT RequiredItemId1 FROM quest_template UNION SELECT RequiredItemId2 FROM quest_template
+    UNION SELECT RequiredItemId5 FROM quest_template UNION SELECT RequiredItemId6 FROM quest_template) AS q);
+SELECT 'gl' AS t, Entry, Item FROM gameobject_loot_template WHERE Reference = 0 AND Item IN (SELECT item FROM (
+    SELECT RequiredItemId1 AS item FROM quest_template UNION SELECT RequiredItemId2 FROM quest_template
     UNION SELECT RequiredItemId3 FROM quest_template UNION SELECT RequiredItemId4 FROM quest_template
-    UNION SELECT RequiredItemId5 FROM quest_template UNION SELECT RequiredItemId6 FROM quest_template);
+    UNION SELECT RequiredItemId5 FROM quest_template UNION SELECT RequiredItemId6 FROM quest_template) AS q);
