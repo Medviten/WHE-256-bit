@@ -32,8 +32,8 @@ build writes into OUT_DIR:
   client/   World\\Maps\\<Dir>\\ (generated tiles, .wdt, .wdl, .seamless) and World\\Maps\\SeamlessOcean.txt; pack it
             with mpq_build.py into Data\\patch-Seamless.MPQ (flat ocean packs to ~6 KB a tile)
   server.sh copies the sea maps' server grids from the continents' and the templates' grids (run in the maps folder)
-and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql, sql/db-world/[F-164]_seamless_ocean.sql (rules and
-sea maps) and sql/db-world/[F-164]_terrain_swap_phase.sql (the continents' terrain swaps on their seas). LANDTILES.json: every server grid's highest ground (landtiles.py on the server's maps folder)."""
+and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql, sql/db-world/base/[F-164]_seamless_ocean.sql (rules and
+sea maps) and sql/db-world/base/[F-164]_terrain_swap_phase.sql (the continents' terrain swaps on their seas). LANDTILES.json: every server grid's highest ground (landtiles.py on the server's maps folder)."""
 import argparse, json, os, re, struct, sys
 from collections import deque
 
@@ -417,7 +417,7 @@ def build(a, atlas, tiles):
     for (m, x, y), (to, mode, dx, dy) in sorted(rules.items()):
         rect = ", ".join("%.2f" % v for v in rule_rect(rules, terrain, m, x, y))
         rows.append("(%d, %d, %d, %d, %d, %s, %.3f, %.3f)" % (m, x, y, to, mode, rect, dx, dy))
-    sqld = os.path.join(a.modpak, "sql", "db-world")
+    sqld = os.path.join(a.modpak, "sql", "db-world", "base")
     os.makedirs(sqld, exist_ok=True)
     open(os.path.join(sqld, "[%s]_seamless_ocean.sql" % TAG), "w", newline="\n").write(
         HEADER + "-- mod-seamless-ocean: the handoff rules (a player on `map` inside the tile's rect goes to `to_map` at "
@@ -443,7 +443,7 @@ def write_swap_sql(modpak, seas):
     """A continent's map-wide terrain swaps (F-152's terrain_swap_phase: F-153's Cataclysm world, F-161's Turtle World)
     apply on its sea map too: the sea shares the continent's grid, and the server sends a map's swaps after each
     handoff. SEAS: (sea map, continent) pairs. Copied at deploy time, so F-164 must come after those modpaks."""
-    sqld = os.path.join(modpak, "sql", "db-world")
+    sqld = os.path.join(modpak, "sql", "db-world", "base")
     os.makedirs(sqld, exist_ok=True)
     open(os.path.join(sqld, "[%s]_terrain_swap_phase.sql" % TAG), "w", newline="\n").write(
         HEADER + "-- The continents' map-wide terrain swaps (F-152) on their sea maps, so a swap (the Cataclysm world "
