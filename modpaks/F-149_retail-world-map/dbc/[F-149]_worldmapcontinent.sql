@@ -149,21 +149,3 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_x` = 0,
   `taxi_max_y` = 0,
   `world_map_id` = 1;
-
--- HarandarContinent
-DELETE FROM `worldmapcontinent` WHERE `id` = 21;
-INSERT INTO `worldmapcontinent` SET
-  `id` = 21,
-  `map_id` = 2694,
-  `left_boundary` = 25,
-  `right_boundary` = 38,
-  `top_boundary` = 27,
-  `bottom_boundary` = 36,
-  `continent_offset_x` = 27.125,
-  `continent_offset_y` = -9.9375,
-  `scale` = 0.1937,
-  `taxi_min_x` = 0,
-  `taxi_min_y` = 0,
-  `taxi_max_x` = 0,
-  `taxi_max_y` = 0,
-  `world_map_id` = 1;

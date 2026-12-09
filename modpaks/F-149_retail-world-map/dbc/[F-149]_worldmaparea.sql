@@ -630,18 +630,3 @@ INSERT INTO `worldmaparea` SET
   `display_map_id` = -1,
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
-
--- HarandarContinent
-DELETE FROM `worldmaparea` WHERE `id` = 22413;
-INSERT INTO `worldmaparea` SET
-  `id` = 22413,
-  `map_id` = 2694,
-  `area_id` = 0,
-  `area_name` = 'HarandarContinent',
-  `loc_left` = 3579.17,
-  `loc_right` = -3993.75,
-  `loc_top` = 2527.08,
-  `loc_bottom` = -2520.83,
-  `display_map_id` = -1,
-  `default_dungeon_floor` = 0,
-  `parent_world_map_id` = 0;

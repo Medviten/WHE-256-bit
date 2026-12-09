@@ -50,7 +50,8 @@ def read_dxt(path):
         return None
     off, size = struct.unpack_from('<I', b, 20)[0], struct.unpack_from('<I', b, 84)[0]
     data = b[off:off + size]
-    bs = 8 if adepth == 0 else 16
+    # block size from the data: Open Azeroth's continent art says alpha depth 0 over DXT3 (16-byte) blocks
+    bs = 16 if size >= ((w + 3) // 4) * ((h + 3) // 4) * 16 else 8
     out = bytearray(w * h * 4)
     p = 0
     for y in range(0, h, 4):

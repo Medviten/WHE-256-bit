@@ -2,7 +2,7 @@
 """A retail-format zone map (UiMap art style 1) with its explored-area overlays, for a 3.3.5a map (F-157 Zephras Isle).
 
   python -I retail_map_overlays.py CSV_DIR MODPAK OUT --uimap 2521 --map 2991 --name ZephrasIsle --tag F-157
-                                   [--version 1.60.1.71139]
+                                   [--version 1.60.1.71139] [--retail-map 2694 --shift 25 -15]
 
 CSV_DIR holds wago.tools' UiMapXMapArt, UiMapAssignment, WorldMapOverlay, WorldMapOverlayTile and AreaTable exports of
 --version (named <table>-<version>.csv). The zone map's 12 tiles come from retail_map_art.py (run it first with the
@@ -123,17 +123,24 @@ def main():
     p.add_argument("--stock-dbc", default=os.path.join(HERE, "..", "..", "..", "References", "original-client-dbc"))
     p.add_argument("--tiles", help="the map's converted tiles: overlays retail gives no area get the subzones there")
     p.add_argument("--wma-id", type=int, help="an existing WorldMapArea (F-149's zone maps): its overlays only, no row")
+    p.add_argument("--retail-map", type=int, help="retail's map of the UiMap's assignment, when the tiles were moved to "
+                   "--map (adt_move.py): F-162's Harandar, 2694 on 0")
+    p.add_argument("--shift", type=int, nargs=2, default=(0, 0), metavar=("DCOL", "DROW"),
+                   help="the tiles' move (adt_move.py's DCOL DROW): the bounds move with them")
     a = p.parse_args()
 
     art = next(r["UiMapArtID"] for r in table(a.csv_dir, "UiMapXMapArt", a.version)
                if r["UiMapID"] == a.uimap and r["PhaseID"] == "0")
     own = next((r for r in table(a.csv_dir, "UiMapAssignment", a.version)
-                if r["UiMapID"] == a.uimap and int(r["MapID"]) == a.map and float(r["UiMin_0"]) == 0
+                if r["UiMapID"] == a.uimap and int(r["MapID"]) == (a.retail_map or a.map) and float(r["UiMin_0"]) == 0
                 and float(r["UiMax_0"]) == 1), None)
     if own is None and not a.wma_id:
         sys.exit(f"UiMap {a.uimap} has no whole-map assignment on map {a.map}")
     # the bounds only place overlays on the tiles (--tiles); an existing zone map (--wma-id) may lack them
     xmin, ymin, xmax, ymax = (float(own[k]) for k in ("Region_0", "Region_1", "Region_3", "Region_4")) if own else (0,) * 4
+    # a tile is 1600 / 3 yards; a column east is Y down, a row south is X down
+    dx, dy = -a.shift[1] * 1600 / 3, -a.shift[0] * 1600 / 3
+    xmin, xmax, ymin, ymax = xmin + dx, xmax + dx, ymin + dy, ymax + dy
     terrain = chunks(a.tiles) if a.tiles and own else []
     derived = []
     style = next(r["UiMapArtStyleID"] for r in table(a.csv_dir, "UiMapArt", a.version) if r["ID"] == art)

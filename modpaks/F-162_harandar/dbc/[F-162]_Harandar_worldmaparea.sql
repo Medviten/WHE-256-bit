@@ -4,13 +4,13 @@
 DELETE FROM `worldmaparea` WHERE `id` = 2413;
 INSERT INTO `worldmaparea` SET
   `id` = 2413,
-  `map_id` = 2694,
+  `map_id` = 0,
   `area_id` = 15355,
   `area_name` = 'Harandar',
-  `loc_left` = 3579.17,
-  `loc_right` = -3993.75,
-  `loc_top` = 2527.08,
-  `loc_bottom` = -2520.83,
+  `loc_left` = -9754.17,
+  `loc_right` = -17327.08,
+  `loc_top` = 10527.08,
+  `loc_bottom` = 5479.17,
   `display_map_id` = -1,
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
