@@ -1,0 +1,476 @@
+#!/usr/bin/env python3
+"""Seamless continents (F-164): the sea maps and handoff rules for the atlas seamless_atlas.py lays out, for
+mod-seamless-ocean and the wowdecomp client's seamless ocean (after Kalibro's make_ocean_maps.py, generalised from
+his three hand-placed frames to any atlas).
+
+  python -I seamless_seas.py plan  ATLAS.json LANDTILES.json
+  python -I seamless_seas.py build ATLAS.json LANDTILES.json CLIENT_DATA OUT_DIR MODPAK [--realm 256-bit]
+
+Ownership: every atlas tile has one owner, the frame whose map a player there belongs on.
+- A continent's frame (its 64 x 64 grid at its atlas offset) owns the tiles nearest its land among the frames whose
+  inner 62 x 62 tiles cover the tile (Chebyshev distance to land, ties to the lower map id), so seams lie halfway between two coasts.
+- Tiles no continent frame covers go to open-sea frames: 64 x 64 grids of ocean laid 62 tiles apart over the rest
+  of the atlas. Every seam lies at least a tile inside both frames it joins.
+- The atlas is the bounding box of the continents' land plus MARGIN tiles of sea; past it no map has a tile, so the
+  client's invisible barrier holds players in.
+
+Sea maps (ids SEA_BASE + n): each continent frame gets one in the same frame. The client loads a continent and its
+sea map as one tile table (frame union), so the sea map's client files are only the ocean tiles the continent lacks;
+a handoff between the two keeps the loaded terrain. Its region is the frame's open water reached from the edge of
+the continent's owned area or the frame's edge without crossing land (islands and inland water stay with the
+continent). Each open-sea frame is a sea map of generated ocean. Generated tiles are byte copies of one open-ocean
+tile of the continent itself (TEMPLATES: its format matches the continent's WDT header) with the chunk positions
+moved; open-sea frames copy EK's.
+
+Handoff rules (seamless_ocean_boundary, as make_ocean_maps.boundary_rules): a continent tile the sea owns hands the
+player to the sea map (adopt, same frame); a sea's coast copies hand back to the continent; a sea tile next to land
+is a neutral band (whoever is there stays); a tile owned by another frame hands over to that frame's sea map,
+shifted into its frame (stream). A continent tile out in another frame's water (Open Azeroth's filler ocean) hands
+over the same way.
+
+build writes into OUT_DIR:
+  client/   World\\Maps\\<Dir>\\ (generated tiles, .wdt, .wdl, .seamless) and World\\Maps\\SeamlessOcean.txt; pack it
+            with mpq_build.py into Data\\patch-Seamless.MPQ (flat ocean packs to ~6 KB a tile)
+  server.sh copies the sea maps' server grids from the continents' and the templates' grids (run in the maps folder)
+and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql and sql/db-world/[F-164]_seamless_ocean.sql (rules and
+sea maps). LANDTILES.json: every server grid's highest ground (landtiles.py on the server's maps folder)."""
+import argparse, json, os, re, struct, sys
+from collections import deque
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mpq_extract import extract  # noqa: E402
+
+OPEN_SEA_Z = -20.0   # as Kalibro's PURE_OCEAN_MAX_Z: a tile whose ground stays below this is open sea
+MARGIN = 6           # sea tiles round the atlas's land, past the outermost coasts
+SEA_BASE = 9000      # sea map ids (and their Light.dbc ids) from here: continents' seas first, then open-sea frames
+TILE = 1600.0 / 3.0
+CHUNK = TILE / 16.0
+HANDOFF_MARGIN = 50.0  # yards inside a foreign-owned tile before the handoff starts (Kalibro's MARGIN)
+ADOPT, STREAM = 1, 0
+DIRS = {0: "Azeroth", 1: "Kalimdor", 571: "Northrend", 870: "HawaiiMainland", 1220: "Troll Raid",
+        1643: "KulTiras", 1642: "Zandalar", 2444: "DragonIsles", 2552: "KhazAlgar"}
+NAMES = {0: "Eastern Kingdoms", 1: "Kalimdor", 571: "Northrend", 870: "Pandaria", 1220: "the Broken Isles",
+         1643: "Kul Tiras", 1642: "Zandalar", 2444: "the Dragon Isles", 2552: "Khaz Algar"}
+EK_LIGHT = 1         # EK's map-wide light (stock Light.dbc): the open-sea frames light like EK's sea
+TAG = "F-164"
+
+
+def load(atlas_path, land_path):
+    atlas = {int(m): tuple(o) for m, o in json.load(open(atlas_path)).items()}
+    raw = json.load(open(land_path))
+    tiles = {m: {tuple(map(int, k.split(","))): h for k, h in raw[str(m)].items()} for m in atlas}
+    return atlas, tiles
+
+
+def ownership(atlas, tiles):
+    """(owner {(gx, gy): continent map id or ('sea', k)}, box, land {map: local tiles}, open frames [(gx0, gy0)])."""
+    land = {m: {t for t, h in tiles[m].items() if h > OPEN_SEA_Z} for m in atlas}
+    gland = {m: {(x + atlas[m][0], y + atlas[m][1]) for x, y in land[m]} for m in atlas}
+    every = set().union(*gland.values())
+    x0, x1 = min(p[0] for p in every) - MARGIN, max(p[0] for p in every) + MARGIN
+    y0, y1 = min(p[1] for p in every) - MARGIN, max(p[1] for p in every) + MARGIN
+    dist = {}
+    for m in atlas:   # distance to each continent's land: breadth-first over the box, 8-way (Chebyshev)
+        d = {p: 0 for p in gland[m] if x0 <= p[0] <= x1 and y0 <= p[1] <= y1}
+        todo = deque(d)
+        while todo:
+            x, y = todo.popleft()
+            for nx in (x - 1, x, x + 1):
+                for ny in (y - 1, y, y + 1):
+                    if x0 <= nx <= x1 and y0 <= ny <= y1 and (nx, ny) not in d:
+                        d[(nx, ny)] = d[(x, y)] + 1
+                        todo.append((nx, ny))
+        dist[m] = d
+    # a frame owns only its inner 62 x 62 tiles, so every seam lies a tile inside both frames it joins and each
+    # side has the other's tiles in its grid for the handoff strip (as Kalibro's owner())
+    covers = lambda m, gx, gy: 1 <= gx - atlas[m][0] < 63 and 1 <= gy - atlas[m][1] < 63  # noqa: E731
+    owner = {}
+    for gx in range(x0, x1 + 1):
+        for gy in range(y0, y1 + 1):
+            cands = [m for m in atlas if covers(m, gx, gy)]
+            if cands:
+                owner[(gx, gy)] = min(cands, key=lambda m: (dist[m][(gx, gy)], m))
+    frames = {}
+    for gx in range(x0, x1 + 1):
+        for gy in range(y0, y1 + 1):
+            if (gx, gy) not in owner:
+                frames.setdefault(((gx - x0) // 62, (gy - y0) // 62), []).append((gx, gy))
+    open_frames = []
+    for key, cells in sorted(frames.items()):
+        for c in cells:
+            owner[c] = ("sea", len(open_frames))
+        open_frames.append((x0 + key[0] * 62 - 1, y0 + key[1] * 62 - 1))   # 62 owned, a tile spare each side
+    return owner, (x0, x1, y0, y1), land, open_frames
+
+
+class Frame:
+    """A sea map: its id, directory, frame offset in the atlas and continent (None for an open-sea frame)."""
+
+    def __init__(self, map_id, directory, name, offset, continent):
+        self.map_id, self.directory, self.name = map_id, directory, name
+        self.offset, self.continent = offset, continent
+        self.plan = {}   # local tile -> 'ocean' (generated), 'sea' (continent's open-sea tile), 'coast', 'overlap'
+
+    def key(self):
+        return self.continent if self.continent is not None else ("sea", self.map_id - SEA_BASE - len(DIRS))
+
+
+def frames_for(atlas, open_frames):
+    out = []
+    for n, m in enumerate(sorted(atlas)):
+        out.append(Frame(SEA_BASE + n, "SeamlessSea%s" % DIRS[m].replace(" ", ""), "Sea of %s" % NAMES[m],
+                         atlas[m], m))
+    for k, off in enumerate(open_frames):
+        out.append(Frame(SEA_BASE + len(atlas) + k, "SeamlessOpenSea%d" % k, "The Great Sea", off, None))
+    return out
+
+
+def plan_frames(atlas, tiles, owner, land, frames):
+    by_key = {f.key(): f for f in frames}
+    near4 = lambda x, y: ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1))  # noqa: E731
+    near8 = lambda x, y: [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1) if i or j]  # noqa: E731
+    for f in frames:
+        ox, oy = f.offset
+        own = lambda t: 0 <= t[0] < 64 and 0 <= t[1] < 64 and owner.get((t[0] + ox, t[1] + oy)) == f.key()  # noqa
+        mland = land[f.continent] if f.continent is not None else set()
+        have = set(tiles[f.continent]) if f.continent is not None else set()
+        passable = lambda t: own(t) and t not in mland  # noqa: E731
+        todo = [(x, y) for x in range(64) for y in range(64)
+                if passable((x, y)) and any(not own(n) for n in near4(x, y))]
+        found = set(todo)
+        while todo:
+            for n in near4(*todo.pop()):
+                if n not in found and passable(n):
+                    found.add(n)
+                    todo.append(n)
+        f.plan = {t: "sea" if t in have else "ocean" for t in found}
+        for t in found:   # continent land touching the sea: copied on the server, owned by the continent
+            for n in near8(*t):
+                if n in mland and n not in f.plan and own(n):
+                    f.plan[n] = "coast"
+        for t in found:   # other frames' tiles next to the sea: the handoff strip
+            for n in near8(*t):
+                if 0 <= n[0] < 64 and 0 <= n[1] < 64 and n not in f.plan and \
+                        owner.get((n[0] + ox, n[1] + oy)) not in (None, f.key()):
+                    f.plan[n] = "overlap"
+    return by_key
+
+
+def target(frames_by_key, owner, f, t):
+    """Where a player on f's map in its tile t belongs when another frame owns t: (frame, its local tile)."""
+    g = (t[0] + f.offset[0], t[1] + f.offset[1])
+    o = frames_by_key[owner[g]]
+    return o, (g[0] - o.offset[0], g[1] - o.offset[1])
+
+
+def boundary_rules(atlas, tiles, owner, land, frames, by_key):
+    """(map, x, y) -> (to_map, mode, dx, dy)."""
+    rules = {}
+
+    for f in frames:
+        mland = land[f.continent] if f.continent is not None else set()
+        near8 = lambda x, y: [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1) if i or j]  # noqa: E731
+        for t, kind in f.plan.items():
+            if kind == "overlap":
+                o, ot = target(by_key, owner, f, t)
+                dest = o.continent if o.plan.get(ot) == "coast" else o.map_id
+                dx, dy = ((t[1] - ot[1]) * TILE, (t[0] - ot[0]) * TILE)
+                rules[(f.map_id, t[0], t[1])] = (dest, STREAM, dx, dy)
+            elif kind == "coast":
+                rules[(f.map_id, t[0], t[1])] = (f.continent, ADOPT, 0.0, 0.0)
+            elif kind == "sea" and any(f.plan.get(n) == "coast" or n in mland for n in near8(*t)):
+                continue   # neutral band along the coast: whoever is here stays
+            elif f.continent is not None:
+                rules[(f.continent, t[0], t[1])] = (f.map_id, ADOPT, 0.0, 0.0)
+        if f.continent is None:
+            continue
+        sea = f
+        for t in tiles[f.continent]:   # the continent's own tiles out in another frame's water
+            if (f.continent, t[0], t[1]) in rules or t in sea.plan or t in land[f.continent]:
+                continue
+            g = (t[0] + f.offset[0], t[1] + f.offset[1])
+            if owner.get(g) in (None, f.continent):
+                continue
+            o, ot = target(by_key, owner, f, t)
+            if o.plan.get(ot) not in ("sea", "ocean"):
+                continue
+            rules[(f.continent, t[0], t[1])] = (o.map_id, STREAM, (t[1] - ot[1]) * TILE, (t[0] - ot[0]) * TILE)
+    # every target tile exists on its map: a sea target must be its own water, or the player is handed on at once
+    plans = {f.map_id: f.plan for f in frames}
+    for (m, x, y), (to, _mode, dx, dy) in rules.items():
+        tx, ty = x - round(dy / TILE), y - round(dx / TILE)
+        if to in plans:
+            assert plans[to].get((tx, ty)) in ("sea", "ocean"), (m, x, y, to, (tx, ty), plans[to].get((tx, ty)))
+        else:
+            assert (tx, ty) in tiles[to], (m, x, y, to, (tx, ty))
+    return rules
+
+
+def rule_rect(rules, terrain, m, x, y):
+    """World (minX, maxX, minY, maxY) of the tile, pulled in by HANDOFF_MARGIN on sides whose neighbour leads
+    elsewhere; no margin where map m has no terrain in the tile (Kalibro's rule_rect)."""
+    to = rules[(m, x, y)][0]
+    min_x, max_x = (32 - y - 1) * TILE, (32 - y) * TILE
+    min_y, max_y = (32 - x - 1) * TILE, (32 - x) * TILE
+    if (x, y) not in terrain[m]:
+        return min_x, max_x, min_y, max_y
+    same = lambda nx, ny: rules.get((m, nx, ny), (None,))[0] == to  # noqa: E731
+    max_y -= 0 if same(x - 1, y) else HANDOFF_MARGIN
+    min_y += 0 if same(x + 1, y) else HANDOFF_MARGIN
+    max_x -= 0 if same(x, y - 1) else HANDOFF_MARGIN
+    min_x += 0 if same(x, y + 1) else HANDOFF_MARGIN
+    return min_x, max_x, min_y, max_y
+
+
+# --- client files -----------------------------------------------------------------------------------------------
+
+class ClientData:
+    """Reads a file the way the client resolves it: patch-*.MPQ folders and archives, ranked alphabetically without
+    case or .MPQ (later overrides), a realm-tagged patch only for its realm (PatchFiles.cpp)."""
+
+    def __init__(self, data, realm):
+        names = [e for e in os.listdir(data) if re.fullmatch(r"patch-[^.]+(\.[^.]+)?\.mpq", e, re.I)]
+        keep = []
+        for e in names:
+            stem = e[:-4]
+            tag = stem.split(".", 1)[1] if "." in stem else None
+            if tag is None or tag.lower() == realm.lower():
+                keep.append(e)
+        self.sources = [os.path.join(data, e) for e in sorted(keep, key=lambda e: e[:-4].lower(), reverse=True)]
+
+    def read(self, name):
+        for src in self.sources:
+            if os.path.isdir(src):
+                p = os.path.join(src, *name.split("\\"))
+                if os.path.isfile(p):
+                    return open(p, "rb").read()
+            elif os.path.getsize(src) > 1024:
+                d = extract(src, name)
+                if d is not None:
+                    return d
+        return None
+
+
+def chunks(b):
+    i = 0
+    while i + 8 <= len(b):
+        yield b[i:i + 4][::-1].decode("latin-1"), i, struct.unpack_from("<I", b, i + 4)[0]
+        i += 8 + struct.unpack_from("<I", b, i + 4)[0]
+
+
+def open_sea_adt(adt):
+    """No doodads or WMOs and liquid on all 256 chunks (Kalibro's is_open_sea, heights from the server grids)."""
+    sizes, mh2o, mcnk = {}, None, 0
+    for tag, o, s in chunks(adt):
+        sizes[tag] = s
+        mcnk += tag == "MCNK"
+        if tag == "MH2O":
+            mh2o = o + 8
+    if sizes.get("MDDF", 0) or sizes.get("MODF", 0) or mh2o is None or mcnk != 256:
+        return False
+    return all(struct.unpack_from("<I", adt, mh2o + k * 12 + 4)[0] for k in range(256))
+
+
+def chunk_position(x, y, ix, iy):
+    return (32 - y) * TILE - iy * CHUNK, (32 - x) * TILE - ix * CHUNK
+
+
+def reindex(adt, x, y, from_xy):
+    """The terrain-only ADT moved to tile (x, y): MCNK positions are its only absolute x/y (Kalibro's reindex)."""
+    out, count = bytearray(adt), 0
+    for tag, o, _s in chunks(adt):
+        if tag != "MCNK":
+            continue
+        ix, iy = struct.unpack_from("<II", adt, o + 12)
+        old = struct.unpack_from("<2f", adt, o + 8 + 0x68)
+        assert all(abs(a - b) < 0.05 for a, b in zip(old, chunk_position(*from_xy, ix, iy))), (from_xy, ix, iy)
+        struct.pack_into("<2f", out, o + 8 + 0x68, *chunk_position(x, y, ix, iy))
+        count += 1
+    assert count == 256, count
+    return bytes(out)
+
+
+def template_tile(cd, m, tiles, land):
+    """The continent's deepest tile that is open sea on the client (no doodads, water on every chunk)."""
+    d = DIRS[m]
+    for t in sorted((t for t in tiles[m] if t not in land[m]), key=lambda t: tiles[m][t]):
+        adt = cd.read("World\\Maps\\%s\\%s_%d_%d.adt" % (d, d, t[0], t[1]))
+        if adt and open_sea_adt(adt):
+            return t, adt
+    raise SystemExit("map %d: no open-sea tile to copy" % m)
+
+
+def wdt_with(base, present):
+    out = bytearray(base)
+    mo = next(o for t, o, _s in chunks(base) if t == "MAIN") + 8
+    for y in range(64):
+        for x in range(64):
+            struct.pack_into("<II", out, mo + (y * 64 + x) * 8, 1 if (x, y) in present else 0, 0)
+    return bytes(out)
+
+
+def empty_wdl(wdl):
+    out = bytearray(wdl)
+    maof = next(o for t, o, _s in chunks(wdl) if t == "MAOF") + 8
+    out[maof:maof + 4096 * 4] = bytes(4096 * 4)
+    return bytes(out)
+
+
+def grid(m, x, y):
+    return "%03d%02d%02d.map" % (m, y, x)
+
+
+def write(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "wb").write(data)
+
+
+HEADER = "-- Generated by tools/models/seamless_seas.py: change the script, not this file.\n\n"
+MAP_COLUMNS = ("`id`, `directory`, `instance_type`, `flags`, `pvp`, " + ", ".join(
+    "`name_%s`" % l for l in ("enus", "kokr", "frfr", "dede", "zhcn", "zhtw", "eses", "esmx", "ruru", "jajp", "ptpt",
+                              "itit", "unused_1", "unused_2", "unused_3", "unused_4")) +
+    ", `name_flags`, `area_table_id`, " + ", ".join(
+    "`desc_%d_%s`" % (k, l) for k in (0, 1) for l in (
+        "enus", "kokr", "frfr", "dede", "zhcn", "zhtw", "eses", "esmx", "ruru", "jajp", "ptpt", "itit", "unused_1",
+        "unused_2", "unused_3", "unused_4", "flags")) +
+    ", `loading_screen_id`, `minimap_icon_scale`, `corpse_map_id`, `corpse_x`, `corpse_y`, `time_override`, "
+    "`expansion`, `raid_offset`, `max_players`")
+
+
+def map_row(f):
+    name = "'%s'" % f.name.replace("'", "''")
+    names = ", ".join([name] + ["''"] * 15)
+    desc = ", ".join(["''"] * 16)
+    return ("(%d, '%s', 0, 0, 0, %s, 16712190, 0, %s, 16712188, %s, 16712188, 0, 1.0, -1, 0, 0, -1, 2, 0, 0)"
+            % (f.map_id, f.directory, names, desc, desc))
+
+
+def build(a, atlas, tiles):
+    owner, box, land, open_frames = ownership(atlas, tiles)
+    frames = frames_for(atlas, open_frames)
+    by_key = plan_frames(atlas, tiles, owner, land, frames)
+    rules = boundary_rules(atlas, tiles, owner, land, frames, by_key)
+    cd = ClientData(a.client_data, a.realm)
+    out = os.path.join(a.out_dir, "client")
+    server = ["#!/bin/sh", "# seamless_seas.py: the sea maps' grids, from the continents' and templates' grids",
+              "set -e", "rm -f %s" % " ".join("%d????.map" % f.map_id for f in frames)]
+    templates = {}
+    for m in sorted(atlas):
+        templates[m] = template_tile(cd, m, tiles, land)
+        print("map %d: ocean template tile %d,%d" % (m, *templates[m][0]))
+    ek_wdt = cd.read("World\\Maps\\Azeroth\\Azeroth.wdt")
+    ek_wdl = cd.read("World\\Maps\\Azeroth\\Azeroth.wdl")
+    pairs = []
+    count = 0
+    for f in frames:
+        m = f.continent
+        src = m if m is not None else 0
+        (tx, ty), template = templates[src]
+        have = set(tiles[m]) if m is not None else set()
+        generated = {t for t, kind in f.plan.items() if kind in ("ocean", "overlap") and t not in have}
+        base = "World\\Maps\\%s\\%s" % (f.directory, f.directory)
+        for x, y in sorted(generated):
+            write(os.path.join(out, *(base + "_%d_%d.adt" % (x, y)).split("\\")), reindex(template, x, y, (tx, ty)))
+        count += len(generated)
+        if m is not None:
+            d = DIRS[m]
+            write(os.path.join(out, *(base + ".wdt").split("\\")),
+                  wdt_with(cd.read("World\\Maps\\%s\\%s.wdt" % (d, d)), generated))
+            write(os.path.join(out, *(base + ".wdl").split("\\")), cd.read("World\\Maps\\%s\\%s.wdl" % (d, d)))
+            write(os.path.join(out, *(base + ".seamless").split("\\")), ("parent %s\n" % d).encode("ascii"))
+            pairs += ["%d:%d" % (m, f.map_id), "%d:%d" % (f.map_id, m)]
+        else:
+            write(os.path.join(out, *(base + ".wdt").split("\\")), wdt_with(ek_wdt, generated))
+            write(os.path.join(out, *(base + ".wdl").split("\\")), empty_wdl(ek_wdl))
+            pairs.append(str(f.map_id))
+        for (x, y), kind in sorted(f.plan.items()):
+            if m is not None and (x, y) in have:
+                server.append("cp %s %s" % (grid(m, x, y), grid(f.map_id, x, y)))
+            else:
+                server.append("cp %s %s" % (grid(src, tx, ty), grid(f.map_id, x, y)))
+        print("map %d %-26s %4d tiles (%4d generated)" % (f.map_id, f.directory, len(f.plan), len(generated)))
+    write(os.path.join(out, "World", "Maps", "SeamlessOcean.txt"), (" ".join(pairs) + "\n").encode("ascii"))
+    open(os.path.join(a.out_dir, "server.sh"), "w", newline="\n").write("\n".join(server) + "\n")
+
+    # SQL
+    dbc = os.path.join(a.modpak, "dbc")
+    os.makedirs(dbc, exist_ok=True)
+    ids = ", ".join(str(f.map_id) for f in frames)
+    open(os.path.join(dbc, "[%s]_map.sql" % TAG), "w", newline="\n").write(
+        HEADER + "-- The sea maps between the continents (mod-seamless-ocean)\n"
+        "DELETE FROM `map` WHERE `id` IN (%s);\nINSERT INTO `map` (%s) VALUES\n%s;\n"
+        % (ids, MAP_COLUMNS, ",\n".join(map_row(f) for f in frames)))
+    open_ids = [f.map_id for f in frames if f.continent is None]
+    light_cols = "`map_id`, `pos_x`, `pos_y`, `pos_z`, `falloff_start`, `falloff_end`, `params_clear`, " \
+                 "`params_clear_underwater`, `params_storm`, `params_storm_underwater`, `params_death`, " \
+                 "`params_unk_1`, `params_unk_2`, `params_unk_3`"
+    open(os.path.join(dbc, "[%s]_light.sql" % TAG), "w", newline="\n").write(
+        HEADER + "-- The open-sea maps light like EK's sea (its map-wide light %d); a continent's sea map lights with "
+        "the continent's own lights on the client\nDELETE FROM `light` WHERE `id` IN (%s);\n%s" % (
+            EK_LIGHT, ", ".join(map(str, open_ids)), "".join(
+                "INSERT INTO `light` (`id`, %s) SELECT %d, %d, %s FROM `light` WHERE `id` = %d;\n"
+                % (light_cols, i, i, light_cols.split(", ", 1)[1], EK_LIGHT) for i in open_ids)))
+    terrain = {f.map_id: set(f.plan) for f in frames}
+    terrain.update({m: set(tiles[m]) for m in atlas})
+    rows = []
+    for (m, x, y), (to, mode, dx, dy) in sorted(rules.items()):
+        rect = ", ".join("%.2f" % v for v in rule_rect(rules, terrain, m, x, y))
+        rows.append("(%d, %d, %d, %d, %d, %s, %.3f, %.3f)" % (m, x, y, to, mode, rect, dx, dy))
+    sqld = os.path.join(a.modpak, "sql", "db-world")
+    os.makedirs(sqld, exist_ok=True)
+    open(os.path.join(sqld, "[%s]_seamless_ocean.sql" % TAG), "w", newline="\n").write(
+        HEADER + "-- mod-seamless-ocean: the handoff rules (a player on `map` inside the tile's rect goes to `to_map` at "
+        "their position + (dx, dy); mode 1 adopt, 0 stream) and the sea maps (no deep-water fatigue)\n"
+        "CREATE TABLE IF NOT EXISTS `seamless_ocean_boundary` (\n"
+        "  `map` INT UNSIGNED NOT NULL, `tile_x` TINYINT UNSIGNED NOT NULL, `tile_y` TINYINT UNSIGNED NOT NULL,\n"
+        "  `to_map` INT UNSIGNED NOT NULL, `mode` TINYINT UNSIGNED NOT NULL,\n"
+        "  `min_x` FLOAT NOT NULL, `max_x` FLOAT NOT NULL, `min_y` FLOAT NOT NULL, `max_y` FLOAT NOT NULL,\n"
+        "  `dx` FLOAT NOT NULL, `dy` FLOAT NOT NULL,\n"
+        "  PRIMARY KEY (`map`, `tile_x`, `tile_y`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\n"
+        "DELETE FROM `seamless_ocean_boundary`;\n"
+        "INSERT INTO `seamless_ocean_boundary` (`map`, `tile_x`, `tile_y`, `to_map`, `mode`, `min_x`, `max_x`, "
+        "`min_y`, `max_y`, `dx`, `dy`) VALUES\n%s;\n\n"
+        "CREATE TABLE IF NOT EXISTS `seamless_ocean_sea` (`map` INT UNSIGNED NOT NULL, PRIMARY KEY (`map`)) "
+        "ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\nDELETE FROM `seamless_ocean_sea`;\n"
+        "INSERT INTO `seamless_ocean_sea` (`map`) VALUES %s;\n"
+        % (",\n".join(rows), ", ".join("(%d)" % f.map_id for f in frames)))
+    print("%d generated tiles, %d handoff rules, %d sea maps" % (count, len(rules), len(frames)))
+
+
+def plan(atlas, tiles):
+    owner, box, land, open_frames = ownership(atlas, tiles)
+    frames = frames_for(atlas, open_frames)
+    by_key = plan_frames(atlas, tiles, owner, land, frames)
+    rules = boundary_rules(atlas, tiles, owner, land, frames, by_key)
+    print("atlas box: columns %d..%d, rows %d..%d (%d x %d tiles)" % (
+        box[0], box[1], box[2], box[3], box[1] - box[0] + 1, box[3] - box[2] + 1))
+    total = 0
+    for f in frames:
+        have = set(tiles[f.continent]) if f.continent is not None else set()
+        gen = sum(1 for t, k in f.plan.items() if k in ("ocean", "overlap") and t not in have)
+        total += gen
+        kinds = {k: sum(1 for v in f.plan.values() if v == k) for k in ("sea", "ocean", "coast", "overlap")}
+        print("map %d %-26s %s, %d generated" % (f.map_id, f.directory, kinds, gen))
+    print("generated ocean tiles: %d, handoff rules: %d" % (total, len(rules)))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("action", choices=["plan", "build"])
+    ap.add_argument("atlas")
+    ap.add_argument("landtiles")
+    ap.add_argument("client_data", nargs="?")
+    ap.add_argument("out_dir", nargs="?")
+    ap.add_argument("modpak", nargs="?")
+    ap.add_argument("--realm", default="256-bit")
+    a = ap.parse_args()
+    atlas, tiles = load(a.atlas, a.landtiles)
+    if a.action == "plan":
+        plan(atlas, tiles)
+    else:
+        assert a.client_data and a.out_dir and a.modpak, "build needs CLIENT_DATA OUT_DIR MODPAK"
+        build(a, atlas, tiles)
+
+
+if __name__ == "__main__":
+    main()
