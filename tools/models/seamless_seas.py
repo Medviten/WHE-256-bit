@@ -29,7 +29,8 @@ shifted into its frame (stream). A continent tile out in another frame's water (
 over the same way.
 
 build writes into OUT_DIR:
-  client/   World\\Maps\\<Dir>\\ (generated tiles, .wdt, .wdl, .seamless) and World\\Maps\\SeamlessOcean.txt; pack it
+  client/   World\\Maps\\<Dir>\\ (generated tiles, .wdt, .wdl, .seamless), World\\Maps\\SeamlessOcean.txt, each sea's
+            Textures\\Minimap\\<Dir>\\ocean.blp and DBFilesClient\\WorldMapTransforms.dbc1-seamless; pack it
             with mpq_build.py into Data\\patch-Seamless.MPQ (flat ocean packs to ~6 KB a tile)
   server.sh copies the sea maps' server grids from the continents' and the templates' grids (run in the maps folder)
 and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql, sql/db-world/base/[F-164]_seamless_ocean.sql (rules and
@@ -391,6 +392,8 @@ def build(a, atlas, tiles):
                 server.append("cp %s %s" % (grid(src, tx, ty), grid(f.map_id, x, y)))
         print("map %d %-26s %4d tiles (%4d generated)" % (f.map_id, f.directory, len(f.plan), len(generated)))
     write(os.path.join(out, "World", "Maps", "SeamlessOcean.txt"), (" ".join(pairs) + "\n").encode("ascii"))
+    write_minimaps(cd, out, frames, templates)
+    write_world_map_transforms(out, frames, atlas)
     open(os.path.join(a.out_dir, "server.sh"), "w", newline="\n").write("\n".join(server) + "\n")
 
     # SQL
@@ -437,6 +440,49 @@ def build(a, atlas, tiles):
         % (",\n".join(rows), ", ".join("(%d)" % f.map_id for f in frames)))
     write_swap_sql(a.modpak, [(f.map_id, f.continent) for f in frames if f.continent is not None])
     print("%d generated tiles, %d handoff rules, %d sea maps" % (count, len(rules), len(frames)))
+
+
+def minimap_image(cd, d, x, y):
+    """The minimap image of tile (x, y) of directory D, as the client finds it: a plain name, else md5translate.trs."""
+    tile = "%s\\map%d_%02d.blp" % (d, x, y)
+    data = cd.read("Textures\\Minimap\\" + tile)
+    if data is None:
+        trs = (cd.read("Textures\\Minimap\\md5translate.trs") or b"").decode("latin-1").replace("\r", "")
+        names = dict(line.split("\t", 1) for line in trs.split("\n") if "\t" in line)
+        hashed = {k.lower(): v for k, v in names.items()}.get(tile.lower())
+        data = hashed and cd.read("Textures\\Minimap\\" + hashed)
+    return data
+
+
+def write_minimaps(cd, out, frames, templates):
+    """Each sea map's Textures\\Minimap\\<Dir>\\ocean.blp: the minimap image of the ocean tile its generated tiles copy.
+    The client shows it for any tile with no minimap image of its own (a continent sea's tiles the continent has use
+    the continent's images), instead of keeping the texture the slot last held."""
+    for f in frames:
+        src = f.continent if f.continent is not None else 0
+        (tx, ty), _adt = templates[src]
+        data = minimap_image(cd, DIRS[src], tx, ty)
+        assert data, "no minimap image for %s tile %d,%d" % (DIRS[src], tx, ty)
+        write(os.path.join(out, "Textures", "Minimap", f.directory, "ocean.blp"), data)
+
+
+def nearest_continent(atlas, f):
+    """The continent whose frame lies nearest an open-sea frame (by frame offsets, ties to the lower map id)."""
+    return min(sorted(atlas), key=lambda m: max(abs(atlas[m][0] - f.offset[0]), abs(atlas[m][1] - f.offset[1])))
+
+
+def write_world_map_transforms(out, frames, atlas):
+    """DBFilesClient\\WorldMapTransforms.dbc1-seamless (a continuation DBC the wowdecomp client layers over the stock
+    table): each sea map shows on a continent's world map. A continent's sea shares its grid (no offset); an open sea
+    shows on the nearest continent, shifted into that continent's frame as a handoff would shift a player."""
+    rows = []
+    for f in frames:
+        c = f.continent if f.continent is not None else nearest_continent(atlas, f)
+        dx, dy = (atlas[c][1] - f.offset[1]) * TILE, (atlas[c][0] - f.offset[0]) * TILE
+        rows.append(struct.pack("<2i4fi2fi", f.map_id, f.map_id, -32 * TILE, -32 * TILE, 32 * TILE, 32 * TILE,
+                                c, dx, dy, 0))
+    write(os.path.join(out, "DBFilesClient", "WorldMapTransforms.dbc1-seamless"),
+          b"WDBC" + struct.pack("<4I", len(rows), 10, 40, 1) + b"".join(rows) + b"\0")
 
 
 def write_swap_sql(modpak, seas):
