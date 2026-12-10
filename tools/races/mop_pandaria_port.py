@@ -220,7 +220,7 @@ class PandariaPort(wi.Port):
                          r["subname"] or None, r["IconName"] or None, self.menu.get(n(r, "gossip_menu_id"), 0),
                          level(r["minlevel"]), level(r["maxlevel"]), min(n(r, "exp"), 2), self.faction(n(r, "faction_A")),
                          n(r, "npcflag") & NPCFLAG_MASK & ~0x1000010, f(r, "speed_walk"), f(r, "speed_run"), 1, 1, 18,
-                         n(r, "npc_rank"), n(r, "dmgschool"), f(r, "dmg_multiplier"), n(r, "baseattacktime", 2000) or 2000,
+                         wi.wotlk_rank(n(r, "npc_rank")), n(r, "dmgschool"), f(r, "dmg_multiplier"), n(r, "baseattacktime", 2000) or 2000,
                          n(r, "rangeattacktime", 2000) or 2000, 1, 1, n(r, "unit_class", 1) or 1, n(r, "unit_flags"),
                          n(r, "unit_flags2") & 0x3FFFF, 0, family, creature_type(n(r, "type")), n(r, "type_flags") & 0xFFFFF,
                          self.entry(e) if self.loot_rows.get(e) else 0, 0, self.entry(e) if self.skin_rows.get(e) else 0,

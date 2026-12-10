@@ -391,6 +391,13 @@ EXTRA_RELATIONS = {"creature_queststarter": [(SHANG_XI, 29405)],
                    "creature_questender": [(SHANG_XI, 29404), (SHANG_XI, 29405)]}
 
 
+def wotlk_rank(rank):
+    """MoP's trivial (5) and minus (6) mobs are normal in 3.3.5a (as retail_world_port.CLASSIFICATION): clients index a
+    6-entry token table by rank, so 6 crashed the unit tooltip."""
+    rank = int(rank or 0)
+    return rank if rank <= 4 else 0
+
+
 def pet_family(family, stock):
     """The 3.3.5a family for a MoP one: kept, mapped (FAMILY_MAP) or 0."""
     family = FAMILY_MAP.get(family, family)
@@ -675,7 +682,7 @@ class Port:
                          r["subname"] or None, r["IconName"] or None, gossip.get(e, 0), num(d.get("MinLevel"), 1),
                          num(d.get("MaxLevel"), 1), 0, self.faction(r["faction"]),
                          num(r["npcflag"]) & 0x7FFFFFF & ~(0 if e in clickers else 0x1000000) | (2 if e in givers else 0),
-                         r["speed_walk"], r["speed_run"], 1, 1, 18, r["Classification"], r["dmgschool"],
+                         r["speed_walk"], r["speed_run"], 1, 1, 18, wotlk_rank(r["Classification"]), r["dmgschool"],
                          num(d.get("DamageModifier"), 1), r["BaseAttackTime"] or 2000, r["RangeAttackTime"] or 2000,
                          r["BaseVariance"] or 1, r["RangeVariance"] or 1, r["unit_class"] or 1, num(r["unit_flags"]),
                          num(r["unit_flags2"]) & 0x3FFFF, 0, family, r["type"], num(d.get("TypeFlags")),
