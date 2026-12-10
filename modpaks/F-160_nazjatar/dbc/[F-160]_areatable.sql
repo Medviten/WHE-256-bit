@@ -26,6 +26,131 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- The Swift Vengeance
+DELETE FROM `areatable` WHERE `id` = 10426;
+INSERT INTO `areatable` SET
+  `id` = 10426,
+  `map_id` = 1718,
+  `zone_id` = 0,
+  `area_bit` = 5917,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Swift Vengeance',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Swift Vengeance
+DELETE FROM `areatable` WHERE `id` = 10427;
+INSERT INTO `areatable` SET
+  `id` = 10427,
+  `map_id` = 1718,
+  `zone_id` = 0,
+  `area_bit` = 5918,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Swift Vengeance',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Tiffin's Melody
+DELETE FROM `areatable` WHERE `id` = 10454;
+INSERT INTO `areatable` SET
+  `id` = 10454,
+  `map_id` = 1718,
+  `zone_id` = 0,
+  `area_bit` = 5919,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Tiffin''s Melody',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Tiffin's Melody
+DELETE FROM `areatable` WHERE `id` = 10455;
+INSERT INTO `areatable` SET
+  `id` = 10455,
+  `map_id` = 1718,
+  `zone_id` = 0,
+  `area_bit` = 5920,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Tiffin''s Melody',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Rugged Dragonscale
+DELETE FROM `areatable` WHERE `id` = 14513;
+INSERT INTO `areatable` SET
+  `id` = 14513,
+  `map_id` = 1718,
+  `zone_id` = 0,
+  `area_bit` = 5921,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Rugged Dragonscale',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Tide's Fall (Nazjatar)
 DELETE FROM `areatable` WHERE `id` = 10327;
 INSERT INTO `areatable` SET
@@ -216,6 +341,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Alathir Spire',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Deepsea Slave Pen (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10338;
+INSERT INTO `areatable` SET
+  `id` = 10338,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5922,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Deepsea Slave Pen',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -651,6 +801,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Chitterspine Grotto (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10506;
+INSERT INTO `areatable` SET
+  `id` = 10506,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5923,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Chitterspine Grotto',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Zanj'ir Wash (Nazjatar)
 DELETE FROM `areatable` WHERE `id` = 10512;
 INSERT INTO `areatable` SET
@@ -666,6 +841,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Zanj''ir Wash',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Maedin's Challenge (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10513;
+INSERT INTO `areatable` SET
+  `id` = 10513,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5924,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Maedin''s Challenge',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -716,6 +916,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Gorgonian Overlook',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Deepsea Refuge (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10544;
+INSERT INTO `areatable` SET
+  `id` = 10544,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5925,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Deepsea Refuge',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -801,6 +1026,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Basin Hideout (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10548;
+INSERT INTO `areatable` SET
+  `id` = 10548,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5926,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Basin Hideout',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Kelfin Pocket (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10549;
+INSERT INTO `areatable` SET
+  `id` = 10549,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5927,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Kelfin Pocket',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Utama's Stand (Nazjatar)
 DELETE FROM `areatable` WHERE `id` = 10550;
 INSERT INTO `areatable` SET
@@ -876,6 +1151,106 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Murloco's Hideaway (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10603;
+INSERT INTO `areatable` SET
+  `id` = 10603,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5928,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Murloco''s Hideaway',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Void Chamber (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10641;
+INSERT INTO `areatable` SET
+  `id` = 10641,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5929,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Void Chamber',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Darkwater Cavern (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 10642;
+INSERT INTO `areatable` SET
+  `id` = 10642,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5930,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Darkwater Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Shassera's Lair (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11005;
+INSERT INTO `areatable` SET
+  `id` = 11005,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5931,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Shassera''s Lair',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Wreck of the Hungry Riverbeast (Nazjatar)
 DELETE FROM `areatable` WHERE `id` = 11008;
 INSERT INTO `areatable` SET
@@ -916,6 +1291,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Wreck of the Old Blanchy',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Mrgl's Bar and Gill (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11023;
+INSERT INTO `areatable` SET
+  `id` = 11023,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5932,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Mrgl''s Bar and Gill',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -976,6 +1376,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Gorm's Den (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11385;
+INSERT INTO `areatable` SET
+  `id` = 11385,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5933,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gorm''s Den',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Ekka's Hideaway (Nazjatar)
 DELETE FROM `areatable` WHERE `id` = 11394;
 INSERT INTO `areatable` SET
@@ -1016,6 +1441,106 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Coral Grove',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Exile Overlook (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11414;
+INSERT INTO `areatable` SET
+  `id` = 11414,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5934,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Exile Overlook',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Guardian Spring (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11415;
+INSERT INTO `areatable` SET
+  `id` = 11415,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5935,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Guardian Spring',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Roiling Vortex (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11416;
+INSERT INTO `areatable` SET
+  `id` = 11416,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5936,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Roiling Vortex',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Broken Fin Hollow (Nazjatar)
+DELETE FROM `areatable` WHERE `id` = 11418;
+INSERT INTO `areatable` SET
+  `id` = 11418,
+  `map_id` = 1718,
+  `zone_id` = 10052,
+  `area_bit` = 5937,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Broken Fin Hollow',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,

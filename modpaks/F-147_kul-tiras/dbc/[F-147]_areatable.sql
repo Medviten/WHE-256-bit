@@ -126,6 +126,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- Siege of Boralus
+DELETE FROM `areatable` WHERE `id` = 9354;
+INSERT INTO `areatable` SET
+  `id` = 9354,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5705,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Siege of Boralus',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Siren's Call
+DELETE FROM `areatable` WHERE `id` = 9780;
+INSERT INTO `areatable` SET
+  `id` = 9780,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5706,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Siren''s Call',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Tol Dagor
 DELETE FROM `areatable` WHERE `id` = 10015;
 INSERT INTO `areatable` SET
@@ -166,6 +216,131 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Mechagon',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Prototype
+DELETE FROM `areatable` WHERE `id` = 10348;
+INSERT INTO `areatable` SET
+  `id` = 10348,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5707,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Prototype',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Maldraxxus
+DELETE FROM `areatable` WHERE `id` = 11462;
+INSERT INTO `areatable` SET
+  `id` = 11462,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5708,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Maldraxxus',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Ardenweald
+DELETE FROM `areatable` WHERE `id` = 11510;
+INSERT INTO `areatable` SET
+  `id` = 11510,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5709,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Ardenweald',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Creektooth Den - Decayve
+DELETE FROM `areatable` WHERE `id` = 13997;
+INSERT INTO `areatable` SET
+  `id` = 13997,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5710,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Creektooth Den - Decayve',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Ghoststone Diggings
+DELETE FROM `areatable` WHERE `id` = 15539;
+INSERT INTO `areatable` SET
+  `id` = 15539,
+  `map_id` = 1643,
+  `zone_id` = 0,
+  `area_bit` = 5711,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Ghoststone Diggings',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -676,6 +851,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Dead Man's Tale (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9317;
+INSERT INTO `areatable` SET
+  `id` = 9317,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5712,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Dead Man''s Tale',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Algerson Lumber Yard (Tiragarde Sound)
 DELETE FROM `areatable` WHERE `id` = 9334;
 INSERT INTO `areatable` SET
@@ -1176,6 +1376,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Winterdeep Mine (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9536;
+INSERT INTO `areatable` SET
+  `id` = 9536,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5713,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Winterdeep Mine',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Stormsong Monastery (Tiragarde Sound)
 DELETE FROM `areatable` WHERE `id` = 9554;
 INSERT INTO `areatable` SET
@@ -1601,6 +1826,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Monastery Archives (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9769;
+INSERT INTO `areatable` SET
+  `id` = 9769,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5714,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Monastery Archives',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Proudmoore Barracks (Tiragarde Sound)
 DELETE FROM `areatable` WHERE `id` = 9771;
 INSERT INTO `areatable` SET
@@ -1651,6 +1901,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Snug Harbor Inn (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9801;
+INSERT INTO `areatable` SET
+  `id` = 9801,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5715,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Snug Harbor Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Harbormaster's Office (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9802;
+INSERT INTO `areatable` SET
+  `id` = 9802,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5716,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Harbormaster''s Office',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Stonefist Watch (Tiragarde Sound)
 DELETE FROM `areatable` WHERE `id` = 9813;
 INSERT INTO `areatable` SET
@@ -1691,6 +1991,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Driftwood Shore',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Siren's Daughter (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9831;
+INSERT INTO `areatable` SET
+  `id` = 9831,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5717,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Siren''s Daughter',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Valorous Rose (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 9832;
+INSERT INTO `areatable` SET
+  `id` = 9832,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5718,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Valorous Rose',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1749,6 +2099,56 @@ INSERT INTO `areatable` SET
   `liquid_type_4` = 0,
   `min_elevation` = -500,
   `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Sanctum of the Sages (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 10017;
+INSERT INTO `areatable` SET
+  `id` = 10017,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5719,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Sanctum of the Sages',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Tradewinds Counting House (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 10018;
+INSERT INTO `areatable` SET
+  `id` = 10018,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5720,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Tradewinds Counting House',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
 -- Lord Admiral's Rest (Tiragarde Sound)
@@ -1816,6 +2216,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Greystone Ruins',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Forgotten Vault (Tiragarde Sound)
+DELETE FROM `areatable` WHERE `id` = 10423;
+INSERT INTO `areatable` SET
+  `id` = 10423,
+  `map_id` = 1643,
+  `zone_id` = 8567,
+  `area_bit` = 5721,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Forgotten Vault',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Gol Inath (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 8848;
+INSERT INTO `areatable` SET
+  `id` = 8848,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5722,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gol Inath',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2066,6 +2516,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Fletcher''s Hollow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Elderstone Mine (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9165;
+INSERT INTO `areatable` SET
+  `id` = 9165,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5723,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Elderstone Mine',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2366,6 +2841,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Hunter''s Run',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Forgotten Lodge (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9274;
+INSERT INTO `areatable` SET
+  `id` = 9274,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5724,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Forgotten Lodge',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Gol Var (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9275;
+INSERT INTO `areatable` SET
+  `id` = 9275,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5725,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gol Var',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2926,6 +3451,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Northwood Home (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9636;
+INSERT INTO `areatable` SET
+  `id` = 9636,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5726,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Northwood Home',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Falcon's Roost (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9647;
+INSERT INTO `areatable` SET
+  `id` = 9647,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5727,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Falcon''s Roost',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Krazzlefrazz Outpost (Drustvar)
 DELETE FROM `areatable` WHERE `id` = 9655;
 INSERT INTO `areatable` SET
@@ -2941,6 +3516,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Krazzlefrazz Outpost',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Drust Bar (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9659;
+INSERT INTO `areatable` SET
+  `id` = 9659,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5728,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Drust Bar',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Watchman's Tower (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9677;
+INSERT INTO `areatable` SET
+  `id` = 9677,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5729,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Watchman''s Tower',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3016,6 +3641,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Snowmelt Foothills',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Swine's Larder (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 9731;
+INSERT INTO `areatable` SET
+  `id` = 9731,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5730,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Swine''s Larder',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3166,6 +3816,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Falcon''s Rest',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Iwen's Sanctum (Drustvar)
+DELETE FROM `areatable` WHERE `id` = 10343;
+INSERT INTO `areatable` SET
+  `id` = 10343,
+  `map_id` = 1643,
+  `zone_id` = 8721,
+  `area_bit` = 5731,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Iwen''s Sanctum',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3876,6 +4551,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- The Abyssal Melody (Stormsong Valley)
+DELETE FROM `areatable` WHERE `id` = 9594;
+INSERT INTO `areatable` SET
+  `id` = 9594,
+  `map_id` = 1643,
+  `zone_id` = 9042,
+  `area_bit` = 5732,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Abyssal Melody',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Eventide Trench (Stormsong Valley)
 DELETE FROM `areatable` WHERE `id` = 9595;
 INSERT INTO `areatable` SET
@@ -3949,6 +4649,31 @@ INSERT INTO `areatable` SET
   `liquid_type_4` = 0,
   `min_elevation` = -500,
   `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Wavespeaker's Sanctum (Stormsong Valley)
+DELETE FROM `areatable` WHERE `id` = 9620;
+INSERT INTO `areatable` SET
+  `id` = 9620,
+  `map_id` = 1643,
+  `zone_id` = 9042,
+  `area_bit` = 5733,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Wavespeaker''s Sanctum',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
 -- Tempest's Edge (Stormsong Valley)
@@ -4316,6 +5041,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Highland Pass',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- The Golden Flagon (Stormsong Valley)
+DELETE FROM `areatable` WHERE `id` = 9766;
+INSERT INTO `areatable` SET
+  `id` = 9766,
+  `map_id` = 1643,
+  `zone_id` = 9042,
+  `area_bit` = 5734,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Golden Flagon',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4876,6 +5626,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Briarback Warrens (Stormsong Valley)
+DELETE FROM `areatable` WHERE `id` = 9975;
+INSERT INTO `areatable` SET
+  `id` = 9975,
+  `map_id` = 1643,
+  `zone_id` = 9042,
+  `area_bit` = 5735,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Briarback Warrens',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- The Lost Estate (Stormsong Valley)
 DELETE FROM `areatable` WHERE `id` = 9988;
 INSERT INTO `areatable` SET
@@ -5074,6 +5849,31 @@ INSERT INTO `areatable` SET
   `liquid_type_4` = 0,
   `min_elevation` = -500,
   `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Honeyback Hatchery (Stormsong Valley)
+DELETE FROM `areatable` WHERE `id` = 10619;
+INSERT INTO `areatable` SET
+  `id` = 10619,
+  `map_id` = 1643,
+  `zone_id` = 9042,
+  `area_bit` = 5736,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Honeyback Hatchery',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
 -- Rustbolt (Mechagon)
@@ -5301,6 +6101,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Grunters Hideout (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10465;
+INSERT INTO `areatable` SET
+  `id` = 10465,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5737,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Grunters Hideout',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Western Spray (Mechagon)
 DELETE FROM `areatable` WHERE `id` = 10467;
 INSERT INTO `areatable` SET
@@ -5376,6 +6201,231 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Moch'k's Hole (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10510;
+INSERT INTO `areatable` SET
+  `id` = 10510,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5738,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Moch''k''s Hole',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Tinted Cave (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10511;
+INSERT INTO `areatable` SET
+  `id` = 10511,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5739,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Tinted Cave',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Sourback Hideout (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10531;
+INSERT INTO `areatable` SET
+  `id` = 10531,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5740,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Sourback Hideout',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hungry Rest (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10533;
+INSERT INTO `areatable` SET
+  `id` = 10533,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5741,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hungry Rest',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Rustrock Cavern (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10536;
+INSERT INTO `areatable` SET
+  `id` = 10536,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5742,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Rustrock Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Crystalized Cavern (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10538;
+INSERT INTO `areatable` SET
+  `id` = 10538,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5743,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Crystalized Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Burned Cave (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10539;
+INSERT INTO `areatable` SET
+  `id` = 10539,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5744,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Burned Cave',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Engineer's Respite (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10543;
+INSERT INTO `areatable` SET
+  `id` = 10543,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5745,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Engineer''s Respite',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Scrapbone's Hollow (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10566;
+INSERT INTO `areatable` SET
+  `id` = 10566,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5746,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Scrapbone''s Hollow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Crashcog Circuit (Mechagon)
 DELETE FROM `areatable` WHERE `id` = 10567;
 INSERT INTO `areatable` SET
@@ -5424,4 +6474,179 @@ INSERT INTO `areatable` SET
   `liquid_type_4` = 0,
   `min_elevation` = -500,
   `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Echo's Hovel (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10580;
+INSERT INTO `areatable` SET
+  `id` = 10580,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5747,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Echo''s Hovel',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Scavenger's Alcove (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10589;
+INSERT INTO `areatable` SET
+  `id` = 10589,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5748,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Scavenger''s Alcove',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Bloody Grotto (Mechagon)
+DELETE FROM `areatable` WHERE `id` = 10991;
+INSERT INTO `areatable` SET
+  `id` = 10991,
+  `map_id` = 1643,
+  `zone_id` = 10290,
+  `area_bit` = 5749,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Bloody Grotto',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Zerekriss (Maldraxxus)
+DELETE FROM `areatable` WHERE `id` = 12819;
+INSERT INTO `areatable` SET
+  `id` = 12819,
+  `map_id` = 1643,
+  `zone_id` = 11462,
+  `area_bit` = 5750,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Zerekriss',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Dusty Burrows (Ardenweald)
+DELETE FROM `areatable` WHERE `id` = 11516;
+INSERT INTO `areatable` SET
+  `id` = 11516,
+  `map_id` = 1643,
+  `zone_id` = 11510,
+  `area_bit` = 5751,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Dusty Burrows',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Vaal Grotto (Ardenweald)
+DELETE FROM `areatable` WHERE `id` = 12624;
+INSERT INTO `areatable` SET
+  `id` = 12624,
+  `map_id` = 1643,
+  `zone_id` = 11510,
+  `area_bit` = 5752,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Vaal Grotto',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Elder Stand (Ardenweald)
+DELETE FROM `areatable` WHERE `id` = 12874;
+INSERT INTO `areatable` SET
+  `id` = 12874,
+  `map_id` = 1643,
+  `zone_id` = 11510,
+  `area_bit` = 5753,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Elder Stand',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
   `light_id` = 0;

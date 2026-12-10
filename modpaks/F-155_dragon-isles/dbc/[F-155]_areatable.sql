@@ -126,6 +126,356 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The War Creche
+DELETE FROM `areatable` WHERE `id` = 13806;
+INSERT INTO `areatable` SET
+  `id` = 13806,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5800,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The War Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Caldera of the Menders
+DELETE FROM `areatable` WHERE `id` = 13809;
+INSERT INTO `areatable` SET
+  `id` = 13809,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5801,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Caldera of the Menders',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lost Grotto
+DELETE FROM `areatable` WHERE `id` = 13977;
+INSERT INTO `areatable` SET
+  `id` = 13977,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5802,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lost Grotto',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lair of the Scythid
+DELETE FROM `areatable` WHERE `id` = 13978;
+INSERT INTO `areatable` SET
+  `id` = 13978,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5803,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lair of the Scythid',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Primalist Future
+DELETE FROM `areatable` WHERE `id` = 13992;
+INSERT INTO `areatable` SET
+  `id` = 13992,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5804,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Primalist Future',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Siege Creche
+DELETE FROM `areatable` WHERE `id` = 13999;
+INSERT INTO `areatable` SET
+  `id` = 13999,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5805,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Siege Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Support Creche
+DELETE FROM `areatable` WHERE `id` = 14000;
+INSERT INTO `areatable` SET
+  `id` = 14000,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5806,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Support Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Burrow of the Faithful
+DELETE FROM `areatable` WHERE `id` = 14001;
+INSERT INTO `areatable` SET
+  `id` = 14001,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5807,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Burrow of the Faithful',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Darksand Hollow
+DELETE FROM `areatable` WHERE `id` = 14003;
+INSERT INTO `areatable` SET
+  `id` = 14003,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5808,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Darksand Hollow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hoard of Shimmermaw
+DELETE FROM `areatable` WHERE `id` = 14004;
+INSERT INTO `areatable` SET
+  `id` = 14004,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5809,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hoard of Shimmermaw',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Zaralek Cavern
+DELETE FROM `areatable` WHERE `id` = 14022;
+INSERT INTO `areatable` SET
+  `id` = 14022,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5810,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Zaralek Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Vault of the Incarnates
+DELETE FROM `areatable` WHERE `id` = 14030;
+INSERT INTO `areatable` SET
+  `id` = 14030,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5811,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Vault of the Incarnates',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Algeth'ar Academy
+DELETE FROM `areatable` WHERE `id` = 14032;
+INSERT INTO `areatable` SET
+  `id` = 14032,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5812,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Algeth''ar Academy',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Ruby Life Pools
+DELETE FROM `areatable` WHERE `id` = 14063;
+INSERT INTO `areatable` SET
+  `id` = 14063,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5813,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Ruby Life Pools',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Forbidden Reach
 DELETE FROM `areatable` WHERE `id` = 14433;
 INSERT INTO `areatable` SET
@@ -151,6 +501,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The High Creche
+DELETE FROM `areatable` WHERE `id` = 14495;
+INSERT INTO `areatable` SET
+  `id` = 14495,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5814,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The High Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Emerald Dream
+DELETE FROM `areatable` WHERE `id` = 14529;
+INSERT INTO `areatable` SET
+  `id` = 14529,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5815,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Emerald Dream',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Amirdrassil
 DELETE FROM `areatable` WHERE `id` = 15105;
 INSERT INTO `areatable` SET
@@ -166,6 +566,81 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Amirdrassil',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Gemvein Tunnels
+DELETE FROM `areatable` WHERE `id` = 15361;
+INSERT INTO `areatable` SET
+  `id` = 15361,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5816,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gemvein Tunnels',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Forbidden Reach
+DELETE FROM `areatable` WHERE `id` = 15509;
+INSERT INTO `areatable` SET
+  `id` = 15509,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5817,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Forbidden Reach',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Voidstorm
+DELETE FROM `areatable` WHERE `id` = 16648;
+INSERT INTO `areatable` SET
+  `id` = 16648,
+  `map_id` = 2444,
+  `zone_id` = 0,
+  `area_bit` = 5818,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Voidstorm',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1051,6 +1526,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Obsidian Citadel (The Waking Shores)
+DELETE FROM `areatable` WHERE `id` = 14007;
+INSERT INTO `areatable` SET
+  `id` = 14007,
+  `map_id` = 2444,
+  `zone_id` = 13644,
+  `area_bit` = 5819,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Obsidian Citadel',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Slagmire (The Waking Shores)
 DELETE FROM `areatable` WHERE `id` = 14012;
 INSERT INTO `areatable` SET
@@ -1091,6 +1591,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Emberflow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Cindershard Seam (The Waking Shores)
+DELETE FROM `areatable` WHERE `id` = 14040;
+INSERT INTO `areatable` SET
+  `id` = 14040,
+  `map_id` = 2444,
+  `zone_id` = 13644,
+  `area_bit` = 5820,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Cindershard Seam',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hornspike Nest (The Waking Shores)
+DELETE FROM `areatable` WHERE `id` = 14042;
+INSERT INTO `areatable` SET
+  `id` = 14042,
+  `map_id` = 2444,
+  `zone_id` = 13644,
+  `area_bit` = 5821,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hornspike Nest',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1166,6 +1716,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Cliffdrip Camp',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Quaking Cavern (The Waking Shores)
+DELETE FROM `areatable` WHERE `id` = 14099;
+INSERT INTO `areatable` SET
+  `id` = 14099,
+  `map_id` = 2444,
+  `zone_id` = 13644,
+  `area_bit` = 5822,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Quaking Cavern',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1276,6 +1851,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Flayscale Cavern (The Waking Shores)
+DELETE FROM `areatable` WHERE `id` = 14160;
+INSERT INTO `areatable` SET
+  `id` = 14160,
+  `map_id` = 2444,
+  `zone_id` = 13644,
+  `area_bit` = 5823,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Flayscale Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Uktulut Pier (The Waking Shores)
 DELETE FROM `areatable` WHERE `id` = 14346;
 INSERT INTO `areatable` SET
@@ -1291,6 +1891,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Uktulut Pier',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Fluttering Cavern (The Waking Shores)
+DELETE FROM `areatable` WHERE `id` = 14348;
+INSERT INTO `areatable` SET
+  `id` = 14348,
+  `map_id` = 2444,
+  `zone_id` = 13644,
+  `area_bit` = 5824,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Fluttering Cavern',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2801,6 +3426,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Deadsnare Caverns (Ohn'ahran Plains)
+DELETE FROM `areatable` WHERE `id` = 14447;
+INSERT INTO `areatable` SET
+  `id` = 14447,
+  `map_id` = 2444,
+  `zone_id` = 13645,
+  `area_bit` = 5825,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Deadsnare Caverns',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Greenscale Inn (Ohn'ahran Plains)
+DELETE FROM `areatable` WHERE `id` = 14452;
+INSERT INTO `areatable` SET
+  `id` = 14452,
+  `map_id` = 2444,
+  `zone_id` = 13645,
+  `area_bit` = 5826,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Greenscale Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Thunderspine Ridge (Ohn'ahran Plains)
 DELETE FROM `areatable` WHERE `id` = 14462;
 INSERT INTO `areatable` SET
@@ -2851,6 +3526,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Mane Squeeze (Ohn'ahran Plains)
+DELETE FROM `areatable` WHERE `id` = 14468;
+INSERT INTO `areatable` SET
+  `id` = 14468,
+  `map_id` = 2444,
+  `zone_id` = 13645,
+  `area_bit` = 5827,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Mane Squeeze',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Cascades Canyon (Ohn'ahran Plains)
 DELETE FROM `areatable` WHERE `id` = 14690;
 INSERT INTO `areatable` SET
@@ -2866,6 +3566,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Cascades Canyon',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Iridikron's Gambit (Ohn'ahran Plains)
+DELETE FROM `areatable` WHERE `id` = 14695;
+INSERT INTO `areatable` SET
+  `id` = 14695,
+  `map_id` = 2444,
+  `zone_id` = 13645,
+  `area_bit` = 5828,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Iridikron''s Gambit',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Old Loamm Road (Ohn'ahran Plains)
+DELETE FROM `areatable` WHERE `id` = 14743;
+INSERT INTO `areatable` SET
+  `id` = 14743,
+  `map_id` = 2444,
+  `zone_id` = 13645,
+  `area_bit` = 5829,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Old Loamm Road',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3801,6 +4551,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Kargpaw's Den (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 13933;
+INSERT INTO `areatable` SET
+  `id` = 13933,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5830,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Kargpaw''s Den',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Rhonin's Shield (The Azure Span)
 DELETE FROM `areatable` WHERE `id` = 13934;
 INSERT INTO `areatable` SET
@@ -3951,6 +4726,156 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Creektooth Den (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14159;
+INSERT INTO `areatable` SET
+  `id` = 14159,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5831,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Creektooth Den',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Filled Bowl (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14429;
+INSERT INTO `areatable` SET
+  `id` = 14429,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5832,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Filled Bowl',
+  `name_flags` = 16712190,
+  `faction_group` = 6,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Mage's Rest (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14430;
+INSERT INTO `areatable` SET
+  `id` = 14430,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5833,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Mage''s Rest',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Mulsted's Marquee (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14431;
+INSERT INTO `areatable` SET
+  `id` = 14431,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5834,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Mulsted''s Marquee',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Missing Hinge Inn (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14432;
+INSERT INTO `areatable` SET
+  `id` = 14432,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5835,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Missing Hinge Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Conjured Biscuit Inn (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14434;
+INSERT INTO `areatable` SET
+  `id` = 14434,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5836,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Conjured Biscuit Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Training Grounds (The Azure Span)
 DELETE FROM `areatable` WHERE `id` = 14437;
 INSERT INTO `areatable` SET
@@ -4051,6 +4976,81 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Slyvern Ice Cave (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14465;
+INSERT INTO `areatable` SET
+  `id` = 14465,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5837,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Slyvern Ice Cave',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lair of Stoneheart (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14467;
+INSERT INTO `areatable` SET
+  `id` = 14467,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5838,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lair of Stoneheart',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Forgotten Cavern (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14486;
+INSERT INTO `areatable` SET
+  `id` = 14486,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5839,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Forgotten Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Ancient Outlook (The Azure Span)
 DELETE FROM `areatable` WHERE `id` = 14487;
 INSERT INTO `areatable` SET
@@ -4091,6 +5091,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Misty Canyon Overlook',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lookout Breach (The Azure Span)
+DELETE FROM `areatable` WHERE `id` = 14746;
+INSERT INTO `areatable` SET
+  `id` = 14746,
+  `map_id` = 2444,
+  `zone_id` = 13646,
+  `area_bit` = 5840,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lookout Breach',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -5076,6 +6101,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Emberslate Cavern (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14031;
+INSERT INTO `areatable` SET
+  `id` = 14031,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5841,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Emberslate Cavern',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Gelikyr Gardens (Thaldraszus)
 DELETE FROM `areatable` WHERE `id` = 14064;
 INSERT INTO `areatable` SET
@@ -5126,6 +6176,156 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Little Scales Daycare (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14096;
+INSERT INTO `areatable` SET
+  `id` = 14096,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5842,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Little Scales Daycare',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hall of Records (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14343;
+INSERT INTO `areatable` SET
+  `id` = 14343,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5843,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hall of Records',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hall of Samples (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14344;
+INSERT INTO `areatable` SET
+  `id` = 14344,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5844,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hall of Samples',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hall of the Aspects (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14345;
+INSERT INTO `areatable` SET
+  `id` = 14345,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5845,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hall of the Aspects',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Rhuzast's Roost (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14475;
+INSERT INTO `areatable` SET
+  `id` = 14475,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5846,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Rhuzast''s Roost',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Algeth'ar Tower (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14488;
+INSERT INTO `areatable` SET
+  `id` = 14488,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5847,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Algeth''ar Tower',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Seat of the Aspects (Thaldraszus)
 DELETE FROM `areatable` WHERE `id` = 14489;
 INSERT INTO `areatable` SET
@@ -5151,6 +6351,131 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Victorious Visage (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14490;
+INSERT INTO `areatable` SET
+  `id` = 14490,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5848,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Victorious Visage',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Late Night Lab (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14491;
+INSERT INTO `areatable` SET
+  `id` = 14491,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5849,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Late Night Lab',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Black Market (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14492;
+INSERT INTO `areatable` SET
+  `id` = 14492,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5850,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Black Market',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Azure Archives Annex (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14493;
+INSERT INTO `areatable` SET
+  `id` = 14493,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5851,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Azure Archives Annex',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Fallingwater Overlook (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14494;
+INSERT INTO `areatable` SET
+  `id` = 14494,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5852,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Fallingwater Overlook',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Cascade's Edge (Thaldraszus)
 DELETE FROM `areatable` WHERE `id` = 14497;
 INSERT INTO `areatable` SET
@@ -5166,6 +6491,81 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Cascade''s Edge',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Ruby Feast (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14498;
+INSERT INTO `areatable` SET
+  `id` = 14498,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5853,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Ruby Feast',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Gladiator's Refuge (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14499;
+INSERT INTO `areatable` SET
+  `id` = 14499,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5854,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gladiator''s Refuge',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Parting Glass (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14502;
+INSERT INTO `areatable` SET
+  `id` = 14502,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5855,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Parting Glass',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -5326,6 +6726,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Valdrakken Treasury Hoard (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14530;
+INSERT INTO `areatable` SET
+  `id` = 14530,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5856,
+  `flags` = 19520,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Valdrakken Treasury Hoard',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Everywhen Inn (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 14742;
+INSERT INTO `areatable` SET
+  `id` = 14742,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5857,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Everywhen Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Chronosmith's Forge (Thaldraszus)
 DELETE FROM `areatable` WHERE `id` = 14934;
 INSERT INTO `areatable` SET
@@ -5391,6 +6841,306 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Tyr''s Rest',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Azerothian Archives (Thaldraszus)
+DELETE FROM `areatable` WHERE `id` = 15151;
+INSERT INTO `areatable` SET
+  `id` = 15151,
+  `map_id` = 2444,
+  `zone_id` = 13647,
+  `area_bit` = 5858,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Azerothian Archives',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Temporal Conflux (The Primalist Future)
+DELETE FROM `areatable` WHERE `id` = 14454;
+INSERT INTO `areatable` SET
+  `id` = 14454,
+  `map_id` = 2444,
+  `zone_id` = 13992,
+  `area_bit` = 5859,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Temporal Conflux',
+  `name_flags` = 16712190,
+  `faction_group` = 6,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Iridikron's Gambit (Zaralek Cavern)
+DELETE FROM `areatable` WHERE `id` = 14694;
+INSERT INTO `areatable` SET
+  `id` = 14694,
+  `map_id` = 2444,
+  `zone_id` = 14022,
+  `area_bit` = 5860,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Iridikron''s Gambit',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Old Loamm Road (Zaralek Cavern)
+DELETE FROM `areatable` WHERE `id` = 14744;
+INSERT INTO `areatable` SET
+  `id` = 14744,
+  `map_id` = 2444,
+  `zone_id` = 14022,
+  `area_bit` = 5861,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Old Loamm Road',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lookout Breach (Zaralek Cavern)
+DELETE FROM `areatable` WHERE `id` = 14745;
+INSERT INTO `areatable` SET
+  `id` = 14745,
+  `map_id` = 2444,
+  `zone_id` = 14022,
+  `area_bit` = 5862,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lookout Breach',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Seat of the Aspects (Vault of the Incarnates)
+DELETE FROM `areatable` WHERE `id` = 14617;
+INSERT INTO `areatable` SET
+  `id` = 14617,
+  `map_id` = 2444,
+  `zone_id` = 14030,
+  `area_bit` = 5863,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Seat of the Aspects',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Ruby Lifeshrine (Ruby Life Pools)
+DELETE FROM `areatable` WHERE `id` = 14448;
+INSERT INTO `areatable` SET
+  `id` = 14448,
+  `map_id` = 2444,
+  `zone_id` = 14063,
+  `area_bit` = 5864,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Ruby Lifeshrine',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Flashfrost Incursion (Ruby Life Pools)
+DELETE FROM `areatable` WHERE `id` = 14449;
+INSERT INTO `areatable` SET
+  `id` = 14449,
+  `map_id` = 2444,
+  `zone_id` = 14063,
+  `area_bit` = 5865,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Flashfrost Incursion',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Infusion Chambers (Ruby Life Pools)
+DELETE FROM `areatable` WHERE `id` = 14450;
+INSERT INTO `areatable` SET
+  `id` = 14450,
+  `map_id` = 2444,
+  `zone_id` = 14063,
+  `area_bit` = 5866,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Infusion Chambers',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Siege Creche (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14534;
+INSERT INTO `areatable` SET
+  `id` = 14534,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5867,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Siege Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Support Creche (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14535;
+INSERT INTO `areatable` SET
+  `id` = 14535,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5868,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Support Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lair of the Scythid (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14538;
+INSERT INTO `areatable` SET
+  `id` = 14538,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5869,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lair of the Scythid',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -5776,6 +7526,81 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The War Creche (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14597;
+INSERT INTO `areatable` SET
+  `id` = 14597,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5870,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The War Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The High Creche (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14614;
+INSERT INTO `areatable` SET
+  `id` = 14614,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5871,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The High Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Zskera Vaults (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14619;
+INSERT INTO `areatable` SET
+  `id` = 14619,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5872,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Zskera Vaults',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Morqut Village (The Forbidden Reach)
 DELETE FROM `areatable` WHERE `id` = 14656;
 INSERT INTO `areatable` SET
@@ -5791,6 +7616,81 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Morqut Village',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Burrow of the Faithful (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14670;
+INSERT INTO `areatable` SET
+  `id` = 14670,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5873,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Burrow of the Faithful',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hoard of Shimmermaw (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14671;
+INSERT INTO `areatable` SET
+  `id` = 14671,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5874,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hoard of Shimmermaw',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lost Grotto (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 14672;
+INSERT INTO `areatable` SET
+  `id` = 14672,
+  `map_id` = 2444,
+  `zone_id` = 14433,
+  `area_bit` = 5875,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lost Grotto',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -6091,6 +7991,106 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Broken Seaboard',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Barrows of Reverie (Emerald Dream)
+DELETE FROM `areatable` WHERE `id` = 14862;
+INSERT INTO `areatable` SET
+  `id` = 14862,
+  `map_id` = 2444,
+  `zone_id` = 14529,
+  `area_bit` = 5876,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Barrows of Reverie',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lushdream Crags (Emerald Dream)
+DELETE FROM `areatable` WHERE `id` = 14956;
+INSERT INTO `areatable` SET
+  `id` = 14956,
+  `map_id` = 2444,
+  `zone_id` = 14529,
+  `area_bit` = 5877,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lushdream Crags',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Sor'theril Barrow Den (Emerald Dream)
+DELETE FROM `areatable` WHERE `id` = 15013;
+INSERT INTO `areatable` SET
+  `id` = 15013,
+  `map_id` = 2444,
+  `zone_id` = 14529,
+  `area_bit` = 5878,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Sor''theril Barrow Den',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Whorlwing Basin (Emerald Dream)
+DELETE FROM `areatable` WHERE `id` = 15015;
+INSERT INTO `areatable` SET
+  `id` = 15015,
+  `map_id` = 2444,
+  `zone_id` = 14529,
+  `area_bit` = 5879,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Whorlwing Basin',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -6551,6 +8551,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Silver Feather (Amirdrassil)
+DELETE FROM `areatable` WHERE `id` = 15135;
+INSERT INTO `areatable` SET
+  `id` = 15135,
+  `map_id` = 2444,
+  `zone_id` = 15105,
+  `area_bit` = 5880,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Silver Feather',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Keen-Edge Hall (Amirdrassil)
+DELETE FROM `areatable` WHERE `id` = 15136;
+INSERT INTO `areatable` SET
+  `id` = 15136,
+  `map_id` = 2444,
+  `zone_id` = 15105,
+  `area_bit` = 5881,
+  `flags` = 19456,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Keen-Edge Hall',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Root-Bound Sanctuary (Amirdrassil)
 DELETE FROM `areatable` WHERE `id` = 15139;
 INSERT INTO `areatable` SET
@@ -6566,6 +8616,131 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Root-Bound Sanctuary',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Barrows of Reverie (Amirdrassil)
+DELETE FROM `areatable` WHERE `id` = 15353;
+INSERT INTO `areatable` SET
+  `id` = 15353,
+  `map_id` = 2444,
+  `zone_id` = 15105,
+  `area_bit` = 5882,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Barrows of Reverie',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The War Creche (The Forbidden Reach)
+DELETE FROM `areatable` WHERE `id` = 15510;
+INSERT INTO `areatable` SET
+  `id` = 15510,
+  `map_id` = 2444,
+  `zone_id` = 15509,
+  `area_bit` = 5883,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The War Creche',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Voidstorm (Voidstorm)
+DELETE FROM `areatable` WHERE `id` = 15458;
+INSERT INTO `areatable` SET
+  `id` = 15458,
+  `map_id` = 2444,
+  `zone_id` = 16648,
+  `area_bit` = 5884,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Voidstorm',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Bladeburrows (Voidstorm)
+DELETE FROM `areatable` WHERE `id` = 15965;
+INSERT INTO `areatable` SET
+  `id` = 15965,
+  `map_id` = 2444,
+  `zone_id` = 16648,
+  `area_bit` = 5885,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Bladeburrows',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Underground Burrows (Voidstorm)
+DELETE FROM `areatable` WHERE `id` = 16364;
+INSERT INTO `areatable` SET
+  `id` = 16364,
+  `map_id` = 2444,
+  `zone_id` = 16648,
+  `area_bit` = 5886,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Underground Burrows',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,

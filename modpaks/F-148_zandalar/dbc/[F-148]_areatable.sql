@@ -101,6 +101,131 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- The Salty Spitoon
+DELETE FROM `areatable` WHERE `id` = 9491;
+INSERT INTO `areatable` SET
+  `id` = 9491,
+  `map_id` = 1642,
+  `zone_id` = 0,
+  `area_bit` = 5754,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Salty Spitoon',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Zuldazar
+DELETE FROM `areatable` WHERE `id` = 9570;
+INSERT INTO `areatable` SET
+  `id` = 9570,
+  `map_id` = 1642,
+  `zone_id` = 0,
+  `area_bit` = 5755,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Zuldazar',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Mardivas' Laboratory
+DELETE FROM `areatable` WHERE `id` = 10450;
+INSERT INTO `areatable` SET
+  `id` = 10450,
+  `map_id` = 1642,
+  `zone_id` = 0,
+  `area_bit` = 5756,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Mardivas'' Laboratory',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Maw
+DELETE FROM `areatable` WHERE `id` = 11400;
+INSERT INTO `areatable` SET
+  `id` = 11400,
+  `map_id` = 1642,
+  `zone_id` = 0,
+  `area_bit` = 5757,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Maw',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.4,
+  `light_id` = 0;
+
+-- The Maw
+DELETE FROM `areatable` WHERE `id` = 13332;
+INSERT INTO `areatable` SET
+  `id` = 13332,
+  `map_id` = 1642,
+  `zone_id` = 0,
+  `area_bit` = 5758,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Maw',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.4,
+  `light_id` = 0;
+
 -- Port of Zandalar (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 8665;
 INSERT INTO `areatable` SET
@@ -701,6 +826,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Shrine of Shadra (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9035;
+INSERT INTO `areatable` SET
+  `id` = 9035,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5759,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Shrine of Shadra',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Throne of Rezan (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 9036;
 INSERT INTO `areatable` SET
@@ -1026,6 +1176,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Steamway (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9356;
+INSERT INTO `areatable` SET
+  `id` = 9356,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5760,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Steamway',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Terrace of the Speakers (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 9361;
 INSERT INTO `areatable` SET
@@ -1301,6 +1476,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Great Seal (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9598;
+INSERT INTO `areatable` SET
+  `id` = 9598,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5761,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Great Seal',
+  `name_flags` = 16712190,
+  `faction_group` = 4,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Spirits Be With You (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9599;
+INSERT INTO `areatable` SET
+  `id` = 9599,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5762,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Spirits Be With You',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Isle of Fangs (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 9603;
 INSERT INTO `areatable` SET
@@ -1391,6 +1616,106 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Verdant Hollow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Drunken Drummer (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9660;
+INSERT INTO `areatable` SET
+  `id` = 9660,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5763,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Drunken Drummer',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Lost Spirit Lounge (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9661;
+INSERT INTO `areatable` SET
+  `id` = 9661,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5764,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lost Spirit Lounge',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hot House (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9662;
+INSERT INTO `areatable` SET
+  `id` = 9662,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5765,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hot House',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Atal'Jani (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9665;
+INSERT INTO `areatable` SET
+  `id` = 9665,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5766,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Atal''Jani',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1551,6 +1876,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Rastakhan's Might (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9772;
+INSERT INTO `areatable` SET
+  `id` = 9772,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5767,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Rastakhan''s Might',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Lair of Rezan (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 9773;
 INSERT INTO `areatable` SET
@@ -1701,6 +2051,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Troll Forest Cafe (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9828;
+INSERT INTO `areatable` SET
+  `id` = 9828,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5768,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Troll Forest Cafe',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Xibala Shallows (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 9948;
 INSERT INTO `areatable` SET
@@ -1716,6 +2091,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Xibala Shallows',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Gral's Call - Crew's Quarters (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9957;
+INSERT INTO `areatable` SET
+  `id` = 9957,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5769,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gral''s Call - Crew''s Quarters',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Gral's Call - Rest of Ship (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9958;
+INSERT INTO `areatable` SET
+  `id` = 9958,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5770,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gral''s Call - Rest of Ship',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1751,6 +2176,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Watertusk Inn (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9962;
+INSERT INTO `areatable` SET
+  `id` = 9962,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5771,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Watertusk Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Mugamba Overlook (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 9966;
 INSERT INTO `areatable` SET
@@ -1766,6 +2216,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Mugamba Overlook',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hall of Strength (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9970;
+INSERT INTO `areatable` SET
+  `id` = 9970,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5772,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hall of Strength',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1801,6 +2276,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- Chamber of Rezan (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9994;
+INSERT INTO `areatable` SET
+  `id` = 9994,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5773,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Chamber of Rezan',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Dive Bar (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 10000;
 INSERT INTO `areatable` SET
@@ -1826,6 +2326,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Shrunken Head (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 10007;
+INSERT INTO `areatable` SET
+  `id` = 10007,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5774,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Shrunken Head',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Hozen Throne (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 10012;
+INSERT INTO `areatable` SET
+  `id` = 10012,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5775,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Hozen Throne',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Predator Pass (Zuldazar)
 DELETE FROM `areatable` WHERE `id` = 10339;
 INSERT INTO `areatable` SET
@@ -1841,6 +2391,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Predator Pass',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Hall of Ritual (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 10381;
+INSERT INTO `areatable` SET
+  `id` = 10381,
+  `map_id` = 1642,
+  `zone_id` = 8499,
+  `area_bit` = 5776,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Hall of Ritual',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2851,6 +3426,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Necropolis Catacombs (Nazmir)
+DELETE FROM `areatable` WHERE `id` = 9321;
+INSERT INTO `areatable` SET
+  `id` = 9321,
+  `map_id` = 1642,
+  `zone_id` = 8500,
+  `area_bit` = 5777,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Necropolis Catacombs',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Nazwatha Sanctum (Nazmir)
+DELETE FROM `areatable` WHERE `id` = 9430;
+INSERT INTO `areatable` SET
+  `id` = 9430,
+  `map_id` = 1642,
+  `zone_id` = 8500,
+  `area_bit` = 5778,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Nazwatha Sanctum',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Bloodfire Ravine (Nazmir)
 DELETE FROM `areatable` WHERE `id` = 9434;
 INSERT INTO `areatable` SET
@@ -2941,6 +3566,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Sunken Path',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Wayshrine of the Fallen (Nazmir)
+DELETE FROM `areatable` WHERE `id` = 9569;
+INSERT INTO `areatable` SET
+  `id` = 9569,
+  `map_id` = 1642,
+  `zone_id` = 8500,
+  `area_bit` = 5779,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Wayshrine of the Fallen',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3101,6 +3751,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.15,
   `light_id` = 0;
 
+-- Takulu Bridge (Nazmir)
+DELETE FROM `areatable` WHERE `id` = 9805;
+INSERT INTO `areatable` SET
+  `id` = 9805,
+  `map_id` = 1642,
+  `zone_id` = 8500,
+  `area_bit` = 5780,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Takulu Bridge',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
 -- Redfield's Watch (Nazmir)
 DELETE FROM `areatable` WHERE `id` = 9806;
 INSERT INTO `areatable` SET
@@ -3166,6 +3841,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Plains of Tojek',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Collapsed Tunnel (Nazmir)
+DELETE FROM `areatable` WHERE `id` = 9820;
+INSERT INTO `areatable` SET
+  `id` = 9820,
+  `map_id` = 1642,
+  `zone_id` = 8500,
+  `area_bit` = 5781,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Collapsed Tunnel',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Lifestone Cavern (Nazmir)
+DELETE FROM `areatable` WHERE `id` = 9976;
+INSERT INTO `areatable` SET
+  `id` = 9976,
+  `map_id` = 1642,
+  `zone_id` = 8500,
+  `area_bit` = 5782,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Lifestone Cavern',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3601,6 +4326,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- Sanctuary of the Devoted (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 8869;
+INSERT INTO `areatable` SET
+  `id` = 8869,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5783,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Sanctuary of the Devoted',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- The Forgotten Marsh (Vol'dun)
 DELETE FROM `areatable` WHERE `id` = 8870;
 INSERT INTO `areatable` SET
@@ -3876,6 +4626,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- Temple of Kimbul - DO NOT USE (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 8929;
+INSERT INTO `areatable` SET
+  `id` = 8929,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5784,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Temple of Kimbul - DO NOT USE',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Terrace of the Fang (Vol'dun)
 DELETE FROM `areatable` WHERE `id` = 8930;
 INSERT INTO `areatable` SET
@@ -3916,6 +4691,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Darkwood Shoal',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Goldtusk Inn (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 8958;
+INSERT INTO `areatable` SET
+  `id` = 8958,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5785,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Goldtusk Inn',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4066,6 +4866,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Redrock Harbor',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Sanctum of the Claw (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9009;
+INSERT INTO `areatable` SET
+  `id` = 9009,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5786,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Sanctum of the Claw',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4266,6 +5091,56 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Camp Lastwind',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Forgotten Hollow (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9328;
+INSERT INTO `areatable` SET
+  `id` = 9328,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5787,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Forgotten Hollow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Zak'rajan's Throne Room DELETE JDA (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9332;
+INSERT INTO `areatable` SET
+  `id` = 9332,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5788,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Zak''rajan''s Throne Room DELETE JDA',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4651,6 +5526,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- Fetid Crypt (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9585;
+INSERT INTO `areatable` SET
+  `id` = 9585,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5789,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Fetid Crypt',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- The Blood Font (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9586;
+INSERT INTO `areatable` SET
+  `id` = 9586,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5790,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Blood Font',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Tongo's Hideout (Vol'dun)
 DELETE FROM `areatable` WHERE `id` = 9597;
 INSERT INTO `areatable` SET
@@ -4666,6 +5591,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Tongo''s Hideout',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Crackling RidgeDELETE JDA (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9612;
+INSERT INTO `areatable` SET
+  `id` = 9612,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5791,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Crackling RidgeDELETE JDA',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4851,6 +5801,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0.6,
   `light_id` = 0;
 
+-- Shrouded Hollow (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9671;
+INSERT INTO `areatable` SET
+  `id` = 9671,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5792,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Shrouded Hollow',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Snarlfang Den (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9713;
+INSERT INTO `areatable` SET
+  `id` = 9713,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5793,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Snarlfang Den',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
 -- Vulture's Nest (Vol'dun)
 DELETE FROM `areatable` WHERE `id` = 9768;
 INSERT INTO `areatable` SET
@@ -4866,6 +5866,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Vulture''s Nest',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.6,
+  `light_id` = 0;
+
+-- Redrock Cavern (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 9775;
+INSERT INTO `areatable` SET
+  `id` = 9775,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5794,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Redrock Cavern',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4999,4 +6024,129 @@ INSERT INTO `areatable` SET
   `liquid_type_4` = 0,
   `min_elevation` = -500,
   `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Zul'Toa (Vol'dun)
+DELETE FROM `areatable` WHERE `id` = 10224;
+INSERT INTO `areatable` SET
+  `id` = 10224,
+  `map_id` = 1642,
+  `zone_id` = 8501,
+  `area_bit` = 5795,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Zul''Toa',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Zocalo (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 8900;
+INSERT INTO `areatable` SET
+  `id` = 8900,
+  `map_id` = 1642,
+  `zone_id` = 9570,
+  `area_bit` = 5796,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Zocalo',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- The Sliver (Zuldazar)
+DELETE FROM `areatable` WHERE `id` = 9572;
+INSERT INTO `areatable` SET
+  `id` = 9572,
+  `map_id` = 1642,
+  `zone_id` = 9570,
+  `area_bit` = 5797,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Sliver',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Pit of Anguish (The Maw)
+DELETE FROM `areatable` WHERE `id` = 13233;
+INSERT INTO `areatable` SET
+  `id` = 13233,
+  `map_id` = 1642,
+  `zone_id` = 11400,
+  `area_bit` = 5798,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Pit of Anguish',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0.15,
+  `light_id` = 0;
+
+-- Forlorn Respite (The Maw)
+DELETE FROM `areatable` WHERE `id` = 13344;
+INSERT INTO `areatable` SET
+  `id` = 13344,
+  `map_id` = 1642,
+  `zone_id` = 13332,
+  `area_bit` = 5799,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Forlorn Respite',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
   `light_id` = 0;

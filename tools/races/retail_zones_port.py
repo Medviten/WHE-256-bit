@@ -16,6 +16,9 @@ As run (from the WHE-256-bit root, the tiles unpacked with tools/models/mpq_unpa
   1642 Zandalar, Patch-8's kultiras and zandalar; F-155: 2444 "Dragon Isles" and F-156: 2552 "Khaz Algar" with
   --also 2601=<its KhazAlgarUnderground tiles>, both converted from retail by tools/models/cata_adt_to_wotlk.py)
 --also MAP=ADT_DIR (repeatable): another map whose areas go into the same file (a modpak with two maps).
+--wmo WMOAREATABLE_CSV [--source FOLDER_OR_MPQ ...]: also the areas retail's WMOAreaTable gives the rooms of the WMOs
+  the tiles place (Legion Dalaran 7502 floats over sea chunks, so no chunk names it); as retail_wmoarea_port.py, which
+  then fills those rows' areas. Areas stock or another modpak already has are left to them.
 
 Writes MODPAK/dbc/[TAG]_areatable.sql: every area the tiles' chunks name, and the zones above them, keeping retail's
 ids (the tiles name them; retail's ids are unique across expansions, so they don't clash with the other retail ports).
@@ -25,11 +28,12 @@ ids (the tiles name them; retail's ids are unique across expansions, so they don
 - Flags: retail's that mean the same in 3.3.5a (0x40 duels, 0x800 sanctuary) plus 0x4400, the flyable flags F-006
   sets. Retail's level is content tuning, not a number: exploration level 80, as F-133's capped Pandaria's.
 - No music or ambience (retail's sound kits aren't in the client), no liquids or light."""
-import argparse, csv, os, sys
+import argparse, csv, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cata406_dbc_port import Dbc, block  # noqa: E402
-from mop_map_port import chunks, used_bits  # noqa: E402
+from mop_map_port import chunks, map_wmo_ids, used_bits  # noqa: E402
+from retail_wmoarea_port import all_ids  # noqa: E402
 
 FLYABLE = 0x4400
 KEEP_FLAGS = 0x40 | 0x800
@@ -45,14 +49,21 @@ def main():
     p.add_argument("--tag", required=True)
     p.add_argument("--name", required=True)
     p.add_argument("--also", action="append", default=[], metavar="MAP=ADT_DIR")
+    p.add_argument("--wmo", metavar="WMOAREATABLE_CSV")
+    p.add_argument("--source", action="append", default=[])
     a = p.parse_args()
     TAG = f"[{a.tag}]"
     retail = {int(r["ID"]): r for r in csv.DictReader(open(a.areatable_csv, encoding="utf-8"))}
     stock = Dbc(os.path.join(a.stock_dbc, "AreaTable.dbc"))
 
     parent = lambda i: int(retail[i]["ParentAreaID"])
-    ids, maps = set(), {}
-    for map_id, adt_dir in [(a.map, a.adt_dir)] + [(int(m), d) for m, d in (x.split("=", 1) for x in a.also)]:
+    own = f"{TAG}_areatable.sql"
+    elsewhere = set(stock.rows) | all_ids(a.modpaks_dir, "areatable", own)
+    wmo_rows = list(csv.DictReader(open(a.wmo, encoding="utf-8"))) if a.wmo else []
+    stock_wmos = {r[1] for r in Dbc(os.path.join(a.stock_dbc, "WMOAreaTable.dbc")).records} if a.wmo else set()
+    ids, maps, n_wmo = set(), {}, 0
+    tiles = [(a.map, a.adt_dir)] + [(int(m), d) for m, d in (x.split("=", 1) for x in a.also)]
+    for map_id, adt_dir in tiles:
         for area in {c[0] for c in chunks(adt_dir)} - {0}:
             if area not in retail:
                 sys.exit(f"area {area} isn't in {a.areatable_csv}")
@@ -60,6 +71,15 @@ def main():
                 ids.add(area)
                 maps[area] = map_id
                 area = parent(area) if parent(area) in retail else 0
+    for map_id, adt_dir in tiles:   # after every map's chunks, so an area the tiles name stays on their map
+        if wmo_rows:
+            placed = set(map_wmo_ids(adt_dir, a.source or [adt_dir])) - stock_wmos
+            for area in {int(r["AreaTableID"]) for r in wmo_rows if int(r["WMOID"]) in placed} - {0}:
+                while area in retail and area not in ids and area not in elsewhere:
+                    ids.add(area)
+                    maps[area] = map_id
+                    n_wmo += 1
+                    area = parent(area)
     clash = sorted(i for i in ids if i in stock.rows)
     if clash:
         sys.exit(f"stock AreaTable already has ids {clash}")
@@ -74,13 +94,20 @@ def main():
         return i
 
     taken = used_bits(stock, a.modpaks_dir, os.path.basename(os.path.normpath(a.modpak)), TAG)
+    # the areas this file had keep their bits, so explored zones stay explored when areas are added
+    prev_path = os.path.join(a.modpak, "dbc", own)
+    prev = {int(m.group(1)): int(m.group(2)) for m in re.finditer(
+        r"`id` = (\d+),\s+`map_id` = \d+,\s+`zone_id` = \d+,\s+`area_bit` = (\d+)",
+        open(prev_path, encoding="utf-8").read())} if os.path.exists(prev_path) else {}
+    prev = {i: b for i, b in prev.items() if i in ids}
+    taken |= set(prev.values())
     free = (b for b in range(1, MAX_BITS) if b not in taken)
     out = []
     for i in sorted(ids, key=lambda i: (zone(i) != i, zone(i), i)):
         r = retail[i]
         z = zone(i)
         out.append(block("areatable", i, {
-            "id": i, "map_id": maps[i], "zone_id": 0 if z == i else z, "area_bit": next(free),
+            "id": i, "map_id": maps[i], "zone_id": 0 if z == i else z, "area_bit": prev[i] if i in prev else next(free),
             "flags": (int(r["Flags_0"]) & KEEP_FLAGS) | FLYABLE, "sound_provider_pref": 0,
             "sound_provider_pref_underwater": 0, "ambience": 0, "zone_music": 0, "zone_music_intro": 0,
             "exploration_level": 80, "name_enus": r["AreaName_lang"], "name_flags": 16712190,
@@ -91,7 +118,7 @@ def main():
     os.makedirs(os.path.join(a.modpak, "dbc"), exist_ok=True)
     with open(os.path.join(a.modpak, "dbc", f"{TAG}_areatable.sql"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(HEADER + f"-- {a.name} (map {', '.join(str(m) for m in sorted(set(maps.values())))}): retail's areas, as the tiles name them\n" + "\n".join(out))
-    print(f"{a.name}: {len(ids)} areas, {sum(zone(i) == i for i in ids)} zones")
+    print(f"{a.name}: {len(ids)} areas ({n_wmo} from WMOs), {sum(zone(i) == i for i in ids)} zones")
 
 
 if __name__ == "__main__":

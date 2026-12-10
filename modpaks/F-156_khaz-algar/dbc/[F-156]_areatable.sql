@@ -151,6 +151,106 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Fungal Folly
+DELETE FROM `areatable` WHERE `id` = 14957;
+INSERT INTO `areatable` SET
+  `id` = 14957,
+  `map_id` = 2552,
+  `zone_id` = 0,
+  `area_bit` = 5887,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Fungal Folly',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Dawnbreaker
+DELETE FROM `areatable` WHERE `id` = 14971;
+INSERT INTO `areatable` SET
+  `id` = 14971,
+  `map_id` = 2601,
+  `zone_id` = 0,
+  `area_bit` = 5888,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Dawnbreaker',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Nerub-ar Palace
+DELETE FROM `areatable` WHERE `id` = 14980;
+INSERT INTO `areatable` SET
+  `id` = 14980,
+  `map_id` = 2601,
+  `zone_id` = 0,
+  `area_bit` = 5889,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Nerub-ar Palace',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Burrows
+DELETE FROM `areatable` WHERE `id` = 15134;
+INSERT INTO `areatable` SET
+  `id` = 15134,
+  `map_id` = 2601,
+  `zone_id` = 0,
+  `area_bit` = 5890,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Burrows',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Great Sea
 DELETE FROM `areatable` WHERE `id` = 15525;
 INSERT INTO `areatable` SET
@@ -166,6 +266,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'The Great Sea',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Den of Nalorakk
+DELETE FROM `areatable` WHERE `id` = 16368;
+INSERT INTO `areatable` SET
+  `id` = 16368,
+  `map_id` = 2601,
+  `zone_id` = 0,
+  `area_bit` = 5891,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Den of Nalorakk',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -1176,6 +1301,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Delver's Headquarters (Isle of Dorn)
+DELETE FROM `areatable` WHERE `id` = 15329;
+INSERT INTO `areatable` SET
+  `id` = 15329,
+  `map_id` = 2552,
+  `zone_id` = 14717,
+  `area_bit` = 5892,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Delver''s Headquarters',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Wanderer's Landing (Isle of Dorn)
 DELETE FROM `areatable` WHERE `id` = 15360;
 INSERT INTO `areatable` SET
@@ -1291,6 +1441,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Keeper''s Breath',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Silkwood Grotto (Isle of Dorn)
+DELETE FROM `areatable` WHERE `id` = 15514;
+INSERT INTO `areatable` SET
+  `id` = 15514,
+  `map_id` = 2552,
+  `zone_id` = 14717,
+  `area_bit` = 5893,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Silkwood Grotto',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2276,6 +2451,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- The Hanging Gateway (Azj-Kahet)
+DELETE FROM `areatable` WHERE `id` = 15346;
+INSERT INTO `areatable` SET
+  `id` = 15346,
+  `map_id` = 2601,
+  `zone_id` = 14752,
+  `area_bit` = 5894,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Hanging Gateway',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Discordant Sieve (Azj-Kahet)
 DELETE FROM `areatable` WHERE `id` = 15358;
 INSERT INTO `areatable` SET
@@ -2351,6 +2551,56 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Rock Bottom Inn (Azj-Kahet)
+DELETE FROM `areatable` WHERE `id` = 15453;
+INSERT INTO `areatable` SET
+  `id` = 15453,
+  `map_id` = 2601,
+  `zone_id` = 14752,
+  `area_bit` = 5895,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Rock Bottom Inn',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Laboratory of the Grand Splicer (Azj-Kahet)
+DELETE FROM `areatable` WHERE `id` = 15470;
+INSERT INTO `areatable` SET
+  `id` = 15470,
+  `map_id` = 2601,
+  `zone_id` = 14752,
+  `area_bit` = 5896,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Laboratory of the Grand Splicer',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Deepwalker Pass (Azj-Kahet)
 DELETE FROM `areatable` WHERE `id` = 15474;
 INSERT INTO `areatable` SET
@@ -2366,6 +2616,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Deepwalker Pass',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Royal Apothecary (Azj-Kahet)
+DELETE FROM `areatable` WHERE `id` = 15517;
+INSERT INTO `areatable` SET
+  `id` = 15517,
+  `map_id` = 2601,
+  `zone_id` = 14752,
+  `area_bit` = 5897,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Royal Apothecary',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -2926,6 +3201,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Fetid Grotto (The Ringing Deeps)
+DELETE FROM `areatable` WHERE `id` = 14821;
+INSERT INTO `areatable` SET
+  `id` = 14821,
+  `map_id` = 2601,
+  `zone_id` = 14795,
+  `area_bit` = 5898,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Fetid Grotto',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- Pillarstone Spire (The Ringing Deeps)
 DELETE FROM `areatable` WHERE `id` = 14822;
 INSERT INTO `areatable` SET
@@ -3016,6 +3316,81 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Taelloch',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Shadowvein Power Station (The Ringing Deeps)
+DELETE FROM `areatable` WHERE `id` = 15169;
+INSERT INTO `areatable` SET
+  `id` = 15169,
+  `map_id` = 2601,
+  `zone_id` = 14795,
+  `area_bit` = 5899,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Shadowvein Power Station',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Shadowvein Mine (The Ringing Deeps)
+DELETE FROM `areatable` WHERE `id` = 15170;
+INSERT INTO `areatable` SET
+  `id` = 15170,
+  `map_id` = 2601,
+  `zone_id` = 14795,
+  `area_bit` = 5900,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Shadowvein Mine',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Deepforge Manufacturing Bay (The Ringing Deeps)
+DELETE FROM `areatable` WHERE `id` = 15171;
+INSERT INTO `areatable` SET
+  `id` = 15171,
+  `map_id` = 2601,
+  `zone_id` = 14795,
+  `area_bit` = 5901,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Deepforge Manufacturing Bay',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -3166,6 +3541,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'Gutterside Rocket Station',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Sanity's Rest (The Ringing Deeps)
+DELETE FROM `areatable` WHERE `id` = 15526;
+INSERT INTO `areatable` SET
+  `id` = 15526,
+  `map_id` = 2601,
+  `zone_id` = 14795,
+  `area_bit` = 5902,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Sanity''s Rest',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4051,6 +4451,31 @@ INSERT INTO `areatable` SET
   `light_ambient_multiplier` = 0,
   `light_id` = 0;
 
+-- Gloomcrag Bower (Hallowfall)
+DELETE FROM `areatable` WHERE `id` = 15140;
+INSERT INTO `areatable` SET
+  `id` = 15140,
+  `map_id` = 2601,
+  `zone_id` = 14838,
+  `area_bit` = 5903,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Gloomcrag Bower',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
 -- The Harrowing Depths (Hallowfall)
 DELETE FROM `areatable` WHERE `id` = 15152;
 INSERT INTO `areatable` SET
@@ -4066,6 +4491,31 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'The Harrowing Depths',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Coldshadow Cave (Hallowfall)
+DELETE FROM `areatable` WHERE `id` = 15158;
+INSERT INTO `areatable` SET
+  `id` = 15158,
+  `map_id` = 2601,
+  `zone_id` = 14838,
+  `area_bit` = 5904,
+  `flags` = 17472,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Coldshadow Cave',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
@@ -4291,6 +4741,106 @@ INSERT INTO `areatable` SET
   `zone_music_intro` = 0,
   `exploration_level` = 80,
   `name_enus` = 'The Undersea',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Mereldar (The Dawnbreaker)
+DELETE FROM `areatable` WHERE `id` = 15545;
+INSERT INTO `areatable` SET
+  `id` = 15545,
+  `map_id` = 2601,
+  `zone_id` = 14971,
+  `area_bit` = 5905,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Mereldar',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Beledar's Bounty (The Dawnbreaker)
+DELETE FROM `areatable` WHERE `id` = 15547;
+INSERT INTO `areatable` SET
+  `id` = 15547,
+  `map_id` = 2601,
+  `zone_id` = 14971,
+  `area_bit` = 5906,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Beledar''s Bounty',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- Grand Rampart (Nerub-ar Palace)
+DELETE FROM `areatable` WHERE `id` = 15363;
+INSERT INTO `areatable` SET
+  `id` = 15363,
+  `map_id` = 2601,
+  `zone_id` = 14980,
+  `area_bit` = 5907,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'Grand Rampart',
+  `name_flags` = 16712190,
+  `faction_group` = 0,
+  `liquid_type_1` = 0,
+  `liquid_type_2` = 0,
+  `liquid_type_3` = 0,
+  `liquid_type_4` = 0,
+  `min_elevation` = -500,
+  `light_ambient_multiplier` = 0,
+  `light_id` = 0;
+
+-- The Heart of Rage (Den of Nalorakk)
+DELETE FROM `areatable` WHERE `id` = 16641;
+INSERT INTO `areatable` SET
+  `id` = 16641,
+  `map_id` = 2601,
+  `zone_id` = 16368,
+  `area_bit` = 5908,
+  `flags` = 17408,
+  `sound_provider_pref` = 0,
+  `sound_provider_pref_underwater` = 0,
+  `ambience` = 0,
+  `zone_music` = 0,
+  `zone_music_intro` = 0,
+  `exploration_level` = 80,
+  `name_enus` = 'The Heart of Rage',
   `name_flags` = 16712190,
   `faction_group` = 0,
   `liquid_type_1` = 0,
