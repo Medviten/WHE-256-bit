@@ -28,6 +28,8 @@ SOURCE_LAYOUTS = {
 def restore(path, source_path):
     data = bytearray(open(path, 'rb').read())
     source = open(source_path, 'rb').read()
+    if source[:4] == b'MD21':       # retail (Legion+): chunked, the MD20 model is the MD21 chunk's body
+        source = source[8:8 + struct.unpack_from('<I', source, 4)[0]]
     if data[:4] != b'MD20' or source[:4] != b'MD20':
         raise ValueError('not an M2')
     seqs, source_seqs = sequences(data), sequences(source)
