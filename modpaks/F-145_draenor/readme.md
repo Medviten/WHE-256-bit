@@ -10,6 +10,7 @@
   `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (30), e.g. `.tele DraenorShadowmoonValley`, `.tele DraenorNagrand`, `.tele Stormshield`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
+- Mage teleport and portal to Stormshield (Alliance) and Warspear (Horde): retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-145]_mage_*.sql`, `[F-145]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 
 ### Setup
 - Client: WHE-common's `patch-Draenor.MPQ` (tiles in `World/Maps/Draenor`, terrain textures and WMOs). Copy it into the client's

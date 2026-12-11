@@ -10,6 +10,7 @@
   `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (43), e.g. `.tele TiragardeSoundNorth`, `.tele Drustvar`, `.tele StormSongValley`, `.tele MechagonIsland`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
+- Mage teleport and portal to Boralus (Alliance): retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-147]_mage_*.sql`, `[F-147]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 
 ### Setup
 - Client: WHE-common's `patch-KulTiras.MPQ` (tiles in `World/Maps/KulTiras`, terrain textures and WMOs). Copy it into the client's

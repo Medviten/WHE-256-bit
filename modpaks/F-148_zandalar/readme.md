@@ -10,6 +10,7 @@
   `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (24), e.g. `.tele Zuldazar`, `.tele TempleOfAkunda`, `.tele Ataldazar`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
+- Mage teleport and portal to Dazar'alor (Horde): retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-148]_mage_*.sql`, `[F-148]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 
 ### Setup
 - Client: WHE-common's `patch-Zandalar.MPQ` (tiles in `World/Maps/Zandalar`, terrain textures and WMOs). Copy it into the client's

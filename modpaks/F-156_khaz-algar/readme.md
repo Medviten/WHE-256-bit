@@ -14,6 +14,7 @@
   `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects,
   quests, flight paths, graveyards, lights, music, world map or minimap. The two maps aren't connected here: use `.tele`
+- Mage teleport and portal to Dornogal: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-156]_mage_*.sql`, `[F-156]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 
 ### Setup
 - Client: WHE-common's `patch-KhazAlgar.MPQ` (tiles in `World/Maps/KhazAlgar` and `World/Maps/KhazAlgarUnderground`, terrain
