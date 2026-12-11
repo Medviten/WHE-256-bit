@@ -1,24 +1,29 @@
 #!/usr/bin/env python3
-"""Populate the Broken Isles (F-146, map 1220) with LegionCore-Reforged's creatures, objects and gathering nodes.
+"""Populate a Legion map with LegionCore-Reforged's creatures, objects and gathering nodes: the Broken Isles (F-146,
+map 1220) or Argus (F-159, map 1669), with their settings in MAPS.
 
-  python -I -X utf8 legion_world_port.py LC_WORLD_DIR CSV_DIR MODPAK [--cache PICKLE] [--map 1220] [--tag F-146]
+  python -I -X utf8 legion_world_port.py LC_WORLD_DIR CSV_DIR MODPAK [--cache PICKLE] [--map 1220|1669]
+                                         [--tdb PICKLE]
 
 LC_WORLD_DIR is LegionCore-Reforged's sql/base/world (world_database_0*.sql, Legion 7.3.5's full world: TrinityCore's
 retail TDB has 867 creatures here and no gathering nodes); --cache keeps the tables read in a pickle. CSV_DIR holds
 wago.tools' 12.1.5.70961 exports retail_world_port.py reads (displays, models, factions, items). Writes
 MODPAK/sql/db-world/base/zz_[AUTO,TAG]_world_*.sql, MODPAK/sql/db-world/extra/[TAG]_retail_*.sql, MODPAK/dbc/[TAG]_world_*.sql
 and MODPAK/wi_assets.txt (models and icons for tools/models/mop_assets.py). Rerun after changing it; it replaces only
-its own files. Built on retail_world_port.py (Exile's Reach): its displays, factions and items.
+its own files. Built on retail_world_port.py (Exile's Reach): its displays, factions and items. --tdb is the pickle of
+TrinityCore's retail TDB tables (retail_world_port.py's cache): LegionCore's names of 7.3's creatures (Argus) are
+machine translations, so names and titles come from TDB's creature_template and gameobject_template where it has them.
 
 - spawns: those retail shows everyone (no PhaseId), outside the order halls (Acherus, the Dreamgrove); trigger and
   helper creatures (flags_extra 0x80, bunnies, stalkers, credits) left out. Scripts (SmartAI, ScriptName), gossip,
   quests, trainers, vendors' wares, flight masters, equipment and creature loot are not ported (money is)
-- levels: Legion's zones scale 98-110; here each zone gets a Northrend band in Legion's zone order (ZONE_LEVELS),
+- levels: Legion's zones scale 98-110; here each zone gets a Northrend band in Legion's zone order (zone_levels),
   110 and below becoming the band, 111+ one level above the band per level (to 83). Critters and levels under 60
   keep theirs. extra/[TAG]_retail_levels.sql puts LegionCore's levels back
-- gathering nodes (NODES): the Legion herbs and ores as 3.3.5a chests with a Northrend node's lock, mirroring
-  Northrend's skill ladder (Aethril = Goldclover 350 .. Felslate Seam = Titanium 450), dropping Legion's materials
-  (retail's items, icon-only displays) and Blood of Sargeras at 4%. extra/[TAG]_retail_skills.sql puts retail's
+- gathering nodes (nodes): the Legion herbs and ores as 3.3.5a chests with a Northrend node's lock, mirroring
+  Northrend's skill ladder (Aethril = Goldclover 350 .. Felslate Seam = Titanium 450; Argus's at its top), dropping
+  Legion's materials (retail's items, icon-only displays; a Fel-Encrusted Herb one of the Broken Isles' herbs) and a
+  bonus at 4% (Blood of Sargeras; Primal Sargerite on Argus). extra/[TAG]_retail_skills.sql puts retail's
   locks back (29 herbalism / 38 mining, any skill, the same rows as stock's)
 - other objects: props, chairs, mailboxes and spell focuses (anvils, forges) 3.3.5a knows; the rest left out
 """
@@ -35,39 +40,60 @@ import mop_wandering_isle_port as wi  # noqa: E402
 TABLES = ("creature", "gameobject", "creature_template", "creature_template_wdb", "gameobject_template",
           "creature_addon", "creature_template_addon", "creature_model_info", "waypoint_data",
           "gameobject_loot_template")
-GUID = 14600001                     # creature and object guids (Exile's Reach's are 13700001+)
-PATH_BASE = 14600000
-rwp.MODEL_BASE = rwp.DISPLAY_BASE = rwp.ITEM_DISPLAY_BASE = 1460000
-rwp.GO_DISPLAY_BASE = 146000
 rwp.FALLBACK_DISPLAYS = {}
-SKIP_ZONES = {7679, 7846}           # Acherus: The Ebon Hold, the Dreamgrove (order halls)
-HELPER = re.compile(r"bunny|stalker|trigger|credit|controller|dummy|invisible|\[dnt\]|\bdnd\b", re.I)
+# per map: tag, name, client patch, id bases (creature/object guids, waypoint paths, displays, object displays, entries
+# renumbered off retail ids a custom modpak uses), zones left out, zone -> Northrend level band, the band of spawns
+# without a listed zone, gathering nodes (entry: (stock lock, its skill, material or materials (one of them), min,
+# max)), the ores among them, the bonus material (4%)
+LEGION_HERBS = (124101, 124102, 124103, 124104, 124105)   # Aethril, Dreamleaf, Foxflower, Fjarnskaggl, Starlight Rose
+MAPS = {
+    1220: dict(tag="F-146", name="Broken Isles", patch="patch-BrokenIsles.MPQ",
+               guid=14600001, path=14600000, display=1460000, go_display=146000, remap=14600000,
+               skip_zones={7679, 7846},          # Acherus: The Ebon Hold, the Dreamgrove (order halls)
+               zone_levels={7334: (68, 72), 7578: (68, 72),                  # Azsuna, Eye of Azshara
+                            7558: (71, 75), 7503: (74, 77), 7541: (76, 78),  # Val'sharah, Highmountain, Stormheim
+                            7637: (78, 80), 7543: (80, 80), 7502: (80, 80)},  # Suramar, Broken Shore, Dalaran
+               default_levels=(78, 80),          # the Great Sea's islands and ships, spawns without a zone
+               nodes={241726: (1800, 350, 123918, 1, 2),     # Leystone Deposit = Cobalt Deposit
+                      245324: (1782, 375, 123918, 2, 4),     # Rich Leystone Deposit = Rich Cobalt Deposit
+                      253280: (1782, 375, 123918, 4, 6),     # Leystone Seam
+                      241743: (1783, 400, 123919, 1, 2),     # Felslate Deposit = Saronite Deposit
+                      245325: (1784, 425, 123919, 2, 4),     # Rich Felslate Deposit = Rich Saronite Deposit
+                      255344: (1785, 450, 123919, 4, 6),     # Felslate Seam = Titanium Vein
+                      244774: (1644, 350, 124101, 1, 3),     # Aethril = Goldclover
+                      244775: (1646, 375, 124102, 1, 3),     # Dreamleaf = Tiger Lily
+                      244776: (1646, 375, 124102, 1, 3),
+                      241641: (1787, 385, 124103, 1, 3),     # Foxflower = Talandra's Rose
+                      244777: (1788, 400, 124104, 1, 3),     # Fjarnskaggl = Adder's Tongue
+                      244778: (1789, 425, 124105, 1, 3),     # Starlight Rose = Lichbloom
+                      247608: (1790, 435, 124105, 2, 4)},    # Flourishing Starlight Rose = Icethorn
+               ores={241726, 245324, 253280, 241743, 245325, 255344},
+               bonus=(124124, "Blood of Sargeras")),
+    1669: dict(tag="F-159", name="Argus", patch="patch-Argus.MPQ",
+               guid=15900001, path=15900000, display=1590000, go_display=159000, remap=15900000,
+               skip_zones=set(),
+               # Krokuun, Eredath (Mac'Aree), Antoran Wastes: after the Broken Shore, Northrend's top as Icecrown
+               zone_levels={8574: (80, 80), 8701: (80, 80), 8899: (80, 80)},
+               default_levels=(80, 80),
+               nodes={272768: (1785, 450, 151564, 1, 3),     # Empyrium Deposit = Titanium Vein
+                      272778: (1785, 450, 151564, 2, 4),     # Rich Empyrium Deposit
+                      272780: (1785, 450, 151564, 4, 6),     # Empyrium Seam
+                      272782: (1792, 450, 151565, 1, 3),     # Astral Glory = Frost Lotus
+                      273052: (1790, 435, LEGION_HERBS, 1, 3),   # Fel-Encrusted Herb = Icethorn: a Legion herb
+                      273053: (1790, 435, LEGION_HERBS, 2, 5)},  # Fel-Encrusted Herb Cluster
+               ores={272768, 272778, 272780},
+               bonus=(151568, "Primal Sargerite")),
+}
+# whole words: "Invisible Stalker" is a helper, a Hillstalker Worg or a Voidstalker Runt isn't
+HELPER = re.compile(r"\b(bunny|stalker|trigger|credit|controller|dummy|invisible|dnd)\b|\[dnt\]", re.I)
 TRIGGER = 0x80
-ZONE_LEVELS = {7334: (68, 72), 7578: (68, 72),                 # Azsuna, Eye of Azshara
-               7558: (71, 75), 7503: (74, 77), 7541: (76, 78),  # Val'sharah, Highmountain, Stormheim
-               7637: (78, 80), 7543: (80, 80), 7502: (80, 80)}  # Suramar, Broken Shore, Dalaran
-DEFAULT_LEVELS = (78, 80)           # the Great Sea's islands and ships, spawns without a zone
 NPCFLAGS = 0x1 | 0x80 | 0x1000 | 0x4000 | 0x8000 | 0x10000 | 0x20000 | 0x200000 | 0x400000   # gossip, vendor, repair,
 #                                     spirit healer / guide, innkeeper, banker, auctioneer, stable master
-BLOOD = 124124                      # Blood of Sargeras
-# node entry: (stock lock, its skill, material, min, max)
-NODES = {241726: (1800, 350, 123918, 1, 2),     # Leystone Deposit = Cobalt Deposit
-         245324: (1782, 375, 123918, 2, 4),     # Rich Leystone Deposit = Rich Cobalt Deposit
-         253280: (1782, 375, 123918, 4, 6),     # Leystone Seam
-         241743: (1783, 400, 123919, 1, 2),     # Felslate Deposit = Saronite Deposit
-         245325: (1784, 425, 123919, 2, 4),     # Rich Felslate Deposit = Rich Saronite Deposit
-         255344: (1785, 450, 123919, 4, 6),     # Felslate Seam = Titanium Vein
-         244774: (1644, 350, 124101, 1, 3),     # Aethril = Goldclover
-         244775: (1646, 375, 124102, 1, 3),     # Dreamleaf = Tiger Lily
-         244776: (1646, 375, 124102, 1, 3),
-         241641: (1787, 385, 124103, 1, 3),     # Foxflower = Talandra's Rose
-         244777: (1788, 400, 124104, 1, 3),     # Fjarnskaggl = Adder's Tongue
-         244778: (1789, 425, 124105, 1, 3),     # Starlight Rose = Lichbloom
-         247608: (1790, 435, 124105, 2, 4)}     # Flourishing Starlight Rose = Icethorn
-ORES = {241726, 245324, 253280, 241743, 245325, 255344}
 GO_KEEP = {5, 7, 8, 19}             # props, chairs, spell focuses, mailboxes
 RETAIL_SOURCED = ("F-133", "F-134", "F-137", "F-158")   # their creatures / objects are retail's under retail's ids
-REMAP_BASE = 14600000               # new entries for retail ids another modpak uses for something else (F-161's)
+# the Legion maps' creatures / objects are retail's too, but each map's modpak defines its own (either can be enabled
+# alone): neither reused nor renumbered
+SIBLINGS = tuple(m["tag"] for m in MAPS.values())
 
 
 def taken_by(table, column, retail):
@@ -75,7 +101,7 @@ def taken_by(table, column, retail):
     same, other = set(), set()
     for d in sorted(glob.glob(os.path.join(wi.MODPAKS, "F-*"))):
         name = os.path.basename(d)
-        if not name.startswith(wi.TAG):
+        if not name.startswith(wi.TAG) and not name.startswith(SIBLINGS):
             (same if name.startswith(retail) else other).update(taken_in(d, table, column))
     return same, other
 
@@ -93,9 +119,19 @@ def taken_in(modpak, table, column):
     return out
 
 
+def materials(item):
+    return item if isinstance(item, tuple) else (item,)
+
+
+def possessive(name):
+    return "the %s'" % name if name.endswith("s") else "%s's" % name
+
+
 class LegionPort(rwp.Port):
     def __init__(self, a):
         self.a, self.files, self.dropped = a, {}, collections.defaultdict(list)
+        self.m = m = MAPS[a.map]
+        a.tag, a.comment = m["tag"], m["name"]
         if not (a.cache and os.path.exists(a.cache)):
             joined = os.path.join(os.path.dirname(a.cache or "."), "lc_world_all.sql")
             with open(joined, "wb") as out:
@@ -109,6 +145,16 @@ class LegionPort(rwp.Port):
         self.ct = {n(r["entry"]): r for r in t["creature_template"]}
         self.wdb = {n(r["Entry"]): r for r in t["creature_template_wdb"]}
         self.got = {n(r["entry"]): r for r in t["gameobject_template"]}
+        if a.tdb:                                       # retail's names (LegionCore's 7.3 ones are machine translated)
+            tdb = rwp.tdb_tables(None, a.tdb, ("creature_template", "gameobject_template"))
+            for r in tdb["creature_template"]:
+                w = self.wdb.get(n(r["entry"]))
+                if w and r["name"]:
+                    w["Name1"], w["Title"] = r["name"], r["subname"] or ""
+            for r in tdb["gameobject_template"]:
+                g = self.got.get(n(r["entry"]))
+                if g and r["name"]:
+                    g["name"] = r["name"]
         self.stock_creatures = base_ids("creature_template")
         self.stock_gos = base_ids("gameobject_template")
         self.stock_items = base_ids("item_template")
@@ -122,7 +168,7 @@ class LegionPort(rwp.Port):
         self.assets, self.quests, self.conditions = set(), set(), []
         self.spawns, self.gspawns = [], []
         for r in t["creature"]:
-            if n(r["map"]) != a.map or r["PhaseId"] or n(r["zoneId"]) in SKIP_ZONES:
+            if n(r["map"]) != a.map or r["PhaseId"] or n(r["zoneId"]) in m["skip_zones"]:
                 continue
             e = n(r["id"])
             c, w = self.ct.get(e), self.wdb.get(e)
@@ -135,10 +181,10 @@ class LegionPort(rwp.Port):
             else:
                 self.spawns.append(r)
         for r in t["gameobject"]:
-            if n(r["map"]) != a.map or n(r["zoneId"]) in SKIP_ZONES:
+            if n(r["map"]) != a.map or n(r["zoneId"]) in m["skip_zones"]:
                 continue
             e, g = n(r["id"]), self.got.get(n(r["id"]))
-            if e in NODES:                              # nodes whatever their phase (a few are in world events')
+            if e in m["nodes"]:                         # nodes whatever their phase (a few are in world events')
                 self.gspawns.append(r)
             elif r["PhaseId"]:
                 continue
@@ -151,10 +197,10 @@ class LegionPort(rwp.Port):
                 self.gspawns.append(r)
         self.spawns.sort(key=lambda r: n(r["guid"]))
         self.gspawns.sort(key=lambda r: n(r["guid"]))
-        self.cguid = {r["guid"]: GUID + i for i, r in enumerate(self.spawns)}
-        self.gguid = {r["guid"]: GUID + i for i, r in enumerate(self.gspawns)}
+        self.cguid = {r["guid"]: m["guid"] + i for i, r in enumerate(self.spawns)}
+        self.gguid = {r["guid"]: m["guid"] + i for i, r in enumerate(self.gspawns)}
         # retail ids another retail port already defines: the same creature, reused; ids a custom modpak (F-161)
-        # gave something else: new entries from REMAP_BASE
+        # gave something else: new entries from the map's remap base
         self.orig, self.reused = {}, collections.defaultdict(list)
         for kind, spawns, tmpl, extra in (("creature_template", self.spawns, self.ct, (self.wdb,)),
                                           ("gameobject_template", self.gspawns, self.got, ())):
@@ -165,7 +211,7 @@ class LegionPort(rwp.Port):
             for r in spawns:
                 e = n(r["id"])
                 if e in other and e not in same:
-                    remap.setdefault(e, REMAP_BASE + len(remap))
+                    remap.setdefault(e, m["remap"] + len(remap))
                     new = remap[e]
                     r["id"] = str(new)
                     self.orig[new] = e
@@ -179,10 +225,10 @@ class LegionPort(rwp.Port):
             else:
                 self.goentries = sorted({n(r["id"]) for r in self.gspawns} - self.stock_gos - same)
             for e in remap:
-                self.dropped["%s ids a custom modpak uses (renumbered from %d)" % (kind, REMAP_BASE)].append(e)
+                self.dropped["%s ids a custom modpak uses (renumbered from %d)" % (kind, m["remap"])].append(e)
         for k, v in self.reused.items():
             self.dropped["%s rows another retail port defines (reused)" % k] += v
-        self.wanted_items = {x[2] for x in NODES.values()} | {BLOOD}
+        self.wanted_items = {i for x in m["nodes"].values() for i in materials(x[2])} | {m["bonus"][0]}
 
     def write(self, name, sql, folder="base"):
         if sql:
@@ -191,9 +237,10 @@ class LegionPort(rwp.Port):
                 "-- Generated by tools/races/legion_world_port.py: change the script, not this file.\n\n" + sql
 
     def write_dbc(self, name, data, comment):
-        comment = comment.replace("the island's spawns", "the Broken Isles' spawns").replace(
-            "WHE-common's patch-ER.MPQ", "WHE-common's patch-BrokenIsles.MPQ").replace(
-            "the island's objects", "the Broken Isles' objects").replace("the quest items", "the gathering materials")
+        whose = possessive(self.m["name"])
+        comment = comment.replace("the island's spawns", "%s spawns" % whose).replace(
+            "WHE-common's patch-ER.MPQ", "WHE-common's %s" % self.m["patch"]).replace(
+            "the island's objects", "%s objects" % whose).replace("the quest items", "the gathering materials")
         super().write_dbc(name, data, comment)
         key = os.path.join("dbc", "[%s]_world_%s.sql" % (self.a.tag, name))
         if key in self.files:
@@ -205,7 +252,8 @@ class LegionPort(rwp.Port):
         lo, hi = n(r["minlevel"], 1), n(r["maxlevel"], 1)
         if n(w["Type"]) == 8 or hi < 60:                # critters, low-level flavour NPCs
             return lo, hi
-        bands = [ZONE_LEVELS.get(z, DEFAULT_LEVELS) for z in zones] or [DEFAULT_LEVELS]
+        default = self.m["default_levels"]
+        bands = [self.m["zone_levels"].get(z, default) for z in zones] or [default]
         blo, bhi = min(b[0] for b in bands), max(b[1] for b in bands)
         if hi <= 110:
             return blo, bhi
@@ -274,8 +322,9 @@ class LegionPort(rwp.Port):
             [[e, 0, self.mount(a), n(a["bytes1"]), n(a["bytes2"]), self.emote(a), 0, self.auras(a)]
              for e in self.entries for a in [addons.get(self.orig.get(e, e))] if a],
             "DELETE FROM `creature_template_addon` WHERE `entry` IN %s;" % ents))
-        self.write("levels", "-- LegionCore-Reforged's (retail 7.3.5) levels of the Broken Isles' creatures, in place of "
-                   "F-146's Northrend bands. Needs a server whose level cap and creature stats go that high.\n\n" +
+        self.write("levels", "-- LegionCore-Reforged's (retail 7.3.5) levels of %s creatures, in place of %s's Northrend "
+                   "bands. Needs a server whose level cap and creature stats go that high.\n\n"
+                   % (possessive(self.m["name"]), self.a.tag) +
                    "\n".join("UPDATE `creature_template` SET `minlevel` = %d, `maxlevel` = %d WHERE `entry` IN %s;"
                              % (lo, hi, in_list(es)) for (lo, hi), es in sorted(retail.items())) + "\n", "extra")
 
@@ -288,6 +337,7 @@ class LegionPort(rwp.Port):
         tag = "[gen %s %s]" % (self.a.tag, self.a.comment)
         addon = {r["guid"]: r for r in self.t["creature_addon"]}
         paths, c, ca = {}, [], []
+        GUID, PATH_BASE = self.m["guid"], self.m["path"]
         for r in self.spawns:
             guid, a = self.cguid[r["guid"]], addon.get(r["guid"])
             path = n(a["path_id"]) if a else 0
@@ -331,6 +381,7 @@ class LegionPort(rwp.Port):
     # ---- objects --------------------------------------------------------------------------------------------------
     def gameobjects(self):
         taken_g = taken("gameobjectdisplayinfo", "id")
+        nodes, (bonus, bonus_name) = self.m["nodes"], self.m["bonus"]
         rows = [self.got[e] for e in self.goentries]
         new = sorted({n(r["displayId"]) for r in rows} - self.stock_gdisp - {0})
         files = self.paths([self.gdi[str(d)]["FileDataID"] for d in new if str(d) in self.gdi])
@@ -352,11 +403,13 @@ class LegionPort(rwp.Port):
         for r in rows:
             e, d, typ = n(r["entry"]), n(r["displayId"]), n(r["type"])
             data = [n(r["Data%d" % i]) for i in range(24)]
-            if e in NODES:
-                lock, skill, item, lo, hi = NODES[e]
+            if e in nodes:
+                lock, skill, item, lo, hi = nodes[e]
                 typ, data = 3, [lock, e, 0, 1, 1, 1, 0, 0, 0, 80] + [0] * 14
-                loot += [[e, self.item(item), 0, 100, 0, 1, 0, lo, hi, "Legion material"],
-                         [e, self.item(BLOOD), 0, 4, 0, 1, 0, 1, 1, "Blood of Sargeras"]]
+                one_of = materials(item)                # several: one of them, an equal chance each (group 1)
+                loot += [[e, self.item(i), 0, 100 if len(one_of) == 1 else 0, 0, 1, int(len(one_of) > 1), lo, hi,
+                          "Legion material"] for i in one_of]
+                loot.append([e, self.item(bonus), 0, 4, 0, 1, 0, 1, 1, bonus_name])
             elif typ == 7:                              # chair: slots, height
                 data = data[:2] + [0] * 22
             elif typ == 8:                              # spell focus: focus, distance
@@ -371,14 +424,14 @@ class LegionPort(rwp.Port):
                                                     "DELETE FROM `gameobject_template` WHERE `entry` IN %s;" % gents))
         self.write("51_gameobject_loot_template", insert(
             "gameobject_loot_template", "Entry Item Reference Chance QuestRequired LootMode GroupId MinCount MaxCount "
-            "Comment".split(), loot, "DELETE FROM `gameobject_loot_template` WHERE `Entry` IN %s;" % in_list(NODES)))
+            "Comment".split(), loot, "DELETE FROM `gameobject_loot_template` WHERE `Entry` IN %s;" % in_list(nodes)))
         self.write_dbc("gameobjectdisplayinfo", out, "Retail object displays (12.1.5) of the island's objects")
-        herbs = sorted(e for e in NODES if e not in ORES and e in self.goentries)
-        ores = sorted(e for e in NODES if e in ORES and e in self.goentries)
+        herbs = sorted(e for e in nodes if e not in self.m["ores"] and e in self.goentries)
+        ores = sorted(e for e in nodes if e in self.m["ores"] and e in self.goentries)
         self.write("skills", "-- Retail's (7.3.5) locks of the Legion gathering nodes: herbalism (29) and mining (38) at any "
-                   "skill, in place of F-146's Northrend-mirrored skill levels.\n\n"
+                   "skill, in place of %s's Northrend-mirrored skill levels.\n\n"
                    "UPDATE `gameobject_template` SET `Data0` = 29 WHERE `entry` IN %s;\n"
-                   "UPDATE `gameobject_template` SET `Data0` = 38 WHERE `entry` IN %s;\n" % (in_list(herbs), in_list(ores)),
+                   "UPDATE `gameobject_template` SET `Data0` = 38 WHERE `entry` IN %s;\n" % (self.a.tag, in_list(herbs), in_list(ores)),
                    "extra")
 
     def run(self):
@@ -406,7 +459,7 @@ class LegionPort(rwp.Port):
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding="utf-8", newline="\n") as fh:
                 fh.write(text)
-        nodes = sum(1 for r in self.gspawns if n(r["id"]) in NODES)
+        nodes = sum(1 for r in self.gspawns if n(r["id"]) in self.m["nodes"])
         print("%d creature spawns of %d new creatures, %d object spawns (%d gathering nodes) of %d objects, %d items, "
               "%d assets, %d files" % (len(self.spawns), len(self.entries), len(self.gspawns), nodes,
                                        len(self.goentries), len(self.item_map), len(self.assets), len(self.files)))
@@ -420,11 +473,14 @@ def main():
     p.add_argument("csv_dir")
     p.add_argument("modpak")
     p.add_argument("--cache")
-    p.add_argument("--map", type=int, default=1220)
-    p.add_argument("--tag", default="F-146")
-    p.add_argument("--comment", default="Broken Isles")
+    p.add_argument("--map", type=int, default=1220, choices=sorted(MAPS))
+    p.add_argument("--tdb", default="D:/wow-scratch/er/tdb_world5.pickle")
     a = p.parse_args()
-    wi.TAG = a.tag      # taken() leaves out the modpak's own files
+    m = MAPS[a.map]
+    rwp.MODEL_BASE = rwp.DISPLAY_BASE = rwp.ITEM_DISPLAY_BASE = m["display"]
+    rwp.GO_DISPLAY_BASE = m["go_display"]
+    wi.TAG = m["tag"]   # taken() leaves out the modpak's own files, and the other Legion maps' (the same materials)
+    wi.SHARED_WITH = tuple(t for t in SIBLINGS if t != m["tag"])
     LegionPort(a).run()
 
 

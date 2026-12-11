@@ -7049,6 +7049,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 62513;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 62513,
+  `model_id` = 1460186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'felstalker_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62534;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62534,
@@ -7353,6 +7372,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 62701;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 62701,
+  `model_id` = 1460186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'felstalker',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62703;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62703,
@@ -7514,6 +7552,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 1.3,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'felstalker_dark',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 62750;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 62750,
+  `model_id` = 1460186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'felstalker',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -8464,6 +8521,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'nightsaber_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 63749;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 63749,
+  `model_id` = 1460186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'felstalker_green',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -10668,6 +10744,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 0.5,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 65054;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 65054,
+  `model_id` = 1460236,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'felhound2_dark',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -24082,6 +24177,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 2.5,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'saber2_dark',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 71540;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 71540,
+  `model_id` = 1460360,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'worgwhite',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',

@@ -46,6 +46,7 @@ MOP_DBC = os.path.join(REFS, "MoP", "MoP_data", "dbc")
 STOCK_DBC = os.path.join(REFS, "original-client-dbc")
 MODPAKS = os.path.normpath(os.path.join(HERE, "..", "..", "modpaks"))
 TAG = "F-134"
+SHARED_WITH = ()   # modpaks that may define the same rows as this one (legion_world_port.py's maps)
 SQL_DIR = os.path.join("sql", "db-world", "base")
 SQL_PREFIX = "zz_[AUTO,%s]_wi_" % TAG
 DBC_PREFIX = "[%s]_wi_" % TAG
@@ -185,10 +186,11 @@ def config_range(var):
 
 
 def taken(table, column):
-    """Literal ids other modpaks insert into `table` (first VALUES column or `column` = N in SET blocks)."""
+    """Literal ids other modpaks (not TAG's or SHARED_WITH's) insert into `table` (first VALUES column or `column` = N
+    in SET blocks)."""
     out = set()
     for path in glob.glob(os.path.join(MODPAKS, "*", "**", "*.sql"), recursive=True):
-        if os.sep + TAG in path:
+        if any(os.sep + t in path for t in (TAG,) + SHARED_WITH):
             continue
         text = open(path, encoding="utf8", errors="replace").read()
         if "`%s`" % table not in text:
