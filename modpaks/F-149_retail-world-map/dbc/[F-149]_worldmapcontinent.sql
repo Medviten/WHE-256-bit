@@ -132,17 +132,36 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_y` = 0,
   `world_map_id` = 0;
 
--- TheMaelstrom
+-- Argus
 DELETE FROM `worldmapcontinent` WHERE `id` = 20;
 INSERT INTO `worldmapcontinent` SET
   `id` = 20,
+  `map_id` = 1669,
+  `left_boundary` = 0,
+  `right_boundary` = 63,
+  `top_boundary` = 0,
+  `bottom_boundary` = 63,
+  `continent_offset_x` = 0,
+  `continent_offset_y` = 0,
+  `scale` = 1,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 0;
+
+DELETE FROM `worldmapcontinent` WHERE `map_id` = 1469 AND `id` <> 21;
+-- TheMaelstrom
+DELETE FROM `worldmapcontinent` WHERE `id` = 21;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 21,
   `map_id` = 1469,
-  `left_boundary` = 29,
-  `right_boundary` = 30,
-  `top_boundary` = 29,
-  `bottom_boundary` = 30,
-  `continent_offset_x` = 2.64188,
-  `continent_offset_y` = 4.20438,
+  `left_boundary` = 28,
+  `right_boundary` = 31,
+  `top_boundary` = 28,
+  `bottom_boundary` = 31,
+  `continent_offset_x` = 1.43454,
+  `continent_offset_y` = 2.87204,
   `scale` = 2.5397,
   `taxi_min_x` = 0,
   `taxi_min_y` = 0,

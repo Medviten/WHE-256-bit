@@ -106,6 +106,21 @@ INSERT INTO `worldmaparea` SET
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
 
+-- Argus
+DELETE FROM `worldmaparea` WHERE `id` = 905;
+INSERT INTO `worldmaparea` SET
+  `id` = 905,
+  `map_id` = 1669,
+  `area_id` = 0,
+  `area_name` = 'Argus',
+  `loc_left` = -17065,
+  `loc_right` = -17066,
+  `loc_top` = -17065,
+  `loc_bottom` = -17066,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
 -- Azsuna
 DELETE FROM `worldmaparea` WHERE `id` = 630;
 INSERT INTO `worldmaparea` SET

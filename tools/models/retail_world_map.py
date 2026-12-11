@@ -36,6 +36,9 @@ F-146..F-148 tiles' WDTs): which tiles exist bounds the clickable rectangles and
   world map id 0, so the World map neither clicks nor shows them. Khaz Algar's underground (map 2601) is one too:
   retail draws it on the same continent map (UiMap 2274) as the surface (2552), which the World map clicks, so the
   underground gets that art again and its own zones, shown while a player is down there.
+- Linked continents (LINKED: Argus, map 1669, from a button on the Broken Isles map as retail): retail's planet art
+  (UiMap 905) as <name>1..12, a continent row as the Cosmic-only ones', and highlights for retail's UiMapLink buttons
+  into and on it (<parent>-<child>-Highlight, retail's atlas highlights); the buttons' rectangles are printed.
 - Zone maps of the new continents (F-145..F-148, F-155, F-156 have retail's zones,
   tools/races/retail_zones_port.py): each zone UiMap under the continent's that retail assigns to the map gets its art (<Zone>1..12; a name stock or another modpak uses gets the continent's
   name added, as ShadowmoonValleyDraenor), retail's highlight file stretched as Script_UpdateMapHighlight draws it, and
@@ -70,7 +73,13 @@ NEW = {1220: 619, 1643: 876, 1642: 875, 2444: 1978, 2552: 2274}
 # The Maelstrom (map 1469, The Heart of Azeroth) goes on the whirlpool between the Broken Isles and Zandalar, a
 # teleport map of its own (not on Kalimdor), with retail's art of it as its continent map (F-010's zone map,
 # MaelstromShaman, stays Open Azeroth's); the highlight is a ring round the whirlpool
-PAINTED = {1469: (726, (462, 320), 80)}
+PAINTED = {1469: (726, (463, 319), 80)}
+# the ring's radius in pixels of the 1002 x 668 art (the painted whirlpool's arms reach ~50 from its centre); the
+# continent's highlight rectangle (its WorldMapContinent boundaries) gets a tile more on each side to hold it
+RING = {1469: 50}
+# the map's point (tile column, row) that goes on the painted spot: the whirlpool's eye (world 800, 800, the funnel
+# adt_fill_ocean.py leaves dry), not the middle of the tiles retail's region touches (half a tile off)
+PAINTED_EYE = {1469: (30.5, 30.5)}
 # continents reached from the Cosmic map only, as Outland: map id -> (their own UiMap, folder name, WDT)
 COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt"),
                2601: (2274, "KhazAlgarUnderground", "KhazAlgarUnderground.wdt")}
@@ -78,6 +87,13 @@ COSMIC_UIMAP = 946
 RETAIL_ID_SHIFT = 20000  # a WorldMapArea id is its UiMap id, or this + it where that id is taken
 # the Cosmic map's buttons (UiMapLink children): UiMap -> highlight name (Interface\WorldMap\Cosmic\Cosmic-<name>-Highlight)
 COSMIC_LINKS = {947: "Azeroth", 101: "Outland", 572: "Draenor"}
+# continents reached by a button on another continent's map, as retail's Argus on the Broken Isles: map id -> (their
+# own UiMap, folder name). Retail's Argus map is a picture of the planet, not to scale (no UiMapAssignment), so it gets
+# no .zmp: its zones are buttons on UiMapLink's rectangles, as the Cosmic map's continents (F-149's interface patch),
+# and its continent row's world region lies off the map (the player arrow stays hidden there)
+LINKED = {1669: (905, "Argus")}
+GLOW_PEAK = 160   # link_highlights(): the brightest channel of a button's glow
+LINKED_REGION = (-17066.0, -17066.0, -17065.0, -17065.0)   # (xmin, ymin, xmax, ymax): a corner no tile reaches
 # Open Azeroth's own World art draws its Eastern Kingdoms and Kalimdor, at F-010's WorldMapContinent placement:
 # map -> ((offset x, offset y, scale), area of the retail art to paste them over, rectangles of it to leave alone (the
 # Dragon Isles, Khaz Algar), OA's label (in OA's art), retail's label to cover), rectangles in pixels of the 1002 x 668 art
@@ -267,19 +283,18 @@ def painted_regions(rows):
         tile = lambda v: round((32 * TILE - v) / TILE)   # as placement()
         mid_y = (32 - (tile(ymax) + tile(ymin)) / 2) * TILE   # world y, x of the tile range's middle
         mid_x = (32 - (tile(xmax) + tile(xmin)) / 2) * TILE
+        if m in PAINTED_EYE:
+            mid_y, mid_x = ((32 - v) * TILE for v in PAINTED_EYE[m])
         u0, v0 = cx / 1002 - (ymax - mid_y) * kx, cy / 668 - (xmax - mid_x) * ky
         out.append({**own, "UiMapID": str(WORLD_UIMAP), "UiMin_0": u0, "UiMax_0": u0 + w,
                     "UiMin_1": v0, "UiMax_1": v0 + h})
     return out
 
 
-def ring(bounds, ox, oy, sc):
-    """1002 x 668 mask of a disk on the painted spot, as large as the continent's clickable rectangle allows: highlight()
-    outlines it, a ring round the whirlpool."""
-    L, R, T, B = bounds
-    x0, y0 = world_to_pixel(ox, oy, sc, L, T)
-    x1, y1 = world_to_pixel(ox, oy, sc, R + 1, B + 1)
-    cx, cy, r = (x0 + x1) / 2, (y0 + y1) / 2, min(x1 - x0, y1 - y0) / 2 - 3
+def ring(m):
+    """1002 x 668 mask of a disk on the painted spot, RING[m] pixels round: highlight() outlines it, a ring round the
+    whirlpool."""
+    (cx, cy), r = PAINTED[m][1], RING[m]
     return bytes((x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2 < r * r for y in range(668) for x in range(1002))
 
 
@@ -404,6 +419,47 @@ def cosmic_highlight(canvas, x0, y0, x1, y1, size=512):
             out[o:o + 4] = bytes((int(canvas[k] / 3 * fade), int(canvas[k + 1] / 3 * fade),
                                   int(canvas[k + 2] / 3 * fade), 255))
     return out
+
+
+def link_highlights(rows, a, wm):
+    """Highlights of the LINKED continents' buttons: the Argus button on the Broken Isles map and the zone buttons on
+    the Argus map, retail's atlas highlight of each (UiMapArt.HighlightAtlasID, brightened) stretched over the button as
+    <parent>-<child>-Highlight in the parent's folder. Prints the buttons' rectangles for F-149's WorldMapFrame.xml."""
+    folders = {ui: name for m, (ui, name) in LINKED.items()}
+    folders.update({ui: CONTINENTS[m][0] for m, ui in NEW.items()})
+    linked = {ui for ui, _ in LINKED.values()}
+    parents = linked | {int(r["ParentUiMapID"]) for r in rows["UiMap"] if int(r["ID"]) in linked}
+    art_of = {int(r["UiMapID"]): int(r["UiMapArtID"]) for r in rows["UiMapXMapArt"] if r["PhaseID"] == "0"}
+    atlas_of = {int(r["ID"]): int(r["HighlightAtlasID"]) for r in rows["UiMapArt"]}
+    member = {int(r["ID"]): r for r in table(a.cache, "UiTextureAtlasMember", a.build)}
+    atlas = {int(r["ID"]): r for r in table(a.cache, "UiTextureAtlas", a.build)}
+    names = {int(r["ID"]): "".join(ch for ch in r["Name_lang"] if ch.isalnum()) for r in rows["UiMap"]}
+    jobs = []
+    for r in sorted(rows["UiMapLink"], key=lambda r: (int(r["ParentUiMapID"]), int(r["OrderIndex"]))):
+        parent, child = int(r["ParentUiMapID"]), int(r["ChildUiMapID"])
+        if parent not in parents:
+            continue
+        x0, y0 = float(r["UiMin_0"]) * 1002, float(r["UiMin_1"]) * 668
+        x1, y1 = float(r["UiMax_0"]) * 1002, float(r["UiMax_1"]) * 668
+        folder, name = folders[parent], names[child]
+        print(f"{folder} button {name}: TOPLEFT x={round(x0)} y={-round(y0)}, size {round(x1 - x0)} x {round(y1 - y0)}")
+        mem = member[atlas_of[art_of[child]]]
+        fdid = int(atlas[int(mem["UiTextureAtlasID"])]["FileDataID"])
+        path = os.path.join(a.cache, "tiles", f"{fdid}.blp")
+        if not os.path.exists(path):
+            open(path, "wb").write(fetch(f"{API}/casc/{fdid}?download&version={a.build}"))
+        w, h, px = decode(path)
+        L, R, T, B = (int(mem[k]) for k in ("CommittedLeft", "CommittedRight", "CommittedTop", "CommittedBottom"))
+        # retail's atlas highlights are a dim glow (no alpha) added over the map: brightened so their brightest channel
+        # is GLOW_PEAK, or the 3.3.5 map's ADD highlight barely shows them
+        crop = [(T + int((j + 0.5) / 512 * (B - T))) * w + L + int((i + 0.5) / 512 * (R - L))
+                for j in range(512) for i in range(512)]
+        gain = GLOW_PEAK / max(1, max(max(px[k * 4:k * 4 + 3]) for k in crop))
+        tex = bytearray(512 * 512 * 4)
+        for n, k in enumerate(crop):
+            tex[n * 4:n * 4 + 4] = bytes([min(255, int(v * gain)) for v in px[k * 4:k * 4 + 3]] + [255])
+        jobs.append((os.path.join(wm, folder, f"{folder}-{name}-Highlight.blp"), bytes(tex)))
+    return jobs
 
 
 def is_land(r, g, b):
@@ -557,11 +613,13 @@ def main():
                 raise SystemExit(f"map {m}: no tiles of {wdt} in retail's region {x0}..{x1} x {y0}..{y1}")
             xs, ys = [x for x, _ in tiles[m]], [y for _, y in tiles[m]]
             bounds[m] = (min(xs), max(xs), min(ys), max(ys))
+            if m in PAINTED:   # room for the ring (its tiles' rectangle is only as large as the painting)
+                bounds[m] = (bounds[m][0] - 1, bounds[m][1] + 1, bounds[m][2] - 1, bounds[m][3] + 1)
             print(f"map {m} ({name}): offset {ox}, {oy}, scale {sc}, tiles x {bounds[m][0]}..{bounds[m][1]}, "
                   f"y {bounds[m][2]}..{bounds[m][3]}")
         own = owners(canvas, [(tiles[m], *place[m][:3]) for m in CONTINENTS])
         for i, m in enumerate(CONTINENTS):
-            owned = ring(bounds[m], *place[m][:3]) if m in PAINTED else bytes(v == i + 1 for v in own)
+            owned = ring(m) if m in PAINTED else bytes(v == i + 1 for v in own)
             lights.append((m, highlight(owned, bounds[m], *place[m][:3])))
         jobs = []
         for m, px in lights:
@@ -588,6 +646,11 @@ def main():
             tiles = wdt_tiles(os.path.join(a.wdt_dir, wdt))
             xs, ys = [x for x, _ in tiles], [y for _, y in tiles]
             bounds[m] = (min(xs), max(xs), min(ys), max(ys))
+        for m, (ui, name) in LINKED.items():
+            write_tiles(scaled_1002(art_image(rows, ui, a.cache, a.build)), os.path.join(wm, name), name, pool)
+            bounds[m] = (0, 63, 0, 63)   # world map id 0: the World map neither clicks nor highlights it
+        jobs = link_highlights(rows, a, wm)
+        pool.map(_write_highlight, jobs)
         stock_names = {Dbc(os.path.join(a.stock_dbc, "WorldMapArea.dbc")).s(r[3]).lower()
                        for r in Dbc(os.path.join(a.stock_dbc, "WorldMapArea.dbc")).records}
         zones = zone_maps(rows, a, wm, pool, stock_names | taken_names(a.modpaks, TAG))
@@ -746,6 +809,7 @@ def write_sql(a, rows, place, bounds, zones):
     # client (WorldMap.cpp, GetWorldPosition) then keeps off it
     added = [(m, ui, CONTINENTS[m][0], place[m][:3], 1) for m, ui in NEW.items()]
     added += [(m, ui, name, (0, 0, 1), 0) for m, (ui, name, _) in COSMIC_ONLY.items()]
+    added += [(m, ui, name, (0, 0, 1), 0) for m, (ui, name) in LINKED.items()]
     # painted continents last (the Maelstrom's UiMap 726 is F-080's id, so it gets 20726: after the World map's others)
     painted = [(m, ui, CONTINENTS[m][0], place[m][:3], 1) for m, (ui, _, _) in PAINTED.items()]
     for row in added + [None] + painted:
@@ -760,7 +824,11 @@ def write_sql(a, rows, place, bounds, zones):
             continue
         m, ui, name, (ox, oy, sc), world = row
         L, R, T, B = bounds[m]
-        _, (xmin, ymin, xmax, ymax) = own_region(rows, ui, m)
+        if m in PAINTED:
+            # Open Azeroth's own row for the map (F-010's Maelstrom, id 10) comes first, and the client places the
+            # highlight by the first row with the map: this one replaces it
+            out.append(f"\nDELETE FROM `worldmapcontinent` WHERE `map_id` = {m} AND `id` <> {next_wmc};")
+        xmin, ymin, xmax, ymax = LINKED_REGION if m in LINKED else own_region(rows, ui, m)[1]
         out.append("\n" + block("worldmapcontinent", next_wmc, {"id": next_wmc,
             "map_id": m, "left_boundary": L, "right_boundary": R, "top_boundary": T, "bottom_boundary": B,
             "continent_offset_x": ox, "continent_offset_y": oy, "scale": sc, "taxi_min_x": 0, "taxi_min_y": 0,

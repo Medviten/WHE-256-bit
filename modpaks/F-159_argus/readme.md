@@ -7,7 +7,7 @@
   flying (F-006's flags)
 - Retail's loading screen (`[F-159]_loadingscreens.sql`; `LoadScreenArgus.blp` and `LoadScreenArgusWide.blp` in
   `patch-Argus.MPQ`, made by `tools/models/retail_loading_screens.py`)
-- Retail's minimap, and its zone map (UiMaps 830 Krokuun, 882 Eredath and 885 Antoran Wastes: WorldMapArea 830/882/885, their parchment art and 14 explored-area overlays. Retail's Argus map (UiMap 905, the three zones on a planet) isn't ported, so zooming out of a zone leaves Argus)
+- Retail's minimap, and its zone map (UiMaps 830 Krokuun, 882 Eredath and 885 Antoran Wastes: WorldMapArea 830/882/885, their parchment art and 14 explored-area overlays. Retail's Argus map (UiMap 905, the three zones on a planet, reached from the Broken Isles map) is F-149's)
 - `.tele` targets from TrinityCore's retail TDB: `.tele Krokuun`, `.tele MacAree`, `.tele Eredath`, `.tele AntoranWastes`, `.tele HopesLanding`... (19; TDB's TempleOfAnguish and EscapeFromArgus are off the map's terrain and left out)
 - Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no creatures, objects, quests, flight paths,
   graveyards, lights or music

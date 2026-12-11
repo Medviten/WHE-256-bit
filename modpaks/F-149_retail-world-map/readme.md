@@ -15,6 +15,11 @@
   the Broken Isles and Zandalar: clickable (a ring outlines it on hover), retail's map of it as its continent map, and
   the player shows on the whirlpool while there. Where its rectangle meets Zandalar's (the whirlpool's lower right
   corner), Zandalar wins
+- Argus (map 1669, F-159) as retail shows it: the Argus planet in the Broken Isles map's corner is a button (glowing on
+  hover) to retail's Argus map, whose Krokuun, Eredath and Antoran Wastes are buttons to their zone maps (retail's
+  rectangles and highlight glows). Zooming out of Argus goes back to the Broken Isles. Retail's Argus map isn't to
+  scale, so the player and party don't show on it (they do on the zone maps). The buttons find Argus by its map name
+  and stay hidden on realms without it
 - Khaz Algar's underground (map 2601: the Ringing Deeps, Hallowfall, Azj-Kahet) has its own continent map (retail's
   Khaz Algar art, its zones clickable) but isn't on the World map, like Draenor: it shows while you're there. Retail
   draws Khaz Algar's surface and underground on one map; the 3.3.5 client has one map per continent
