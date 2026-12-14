@@ -20,7 +20,8 @@ a handoff between the two keeps the loaded terrain. Its region is the frame's op
 the continent's owned area or the frame's edge without crossing land (islands and inland water stay with the
 continent). Each open-sea frame is a sea map of generated ocean. Generated tiles are byte copies of one open-ocean
 tile of the continent itself (TEMPLATES: its format matches the continent's WDT header) with the chunk positions
-moved; open-sea frames copy EK's.
+moved; open-sea frames copy EK's. They aren't shipped: each sea's .seamless names its template ("template <file>"), and
+the wowdecomp client loads it for every tile the sea's WDT lists but its folder lacks and moves the chunks.
 
 Handoff rules (seamless_ocean_boundary, as make_ocean_maps.boundary_rules): a continent tile the sea owns hands the
 player to the sea map (adopt, same frame); a sea's coast copies hand back to the continent; a sea tile next to land
@@ -29,10 +30,10 @@ shifted into its frame (stream). A continent tile out in another frame's water (
 over the same way.
 
 build writes into OUT_DIR:
-  client/   World\\Maps\\<Dir>\\ (generated tiles, .wdt, .wdl, .seamless), World\\Maps\\SeamlessOcean.txt, each sea's
+  client/   World\\Maps\\<Dir>\\ (.wdt, .wdl, .seamless, the Maelstrom's filled tiles), World\\Maps\\SeamlessOcean.txt, each sea's
             Textures\\Minimap\\<Dir>\\ocean.blp and DBFilesClient\\WorldMapTransforms.dbc1-seamless; pack it
             with mpq_build.py into Data\\patch-Seamless.MPQ (flat ocean packs to ~6 KB a tile)
-  server.sh copies the sea maps' server grids from the continents' and the templates' grids (run in the maps folder)
+  server.sh hard-links the sea maps' server grids to the continents' grids and frozen template copies (run in the maps folder)
 and into MODPAK: dbc/[F-164]_map.sql, dbc/[F-164]_light.sql, sql/db-world/base/[F-164]_seamless_ocean.sql (rules and
 sea maps) and sql/db-world/base/[F-164]_terrain_swap_phase.sql (the continents' terrain swaps on their seas). LANDTILES.json: every server grid's highest ground (landtiles.py on the server's maps folder)."""
 import argparse, json, os, re, struct, sys
@@ -286,25 +287,6 @@ def open_sea_adt(adt):
     return all(struct.unpack_from("<I", adt, mh2o + k * 12 + 4)[0] for k in range(256))
 
 
-def chunk_position(x, y, ix, iy):
-    return (32 - y) * TILE - iy * CHUNK, (32 - x) * TILE - ix * CHUNK
-
-
-def reindex(adt, x, y, from_xy):
-    """The terrain-only ADT moved to tile (x, y): MCNK positions are its only absolute x/y (Kalibro's reindex)."""
-    out, count = bytearray(adt), 0
-    for tag, o, _s in chunks(adt):
-        if tag != "MCNK":
-            continue
-        ix, iy = struct.unpack_from("<II", adt, o + 12)
-        old = struct.unpack_from("<2f", adt, o + 8 + 0x68)
-        assert all(abs(a - b) < 0.05 for a, b in zip(old, chunk_position(*from_xy, ix, iy))), (from_xy, ix, iy)
-        struct.pack_into("<2f", out, o + 8 + 0x68, *chunk_position(x, y, ix, iy))
-        count += 1
-    assert count == 256, count
-    return bytes(out)
-
-
 def ocean_adt(adt):
     """Every chunk's first liquid is ocean (type 2): Nazjatar's open water is lake water (1), which would seam."""
     mh2o = next(o for t, o, _s in chunks(adt) if t == "MH2O") + 8
@@ -377,8 +359,12 @@ def build(a, atlas, tiles):
     rules = boundary_rules(atlas, tiles, owner, land, frames, by_key)
     cd = ClientData(a.client_data, a.realm)
     out = os.path.join(a.out_dir, "client")
-    server = ["#!/bin/sh", "# seamless_seas.py: the sea maps' grids, from the continents' and templates' grids",
-              "set -e", "rm -f %s" % " ".join("%d????.map" % f.map_id for f in frames)]
+    # hard links, not copies (tens of thousands of 132 KB grids): a sea's tile of its continent links to the
+    # continent's grid, so it follows fixes to it; generated ocean links to a frozen copy of its template (seamless-*),
+    # so a template tile rewritten later (Siren Isle on Khaz Algar's) can't turn the open sea into land
+    server = ["#!/bin/sh", "# seamless_seas.py: the sea maps' grids, linked to the continents' and templates' grids",
+              "set -e", "rm -f seamless-*.map %s" % " ".join("%d????.map" % f.map_id for f in frames)]
+    frozen = set()
     templates = {}
     for m in sorted(atlas):
         templates[m] = template_tile(cd, m, tiles, land)
@@ -401,12 +387,13 @@ def build(a, atlas, tiles):
     count = 0
     for f in frames:
         m = f.continent
-        src, (tx, ty), template = templates[m if m is not None else 0]
+        src, (tx, ty), _adt = templates[m if m is not None else 0]
         have = set(tiles[m]) if m is not None else set()
         generated = {t for t, kind in f.plan.items() if kind in ("ocean", "overlap") and t not in have}
         base = "World\\Maps\\%s\\%s" % (f.directory, f.directory)
-        for x, y in sorted(generated):
-            write(os.path.join(out, *(base + "_%d_%d.adt" % (x, y)).split("\\")), reindex(template, x, y, (tx, ty)))
+        # the generated ocean tiles aren't shipped: the wowdecomp client loads the template named in .seamless for a
+        # tile the WDT lists but the folder lacks, and moves its chunks there (CMap::LoadArea, CMapArea::AsyncCallback)
+        tmpl = "template World\\Maps\\%s\\%s_%d_%d.adt\n" % (DIRS[src], DIRS[src], tx, ty)
         count += len(generated)
         if m is not None:
             d = DIRS[m]
@@ -415,17 +402,21 @@ def build(a, atlas, tiles):
             # OA's MaelstromShaman ships no WDL; an empty one keeps the sea's far terrain blank
             write(os.path.join(out, *(base + ".wdl").split("\\")),
                   cd.read("World\\Maps\\%s\\%s.wdl" % (d, d)) or empty_wdl(ek_wdl))
-            write(os.path.join(out, *(base + ".seamless").split("\\")), ("parent %s\n" % d).encode("ascii"))
+            write(os.path.join(out, *(base + ".seamless").split("\\")), ("parent %s\n%s" % (d, tmpl)).encode("ascii"))
             pairs += ["%d:%d" % (m, f.map_id), "%d:%d" % (f.map_id, m)]
         else:
             write(os.path.join(out, *(base + ".wdt").split("\\")), wdt_with(ek_wdt, generated))
             write(os.path.join(out, *(base + ".wdl").split("\\")), empty_wdl(ek_wdl))
+            write(os.path.join(out, *(base + ".seamless").split("\\")), tmpl.encode("ascii"))
             pairs.append(str(f.map_id))
         for (x, y), kind in sorted(f.plan.items()):
             if m is not None and (x, y) in have:
-                server.append("cp %s %s" % (grid(m, x, y), grid(f.map_id, x, y)))
+                server.append("ln %s %s" % (grid(m, x, y), grid(f.map_id, x, y)))
             else:
-                server.append("cp %s %s" % (grid(src, tx, ty), grid(f.map_id, x, y)))
+                if (src, tx, ty) not in frozen:
+                    frozen.add((src, tx, ty))
+                    server.append("cp %s seamless-%s" % (grid(src, tx, ty), grid(src, tx, ty)))
+                server.append("ln seamless-%s %s" % (grid(src, tx, ty), grid(f.map_id, x, y)))
         print("map %d %-26s %4d tiles (%4d generated)" % (f.map_id, f.directory, len(f.plan), len(generated)))
     write(os.path.join(out, "World", "Maps", "SeamlessOcean.txt"), (" ".join(pairs) + "\n").encode("ascii"))
     write_minimaps(cd, out, frames, templates)
