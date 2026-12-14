@@ -1178,29 +1178,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460009;
-INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460009,
-  `model_id` = 1460027,
-  `sound_id` = 0,
-  `extended_display_info_id` = 0,
-  `creature_model_scale` = 1,
-  `creature_model_alpha` = 255,
-  `texture_variation_1` = 'mechanicalrabbit',
-  `texture_variation_2` = '',
-  `texture_variation_3` = '',
-  `portrait_texture_name` = '',
-  `blood_level` = 0,
-  `blood_id` = 0,
-  `npc_sound_id` = 0,
-  `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
-  `obj_effect_package_id` = 0;
-
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33646;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33646,
-  `model_id` = 1460028,
+  `model_id` = 1460027,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1219,7 +1200,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33655;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33655,
-  `model_id` = 1460029,
+  `model_id` = 1460028,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1238,7 +1219,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33657;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33657,
-  `model_id` = 1460029,
+  `model_id` = 1460028,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1257,7 +1238,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33658;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33658,
-  `model_id` = 1460029,
+  `model_id` = 1460028,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1276,7 +1257,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33659;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33659,
-  `model_id` = 1460029,
+  `model_id` = 1460028,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1295,7 +1276,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33668;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33668,
-  `model_id` = 1460030,
+  `model_id` = 1460029,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1314,7 +1295,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33692;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33692,
-  `model_id` = 1460031,
+  `model_id` = 1460030,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1390,7 +1371,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33920;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33920,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.15,
@@ -1406,10 +1387,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460010;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460009;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460010,
-  `model_id` = 1460033,
+  `id` = 1460009,
+  `model_id` = 1460032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -1428,12 +1409,31 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34069;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34069,
-  `model_id` = 1460034,
+  `model_id` = 1460033,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'shalespiderpurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460010;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 1460010,
+  `model_id` = 1460034,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -1452,7 +1452,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
-  `texture_variation_1` = '',
+  `texture_variation_1` = 'bonespider2_slate',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -1466,25 +1466,6 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460012;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 1460012,
-  `model_id` = 1460036,
-  `sound_id` = 0,
-  `extended_display_info_id` = 0,
-  `creature_model_scale` = 1,
-  `creature_model_alpha` = 255,
-  `texture_variation_1` = 'bonespider2_slate',
-  `texture_variation_2` = '',
-  `texture_variation_3` = '',
-  `portrait_texture_name` = '',
-  `blood_level` = 0,
-  `blood_id` = 0,
-  `npc_sound_id` = 0,
-  `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
-  `obj_effect_package_id` = 0;
-
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460013;
-INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460013,
   `model_id` = 1460021,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -1523,7 +1504,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34706;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34706,
-  `model_id` = 1460033,
+  `model_id` = 1460032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -1561,7 +1542,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34772;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34772,
-  `model_id` = 1460037,
+  `model_id` = 1460036,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -1580,7 +1561,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35044;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35044,
-  `model_id` = 1460038,
+  `model_id` = 1460037,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1599,7 +1580,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35202;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35202,
-  `model_id` = 1460039,
+  `model_id` = 1460038,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1618,7 +1599,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35312;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35312,
-  `model_id` = 1460040,
+  `model_id` = 1460039,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1637,7 +1618,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35323;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35323,
-  `model_id` = 1460037,
+  `model_id` = 1460036,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -1656,7 +1637,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35681;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35681,
-  `model_id` = 1460041,
+  `model_id` = 1460040,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1675,7 +1656,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35772;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35772,
-  `model_id` = 1460042,
+  `model_id` = 1460041,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -1691,10 +1672,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460014;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460013;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460014,
-  `model_id` = 1460043,
+  `id` = 1460013,
+  `model_id` = 1460042,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -1713,7 +1694,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35822;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35822,
-  `model_id` = 1460037,
+  `model_id` = 1460036,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -1729,10 +1710,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460015;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460014;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460015,
-  `model_id` = 1460044,
+  `id` = 1460014,
+  `model_id` = 1460043,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1751,7 +1732,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36060;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36060,
-  `model_id` = 1460045,
+  `model_id` = 1460044,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1770,7 +1751,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36212;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36212,
-  `model_id` = 1460038,
+  `model_id` = 1460037,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -1827,7 +1808,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36345;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36345,
-  `model_id` = 1460038,
+  `model_id` = 1460037,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -1843,10 +1824,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460016;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460015;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460016,
-  `model_id` = 1460046,
+  `id` = 1460015,
+  `model_id` = 1460045,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -1862,10 +1843,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460017;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460016;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460017,
-  `model_id` = 1460043,
+  `id` = 1460016,
+  `model_id` = 1460042,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -1903,7 +1884,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36620;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36620,
-  `model_id` = 1460047,
+  `model_id` = 1460046,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -1922,7 +1903,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36634;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36634,
-  `model_id` = 1460034,
+  `model_id` = 1460033,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -1938,10 +1919,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460018;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460017;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460018,
-  `model_id` = 1460048,
+  `id` = 1460017,
+  `model_id` = 1460047,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -1960,7 +1941,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36944;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36944,
-  `model_id` = 1460049,
+  `model_id` = 1460048,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -1979,7 +1960,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36952;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36952,
-  `model_id` = 1460049,
+  `model_id` = 1460048,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -1995,10 +1976,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460019;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460018;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460019,
-  `model_id` = 1460049,
+  `id` = 1460018,
+  `model_id` = 1460048,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -2017,7 +1998,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36957;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36957,
-  `model_id` = 1460049,
+  `model_id` = 1460048,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -2036,7 +2017,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37154;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37154,
-  `model_id` = 1460050,
+  `model_id` = 1460049,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.33,
@@ -2055,7 +2036,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37166;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37166,
-  `model_id` = 1460051,
+  `model_id` = 1460050,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -2074,7 +2055,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37169;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37169,
-  `model_id` = 1460052,
+  `model_id` = 1460051,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -2093,7 +2074,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37301;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37301,
-  `model_id` = 1460053,
+  `model_id` = 1460052,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -2112,7 +2093,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37302;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37302,
-  `model_id` = 1460053,
+  `model_id` = 1460052,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -2131,7 +2112,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37526;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37526,
-  `model_id` = 1460054,
+  `model_id` = 1460053,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -2150,7 +2131,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37527;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37527,
-  `model_id` = 1460055,
+  `model_id` = 1460054,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -2169,7 +2150,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37538;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37538,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -2188,7 +2169,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37541;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37541,
-  `model_id` = 1460056,
+  `model_id` = 1460055,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.03,
@@ -2207,7 +2188,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37691;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37691,
-  `model_id` = 1460057,
+  `model_id` = 1460056,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -2226,7 +2207,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37737;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37737,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -2245,7 +2226,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37771;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37771,
-  `model_id` = 1460058,
+  `model_id` = 1460057,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -2280,10 +2261,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460020;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460019;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460020,
-  `model_id` = 1460059,
+  `id` = 1460019,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2299,10 +2280,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460021;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460020;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460021,
-  `model_id` = 1460060,
+  `id` = 1460020,
+  `model_id` = 1460059,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2321,7 +2302,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38421;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38421,
-  `model_id` = 1460061,
+  `model_id` = 1460060,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2340,7 +2321,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38491;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38491,
-  `model_id` = 1460062,
+  `model_id` = 1460061,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -2359,7 +2340,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38497;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38497,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -2378,7 +2359,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38638;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38638,
-  `model_id` = 1460063,
+  `model_id` = 1460062,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -2397,12 +2378,31 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38693;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38693,
-  `model_id` = 1460047,
+  `model_id` = 1460046,
   `sound_id` = 134,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.4,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'squirrel2_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460021;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 1460021,
+  `model_id` = 1460063,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.85,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'etherialskin_white',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2421,7 +2421,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.85,
   `creature_model_alpha` = 255,
-  `texture_variation_1` = 'etherialskin_white',
+  `texture_variation_1` = 'etherialskinrobeapurple',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2436,25 +2436,6 @@ DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460023;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 1460023,
   `model_id` = 1460065,
-  `sound_id` = 0,
-  `extended_display_info_id` = 0,
-  `creature_model_scale` = 0.85,
-  `creature_model_alpha` = 255,
-  `texture_variation_1` = 'etherialskinrobeapurple',
-  `texture_variation_2` = '',
-  `texture_variation_3` = '',
-  `portrait_texture_name` = '',
-  `blood_level` = 0,
-  `blood_id` = 0,
-  `npc_sound_id` = 0,
-  `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
-  `obj_effect_package_id` = 0;
-
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460024;
-INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460024,
-  `model_id` = 1460066,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -2473,7 +2454,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 39109;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 39109,
-  `model_id` = 1460067,
+  `model_id` = 1460066,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -2489,10 +2470,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460025;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460024;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460025,
-  `model_id` = 1460068,
+  `id` = 1460024,
+  `model_id` = 1460067,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2508,10 +2489,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460026;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460025;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460026,
-  `model_id` = 1460035,
+  `id` = 1460025,
+  `model_id` = 1460034,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -2530,7 +2511,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 39539;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 39539,
-  `model_id` = 1460069,
+  `model_id` = 1460068,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2549,12 +2530,31 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 39541;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 39541,
-  `model_id` = 1460070,
+  `model_id` = 1460069,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 188,
   `texture_variation_1` = 'fleshbeastblack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460026;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 1460026,
+  `model_id` = 1460070,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'cranewhite',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2573,7 +2573,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
-  `texture_variation_1` = 'cranewhite',
+  `texture_variation_1` = 'waterstriderblue',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2587,12 +2587,12 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460028;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 1460028,
-  `model_id` = 1460072,
+  `model_id` = 1460071,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
-  `texture_variation_1` = 'waterstriderblue',
+  `texture_variation_1` = 'waterstriderwhite',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2611,7 +2611,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
-  `texture_variation_1` = 'waterstriderwhite',
+  `texture_variation_1` = 'goat',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2625,26 +2625,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460030;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 1460030,
-  `model_id` = 1460073,
-  `sound_id` = 0,
-  `extended_display_info_id` = 0,
-  `creature_model_scale` = 1,
-  `creature_model_alpha` = 255,
-  `texture_variation_1` = 'goat',
-  `texture_variation_2` = '',
-  `texture_variation_3` = '',
-  `portrait_texture_name` = '',
-  `blood_level` = 0,
-  `blood_id` = 0,
-  `npc_sound_id` = 0,
-  `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
-  `obj_effect_package_id` = 0;
-
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460031;
-INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460031,
-  `model_id` = 1460073,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2660,10 +2641,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460032;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460031;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460032,
-  `model_id` = 1460073,
+  `id` = 1460031,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2679,15 +2660,34 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460033;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460032;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460033,
-  `model_id` = 1460073,
+  `id` = 1460032,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'goatspots',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460033;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 1460033,
+  `model_id` = 1460072,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'goatblackspots',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2706,7 +2706,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
-  `texture_variation_1` = 'goatblackspots',
+  `texture_variation_1` = 'quilin_white',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -2721,25 +2721,6 @@ DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460035;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 1460035,
   `model_id` = 1460074,
-  `sound_id` = 0,
-  `extended_display_info_id` = 0,
-  `creature_model_scale` = 1,
-  `creature_model_alpha` = 255,
-  `texture_variation_1` = 'quilin_white',
-  `texture_variation_2` = '',
-  `texture_variation_3` = '',
-  `portrait_texture_name` = '',
-  `blood_level` = 0,
-  `blood_id` = 0,
-  `npc_sound_id` = 0,
-  `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
-  `obj_effect_package_id` = 0;
-
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460036;
-INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460036,
-  `model_id` = 1460075,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -2758,7 +2739,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 40519;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 40519,
-  `model_id` = 1460076,
+  `model_id` = 1460075,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -2774,10 +2755,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460037;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460036;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460037,
-  `model_id` = 1460077,
+  `id` = 1460036,
+  `model_id` = 1460076,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -2796,7 +2777,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 40690;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 40690,
-  `model_id` = 1460078,
+  `model_id` = 1460077,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2812,10 +2793,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460038;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460037;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460038,
-  `model_id` = 1460079,
+  `id` = 1460037,
+  `model_id` = 1460078,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2831,10 +2812,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460039;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460038;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460039,
-  `model_id` = 1460079,
+  `id` = 1460038,
+  `model_id` = 1460078,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2850,10 +2831,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460040;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460039;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460040,
-  `model_id` = 1460079,
+  `id` = 1460039,
+  `model_id` = 1460078,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -2872,7 +2853,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 41014;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 41014,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -2888,9 +2869,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460041;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460040;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460041,
+  `id` = 1460040,
   `model_id` = 1460023,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -2929,7 +2910,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 41371;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 41371,
-  `model_id` = 1460080,
+  `model_id` = 1460079,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -2967,7 +2948,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 41425;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 41425,
-  `model_id` = 1460081,
+  `model_id` = 1460080,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -2986,7 +2967,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 41463;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 41463,
-  `model_id` = 1460073,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -3005,7 +2986,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 41810;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 41810,
-  `model_id` = 1460082,
+  `model_id` = 1460081,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -3021,10 +3002,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460042;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460041;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460042,
-  `model_id` = 1460083,
+  `id` = 1460041,
+  `model_id` = 1460082,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -3043,7 +3024,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 41930;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 41930,
-  `model_id` = 1460084,
+  `model_id` = 1460083,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -3062,7 +3043,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42265;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42265,
-  `model_id` = 1460085,
+  `model_id` = 1460084,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.35,
@@ -3081,7 +3062,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42334;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42334,
-  `model_id` = 1460047,
+  `model_id` = 1460046,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3097,10 +3078,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460043;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460042;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460043,
-  `model_id` = 1460086,
+  `id` = 1460042,
+  `model_id` = 1460085,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -3116,10 +3097,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460044;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460043;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460044,
-  `model_id` = 1460087,
+  `id` = 1460043,
+  `model_id` = 1460086,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3138,7 +3119,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42395;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42395,
-  `model_id` = 1460084,
+  `model_id` = 1460083,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -3154,9 +3135,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460045;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460044;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460045,
+  `id` = 1460044,
   `model_id` = 1460021,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -3176,7 +3157,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42412;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42412,
-  `model_id` = 1460088,
+  `model_id` = 1460087,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -3192,10 +3173,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460046;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460045;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460046,
-  `model_id` = 1460089,
+  `id` = 1460045,
+  `model_id` = 1460088,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.55,
@@ -3214,7 +3195,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42568;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42568,
-  `model_id` = 1460090,
+  `model_id` = 1460089,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -3233,7 +3214,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42872;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42872,
-  `model_id` = 1460048,
+  `model_id` = 1460047,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -3252,7 +3233,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42951;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42951,
-  `model_id` = 1460091,
+  `model_id` = 1460090,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -3271,7 +3252,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42955;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 42955,
-  `model_id` = 1460092,
+  `model_id` = 1460091,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -3306,10 +3287,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460047;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460046;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460047,
-  `model_id` = 1460091,
+  `id` = 1460046,
+  `model_id` = 1460090,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3325,10 +3306,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460048;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460047;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460048,
-  `model_id` = 1460093,
+  `id` = 1460047,
+  `model_id` = 1460092,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -3344,10 +3325,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460049;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460048;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460049,
-  `model_id` = 1460089,
+  `id` = 1460048,
+  `model_id` = 1460088,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.15,
@@ -3363,10 +3344,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460050;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460049;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460050,
-  `model_id` = 1460091,
+  `id` = 1460049,
+  `model_id` = 1460090,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.4,
@@ -3382,10 +3363,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460051;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460050;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460051,
-  `model_id` = 1460071,
+  `id` = 1460050,
+  `model_id` = 1460070,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -3404,7 +3385,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 43756;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 43756,
-  `model_id` = 1460094,
+  `model_id` = 1460093,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3423,7 +3404,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 43757;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 43757,
-  `model_id` = 1460094,
+  `model_id` = 1460093,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3442,7 +3423,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 43758;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 43758,
-  `model_id` = 1460094,
+  `model_id` = 1460093,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3461,7 +3442,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 43759;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 43759,
-  `model_id` = 1460094,
+  `model_id` = 1460093,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3480,7 +3461,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 43786;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 43786,
-  `model_id` = 1460095,
+  `model_id` = 1460094,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -3496,10 +3477,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460052;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460051;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460052,
-  `model_id` = 1460072,
+  `id` = 1460051,
+  `model_id` = 1460071,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -3518,7 +3499,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44169;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44169,
-  `model_id` = 1460073,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -3537,7 +3518,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44539;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44539,
-  `model_id` = 1460096,
+  `model_id` = 1460095,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -3556,7 +3537,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44552;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44552,
-  `model_id` = 1460086,
+  `model_id` = 1460085,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3575,7 +3556,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44577;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44577,
-  `model_id` = 1460077,
+  `model_id` = 1460076,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -3591,10 +3572,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460053;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460052;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460053,
-  `model_id` = 1460073,
+  `id` = 1460052,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -3610,9 +3591,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460054;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460053;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460054,
+  `id` = 1460053,
   `model_id` = 1460007,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -3632,7 +3613,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44657;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44657,
-  `model_id` = 1460072,
+  `model_id` = 1460071,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -3651,7 +3632,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44691;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44691,
-  `model_id` = 1460097,
+  `model_id` = 1460096,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -3667,10 +3648,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460055;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460054;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460055,
-  `model_id` = 1460091,
+  `id` = 1460054,
+  `model_id` = 1460090,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3689,7 +3670,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44781;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44781,
-  `model_id` = 1460091,
+  `model_id` = 1460090,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -3708,7 +3689,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44820;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44820,
-  `model_id` = 1460098,
+  `model_id` = 1460097,
   `sound_id` = 3100,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3727,7 +3708,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44897;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44897,
-  `model_id` = 1460092,
+  `model_id` = 1460091,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -3746,7 +3727,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 44898;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 44898,
-  `model_id` = 1460092,
+  `model_id` = 1460091,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -3765,7 +3746,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45092;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45092,
-  `model_id` = 1460099,
+  `model_id` = 1460098,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3784,7 +3765,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45103;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45103,
-  `model_id` = 1460100,
+  `model_id` = 1460099,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -3803,7 +3784,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45139;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45139,
-  `model_id` = 1460073,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -3819,10 +3800,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460056;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460055;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460056,
-  `model_id` = 1460073,
+  `id` = 1460055,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -3838,10 +3819,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460057;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460056;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460057,
-  `model_id` = 1460101,
+  `id` = 1460056,
+  `model_id` = 1460100,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -3879,7 +3860,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45298;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45298,
-  `model_id` = 1460102,
+  `model_id` = 1460101,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3895,9 +3876,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460058;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460057;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460058,
+  `id` = 1460057,
   `model_id` = 1460010,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -3914,10 +3895,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460059;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460058;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460059,
-  `model_id` = 1460072,
+  `id` = 1460058,
+  `model_id` = 1460071,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -3936,7 +3917,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45448;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45448,
-  `model_id` = 1460103,
+  `model_id` = 1460102,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3955,7 +3936,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45489;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45489,
-  `model_id` = 1460104,
+  `model_id` = 1460103,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3974,7 +3955,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45491;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45491,
-  `model_id` = 1460104,
+  `model_id` = 1460103,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -3993,7 +3974,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45556;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45556,
-  `model_id` = 1460105,
+  `model_id` = 1460104,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -4012,7 +3993,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45595;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45595,
-  `model_id` = 1460106,
+  `model_id` = 1460105,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -4047,9 +4028,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460060;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460059;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460060,
+  `id` = 1460059,
   `model_id` = 1460022,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -4066,9 +4047,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460061;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460060;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460061,
+  `id` = 1460060,
   `model_id` = 1460022,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -4085,9 +4066,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460062;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460061;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460062,
+  `id` = 1460061,
   `model_id` = 1460021,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -4104,9 +4085,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460063;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460062;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460063,
+  `id` = 1460062,
   `model_id` = 1460021,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -4142,10 +4123,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460064;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460063;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460064,
-  `model_id` = 1460107,
+  `id` = 1460063,
+  `model_id` = 1460106,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -4164,7 +4145,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45952;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45952,
-  `model_id` = 1460108,
+  `model_id` = 1460107,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -4183,7 +4164,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 45970;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 45970,
-  `model_id` = 1460109,
+  `model_id` = 1460108,
   `sound_id` = 1530,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.85,
@@ -4199,10 +4180,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460065;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460064;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460065,
-  `model_id` = 1460104,
+  `id` = 1460064,
+  `model_id` = 1460103,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -4218,10 +4199,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460066;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460065;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460066,
-  `model_id` = 1460104,
+  `id` = 1460065,
+  `model_id` = 1460103,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -4237,10 +4218,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460067;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460066;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460067,
-  `model_id` = 1460099,
+  `id` = 1460066,
+  `model_id` = 1460098,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.15,
@@ -4256,10 +4237,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460068;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460067;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460068,
-  `model_id` = 1460110,
+  `id` = 1460067,
+  `model_id` = 1460109,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -4278,7 +4259,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 46709;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 46709,
-  `model_id` = 1460036,
+  `model_id` = 1460035,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -4297,7 +4278,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 46710;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 46710,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4316,7 +4297,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 46872;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 46872,
-  `model_id` = 1460091,
+  `model_id` = 1460090,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -4335,7 +4316,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 46929;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 46929,
-  `model_id` = 1460111,
+  `model_id` = 1460110,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4354,7 +4335,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 46938;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 46938,
-  `model_id` = 1460112,
+  `model_id` = 1460111,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4373,7 +4354,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 47105;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 47105,
-  `model_id` = 1460113,
+  `model_id` = 1460112,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4392,7 +4373,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 47166;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 47166,
-  `model_id` = 1460114,
+  `model_id` = 1460113,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4411,7 +4392,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 47348;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 47348,
-  `model_id` = 1460115,
+  `model_id` = 1460114,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -4427,10 +4408,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460069;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460068;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460069,
-  `model_id` = 1460116,
+  `id` = 1460068,
+  `model_id` = 1460115,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -4449,7 +4430,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 47755;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 47755,
-  `model_id` = 1460113,
+  `model_id` = 1460112,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -4487,7 +4468,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 47992;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 47992,
-  `model_id` = 1460117,
+  `model_id` = 1460116,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -4506,7 +4487,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48001;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48001,
-  `model_id` = 1460118,
+  `model_id` = 1460117,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4525,7 +4506,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48256;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48256,
-  `model_id` = 1460045,
+  `model_id` = 1460044,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -4544,7 +4525,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48317;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48317,
-  `model_id` = 1460119,
+  `model_id` = 1460118,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -4563,7 +4544,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48650;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48650,
-  `model_id` = 1460120,
+  `model_id` = 1460119,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4582,7 +4563,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48705;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48705,
-  `model_id` = 1460121,
+  `model_id` = 1460120,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -4620,7 +4601,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48932;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48932,
-  `model_id` = 1460122,
+  `model_id` = 1460121,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -4639,7 +4620,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48933;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48933,
-  `model_id` = 1460123,
+  `model_id` = 1460122,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -4658,7 +4639,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48934;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48934,
-  `model_id` = 1460124,
+  `model_id` = 1460123,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -4677,7 +4658,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 48935;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 48935,
-  `model_id` = 1460125,
+  `model_id` = 1460124,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -4696,7 +4677,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 49027;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 49027,
-  `model_id` = 1460126,
+  `model_id` = 1460125,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -4715,7 +4696,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 49223;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 49223,
-  `model_id` = 1460101,
+  `model_id` = 1460100,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -4734,7 +4715,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 50910;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 50910,
-  `model_id` = 1460083,
+  `model_id` = 1460082,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -4753,7 +4734,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51058;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51058,
-  `model_id` = 1460127,
+  `model_id` = 1460126,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -4772,7 +4753,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51124;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51124,
-  `model_id` = 1460104,
+  `model_id` = 1460103,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -4810,7 +4791,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51292;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51292,
-  `model_id` = 1460086,
+  `model_id` = 1460085,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -4829,7 +4810,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51407;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51407,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -4848,7 +4829,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51525;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51525,
-  `model_id` = 1460129,
+  `model_id` = 1460128,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4867,7 +4848,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51660;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51660,
-  `model_id` = 1460130,
+  `model_id` = 1460129,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4886,7 +4867,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51827;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51827,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -4905,7 +4886,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 51830;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 51830,
-  `model_id` = 1460131,
+  `model_id` = 1460130,
   `sound_id` = 2208,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -4924,7 +4905,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 52317;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 52317,
-  `model_id` = 1460132,
+  `model_id` = 1460131,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -4943,7 +4924,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 52600;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 52600,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4962,7 +4943,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 52601;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 52601,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -4981,7 +4962,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 52659;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 52659,
-  `model_id` = 1460134,
+  `model_id` = 1460133,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.375,
@@ -5000,7 +4981,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 52834;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 52834,
-  `model_id` = 1460134,
+  `model_id` = 1460133,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -5019,7 +5000,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53092;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53092,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -5038,7 +5019,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53093;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53093,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -5057,7 +5038,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53457;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53457,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -5076,7 +5057,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53503;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53503,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -5095,7 +5076,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53612;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53612,
-  `model_id` = 1460136,
+  `model_id` = 1460135,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -5114,7 +5095,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53684;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53684,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -5133,7 +5114,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53767;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53767,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5152,7 +5133,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53781;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53781,
-  `model_id` = 1460117,
+  `model_id` = 1460116,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5171,7 +5152,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 53782;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 53782,
-  `model_id` = 1460117,
+  `model_id` = 1460116,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5190,7 +5171,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 54243;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 54243,
-  `model_id` = 1460138,
+  `model_id` = 1460137,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -5209,7 +5190,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 54441;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 54441,
-  `model_id` = 1460139,
+  `model_id` = 1460138,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -5228,7 +5209,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 54643;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 54643,
-  `model_id` = 1460117,
+  `model_id` = 1460116,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5247,7 +5228,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 54644;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 54644,
-  `model_id` = 1460117,
+  `model_id` = 1460116,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -5266,7 +5247,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 54854;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 54854,
-  `model_id` = 1460140,
+  `model_id` = 1460139,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -5285,7 +5266,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55080;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55080,
-  `model_id` = 1460117,
+  `model_id` = 1460116,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 8,
@@ -5304,7 +5285,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55081;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55081,
-  `model_id` = 1460141,
+  `model_id` = 1460140,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -5323,7 +5304,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55150;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55150,
-  `model_id` = 1460142,
+  `model_id` = 1460141,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5342,7 +5323,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55318;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55318,
-  `model_id` = 1460143,
+  `model_id` = 1460142,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -5361,7 +5342,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55376;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55376,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -5380,7 +5361,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55455;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55455,
-  `model_id` = 1460144,
+  `model_id` = 1460143,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -5399,7 +5380,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55461;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55461,
-  `model_id` = 1460144,
+  `model_id` = 1460143,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -5418,7 +5399,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55913;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55913,
-  `model_id` = 1460145,
+  `model_id` = 1460144,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -5437,7 +5418,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 55989;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 55989,
-  `model_id` = 1460146,
+  `model_id` = 1460145,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -5456,7 +5437,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 56042;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 56042,
-  `model_id` = 1460147,
+  `model_id` = 1460146,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5475,7 +5456,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 56645;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 56645,
-  `model_id` = 1460138,
+  `model_id` = 1460137,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -5513,7 +5494,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 56952;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 56952,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -5532,7 +5513,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 57052;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 57052,
-  `model_id` = 1460149,
+  `model_id` = 1460148,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -5551,7 +5532,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 57062;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 57062,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -5570,7 +5551,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 57485;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 57485,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5589,7 +5570,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 57486;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 57486,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5608,7 +5589,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 57516;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 57516,
-  `model_id` = 1460144,
+  `model_id` = 1460143,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -5627,7 +5608,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58159;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58159,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -5646,7 +5627,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58163;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58163,
-  `model_id` = 1460085,
+  `model_id` = 1460084,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -5665,7 +5646,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58170;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58170,
-  `model_id` = 1460150,
+  `model_id` = 1460149,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5684,7 +5665,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58481;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58481,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -5722,7 +5703,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58573;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58573,
-  `model_id` = 1460105,
+  `model_id` = 1460104,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5741,7 +5722,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58588;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58588,
-  `model_id` = 1460038,
+  `model_id` = 1460037,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -5760,7 +5741,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58822;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58822,
-  `model_id` = 1460151,
+  `model_id` = 1460150,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5779,7 +5760,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58879;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58879,
-  `model_id` = 1460152,
+  `model_id` = 1460151,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -5798,7 +5779,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 58886;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 58886,
-  `model_id` = 1460152,
+  `model_id` = 1460151,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5817,7 +5798,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59102;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59102,
-  `model_id` = 1460153,
+  `model_id` = 1460152,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -5836,7 +5817,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59109;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59109,
-  `model_id` = 1460154,
+  `model_id` = 1460153,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -5855,7 +5836,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59233;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59233,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -5874,7 +5855,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59537;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59537,
-  `model_id` = 1460156,
+  `model_id` = 1460155,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -5893,7 +5874,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59651;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59651,
-  `model_id` = 1460157,
+  `model_id` = 1460156,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -5912,7 +5893,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59665;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59665,
-  `model_id` = 1460158,
+  `model_id` = 1460157,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -5931,7 +5912,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59729;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59729,
-  `model_id` = 1460159,
+  `model_id` = 1460158,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -5950,7 +5931,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 59734;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 59734,
-  `model_id` = 1460143,
+  `model_id` = 1460142,
   `sound_id` = 2299,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -5969,7 +5950,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60076;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60076,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -5988,7 +5969,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60098;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60098,
-  `model_id` = 1460160,
+  `model_id` = 1460159,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -6007,7 +5988,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60143;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60143,
-  `model_id` = 1460161,
+  `model_id` = 1460160,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -6026,7 +6007,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60156;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60156,
-  `model_id` = 1460162,
+  `model_id` = 1460161,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -6045,7 +6026,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60307;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60307,
-  `model_id` = 1460163,
+  `model_id` = 1460162,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6083,7 +6064,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60709;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60709,
-  `model_id` = 1460164,
+  `model_id` = 1460163,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -6102,7 +6083,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60766;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60766,
-  `model_id` = 1460165,
+  `model_id` = 1460164,
   `sound_id` = 2394,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -6121,7 +6102,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60863;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60863,
-  `model_id` = 1460143,
+  `model_id` = 1460142,
   `sound_id` = 2299,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -6140,7 +6121,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60864;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60864,
-  `model_id` = 1460143,
+  `model_id` = 1460142,
   `sound_id` = 2299,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -6159,7 +6140,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 60891;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 60891,
-  `model_id` = 1460086,
+  `model_id` = 1460085,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -6235,7 +6216,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61017;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61017,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -6254,7 +6235,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61075;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61075,
-  `model_id` = 1460166,
+  `model_id` = 1460165,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -6273,7 +6254,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61076;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61076,
-  `model_id` = 1460166,
+  `model_id` = 1460165,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -6292,7 +6273,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61125;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61125,
-  `model_id` = 1460167,
+  `model_id` = 1460166,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -6311,7 +6292,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61128;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61128,
-  `model_id` = 1460168,
+  `model_id` = 1460167,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -6349,7 +6330,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61339;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61339,
-  `model_id` = 1460076,
+  `model_id` = 1460075,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -6387,7 +6368,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61605;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61605,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -6406,7 +6387,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61620;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61620,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -6425,7 +6406,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61622;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61622,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -6501,7 +6482,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61727;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61727,
-  `model_id` = 1460169,
+  `model_id` = 1460168,
   `sound_id` = 3032,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -6520,7 +6501,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61825;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61825,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6539,7 +6520,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61828;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61828,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6558,7 +6539,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61850;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61850,
-  `model_id` = 1460170,
+  `model_id` = 1460169,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -6577,7 +6558,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61866;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61866,
-  `model_id` = 1460101,
+  `model_id` = 1460100,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -6596,7 +6577,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61926;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61926,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6615,7 +6596,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 61927;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 61927,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6634,7 +6615,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62037;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62037,
-  `model_id` = 1460172,
+  `model_id` = 1460171,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6653,7 +6634,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62045;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62045,
-  `model_id` = 1460173,
+  `model_id` = 1460172,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6672,7 +6653,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62093;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62093,
-  `model_id` = 1460174,
+  `model_id` = 1460173,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -6691,7 +6672,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62184;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62184,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6710,7 +6691,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62186;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62186,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6729,7 +6710,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62198;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62198,
-  `model_id` = 1460176,
+  `model_id` = 1460175,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.65,
@@ -6748,7 +6729,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62207;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62207,
-  `model_id` = 1460089,
+  `model_id` = 1460088,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6767,7 +6748,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62217;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62217,
-  `model_id` = 1460177,
+  `model_id` = 1460176,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -6786,7 +6767,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62218;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62218,
-  `model_id` = 1460177,
+  `model_id` = 1460176,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -6805,7 +6786,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62219;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62219,
-  `model_id` = 1460177,
+  `model_id` = 1460176,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -6824,7 +6805,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62247;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62247,
-  `model_id` = 1460163,
+  `model_id` = 1460162,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -6843,7 +6824,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62261;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62261,
-  `model_id` = 1460178,
+  `model_id` = 1460177,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -6862,7 +6843,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62271;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62271,
-  `model_id` = 1460179,
+  `model_id` = 1460178,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -6881,7 +6862,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62277;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62277,
-  `model_id` = 1460180,
+  `model_id` = 1460179,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -6900,7 +6881,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62290;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62290,
-  `model_id` = 1460181,
+  `model_id` = 1460180,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6919,7 +6900,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62381;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62381,
-  `model_id` = 1460182,
+  `model_id` = 1460181,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -6938,7 +6919,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62385;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62385,
-  `model_id` = 1460183,
+  `model_id` = 1460182,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -6957,7 +6938,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62387;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62387,
-  `model_id` = 1460183,
+  `model_id` = 1460182,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -6976,7 +6957,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62486;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62486,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -6995,7 +6976,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62504;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62504,
-  `model_id` = 1460185,
+  `model_id` = 1460184,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7014,7 +6995,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62511;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62511,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7033,7 +7014,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62512;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62512,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7052,7 +7033,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62513;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62513,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7071,7 +7052,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62534;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62534,
-  `model_id` = 1460180,
+  `model_id` = 1460179,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -7090,7 +7071,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62551;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62551,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7109,7 +7090,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62553;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62553,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7128,7 +7109,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62555;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62555,
-  `model_id` = 1460188,
+  `model_id` = 1460187,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -7147,7 +7128,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62559;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62559,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7166,7 +7147,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62560;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62560,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -7185,7 +7166,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62575;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62575,
-  `model_id` = 1460189,
+  `model_id` = 1460188,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7204,7 +7185,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62584;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62584,
-  `model_id` = 1460190,
+  `model_id` = 1460189,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -7223,7 +7204,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62586;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62586,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7242,7 +7223,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62591;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62591,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7261,7 +7242,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62592;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62592,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7280,7 +7261,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62593;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62593,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -7299,7 +7280,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62609;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62609,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7318,7 +7299,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62636;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62636,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.45,
@@ -7337,7 +7318,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62638;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62638,
-  `model_id` = 1460191,
+  `model_id` = 1460190,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -7356,7 +7337,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62651;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62651,
-  `model_id` = 1460192,
+  `model_id` = 1460191,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -7375,7 +7356,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62701;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62701,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7413,7 +7394,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62708;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62708,
-  `model_id` = 1460134,
+  `model_id` = 1460133,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7432,7 +7413,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62709;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62709,
-  `model_id` = 1460143,
+  `model_id` = 1460142,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -7451,7 +7432,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62715;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62715,
-  `model_id` = 1460111,
+  `model_id` = 1460110,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -7470,7 +7451,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62716;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62716,
-  `model_id` = 1460178,
+  `model_id` = 1460177,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7489,7 +7470,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62719;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62719,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -7508,7 +7489,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62722;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62722,
-  `model_id` = 1460134,
+  `model_id` = 1460133,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -7527,7 +7508,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62734;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62734,
-  `model_id` = 1460105,
+  `model_id` = 1460104,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.9,
@@ -7546,7 +7527,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62749;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62749,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -7565,7 +7546,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62750;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62750,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -7584,7 +7565,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62814;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62814,
-  `model_id` = 1460038,
+  `model_id` = 1460037,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -7603,7 +7584,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 62862;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 62862,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -7622,7 +7603,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63036;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63036,
-  `model_id` = 1460193,
+  `model_id` = 1460192,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7641,7 +7622,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63101;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63101,
-  `model_id` = 1460180,
+  `model_id` = 1460179,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7660,7 +7641,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63143;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63143,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7679,7 +7660,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63166;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63166,
-  `model_id` = 1460188,
+  `model_id` = 1460187,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 5,
@@ -7698,7 +7679,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63194;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63194,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -7717,7 +7698,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63270;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63270,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7736,7 +7717,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63333;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63333,
-  `model_id` = 1460051,
+  `model_id` = 1460050,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.8,
@@ -7755,7 +7736,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63334;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63334,
-  `model_id` = 1460051,
+  `model_id` = 1460050,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7774,7 +7755,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63335;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63335,
-  `model_id` = 1460051,
+  `model_id` = 1460050,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -7793,7 +7774,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63336;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63336,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -7812,7 +7793,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63402;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63402,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -7831,7 +7812,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63429;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63429,
-  `model_id` = 1460196,
+  `model_id` = 1460195,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7850,7 +7831,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63471;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63471,
-  `model_id` = 1460197,
+  `model_id` = 1460196,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -7869,7 +7850,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63482;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63482,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -7888,7 +7869,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63484;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63484,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 5,
@@ -7907,7 +7888,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63524;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63524,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7926,7 +7907,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63525;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63525,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7945,7 +7926,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63526;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63526,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -7964,7 +7945,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63533;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63533,
-  `model_id` = 1460199,
+  `model_id` = 1460198,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -8002,7 +7983,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63536;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63536,
-  `model_id` = 1460200,
+  `model_id` = 1460199,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8021,7 +8002,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63538;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63538,
-  `model_id` = 1460200,
+  `model_id` = 1460199,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8040,7 +8021,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63566;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63566,
-  `model_id` = 1460108,
+  `model_id` = 1460107,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -8059,7 +8040,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63591;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63591,
-  `model_id` = 1460176,
+  `model_id` = 1460175,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8078,7 +8059,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63592;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63592,
-  `model_id` = 1460176,
+  `model_id` = 1460175,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.85,
@@ -8097,7 +8078,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63596;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63596,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8113,10 +8094,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460070;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460069;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460070,
-  `model_id` = 1460201,
+  `id` = 1460069,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8135,7 +8116,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63598;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63598,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8154,7 +8135,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63604;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63604,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8170,10 +8151,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460071;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460070;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460071,
-  `model_id` = 1460201,
+  `id` = 1460070,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8192,7 +8173,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63606;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63606,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8211,7 +8192,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63607;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63607,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8230,7 +8211,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63619;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63619,
-  `model_id` = 1460188,
+  `model_id` = 1460187,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 8,
@@ -8249,7 +8230,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63621;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63621,
-  `model_id` = 1460203,
+  `model_id` = 1460202,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8268,7 +8249,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63622;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63622,
-  `model_id` = 1460203,
+  `model_id` = 1460202,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8287,7 +8268,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63624;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63624,
-  `model_id` = 1460204,
+  `model_id` = 1460203,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8306,7 +8287,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63627;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63627,
-  `model_id` = 1460205,
+  `model_id` = 1460204,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8325,7 +8306,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63631;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63631,
-  `model_id` = 1460203,
+  `model_id` = 1460202,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -8344,7 +8325,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63641;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63641,
-  `model_id` = 1460206,
+  `model_id` = 1460205,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8363,7 +8344,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63659;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63659,
-  `model_id` = 1460083,
+  `model_id` = 1460082,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -8382,7 +8363,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63664;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63664,
-  `model_id` = 1460207,
+  `model_id` = 1460206,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8401,7 +8382,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63669;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63669,
-  `model_id` = 1460208,
+  `model_id` = 1460207,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8420,7 +8401,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63674;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63674,
-  `model_id` = 1460043,
+  `model_id` = 1460042,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -8439,7 +8420,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63676;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63676,
-  `model_id` = 1460209,
+  `model_id` = 1460208,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8458,7 +8439,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63713;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63713,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8477,7 +8458,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63716;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63716,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -8496,7 +8477,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63734;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63734,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8515,7 +8496,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63738;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63738,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8534,7 +8515,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63749;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63749,
-  `model_id` = 1460186,
+  `model_id` = 1460185,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8553,7 +8534,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63778;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63778,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8572,7 +8553,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63810;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63810,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -8591,7 +8572,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63816;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63816,
-  `model_id` = 1460210,
+  `model_id` = 1460209,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8610,7 +8591,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63866;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63866,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8629,7 +8610,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63868;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63868,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8667,7 +8648,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63885;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63885,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8686,7 +8667,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63886;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63886,
-  `model_id` = 1460212,
+  `model_id` = 1460211,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -8705,7 +8686,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63935;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63935,
-  `model_id` = 1460213,
+  `model_id` = 1460212,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8724,7 +8705,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63967;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63967,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8743,7 +8724,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63968;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63968,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8762,7 +8743,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63969;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63969,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -8781,7 +8762,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 63994;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 63994,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8800,7 +8781,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64001;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64001,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8819,7 +8800,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64006;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64006,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8838,7 +8819,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64014;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64014,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8857,7 +8838,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64017;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64017,
-  `model_id` = 1460215,
+  `model_id` = 1460214,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -8876,7 +8857,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64046;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64046,
-  `model_id` = 1460188,
+  `model_id` = 1460187,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -8895,7 +8876,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64171;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64171,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -8914,7 +8895,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64184;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64184,
-  `model_id` = 1460076,
+  `model_id` = 1460075,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8933,7 +8914,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64185;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64185,
-  `model_id` = 1460076,
+  `model_id` = 1460075,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -8952,7 +8933,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64192;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64192,
-  `model_id` = 1460216,
+  `model_id` = 1460215,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -8971,7 +8952,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64195;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64195,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -8990,7 +8971,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64200;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64200,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9009,7 +8990,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64207;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64207,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9028,7 +9009,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64208;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64208,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9047,7 +9028,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64239;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64239,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9066,7 +9047,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64255;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64255,
-  `model_id` = 1460218,
+  `model_id` = 1460217,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9085,7 +9066,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64256;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64256,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -9104,7 +9085,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64298;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64298,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -9123,7 +9104,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64302;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64302,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -9142,7 +9123,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64303;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64303,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -9161,7 +9142,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64304;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64304,
-  `model_id` = 1460219,
+  `model_id` = 1460218,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9177,10 +9158,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460072;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460071;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460072,
-  `model_id` = 1460220,
+  `id` = 1460071,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9199,7 +9180,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64329;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64329,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9215,10 +9196,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460073;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460072;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460073,
-  `model_id` = 1460220,
+  `id` = 1460072,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9234,10 +9215,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460074;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460073;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460074,
-  `model_id` = 1460220,
+  `id` = 1460073,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9256,7 +9237,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64334;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64334,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9275,7 +9256,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64335;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64335,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9294,7 +9275,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64339;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64339,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9313,7 +9294,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64340;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64340,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -9332,7 +9313,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64343;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64343,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9351,7 +9332,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64347;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64347,
-  `model_id` = 1460181,
+  `model_id` = 1460180,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9370,7 +9351,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64366;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64366,
-  `model_id` = 1460160,
+  `model_id` = 1460159,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.35,
@@ -9389,7 +9370,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64384;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64384,
-  `model_id` = 1460221,
+  `model_id` = 1460220,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9408,7 +9389,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64385;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64385,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9427,7 +9408,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64387;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64387,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -9465,7 +9446,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64432;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64432,
-  `model_id` = 1460222,
+  `model_id` = 1460221,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -9503,7 +9484,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64439;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64439,
-  `model_id` = 1460222,
+  `model_id` = 1460221,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9522,7 +9503,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64440;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64440,
-  `model_id` = 1460222,
+  `model_id` = 1460221,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.45,
@@ -9541,7 +9522,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64443;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64443,
-  `model_id` = 1460222,
+  `model_id` = 1460221,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.55,
@@ -9560,7 +9541,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64464;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64464,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.65,
@@ -9579,7 +9560,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64467;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64467,
-  `model_id` = 1460223,
+  `model_id` = 1460222,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9598,7 +9579,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64471;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64471,
-  `model_id` = 1460224,
+  `model_id` = 1460223,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9617,7 +9598,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64476;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64476,
-  `model_id` = 1460225,
+  `model_id` = 1460224,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9636,7 +9617,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64480;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64480,
-  `model_id` = 1460225,
+  `model_id` = 1460224,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9655,7 +9636,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64483;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64483,
-  `model_id` = 1460226,
+  `model_id` = 1460225,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9674,7 +9655,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64484;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64484,
-  `model_id` = 1460226,
+  `model_id` = 1460225,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9693,7 +9674,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64494;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64494,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -9712,7 +9693,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64505;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64505,
-  `model_id` = 1460225,
+  `model_id` = 1460224,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -9731,7 +9712,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64530;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64530,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -9750,7 +9731,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64535;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64535,
-  `model_id` = 1460203,
+  `model_id` = 1460202,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9769,7 +9750,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64536;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64536,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9788,7 +9769,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64541;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64541,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9826,7 +9807,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64565;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64565,
-  `model_id` = 1460227,
+  `model_id` = 1460226,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9845,7 +9826,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64568;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64568,
-  `model_id` = 1460227,
+  `model_id` = 1460226,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9864,7 +9845,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64570;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64570,
-  `model_id` = 1460227,
+  `model_id` = 1460226,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -9883,7 +9864,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64588;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64588,
-  `model_id` = 1460228,
+  `model_id` = 1460227,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -9902,7 +9883,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64592;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64592,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -9921,7 +9902,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64595;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64595,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9940,7 +9921,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64599;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64599,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -9959,7 +9940,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64601;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64601,
-  `model_id` = 1460152,
+  `model_id` = 1460151,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9978,7 +9959,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64607;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64607,
-  `model_id` = 1460229,
+  `model_id` = 1460228,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -9997,7 +9978,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64624;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64624,
-  `model_id` = 1460160,
+  `model_id` = 1460159,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -10035,7 +10016,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64629;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64629,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -10054,7 +10035,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64632;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64632,
-  `model_id` = 1460225,
+  `model_id` = 1460224,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -10073,7 +10054,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64645;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64645,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -10092,7 +10073,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64651;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64651,
-  `model_id` = 1460230,
+  `model_id` = 1460229,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -10111,7 +10092,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64661;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64661,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10130,7 +10111,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64664;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64664,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10149,7 +10130,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64665;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64665,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10168,7 +10149,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64667;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64667,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10187,7 +10168,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64668;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64668,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10206,7 +10187,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64669;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64669,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10225,7 +10206,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64671;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64671,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -10244,7 +10225,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64672;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64672,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -10263,7 +10244,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64677;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64677,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10282,7 +10263,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64679;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64679,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10301,7 +10282,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64690;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64690,
-  `model_id` = 1460231,
+  `model_id` = 1460230,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -10320,7 +10301,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64706;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64706,
-  `model_id` = 1460218,
+  `model_id` = 1460217,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -10339,7 +10320,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64719;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64719,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -10358,7 +10339,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64744;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64744,
-  `model_id` = 1460147,
+  `model_id` = 1460146,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -10377,7 +10358,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64761;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64761,
-  `model_id` = 1460209,
+  `model_id` = 1460208,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -10396,7 +10377,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64770;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64770,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -10415,7 +10396,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64776;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64776,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -10434,7 +10415,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64801;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64801,
-  `model_id` = 1460218,
+  `model_id` = 1460217,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -10453,7 +10434,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64804;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64804,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -10472,7 +10453,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64808;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64808,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -10491,7 +10472,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64814;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64814,
-  `model_id` = 1460079,
+  `model_id` = 1460078,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10510,7 +10491,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64821;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64821,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -10529,7 +10510,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64822;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64822,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -10548,7 +10529,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64823;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64823,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -10567,7 +10548,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64886;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64886,
-  `model_id` = 1460233,
+  `model_id` = 1460232,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -10586,7 +10567,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64893;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64893,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -10605,7 +10586,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64964;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64964,
-  `model_id` = 1460105,
+  `model_id` = 1460104,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -10624,7 +10605,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64971;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64971,
-  `model_id` = 1460144,
+  `model_id` = 1460143,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -10643,7 +10624,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64985;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64985,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10662,7 +10643,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 64987;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 64987,
-  `model_id` = 1460234,
+  `model_id` = 1460233,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -10681,7 +10662,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65050;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65050,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -10700,7 +10681,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65051;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65051,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -10719,7 +10700,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65052;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65052,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -10738,7 +10719,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65053;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65053,
-  `model_id` = 1460113,
+  `model_id` = 1460112,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -10757,7 +10738,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65054;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65054,
-  `model_id` = 1460236,
+  `model_id` = 1460235,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -10776,7 +10757,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65055;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65055,
-  `model_id` = 1460236,
+  `model_id` = 1460235,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -10795,7 +10776,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65064;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65064,
-  `model_id` = 1460237,
+  `model_id` = 1460236,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -10814,7 +10795,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65065;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65065,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10833,7 +10814,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65066;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65066,
-  `model_id` = 1460035,
+  `model_id` = 1460034,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -10852,7 +10833,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65068;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65068,
-  `model_id` = 1460227,
+  `model_id` = 1460226,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -10871,7 +10852,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65070;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65070,
-  `model_id` = 1460088,
+  `model_id` = 1460087,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.35,
@@ -10890,7 +10871,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65087;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65087,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -10909,7 +10890,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65089;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65089,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -10928,7 +10909,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65091;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65091,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -10947,7 +10928,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65106;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65106,
-  `model_id` = 1460078,
+  `model_id` = 1460077,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -10966,7 +10947,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65123;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65123,
-  `model_id` = 1460238,
+  `model_id` = 1460237,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -10985,7 +10966,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65124;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65124,
-  `model_id` = 1460238,
+  `model_id` = 1460237,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -11004,7 +10985,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65129;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65129,
-  `model_id` = 1460036,
+  `model_id` = 1460035,
   `sound_id` = 2354,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -11023,7 +11004,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65138;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65138,
-  `model_id` = 1460239,
+  `model_id` = 1460238,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.6,
@@ -11080,7 +11061,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65175;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65175,
-  `model_id` = 1460240,
+  `model_id` = 1460239,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.7,
@@ -11099,7 +11080,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65177;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65177,
-  `model_id` = 1460241,
+  `model_id` = 1460240,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -11118,7 +11099,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65202;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65202,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11137,7 +11118,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65203;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65203,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11156,7 +11137,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65204;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65204,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11175,7 +11156,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65206;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65206,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11194,7 +11175,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65224;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65224,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -11213,7 +11194,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65231;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65231,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -11232,7 +11213,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65235;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65235,
-  `model_id` = 1460203,
+  `model_id` = 1460202,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -11251,7 +11232,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65237;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65237,
-  `model_id` = 1460143,
+  `model_id` = 1460142,
   `sound_id` = 2299,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -11270,7 +11251,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65258;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65258,
-  `model_id` = 1460234,
+  `model_id` = 1460233,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -11289,7 +11270,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65260;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65260,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -11308,7 +11289,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65272;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65272,
-  `model_id` = 1460243,
+  `model_id` = 1460242,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -11327,7 +11308,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65280;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65280,
-  `model_id` = 1460225,
+  `model_id` = 1460224,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -11346,7 +11327,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65297;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65297,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11365,7 +11346,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65304;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65304,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11384,7 +11365,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65307;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65307,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -11403,7 +11384,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65308;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65308,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -11460,7 +11441,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65393;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65393,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11479,7 +11460,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65436;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65436,
-  `model_id` = 1460227,
+  `model_id` = 1460226,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11498,7 +11479,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65445;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65445,
-  `model_id` = 1460245,
+  `model_id` = 1460244,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -11517,7 +11498,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65457;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65457,
-  `model_id` = 1460043,
+  `model_id` = 1460042,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -11536,7 +11517,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65486;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65486,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -11555,7 +11536,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65508;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65508,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -11574,7 +11555,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65511;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65511,
-  `model_id` = 1460246,
+  `model_id` = 1460245,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -11593,7 +11574,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65513;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65513,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -11612,7 +11593,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65514;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65514,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11631,7 +11612,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65516;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65516,
-  `model_id` = 1460108,
+  `model_id` = 1460107,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -11650,7 +11631,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65525;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65525,
-  `model_id` = 1460247,
+  `model_id` = 1460246,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -11669,7 +11650,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65596;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65596,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -11688,7 +11669,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65646;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65646,
-  `model_id` = 1460249,
+  `model_id` = 1460248,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11707,7 +11688,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65648;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65648,
-  `model_id` = 1460249,
+  `model_id` = 1460248,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11726,7 +11707,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65685;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65685,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -11745,7 +11726,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65686;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65686,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -11764,7 +11745,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65688;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65688,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -11783,7 +11764,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65697;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65697,
-  `model_id` = 1460250,
+  `model_id` = 1460249,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -11802,7 +11783,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65713;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65713,
-  `model_id` = 1460251,
+  `model_id` = 1460250,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -11821,7 +11802,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65714;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65714,
-  `model_id` = 1460252,
+  `model_id` = 1460251,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -11840,7 +11821,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65715;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65715,
-  `model_id` = 1460253,
+  `model_id` = 1460252,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -11859,7 +11840,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65716;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65716,
-  `model_id` = 1460254,
+  `model_id` = 1460253,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -11878,7 +11859,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65717;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65717,
-  `model_id` = 1460255,
+  `model_id` = 1460254,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -11897,7 +11878,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65772;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65772,
-  `model_id` = 1460256,
+  `model_id` = 1460255,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11916,7 +11897,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65774;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65774,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11935,7 +11916,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65780;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65780,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11954,7 +11935,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65782;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65782,
-  `model_id` = 1460258,
+  `model_id` = 1460257,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -11973,7 +11954,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65784;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65784,
-  `model_id` = 1460259,
+  `model_id` = 1460258,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.9,
@@ -12011,7 +11992,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65804;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65804,
-  `model_id` = 1460260,
+  `model_id` = 1460259,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -12030,7 +12011,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65843;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65843,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12049,7 +12030,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65862;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65862,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12068,7 +12049,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65872;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65872,
-  `model_id` = 1460261,
+  `model_id` = 1460260,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -12087,7 +12068,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65873;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65873,
-  `model_id` = 1460262,
+  `model_id` = 1460261,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -12106,7 +12087,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65901;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65901,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12125,7 +12106,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65920;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65920,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12144,7 +12125,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65922;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65922,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12163,7 +12144,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65926;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65926,
-  `model_id` = 1460264,
+  `model_id` = 1460263,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -12182,7 +12163,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65939;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65939,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -12201,7 +12182,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65940;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65940,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -12220,7 +12201,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65962;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65962,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -12239,7 +12220,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65964;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65964,
-  `model_id` = 1460234,
+  `model_id` = 1460233,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -12258,7 +12239,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65981;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65981,
-  `model_id` = 1460265,
+  `model_id` = 1460264,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -12277,7 +12258,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 65982;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 65982,
-  `model_id` = 1460265,
+  `model_id` = 1460264,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -12296,7 +12277,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66001;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66001,
-  `model_id` = 1460237,
+  `model_id` = 1460236,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -12315,7 +12296,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66004;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66004,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -12334,7 +12315,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66023;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66023,
-  `model_id` = 1460266,
+  `model_id` = 1460265,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12353,7 +12334,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66063;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66063,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -12372,7 +12353,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66067;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66067,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12391,7 +12372,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66079;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66079,
-  `model_id` = 1460267,
+  `model_id` = 1460266,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -12410,7 +12391,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66088;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66088,
-  `model_id` = 1460234,
+  `model_id` = 1460233,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -12429,7 +12410,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66097;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66097,
-  `model_id` = 1460268,
+  `model_id` = 1460267,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12448,7 +12429,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66112;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66112,
-  `model_id` = 1460269,
+  `model_id` = 1460268,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12467,7 +12448,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66118;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66118,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -12486,7 +12467,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66130;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66130,
-  `model_id` = 1460270,
+  `model_id` = 1460269,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -12505,7 +12486,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66137;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66137,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -12543,7 +12524,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66186;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66186,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -12562,7 +12543,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66189;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66189,
-  `model_id` = 1460256,
+  `model_id` = 1460255,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12581,7 +12562,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66211;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66211,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -12600,7 +12581,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66213;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66213,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -12619,7 +12600,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66218;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66218,
-  `model_id` = 1460271,
+  `model_id` = 1460270,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -12638,7 +12619,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66246;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66246,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12657,7 +12638,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66247;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66247,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12676,7 +12657,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66252;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66252,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12695,7 +12676,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66255;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66255,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12714,7 +12695,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66257;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66257,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12733,7 +12714,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66258;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66258,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12752,7 +12733,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66259;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66259,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12771,7 +12752,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66261;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66261,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12790,7 +12771,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66262;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66262,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12809,7 +12790,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66264;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66264,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12828,7 +12809,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66265;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66265,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12847,7 +12828,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66266;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66266,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12866,7 +12847,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66267;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66267,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12885,7 +12866,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66268;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66268,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12904,7 +12885,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66269;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66269,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12923,7 +12904,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66271;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66271,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12942,7 +12923,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66272;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66272,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12961,7 +12942,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66274;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66274,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12980,7 +12961,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66275;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66275,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -12999,7 +12980,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66278;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66278,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13015,10 +12996,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460075;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460074;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460075,
-  `model_id` = 1460073,
+  `id` = 1460074,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13037,7 +13018,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66323;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66323,
-  `model_id` = 1460273,
+  `model_id` = 1460272,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -13056,7 +13037,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66331;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66331,
-  `model_id` = 1460226,
+  `model_id` = 1460225,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -13075,7 +13056,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66332;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66332,
-  `model_id` = 1460226,
+  `model_id` = 1460225,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -13094,7 +13075,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66341;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66341,
-  `model_id` = 1460274,
+  `model_id` = 1460273,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -13113,7 +13094,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66356;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66356,
-  `model_id` = 1460275,
+  `model_id` = 1460274,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -13132,7 +13113,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66370;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66370,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -13151,7 +13132,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66380;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66380,
-  `model_id` = 1460276,
+  `model_id` = 1460275,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -13170,7 +13151,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66390;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66390,
-  `model_id` = 1460277,
+  `model_id` = 1460276,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -13189,7 +13170,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66403;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66403,
-  `model_id` = 1460222,
+  `model_id` = 1460221,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13208,7 +13189,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66423;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66423,
-  `model_id` = 1460173,
+  `model_id` = 1460172,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -13227,7 +13208,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66481;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66481,
-  `model_id` = 1460278,
+  `model_id` = 1460277,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -13246,7 +13227,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66488;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66488,
-  `model_id` = 1460279,
+  `model_id` = 1460278,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -13265,7 +13246,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66494;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66494,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13303,7 +13284,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66542;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66542,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -13322,7 +13303,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66547;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66547,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13341,7 +13322,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66555;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66555,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13360,7 +13341,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66556;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66556,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13379,7 +13360,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66560;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66560,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13398,7 +13379,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66561;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66561,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13417,7 +13398,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66562;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66562,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13436,7 +13417,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66564;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66564,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13455,7 +13436,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66567;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66567,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13474,7 +13455,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66570;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66570,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13493,7 +13474,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66571;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66571,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13512,7 +13493,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66573;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66573,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13531,7 +13512,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66575;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66575,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13550,7 +13531,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66577;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66577,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13569,7 +13550,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66579;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66579,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13588,7 +13569,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66582;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66582,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13607,7 +13588,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66584;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66584,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13626,7 +13607,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66590;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66590,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13645,7 +13626,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66591;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66591,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13664,7 +13645,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66595;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66595,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13683,7 +13664,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66596;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66596,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13702,7 +13683,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66605;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66605,
-  `model_id` = 1460034,
+  `model_id` = 1460033,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13721,7 +13702,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66613;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66613,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -13740,7 +13721,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66614;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66614,
-  `model_id` = 1460282,
+  `model_id` = 1460281,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -13759,7 +13740,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66620;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66620,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13778,7 +13759,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66621;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66621,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13797,7 +13778,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66622;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66622,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13816,7 +13797,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66623;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66623,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13835,7 +13816,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66640;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66640,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -13854,7 +13835,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66644;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66644,
-  `model_id` = 1460284,
+  `model_id` = 1460283,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -13873,7 +13854,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66659;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66659,
-  `model_id` = 1460285,
+  `model_id` = 1460284,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -13892,7 +13873,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66661;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66661,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -13911,7 +13892,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66662;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66662,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -13930,7 +13911,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66666;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66666,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13949,7 +13930,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66667;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66667,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -13968,7 +13949,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66677;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66677,
-  `model_id` = 1460287,
+  `model_id` = 1460286,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 5,
@@ -13987,7 +13968,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66678;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66678,
-  `model_id` = 1460176,
+  `model_id` = 1460175,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -14006,7 +13987,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66801;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66801,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -14025,7 +14006,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66809;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66809,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14044,7 +14025,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66810;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66810,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14063,7 +14044,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66811;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66811,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14082,7 +14063,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66812;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66812,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14101,7 +14082,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66813;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66813,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -14120,7 +14101,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66814;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66814,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -14139,7 +14120,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66815;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66815,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -14158,7 +14139,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66819;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66819,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -14177,7 +14158,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66835;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66835,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -14196,7 +14177,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66836;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66836,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -14215,7 +14196,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66847;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66847,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14234,7 +14215,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66850;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66850,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -14253,7 +14234,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66854;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66854,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -14272,7 +14253,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66858;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66858,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14291,7 +14272,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66859;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66859,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14310,7 +14291,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66920;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 66920,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -14329,7 +14310,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67001;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67001,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14348,7 +14329,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67021;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67021,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14367,7 +14348,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67022;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67022,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14386,7 +14367,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67044;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67044,
-  `model_id` = 1460290,
+  `model_id` = 1460289,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14405,7 +14386,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67045;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67045,
-  `model_id` = 1460290,
+  `model_id` = 1460289,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14424,7 +14405,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67046;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67046,
-  `model_id` = 1460290,
+  `model_id` = 1460289,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14443,7 +14424,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67047;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67047,
-  `model_id` = 1460290,
+  `model_id` = 1460289,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14462,7 +14443,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67048;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67048,
-  `model_id` = 1460291,
+  `model_id` = 1460290,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14481,7 +14462,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67127;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67127,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14500,7 +14481,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67129;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67129,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14519,7 +14500,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67132;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67132,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14538,7 +14519,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67133;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67133,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14557,7 +14538,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67158;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67158,
-  `model_id` = 1460293,
+  `model_id` = 1460292,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14576,7 +14557,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67161;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67161,
-  `model_id` = 1460293,
+  `model_id` = 1460292,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -14595,7 +14576,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67171;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67171,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -14614,7 +14595,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67183;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67183,
-  `model_id` = 1460294,
+  `model_id` = 1460293,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -14633,7 +14614,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67198;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67198,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -14652,7 +14633,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67199;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67199,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -14671,7 +14652,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67203;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67203,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -14690,7 +14671,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67230;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67230,
-  `model_id` = 1460295,
+  `model_id` = 1460294,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -14709,7 +14690,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67238;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67238,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.15,
@@ -14728,7 +14709,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67249;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67249,
-  `model_id` = 1460191,
+  `model_id` = 1460190,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -14747,7 +14728,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67253;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67253,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -14766,7 +14747,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67258;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67258,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14785,7 +14766,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67263;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67263,
-  `model_id` = 1460229,
+  `model_id` = 1460228,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -14804,7 +14785,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67273;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67273,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -14823,7 +14804,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67284;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67284,
-  `model_id` = 1460229,
+  `model_id` = 1460228,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -14842,7 +14823,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67321;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67321,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -14861,7 +14842,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67322;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67322,
-  `model_id` = 1460296,
+  `model_id` = 1460295,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -14880,7 +14861,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67324;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67324,
-  `model_id` = 1460209,
+  `model_id` = 1460208,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -14899,7 +14880,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67333;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67333,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -14918,7 +14899,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67335;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67335,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -14937,7 +14918,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67337;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67337,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14956,7 +14937,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67339;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67339,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -14975,7 +14956,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67340;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67340,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -14994,7 +14975,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67341;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67341,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -15013,7 +14994,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67342;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67342,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15032,7 +15013,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67345;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67345,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15051,7 +15032,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67378;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67378,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -15070,7 +15051,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67379;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67379,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15089,7 +15070,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67381;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67381,
-  `model_id` = 1460297,
+  `model_id` = 1460296,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -15108,7 +15089,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67397;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67397,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15127,7 +15108,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67416;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67416,
-  `model_id` = 1460209,
+  `model_id` = 1460208,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -15146,7 +15127,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67430;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67430,
-  `model_id` = 1460298,
+  `model_id` = 1460297,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -15165,7 +15146,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67446;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67446,
-  `model_id` = 1460226,
+  `model_id` = 1460225,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -15184,7 +15165,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67460;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67460,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -15203,7 +15184,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67465;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67465,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -15222,7 +15203,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67476;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67476,
-  `model_id` = 1460299,
+  `model_id` = 1460298,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -15241,7 +15222,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67477;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67477,
-  `model_id` = 1460300,
+  `model_id` = 1460299,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -15260,7 +15241,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67489;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67489,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -15279,7 +15260,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67514;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67514,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -15298,7 +15279,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67525;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67525,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 6,
@@ -15317,7 +15298,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67527;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67527,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15336,7 +15317,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67541;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67541,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15355,7 +15336,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67550;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67550,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15374,7 +15355,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67551;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67551,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15393,7 +15374,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67552;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67552,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15412,7 +15393,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67569;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67569,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -15431,7 +15412,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67580;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67580,
-  `model_id` = 1460259,
+  `model_id` = 1460258,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15450,7 +15431,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67597;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67597,
-  `model_id` = 1460245,
+  `model_id` = 1460244,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -15469,7 +15450,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67607;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67607,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -15488,7 +15469,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67611;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67611,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15507,7 +15488,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67626;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67626,
-  `model_id` = 1460302,
+  `model_id` = 1460301,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -15526,7 +15507,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67627;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67627,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -15545,7 +15526,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67628;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67628,
-  `model_id` = 1460303,
+  `model_id` = 1460302,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.35,
@@ -15564,7 +15545,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67640;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67640,
-  `model_id` = 1460304,
+  `model_id` = 1460303,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.2,
@@ -15583,7 +15564,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67647;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67647,
-  `model_id` = 1460305,
+  `model_id` = 1460304,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -15602,7 +15583,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67649;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67649,
-  `model_id` = 1460249,
+  `model_id` = 1460248,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -15621,7 +15602,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67658;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67658,
-  `model_id` = 1460306,
+  `model_id` = 1460305,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15640,7 +15621,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67676;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67676,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -15659,7 +15640,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67702;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67702,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -15678,7 +15659,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67703;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67703,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -15697,7 +15678,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67704;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67704,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -15716,7 +15697,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67717;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67717,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15735,7 +15716,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67726;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67726,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -15754,7 +15735,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67728;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67728,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -15773,7 +15754,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67753;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67753,
-  `model_id` = 1460307,
+  `model_id` = 1460306,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.9,
@@ -15792,7 +15773,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67755;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67755,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -15811,7 +15792,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67772;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67772,
-  `model_id` = 1460229,
+  `model_id` = 1460228,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -15830,7 +15811,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67799;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67799,
-  `model_id` = 1460308,
+  `model_id` = 1460307,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -15849,7 +15830,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67879;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67879,
-  `model_id` = 1460309,
+  `model_id` = 1460308,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -15868,7 +15849,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67880;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67880,
-  `model_id` = 1460310,
+  `model_id` = 1460309,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -15887,7 +15868,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67881;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67881,
-  `model_id` = 1460033,
+  `model_id` = 1460032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -15906,7 +15887,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67882;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67882,
-  `model_id` = 1460132,
+  `model_id` = 1460131,
   `sound_id` = 2345,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -15925,7 +15906,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67937;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67937,
-  `model_id` = 1460297,
+  `model_id` = 1460296,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -15963,7 +15944,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67969;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 67969,
-  `model_id` = 1460085,
+  `model_id` = 1460084,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -15982,7 +15963,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68010;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68010,
-  `model_id` = 1460180,
+  `model_id` = 1460179,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -16020,7 +16001,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68045;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68045,
-  `model_id` = 1460311,
+  `model_id` = 1460310,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -16039,7 +16020,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68051;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68051,
-  `model_id` = 1460311,
+  `model_id` = 1460310,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -16058,7 +16039,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68062;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68062,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16077,7 +16058,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68063;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68063,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16096,7 +16077,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68064;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68064,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16115,7 +16096,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68066;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68066,
-  `model_id` = 1460089,
+  `model_id` = 1460088,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16134,7 +16115,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68083;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68083,
-  `model_id` = 1460313,
+  `model_id` = 1460312,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -16153,7 +16134,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68084;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68084,
-  `model_id` = 1460289,
+  `model_id` = 1460288,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16172,7 +16153,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68103;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68103,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -16191,7 +16172,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68112;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68112,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16210,7 +16191,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68113;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68113,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16229,7 +16210,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68115;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68115,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16248,7 +16229,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68117;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68117,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16267,7 +16248,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68118;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68118,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16286,7 +16267,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68120;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68120,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16305,7 +16286,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68122;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68122,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16324,7 +16305,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68123;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68123,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16343,7 +16324,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68124;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68124,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16362,7 +16343,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68126;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68126,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16381,7 +16362,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68129;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68129,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16400,7 +16381,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68147;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68147,
-  `model_id` = 1460229,
+  `model_id` = 1460228,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -16419,7 +16400,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68157;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68157,
-  `model_id` = 1460089,
+  `model_id` = 1460088,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16438,7 +16419,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68188;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68188,
-  `model_id` = 1460314,
+  `model_id` = 1460313,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -16457,7 +16438,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68201;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68201,
-  `model_id` = 1460315,
+  `model_id` = 1460314,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -16476,7 +16457,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68212;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68212,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -16495,7 +16476,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68213;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68213,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -16514,7 +16495,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68219;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68219,
-  `model_id` = 1460316,
+  `model_id` = 1460315,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -16533,7 +16514,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68225;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68225,
-  `model_id` = 1460033,
+  `model_id` = 1460032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16552,7 +16533,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68226;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68226,
-  `model_id` = 1460317,
+  `model_id` = 1460316,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16590,7 +16571,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68236;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68236,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -16609,7 +16590,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68237;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68237,
-  `model_id` = 1460318,
+  `model_id` = 1460317,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16628,7 +16609,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68238;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68238,
-  `model_id` = 1460318,
+  `model_id` = 1460317,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16647,7 +16628,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68239;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68239,
-  `model_id` = 1460318,
+  `model_id` = 1460317,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16666,7 +16647,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68264;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68264,
-  `model_id` = 1460033,
+  `model_id` = 1460032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -16704,7 +16685,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68291;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68291,
-  `model_id` = 1460027,
+  `model_id` = 1460318,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16723,7 +16704,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68297;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68297,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16742,7 +16723,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68312;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68312,
-  `model_id` = 1460194,
+  `model_id` = 1460193,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3.5,
@@ -16761,7 +16742,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68338;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68338,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.7,
@@ -16780,7 +16761,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68360;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68360,
-  `model_id` = 1460175,
+  `model_id` = 1460174,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -16818,7 +16799,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68368;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68368,
-  `model_id` = 1460106,
+  `model_id` = 1460105,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -16837,7 +16818,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68370;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68370,
-  `model_id` = 1460250,
+  `model_id` = 1460249,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -16856,7 +16837,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68392;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68392,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.4,
@@ -16875,7 +16856,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68393;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68393,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -16894,7 +16875,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68398;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68398,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -16913,7 +16894,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68399;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68399,
-  `model_id` = 1460071,
+  `model_id` = 1460070,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -16932,7 +16913,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68409;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68409,
-  `model_id` = 1460293,
+  `model_id` = 1460292,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -16951,7 +16932,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68523;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68523,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16970,7 +16951,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68526;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68526,
-  `model_id` = 1460133,
+  `model_id` = 1460132,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -16989,7 +16970,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68549;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68549,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -17046,7 +17027,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68602;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68602,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -17065,7 +17046,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68603;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68603,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -17084,7 +17065,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68605;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68605,
-  `model_id` = 1460288,
+  `model_id` = 1460287,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -17103,7 +17084,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68613;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68613,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -17122,7 +17103,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68615;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68615,
-  `model_id` = 1460234,
+  `model_id` = 1460233,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -17141,7 +17122,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68617;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68617,
-  `model_id` = 1460276,
+  `model_id` = 1460275,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -17198,7 +17179,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68639;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68639,
-  `model_id` = 1460201,
+  `model_id` = 1460200,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -17236,7 +17217,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68644;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68644,
-  `model_id` = 1460268,
+  `model_id` = 1460267,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -17255,7 +17236,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68659;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68659,
-  `model_id` = 1460269,
+  `model_id` = 1460268,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -17274,7 +17255,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68663;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68663,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -17350,7 +17331,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68732;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68732,
-  `model_id` = 1460178,
+  `model_id` = 1460177,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -17407,7 +17388,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68749;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68749,
-  `model_id` = 1460073,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -17464,7 +17445,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68887;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68887,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -17483,7 +17464,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68897;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68897,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -17711,7 +17692,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68967;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 68967,
-  `model_id` = 1460181,
+  `model_id` = 1460180,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -17806,7 +17787,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69102;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69102,
-  `model_id` = 1460258,
+  `model_id` = 1460257,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3.5,
@@ -17825,7 +17806,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69107;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69107,
-  `model_id` = 1460202,
+  `model_id` = 1460201,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -17844,7 +17825,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69113;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69113,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -17863,7 +17844,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69118;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69118,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -17901,7 +17882,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69124;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69124,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -17939,7 +17920,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69136;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69136,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -17996,7 +17977,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69190;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69190,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -18015,7 +17996,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69191;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69191,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.7,
@@ -18034,7 +18015,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69195;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69195,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -18281,7 +18262,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69273;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69273,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -18357,7 +18338,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69308;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69308,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -18376,7 +18357,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69310;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69310,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -18395,7 +18376,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69312;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69312,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -18528,7 +18509,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69435;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69435,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -18547,7 +18528,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69438;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69438,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -18566,7 +18547,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69442;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69442,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -18642,7 +18623,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69513;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69513,
-  `model_id` = 1460191,
+  `model_id` = 1460190,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -18661,7 +18642,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69529;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69529,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -18680,7 +18661,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69530;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69530,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -18718,7 +18699,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69545;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69545,
-  `model_id` = 1460151,
+  `model_id` = 1460150,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -18737,7 +18718,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69570;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69570,
-  `model_id` = 1460225,
+  `model_id` = 1460224,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -18775,7 +18756,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69587;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69587,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -18927,7 +18908,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69632;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69632,
-  `model_id` = 1460220,
+  `model_id` = 1460219,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -18965,7 +18946,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69665;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69665,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -18984,7 +18965,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69666;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69666,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19003,7 +18984,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69667;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69667,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19060,7 +19041,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69683;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69683,
-  `model_id` = 1460028,
+  `model_id` = 1460027,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -19136,7 +19117,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69713;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69713,
-  `model_id` = 1460243,
+  `model_id` = 1460242,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -19174,7 +19155,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69721;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69721,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -19193,7 +19174,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69724;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69724,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -19212,7 +19193,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69740;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69740,
-  `model_id` = 1460099,
+  `model_id` = 1460098,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -19231,7 +19212,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69761;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69761,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -19250,7 +19231,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69772;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69772,
-  `model_id` = 1460164,
+  `model_id` = 1460163,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -19269,7 +19250,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69775;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69775,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -19326,7 +19307,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69807;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69807,
-  `model_id` = 1460158,
+  `model_id` = 1460157,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -19364,7 +19345,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69816;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69816,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -19383,7 +19364,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69830;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69830,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -19402,7 +19383,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69841;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69841,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -19440,7 +19421,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69854;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69854,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19459,7 +19440,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69863;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69863,
-  `model_id` = 1460195,
+  `model_id` = 1460194,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -19535,7 +19516,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69898;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69898,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -19554,7 +19535,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69899;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69899,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -19570,29 +19551,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 69903;
-INSERT INTO `creaturedisplayinfo` SET
-  `id` = 69903,
-  `model_id` = 1460353,
-  `sound_id` = 0,
-  `extended_display_info_id` = 0,
-  `creature_model_scale` = 1,
-  `creature_model_alpha` = 255,
-  `texture_variation_1` = '',
-  `texture_variation_2` = '',
-  `texture_variation_3` = '',
-  `portrait_texture_name` = '',
-  `blood_level` = 0,
-  `blood_id` = 0,
-  `npc_sound_id` = 0,
-  `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
-  `obj_effect_package_id` = 0;
-
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69923;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69923,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19611,7 +19573,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69940;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69940,
-  `model_id` = 1460354,
+  `model_id` = 1460353,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -19630,7 +19592,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69957;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69957,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -19649,7 +19611,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69960;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69960,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -19668,7 +19630,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69990;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69990,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19687,7 +19649,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69992;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69992,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19706,7 +19668,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69993;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69993,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19725,7 +19687,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69994;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69994,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19744,7 +19706,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69995;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69995,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19763,7 +19725,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69996;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69996,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19782,7 +19744,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69997;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69997,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19801,7 +19763,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69998;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69998,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19820,7 +19782,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 69999;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 69999,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19839,7 +19801,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70000;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70000,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19858,7 +19820,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70002;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70002,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19877,7 +19839,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70005;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70005,
-  `model_id` = 1460356,
+  `model_id` = 1460355,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -19896,7 +19858,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70010;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70010,
-  `model_id` = 1460263,
+  `model_id` = 1460262,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -19915,7 +19877,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70011;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70011,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19934,7 +19896,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70012;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70012,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19953,7 +19915,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70013;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70013,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19972,7 +19934,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70014;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70014,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -19991,7 +19953,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70015;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70015,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20010,7 +19972,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70016;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70016,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20029,7 +19991,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70017;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70017,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20048,7 +20010,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70018;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70018,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20067,7 +20029,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70019;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70019,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20086,7 +20048,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70020;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70020,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20105,7 +20067,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70021;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70021,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20124,7 +20086,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70022;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70022,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20143,7 +20105,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70024;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70024,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20162,7 +20124,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70025;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70025,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20181,7 +20143,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70026;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70026,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20200,7 +20162,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70027;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70027,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20219,7 +20181,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70028;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70028,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20238,7 +20200,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70029;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70029,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20257,7 +20219,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70030;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70030,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20276,7 +20238,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70031;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70031,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20295,7 +20257,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70038;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70038,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -20314,7 +20276,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70039;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70039,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -20333,7 +20295,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70042;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70042,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20352,7 +20314,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70043;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70043,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20371,7 +20333,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70044;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70044,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20390,7 +20352,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70045;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70045,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20409,7 +20371,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70046;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70046,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20428,7 +20390,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70047;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70047,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20447,7 +20409,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70048;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70048,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20466,7 +20428,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70049;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70049,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20485,7 +20447,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70056;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70056,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20504,7 +20466,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70057;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70057,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20523,7 +20485,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70058;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70058,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20542,7 +20504,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70059;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70059,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20561,7 +20523,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70072;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70072,
-  `model_id` = 1460358,
+  `model_id` = 1460357,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20580,7 +20542,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70079;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70079,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -20599,7 +20561,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70080;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70080,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -20618,7 +20580,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70082;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70082,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -20637,7 +20599,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70116;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70116,
-  `model_id` = 1460099,
+  `model_id` = 1460098,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -20675,7 +20637,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70128;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70128,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20694,7 +20656,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70137;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70137,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20713,7 +20675,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70138;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70138,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20732,7 +20694,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70139;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70139,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20751,7 +20713,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70140;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70140,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20770,7 +20732,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70156;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70156,
-  `model_id` = 1460359,
+  `model_id` = 1460358,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20789,7 +20751,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70161;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70161,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -20808,7 +20770,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70172;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70172,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20827,7 +20789,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70173;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70173,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20862,10 +20824,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460076;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460075;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460076,
-  `model_id` = 1460360,
+  `id` = 1460075,
+  `model_id` = 1460359,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20881,10 +20843,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460077;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460076;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460077,
-  `model_id` = 1460360,
+  `id` = 1460076,
+  `model_id` = 1460359,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20903,7 +20865,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70202;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70202,
-  `model_id` = 1460361,
+  `model_id` = 1460360,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -20922,7 +20884,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70210;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70210,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20941,7 +20903,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70214;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70214,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -20960,7 +20922,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70232;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70232,
-  `model_id` = 1460183,
+  `model_id` = 1460182,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -20979,7 +20941,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70234;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70234,
-  `model_id` = 1460362,
+  `model_id` = 1460361,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -20998,7 +20960,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70240;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70240,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -21017,7 +20979,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70250;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70250,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21036,7 +20998,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70251;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70251,
-  `model_id` = 1460273,
+  `model_id` = 1460272,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -21055,7 +21017,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70259;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70259,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21074,7 +21036,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70260;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70260,
-  `model_id` = 1460363,
+  `model_id` = 1460362,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -21093,7 +21055,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70261;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70261,
-  `model_id` = 1460363,
+  `model_id` = 1460362,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -21112,7 +21074,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70266;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70266,
-  `model_id` = 1460360,
+  `model_id` = 1460359,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -21131,7 +21093,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70286;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70286,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -21150,7 +21112,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70290;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70290,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -21169,7 +21131,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70334;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70334,
-  `model_id` = 1460363,
+  `model_id` = 1460362,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -21188,7 +21150,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70336;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70336,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -21245,7 +21207,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70340;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70340,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -21264,7 +21226,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70348;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70348,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4.5,
@@ -21302,7 +21264,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70368;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70368,
-  `model_id` = 1460314,
+  `model_id` = 1460313,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -21321,7 +21283,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70371;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70371,
-  `model_id` = 1460364,
+  `model_id` = 1460363,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -21340,7 +21302,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70381;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70381,
-  `model_id` = 1460365,
+  `model_id` = 1460364,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -21359,7 +21321,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70383;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70383,
-  `model_id` = 1460365,
+  `model_id` = 1460364,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -21378,7 +21340,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70392;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70392,
-  `model_id` = 1460037,
+  `model_id` = 1460036,
   `sound_id` = 2526,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -21397,7 +21359,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70397;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70397,
-  `model_id` = 1460033,
+  `model_id` = 1460032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -21416,7 +21378,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70401;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70401,
-  `model_id` = 1460034,
+  `model_id` = 1460033,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -21435,7 +21397,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70402;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70402,
-  `model_id` = 1460366,
+  `model_id` = 1460365,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21454,7 +21416,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70411;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70411,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.7,
@@ -21492,7 +21454,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70423;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70423,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -21508,10 +21470,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460078;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460077;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460078,
-  `model_id` = 1460367,
+  `id` = 1460077,
+  `model_id` = 1460366,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21530,7 +21492,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70442;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70442,
-  `model_id` = 1460367,
+  `model_id` = 1460366,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21549,7 +21511,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70443;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70443,
-  `model_id` = 1460367,
+  `model_id` = 1460366,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21568,7 +21530,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70444;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70444,
-  `model_id` = 1460367,
+  `model_id` = 1460366,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21584,10 +21546,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460079;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460078;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460079,
-  `model_id` = 1460368,
+  `id` = 1460078,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21603,10 +21565,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460080;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460079;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460080,
-  `model_id` = 1460368,
+  `id` = 1460079,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21625,7 +21587,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70449;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70449,
-  `model_id` = 1460368,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21644,7 +21606,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70450;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70450,
-  `model_id` = 1460368,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21660,10 +21622,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460081;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460080;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460081,
-  `model_id` = 1460368,
+  `id` = 1460080,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21682,7 +21644,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70458;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70458,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21701,7 +21663,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70459;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70459,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21720,7 +21682,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70460;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70460,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21739,7 +21701,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70461;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70461,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21758,7 +21720,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70484;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70484,
-  `model_id` = 1460369,
+  `model_id` = 1460368,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -21777,7 +21739,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70486;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70486,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21796,7 +21758,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70487;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70487,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21815,7 +21777,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70488;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70488,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21834,7 +21796,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70490;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70490,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21853,7 +21815,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70491;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70491,
-  `model_id` = 1460369,
+  `model_id` = 1460368,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -21872,7 +21834,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70492;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70492,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21891,7 +21853,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70493;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70493,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21910,7 +21872,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70494;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70494,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21929,7 +21891,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70505;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70505,
-  `model_id` = 1460370,
+  `model_id` = 1460369,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -21948,7 +21910,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70510;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70510,
-  `model_id` = 1460371,
+  `model_id` = 1460370,
   `sound_id` = 2887,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -21967,7 +21929,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70515;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70515,
-  `model_id` = 1460369,
+  `model_id` = 1460368,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -21986,7 +21948,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70516;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70516,
-  `model_id` = 1460167,
+  `model_id` = 1460166,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -22005,7 +21967,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70517;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70517,
-  `model_id` = 1460370,
+  `model_id` = 1460369,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -22081,7 +22043,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70537;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70537,
-  `model_id` = 1460365,
+  `model_id` = 1460364,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -22100,7 +22062,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70546;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70546,
-  `model_id` = 1460369,
+  `model_id` = 1460368,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22119,7 +22081,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70551;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70551,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -22138,7 +22100,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70562;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70562,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -22157,7 +22119,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70576;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70576,
-  `model_id` = 1460368,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -22176,7 +22138,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70582;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70582,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -22195,7 +22157,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70584;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70584,
-  `model_id` = 1460372,
+  `model_id` = 1460371,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -22214,7 +22176,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70587;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70587,
-  `model_id` = 1460360,
+  `model_id` = 1460359,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -22233,7 +22195,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70589;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70589,
-  `model_id` = 1460311,
+  `model_id` = 1460310,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -22252,7 +22214,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70590;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70590,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -22271,7 +22233,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70591;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70591,
-  `model_id` = 1460191,
+  `model_id` = 1460190,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22290,7 +22252,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70593;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70593,
-  `model_id` = 1460155,
+  `model_id` = 1460154,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -22385,7 +22347,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70607;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70607,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -22404,7 +22366,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70608;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70608,
-  `model_id` = 1460311,
+  `model_id` = 1460310,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -22423,7 +22385,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70609;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70609,
-  `model_id` = 1460311,
+  `model_id` = 1460310,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -22442,7 +22404,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70624;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70624,
-  `model_id` = 1460222,
+  `model_id` = 1460221,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -22461,7 +22423,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70627;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70627,
-  `model_id` = 1460373,
+  `model_id` = 1460372,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22499,7 +22461,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70658;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70658,
-  `model_id` = 1460058,
+  `model_id` = 1460057,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22518,7 +22480,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70659;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70659,
-  `model_id` = 1460374,
+  `model_id` = 1460373,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -22537,7 +22499,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70663;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70663,
-  `model_id` = 1460372,
+  `model_id` = 1460371,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -22556,7 +22518,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70697;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70697,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -22575,7 +22537,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70698;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70698,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -22594,7 +22556,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70703;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70703,
-  `model_id` = 1460229,
+  `model_id` = 1460228,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -22610,10 +22572,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460082;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460081;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460082,
-  `model_id` = 1460372,
+  `id` = 1460081,
+  `model_id` = 1460371,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -22632,7 +22594,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70734;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70734,
-  `model_id` = 1460058,
+  `model_id` = 1460057,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22651,7 +22613,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70747;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70747,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22670,7 +22632,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70748;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70748,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22689,7 +22651,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70749;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70749,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22708,7 +22670,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70750;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70750,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22727,7 +22689,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70751;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70751,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22746,7 +22708,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70752;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70752,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22765,7 +22727,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70753;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70753,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22784,7 +22746,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70754;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70754,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22803,7 +22765,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70755;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70755,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22822,7 +22784,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70756;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70756,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22841,7 +22803,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70757;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70757,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22860,7 +22822,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70758;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70758,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22879,7 +22841,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70759;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70759,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22898,7 +22860,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70760;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70760,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22917,7 +22879,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70762;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70762,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22955,7 +22917,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70779;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70779,
-  `model_id` = 1460063,
+  `model_id` = 1460062,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -22974,7 +22936,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70817;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70817,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 1608,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -22993,7 +22955,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70828;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70828,
-  `model_id` = 1460375,
+  `model_id` = 1460374,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -23012,7 +22974,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70831;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70831,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -23031,7 +22993,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70832;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70832,
-  `model_id` = 1460376,
+  `model_id` = 1460375,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23050,7 +23012,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70873;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70873,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -23069,7 +23031,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70876;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70876,
-  `model_id` = 1460377,
+  `model_id` = 1460376,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23088,7 +23050,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70878;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70878,
-  `model_id` = 1460378,
+  `model_id` = 1460377,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23107,7 +23069,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70879;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70879,
-  `model_id` = 1460378,
+  `model_id` = 1460377,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23126,7 +23088,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70880;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70880,
-  `model_id` = 1460378,
+  `model_id` = 1460377,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23145,7 +23107,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70881;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70881,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -23164,7 +23126,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70882;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70882,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -23183,7 +23145,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70883;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70883,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -23202,7 +23164,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70884;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70884,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -23221,7 +23183,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70886;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70886,
-  `model_id` = 1460248,
+  `model_id` = 1460247,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -23240,7 +23202,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70891;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70891,
-  `model_id` = 1460083,
+  `model_id` = 1460082,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23259,7 +23221,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70892;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70892,
-  `model_id` = 1460083,
+  `model_id` = 1460082,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23278,7 +23240,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70893;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70893,
-  `model_id` = 1460379,
+  `model_id` = 1460378,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -23297,7 +23259,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70903;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70903,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23316,7 +23278,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70905;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70905,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 189,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -23335,7 +23297,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70922;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70922,
-  `model_id` = 1460380,
+  `model_id` = 1460379,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23354,7 +23316,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70934;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70934,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23373,7 +23335,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70943;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70943,
-  `model_id` = 1460312,
+  `model_id` = 1460311,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -23392,7 +23354,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70946;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70946,
-  `model_id` = 1460381,
+  `model_id` = 1460380,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -23411,7 +23373,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70948;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70948,
-  `model_id` = 1460382,
+  `model_id` = 1460381,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23430,7 +23392,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 70953;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 70953,
-  `model_id` = 1460383,
+  `model_id` = 1460382,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -23506,7 +23468,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71016;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71016,
-  `model_id` = 1460384,
+  `model_id` = 1460383,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23525,7 +23487,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71026;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71026,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23544,7 +23506,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71027;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71027,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23563,7 +23525,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71028;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71028,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23582,7 +23544,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71029;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71029,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23601,7 +23563,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71035;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71035,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23620,7 +23582,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71036;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71036,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -23639,7 +23601,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71041;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71041,
-  `model_id` = 1460375,
+  `model_id` = 1460374,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -23658,7 +23620,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71042;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71042,
-  `model_id` = 1460385,
+  `model_id` = 1460384,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -23677,7 +23639,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71056;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71056,
-  `model_id` = 1460386,
+  `model_id` = 1460385,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -23696,7 +23658,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71118;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71118,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23715,7 +23677,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71120;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71120,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23734,7 +23696,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71121;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71121,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23753,7 +23715,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71122;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71122,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23772,7 +23734,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71123;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71123,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23810,7 +23772,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71125;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71125,
-  `model_id` = 1460076,
+  `model_id` = 1460075,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 4,
@@ -23829,7 +23791,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71126;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71126,
-  `model_id` = 1460037,
+  `model_id` = 1460036,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -23848,7 +23810,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71134;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71134,
-  `model_id` = 1460317,
+  `model_id` = 1460316,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -23883,10 +23845,10 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460083;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1460082;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1460083,
-  `model_id` = 1460372,
+  `id` = 1460082,
+  `model_id` = 1460371,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -23905,7 +23867,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71230;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71230,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23924,7 +23886,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71231;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71231,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23943,7 +23905,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71232;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71232,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -23962,7 +23924,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71253;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71253,
-  `model_id` = 1460387,
+  `model_id` = 1460386,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -23981,7 +23943,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71258;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71258,
-  `model_id` = 1460137,
+  `model_id` = 1460136,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -24019,7 +23981,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71262;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71262,
-  `model_id` = 1460388,
+  `model_id` = 1460387,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -24038,7 +24000,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71269;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71269,
-  `model_id` = 1460158,
+  `model_id` = 1460157,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -24057,7 +24019,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71273;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71273,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24076,7 +24038,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71276;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71276,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 1608,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -24095,7 +24057,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71277;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71277,
-  `model_id` = 1460249,
+  `model_id` = 1460248,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24114,7 +24076,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71307;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71307,
-  `model_id` = 1460276,
+  `model_id` = 1460275,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -24133,7 +24095,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71437;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71437,
-  `model_id` = 1460368,
+  `model_id` = 1460367,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -24171,7 +24133,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71536;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71536,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -24190,7 +24152,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71540;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71540,
-  `model_id` = 1460360,
+  `model_id` = 1460359,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -24209,7 +24171,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71545;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71545,
-  `model_id` = 1460283,
+  `model_id` = 1460282,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24228,7 +24190,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71551;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71551,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -24247,7 +24209,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71556;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71556,
-  `model_id` = 1460389,
+  `model_id` = 1460388,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24266,7 +24228,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71561;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71561,
-  `model_id` = 1460307,
+  `model_id` = 1460306,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -24285,7 +24247,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71562;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71562,
-  `model_id` = 1460307,
+  `model_id` = 1460306,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -24304,7 +24266,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71578;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71578,
-  `model_id` = 1460184,
+  `model_id` = 1460183,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -24323,7 +24285,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71580;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71580,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24342,7 +24304,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71594;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71594,
-  `model_id` = 1460390,
+  `model_id` = 1460389,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -24361,7 +24323,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71600;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71600,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24380,7 +24342,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71601;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71601,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24418,7 +24380,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71649;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71649,
-  `model_id` = 1460032,
+  `model_id` = 1460031,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -24437,7 +24399,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71651;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71651,
-  `model_id` = 1460361,
+  `model_id` = 1460360,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -24456,7 +24418,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71655;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71655,
-  `model_id` = 1460380,
+  `model_id` = 1460379,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24475,7 +24437,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71663;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71663,
-  `model_id` = 1460073,
+  `model_id` = 1460072,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -24494,7 +24456,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71672;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71672,
-  `model_id` = 1460391,
+  `model_id` = 1460390,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -24513,7 +24475,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71678;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71678,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -24532,7 +24494,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71685;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71685,
-  `model_id` = 1460380,
+  `model_id` = 1460379,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24551,7 +24513,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71720;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71720,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3.5,
@@ -24570,7 +24532,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71766;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71766,
-  `model_id` = 1460392,
+  `model_id` = 1460391,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.4,
@@ -24589,7 +24551,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71793;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71793,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -24608,7 +24570,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71811;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71811,
-  `model_id` = 1460301,
+  `model_id` = 1460300,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24627,7 +24589,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71821;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71821,
-  `model_id` = 1460173,
+  `model_id` = 1460172,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 6.5,
@@ -24646,7 +24608,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71829;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71829,
-  `model_id` = 1460367,
+  `model_id` = 1460366,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.7,
@@ -24665,7 +24627,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71831;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71831,
-  `model_id` = 1460393,
+  `model_id` = 1460392,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -24684,7 +24646,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71836;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71836,
-  `model_id` = 1460264,
+  `model_id` = 1460263,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -24703,7 +24665,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71840;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71840,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24722,7 +24684,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71845;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71845,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24741,7 +24703,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71849;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71849,
-  `model_id` = 1460035,
+  `model_id` = 1460034,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -24760,7 +24722,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71850;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71850,
-  `model_id` = 1460394,
+  `model_id` = 1460393,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24798,7 +24760,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71874;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71874,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24817,7 +24779,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71877;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71877,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.25,
@@ -24836,7 +24798,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71878;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71878,
-  `model_id` = 1460257,
+  `model_id` = 1460256,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3.5,
@@ -24855,7 +24817,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71895;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71895,
-  `model_id` = 1460380,
+  `model_id` = 1460379,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24874,7 +24836,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71907;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71907,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -24893,7 +24855,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71911;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71911,
-  `model_id` = 1460158,
+  `model_id` = 1460157,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24912,7 +24874,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71923;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71923,
-  `model_id` = 1460395,
+  `model_id` = 1460394,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -24931,7 +24893,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71932;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71932,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -24950,7 +24912,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71940;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71940,
-  `model_id` = 1460396,
+  `model_id` = 1460395,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -24969,7 +24931,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71953;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71953,
-  `model_id` = 1460397,
+  `model_id` = 1460396,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.05,
@@ -24988,7 +24950,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71986;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71986,
-  `model_id` = 1460228,
+  `model_id` = 1460227,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.25,
@@ -25007,7 +24969,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71988;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71988,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25026,7 +24988,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 71989;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 71989,
-  `model_id` = 1460286,
+  `model_id` = 1460285,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25045,7 +25007,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72001;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72001,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25064,7 +25026,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72002;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72002,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25083,7 +25045,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72010;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72010,
-  `model_id` = 1460398,
+  `model_id` = 1460397,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25102,7 +25064,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72013;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72013,
-  `model_id` = 1460399,
+  `model_id` = 1460398,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25121,7 +25083,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72014;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72014,
-  `model_id` = 1460399,
+  `model_id` = 1460398,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25140,7 +25102,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72015;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72015,
-  `model_id` = 1460399,
+  `model_id` = 1460398,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25159,7 +25121,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72016;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72016,
-  `model_id` = 1460399,
+  `model_id` = 1460398,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25197,7 +25159,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72124;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72124,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -25254,7 +25216,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72161;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72161,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -25273,7 +25235,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72162;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72162,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -25292,7 +25254,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72163;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72163,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -25311,7 +25273,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72164;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72164,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -25330,7 +25292,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72178;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72178,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.85,
@@ -25349,7 +25311,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72180;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72180,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -25368,7 +25330,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72181;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72181,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.7,
@@ -25387,7 +25349,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72183;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72183,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -25406,7 +25368,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72186;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72186,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.65,
@@ -25425,7 +25387,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72198;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72198,
-  `model_id` = 1460211,
+  `model_id` = 1460210,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -25444,7 +25406,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72199;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72199,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 1608,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25463,7 +25425,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72201;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72201,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25482,7 +25444,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72211;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72211,
-  `model_id` = 1460400,
+  `model_id` = 1460399,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -25501,7 +25463,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72244;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72244,
-  `model_id` = 1460198,
+  `model_id` = 1460197,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -25520,7 +25482,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72280;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72280,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -25539,7 +25501,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72281;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72281,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -25558,7 +25520,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72344;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72344,
-  `model_id` = 1460360,
+  `model_id` = 1460359,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -25577,7 +25539,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72367;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72367,
-  `model_id` = 1460199,
+  `model_id` = 1460198,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -25596,7 +25558,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72376;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72376,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25615,7 +25577,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72652;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72652,
-  `model_id` = 1460317,
+  `model_id` = 1460316,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -25634,7 +25596,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72653;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72653,
-  `model_id` = 1460317,
+  `model_id` = 1460316,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -25653,7 +25615,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72654;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72654,
-  `model_id` = 1460077,
+  `model_id` = 1460076,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -25672,7 +25634,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72656;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72656,
-  `model_id` = 1460219,
+  `model_id` = 1460218,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -25710,7 +25672,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72713;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72713,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -25729,7 +25691,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72719;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72719,
-  `model_id` = 1460367,
+  `model_id` = 1460366,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -25748,7 +25710,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72736;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72736,
-  `model_id` = 1460087,
+  `model_id` = 1460086,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25767,7 +25729,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72742;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72742,
-  `model_id` = 1460401,
+  `model_id` = 1460400,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -25786,7 +25748,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72768;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72768,
-  `model_id` = 1460062,
+  `model_id` = 1460061,
   `sound_id` = 2564,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,
@@ -25805,7 +25767,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72813;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72813,
-  `model_id` = 1460307,
+  `model_id` = 1460306,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -25824,7 +25786,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72837;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72837,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -25843,7 +25805,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72840;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72840,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25862,7 +25824,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72841;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72841,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25881,7 +25843,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72842;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72842,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25900,7 +25862,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72843;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72843,
-  `model_id` = 1460402,
+  `model_id` = 1460401,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25919,7 +25881,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72860;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72860,
-  `model_id` = 1460403,
+  `model_id` = 1460402,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -25938,7 +25900,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72868;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72868,
-  `model_id` = 1460404,
+  `model_id` = 1460403,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.15,
@@ -25957,7 +25919,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72883;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72883,
-  `model_id` = 1460171,
+  `model_id` = 1460170,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -25976,7 +25938,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72885;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72885,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -25995,7 +25957,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72887;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72887,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26014,7 +25976,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72889;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72889,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26033,7 +25995,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72890;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72890,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26052,7 +26014,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72891;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72891,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26071,7 +26033,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72892;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72892,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26090,7 +26052,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72899;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72899,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 1608,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26109,7 +26071,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72936;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72936,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 1608,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26128,7 +26090,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72945;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72945,
-  `model_id` = 1460101,
+  `model_id` = 1460100,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -26147,7 +26109,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72947;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72947,
-  `model_id` = 1460135,
+  `model_id` = 1460134,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -26166,7 +26128,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72950;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72950,
-  `model_id` = 1460405,
+  `model_id` = 1460404,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -26185,7 +26147,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72951;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72951,
-  `model_id` = 1460406,
+  `model_id` = 1460405,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.8,
@@ -26204,7 +26166,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72964;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72964,
-  `model_id` = 1460407,
+  `model_id` = 1460406,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -26223,7 +26185,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72966;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72966,
-  `model_id` = 1460408,
+  `model_id` = 1460407,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -26242,7 +26204,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 72972;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 72972,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -26261,7 +26223,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73005;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73005,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -26280,7 +26242,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73006;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73006,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -26299,7 +26261,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73007;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73007,
-  `model_id` = 1460148,
+  `model_id` = 1460147,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -26318,7 +26280,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73025;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73025,
-  `model_id` = 1460264,
+  `model_id` = 1460263,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.1,
@@ -26337,7 +26299,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73034;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73034,
-  `model_id` = 1460039,
+  `model_id` = 1460038,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26356,7 +26318,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73098;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73098,
-  `model_id` = 1460409,
+  `model_id` = 1460408,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -26375,7 +26337,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73191;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73191,
-  `model_id` = 1460410,
+  `model_id` = 1460409,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -26394,7 +26356,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73409;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73409,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26413,7 +26375,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73410;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73410,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26432,7 +26394,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73411;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73411,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26451,7 +26413,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73412;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73412,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26470,7 +26432,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73413;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73413,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26489,7 +26451,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73414;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73414,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26508,7 +26470,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73415;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73415,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26527,7 +26489,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73416;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73416,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26565,7 +26527,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73432;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73432,
-  `model_id` = 1460164,
+  `model_id` = 1460163,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26584,7 +26546,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73451;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73451,
-  `model_id` = 1460411,
+  `model_id` = 1460410,
   `sound_id` = 1568,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26603,7 +26565,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73452;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73452,
-  `model_id` = 1460412,
+  `model_id` = 1460411,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26622,7 +26584,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73453;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73453,
-  `model_id` = 1460413,
+  `model_id` = 1460412,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26641,7 +26603,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73454;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73454,
-  `model_id` = 1460414,
+  `model_id` = 1460413,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26660,7 +26622,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73456;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73456,
-  `model_id` = 1460128,
+  `model_id` = 1460127,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -26698,7 +26660,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73491;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73491,
-  `model_id` = 1460047,
+  `model_id` = 1460046,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.35,
@@ -26717,7 +26679,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73499;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73499,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26736,7 +26698,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73500;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73500,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26755,7 +26717,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73501;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73501,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26774,7 +26736,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73502;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73502,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26793,7 +26755,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73503;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73503,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26812,7 +26774,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73504;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73504,
-  `model_id` = 1460281,
+  `model_id` = 1460280,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26831,7 +26793,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73506;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73506,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26850,7 +26812,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73512;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73512,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26869,7 +26831,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73514;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73514,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26888,7 +26850,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73516;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73516,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26907,7 +26869,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73517;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73517,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26926,7 +26888,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73518;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73518,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26945,7 +26907,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73519;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73519,
-  `model_id` = 1460280,
+  `model_id` = 1460279,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26964,7 +26926,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73572;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73572,
-  `model_id` = 1460078,
+  `model_id` = 1460077,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -26983,7 +26945,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73573;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73573,
-  `model_id` = 1460210,
+  `model_id` = 1460209,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.4,
@@ -27002,7 +26964,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73574;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73574,
-  `model_id` = 1460210,
+  `model_id` = 1460209,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -27021,7 +26983,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73576;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73576,
-  `model_id` = 1460078,
+  `model_id` = 1460077,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -27040,7 +27002,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73636;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73636,
-  `model_id` = 1460415,
+  `model_id` = 1460414,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.6,
@@ -27059,7 +27021,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73854;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73854,
-  `model_id` = 1460272,
+  `model_id` = 1460271,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27078,7 +27040,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73913;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73913,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -27097,7 +27059,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73914;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73914,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -27116,7 +27078,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73915;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73915,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -27135,7 +27097,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73916;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73916,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -27154,7 +27116,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73917;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73917,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.75,
@@ -27173,7 +27135,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73918;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73918,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.75,
@@ -27192,7 +27154,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73919;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73919,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.75,
@@ -27211,7 +27173,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73920;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73920,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.75,
@@ -27230,7 +27192,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73921;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73921,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -27249,7 +27211,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73922;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73922,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -27268,7 +27230,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73923;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73923,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -27287,7 +27249,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73924;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73924,
-  `model_id` = 1460357,
+  `model_id` = 1460356,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -27306,7 +27268,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73992;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73992,
-  `model_id` = 1460416,
+  `model_id` = 1460415,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -27325,7 +27287,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73993;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73993,
-  `model_id` = 1460417,
+  `model_id` = 1460416,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -27344,7 +27306,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73994;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73994,
-  `model_id` = 1460418,
+  `model_id` = 1460417,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -27363,7 +27325,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73995;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73995,
-  `model_id` = 1460419,
+  `model_id` = 1460418,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -27382,7 +27344,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73996;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73996,
-  `model_id` = 1460419,
+  `model_id` = 1460418,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -27401,7 +27363,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 73998;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 73998,
-  `model_id` = 1460416,
+  `model_id` = 1460415,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -27420,7 +27382,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74103;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74103,
-  `model_id` = 1460378,
+  `model_id` = 1460377,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -27458,7 +27420,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74194;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74194,
-  `model_id` = 1460420,
+  `model_id` = 1460419,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27477,7 +27439,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74199;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74199,
-  `model_id` = 1460421,
+  `model_id` = 1460420,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.3,
@@ -27496,7 +27458,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74200;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74200,
-  `model_id` = 1460422,
+  `model_id` = 1460421,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27515,7 +27477,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74231;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74231,
-  `model_id` = 1460402,
+  `model_id` = 1460401,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -27534,7 +27496,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74379;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74379,
-  `model_id` = 1460232,
+  `model_id` = 1460231,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27553,7 +27515,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74405;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74405,
-  `model_id` = 1460423,
+  `model_id` = 1460422,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27572,7 +27534,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74429;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74429,
-  `model_id` = 1460187,
+  `model_id` = 1460186,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -27591,7 +27553,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74462;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74462,
-  `model_id` = 1460380,
+  `model_id` = 1460379,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -27610,7 +27572,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74488;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74488,
-  `model_id` = 1460214,
+  `model_id` = 1460213,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -27629,7 +27591,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74503;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74503,
-  `model_id` = 1460424,
+  `model_id` = 1460423,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -27686,7 +27648,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74613;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74613,
-  `model_id` = 1460244,
+  `model_id` = 1460243,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27705,7 +27667,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74615;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74615,
-  `model_id` = 1460355,
+  `model_id` = 1460354,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27724,7 +27686,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74692;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74692,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 1608,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -27743,7 +27705,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74711;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74711,
-  `model_id` = 1460425,
+  `model_id` = 1460424,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.5,
@@ -27762,7 +27724,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74712;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74712,
-  `model_id` = 1460426,
+  `model_id` = 1460425,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27781,7 +27743,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74745;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 74745,
-  `model_id` = 1460380,
+  `model_id` = 1460379,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.25,
@@ -27819,7 +27781,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 75013;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 75013,
-  `model_id` = 1460235,
+  `model_id` = 1460234,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -27838,7 +27800,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 75061;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 75061,
-  `model_id` = 1460209,
+  `model_id` = 1460208,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -27857,7 +27819,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 75435;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 75435,
-  `model_id` = 1460059,
+  `model_id` = 1460058,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27876,7 +27838,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 75667;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 75667,
-  `model_id` = 1460411,
+  `model_id` = 1460410,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -27895,7 +27857,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 75729;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 75729,
-  `model_id` = 1460086,
+  `model_id` = 1460085,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.1,
@@ -27914,7 +27876,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 75771;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 75771,
-  `model_id` = 1460132,
+  `model_id` = 1460131,
   `sound_id` = 2591,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.85,
@@ -27933,7 +27895,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76041;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76041,
-  `model_id` = 1460298,
+  `model_id` = 1460297,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -27952,7 +27914,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76060;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76060,
-  `model_id` = 1460307,
+  `model_id` = 1460306,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 6,
@@ -27971,7 +27933,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76061;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76061,
-  `model_id` = 1460242,
+  `model_id` = 1460241,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -27990,7 +27952,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76065;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76065,
-  `model_id` = 1460427,
+  `model_id` = 1460426,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2,
@@ -28009,7 +27971,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76067;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76067,
-  `model_id` = 1460264,
+  `model_id` = 1460263,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.75,
@@ -28028,7 +27990,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76070;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76070,
-  `model_id` = 1460428,
+  `model_id` = 1460427,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -28047,7 +28009,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76101;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76101,
-  `model_id` = 1460429,
+  `model_id` = 1460428,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 3,
@@ -28085,7 +28047,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76140;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76140,
-  `model_id` = 1460392,
+  `model_id` = 1460391,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.5,
@@ -28104,7 +28066,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76149;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76149,
-  `model_id` = 1460411,
+  `model_id` = 1460410,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 2.5,
@@ -28123,7 +28085,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76529;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76529,
-  `model_id` = 1460430,
+  `model_id` = 1460429,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -28142,7 +28104,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76530;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76530,
-  `model_id` = 1460430,
+  `model_id` = 1460429,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -28161,7 +28123,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76531;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76531,
-  `model_id` = 1460430,
+  `model_id` = 1460429,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
@@ -28180,7 +28142,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76630;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76630,
-  `model_id` = 1460217,
+  `model_id` = 1460216,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.3,
@@ -28199,7 +28161,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 76925;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 76925,
-  `model_id` = 1460292,
+  `model_id` = 1460291,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 0.75,
@@ -28218,7 +28180,7 @@ INSERT INTO `creaturedisplayinfo` SET
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 77009;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 77009,
-  `model_id` = 1460431,
+  `model_id` = 1460430,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1.2,

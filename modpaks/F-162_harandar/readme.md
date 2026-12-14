@@ -15,13 +15,22 @@
 - On the Eastern Kingdoms' continent map: Harandar's zone art painted where the island lies, hovered and clicked like
   the other zones (its highlight and `Azeroth.zmp` cells). The World map doesn't draw it (Open Azeroth's art)
 - `.tele Harandar` (TrinityCore's retail TDB's target for the map, moved with the island)
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no creatures, objects, quests, flight paths,
-  graveyards, lights or music
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no quests, flight paths, lights or
+  music
+- Creatures from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle> <retail CSVs>
+  modpaks/F-162_harandar --map 2694 --tdb ""`), moved with the island onto map 0 (X + 15 tiles, Y - 25 tiles): 151
+  creature spawns of 28 creatures (Har'mara, the Haranir allied-race start hub, which retail shows Haranir until their
+  first quest: everyone sees it here) and one prop
+  - levels 78-80 (bosses three above); `sql/db-world/extra/[F-162]_retail_levels.sql` sets them to 80 / 83
+  - No scripts, quests, gossip, trainers, vendor wares,
+  flight masters, equipment or creature loot; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
+  no gathering nodes (TDB has none). TDB is incomplete: better than nothing until a fuller source turns up
+- Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-162]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup
 - Client: WHE-common's `modpaks/F-162_harandar` (the island's tiles in the Eastern Kingdoms' grid, `World/Maps/Azeroth`,
   with Azeroth's WDT and WDL; their minimaps in `textures/Minimap/Azeroth`; the continent map art, highlight and
-  `Azeroth.zmp`), copied into the realm patch by deploy-dbc.sh; and WHE-common's `patch-Harandar.MPQ` (art, zone map;
+  `Azeroth.zmp`), copied into the realm patch by deploy-dbc.sh; and WHE-common's `patch-Harandar.MPQ` (art, zone map, the creatures' models;
   map 2694's tiles in `World/Maps/Harandar` are no longer used). Copy it into the client's Data folder as
   `patch-Harandar.MPQ`; don't link it (see F-134: reading art through a link from a USB disk hangs loads). The
   minimaps need the wowdecomp client from 2026-12-09 on (plain-named minimap tiles before md5translate.trs's)

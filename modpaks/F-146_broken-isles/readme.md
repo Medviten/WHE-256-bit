@@ -9,7 +9,7 @@
 - Retail's loading screen (`[F-146]_loadingscreens.sql`; `LoadScreenBrokenIsles.blp` and `LoadScreenBrokenIslesWide.blp` in `patch-BrokenIsles.MPQ`, made by
   `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (8), e.g. `.tele Azsuna`, `.tele Highmountain`, `.tele Stormheim`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, graveyards, lights, music, world map or minimap
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, lights, music, world map or minimap
 - Creatures, objects and gathering nodes from LegionCore-Reforged's world database (Legion 7.3.5), made by
   `tools/races/legion_world_port.py` (`zz_[AUTO,F-146]_world_*.sql`, `dbc/[F-146]_world_*.sql`): the ~30,600 creature
   spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest or invasion phases; not the order halls), with props, chairs, mailboxes and
@@ -22,6 +22,7 @@
     materials (and Blood of Sargeras at 4%) at Northrend's skill levels, 350 (Aethril, Leystone) to 450 (Felslate
     Seam). `sql/db-world/extra/[F-146]_retail_skills.sql` puts retail's (any skill) back. Nothing crafts from them yet
 - Mage teleport and portal to Dalaran - Broken Isles: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-146]_mage_*.sql`, `[F-146]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
+- Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-146]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup
 - Client: WHE-common's `patch-BrokenIsles.MPQ` (tiles in `World/Maps/Troll Raid`, terrain textures, WMOs and the creatures' and objects' models). Copy it into the client's

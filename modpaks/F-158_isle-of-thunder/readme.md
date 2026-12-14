@@ -23,6 +23,7 @@
   lights or music; SmartAI (12 creatures) and C++ scripts (3, the world boss Nalak among them) are left out
 - `[F-158]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 4: the core refuses expansion 5+ to a 3.3.5
   account) and retail's loading screen
+- Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-158]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup
 - Client: WHE-common's `modpaks/F-158_isle-of-thunder` (the island's tiles in Pandaria's grid, `World/Maps/HawaiiMainland`, with

@@ -12,13 +12,24 @@
   composites retail's picture and logo)
 - `.tele` targets from TrinityCore's retail TDB (41), e.g. `.tele Dornogal`, `.tele IsleOfDorn`, `.tele TheRingingDeeps`,
   `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects,
-  quests, flight paths, graveyards, lights, music, world map or minimap. The two maps aren't connected here: use `.tele`
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, lights, music, world map or minimap. The two maps aren't connected here: use `.tele`
+- Creatures and objects from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle>
+  <retail CSVs> modpaks/F-156_khaz-algar --map 2552 --tdb ""`, both maps in one run): 2,821 creature spawns of 457
+  creatures and 946 props, chairs and mailboxes, all TDB has: the Isle of Dorn and Dornogal (2,778), and 43 creatures
+  underground (the Ringing Deeps, Hallowfall, Azj-Kahet). Quest phases (the Tranquil Strand's nerubian battle, the
+  story's visitors) are left out
+  - levels: the Isle of Dorn 68-72, the Ringing Deeps 71-75, Hallowfall 74-77, Azj-Kahet 76-78, Dornogal and the City
+    of Threads 80 (bosses three above). TDB's creatures scale (no levels of their own), so
+    `sql/db-world/extra/[F-156]_retail_levels.sql` only sets them to 80 / 83
+  - No scripts, quests, gossip, trainers, vendor wares,
+  flight masters, equipment or creature loot; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
+  no gathering nodes (TDB has none). TDB is incomplete: better than nothing until a fuller source turns up
 - Mage teleport and portal to Dornogal: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-156]_mage_*.sql`, `[F-156]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
+- Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-156]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup
 - Client: WHE-common's `patch-KhazAlgar.MPQ` (tiles in `World/Maps/KhazAlgar` and `World/Maps/KhazAlgarUnderground`, terrain
-  textures, WMOs and doodads). Copy it into the client's Data folder as `patch-KhazAlgar.MPQ`; don't link it (see F-134:
+  textures, WMOs and doodads, the creatures' and objects' models). Copy it into the client's Data folder as `patch-KhazAlgar.MPQ`; don't link it (see F-134:
   reading art through a link from a USB disk hangs loads)
 - Server: maps 2552's and 2601's `.map` files and empty `2552.vmtree` and `2601.vmtree` in the worldserver's DataDir,
   built from those tiles:

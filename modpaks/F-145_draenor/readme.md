@@ -9,11 +9,26 @@
 - Retail's loading screen (`[F-145]_loadingscreens.sql`; `LoadScreenDraenor.blp` and `LoadScreenDraenorWide.blp` in `patch-Draenor.MPQ`, made by
   `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (30), e.g. `.tele DraenorShadowmoonValley`, `.tele DraenorNagrand`, `.tele Stormshield`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no creatures, objects, quests, flight paths, graveyards, lights, music, world map or minimap
+- Creatures, objects and gathering nodes from LegionCore-Reforged's world database (7.3.5; it has the most objects and
+  nodes: Dekk-Core and BfaCore lack Fireweed and Arrowbloom, DynastyCore's dump has no objects here), made by
+  `tools/races/legion_world_port.py --map 1116` (`zz_[AUTO,F-145]_world_*.sql`, `dbc/[F-145]_world_*.sql`): the ~36,200
+  creature spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs,
+  mailboxes and anvils/forges. No scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or creature
+  loot yet; NPCs in retail's dressed (HD) looks show as a stock NPC of their race; the expansion's own factions are
+  hostile (14) or friendly to all (35)
+  - levels squashed to Northrend's: Frostfire Ridge and Shadowmoon Valley (and the garrisons) 68-72, Gorgrond 71-75,
+    Talador 74-77, Spires of Arak 76-78, Nagrand 78-80, Tanaan Jungle and Ashran 80 (elites and bosses up to 83).
+    `sql/db-world/extra/[F-145]_retail_levels.sql` puts LegionCore's levels back
+  - herbs and ore (Frostweed, Starflower, Gorgrond Flytrap, Talador Orchid, Nagrand Arrowbloom, Fireweed; True Iron,
+    Blackrock) drop Draenor's materials at Northrend's skill levels, 350 (Frostweed, Starflower, True Iron) to 435
+    (Fireweed), with Sorcerous Air (herbs) or Sorcerous Earth (ores) at 4%. `sql/db-world/extra/[F-145]_retail_skills.sql`
+    puts retail's (any skill) back. Nothing crafts from them yet
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, lights, music, world map or minimap
 - Mage teleport and portal to Stormshield (Alliance) and Warspear (Horde): retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-145]_mage_*.sql`, `[F-145]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
+- Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-145]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup
-- Client: WHE-common's `patch-Draenor.MPQ` (tiles in `World/Maps/Draenor`, terrain textures and WMOs). Copy it into the client's
+- Client: WHE-common's `patch-Draenor.MPQ` (the creatures' and objects' models, tiles in `World/Maps/Draenor`, terrain textures and WMOs). Copy it into the client's
   Data folder as `patch-Draenor.MPQ`; don't link it (see F-134: reading art through a link from a USB disk hangs loads)
 - Server: map 1116's `.map` files and an empty `1116.vmtree` in the worldserver's DataDir, built from those tiles:
   `python tools/models/swap_server_maps.py 1116 <WHE-common>/patch-Draenor.MPQ/World/Maps/Draenor <DATA_DIR> --new-map`

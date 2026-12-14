@@ -12,12 +12,27 @@
   overlays with Forever's ids 5520-5534)
 - `.tele` targets (7): `.tele ZephrasIsle` (= Valanaar), `.tele ThendalVillage`, `.tele ShendarVillage`,
   `.tele FalaathVillage`, `.tele SanctumOfStorms`, `.tele RuinsOfBanaethal`
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no creatures, objects, quests, flight paths,
-  graveyards, lights or music
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles
+- Creatures and objects from TrinityCore-Forever's world database (PixelCattt/TrinityCore-Forever, branch `forever`:
+  TDB with Forever's `sql/custom/world` files applied by `tools/races/forever_world.py`), made by
+  `tools/races/legion_world_port.py <forever_world.pickle> <Forever 1.60.1.71139 DB2 CSVs> modpaks/F-157_zephras-isle
+  --map 2991 --tdb ""`: 2,303 creature spawns of 307 creatures and 1,071 object spawns (props, chairs, mailboxes,
+  anvils/forges, nodes), Forever's models. No scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or
+  creature texts
+  - Forever's own levels (1-20, its classic levels). Nine creatures are 60 (Forever's top, e.g. Rohash); the base files put them at the zone's 1-20
+    and `sql/db-world/extra/[F-157]_retail_levels.sql` gives them back their 60
+  - Forever's own gathering objects (252 spawns), open to anyone like Forever's (no profession), dropping Forever's
+    items (made from its Item/ItemSparse, ids kept, its icons): Windstone (1-3 Windstone, Forever's currency), Raw
+    Windstone (Windstone Cluster), Ripe Stormapple, Zephyrseed Cone (Zephyrseed), Lady's Tear Moss, Hippogryph Down,
+    Flutterfly Dust. Locks are Forever's where stock has them (43, 1634); its spell lock 4088 is stock 43 (open). The
+    quest materials stay quest-bound items with no quest to use them
+  - Forever's stock herbs and ores (Peacebloom, Silverleaf, Earthroot, Mageroyal, Copper Vein) with stock loot: Forever's
+    extras on them (Frilled Lichen, Pyrite, herb seeds) would change every stock node, so they're left out
+- No quests, flight paths, graveyards, lights or music
 
 ### Setup
 - Client: WHE-common's `patch-ZephrasIsle.MPQ` (tiles in `World/Maps/ZephrasIsle`, minimap in
-  `Textures/Minimap/ZephrasIsle`, art, loading screen). Copy it into the client's Data folder as
+  `Textures/Minimap/ZephrasIsle`, art, the creatures' and objects' models, loading screen). Copy it into the client's Data folder as
   `patch-ZephrasIsle.MPQ`; don't link it (see F-134: reading art through a link from a USB disk hangs loads)
 - Server: map 2991's `.map` files and an empty `2991.vmtree` in the worldserver's DataDir, built from those tiles:
   `python tools/models/swap_server_maps.py 2991 <WHE-common>/patch-ZephrasIsle.MPQ/World/Maps/ZephrasIsle <DATA_DIR> --new-map`

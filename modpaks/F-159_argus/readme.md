@@ -9,7 +9,7 @@
   `patch-Argus.MPQ`, made by `tools/models/retail_loading_screens.py`)
 - Retail's minimap, and its zone map (UiMaps 830 Krokuun, 882 Eredath and 885 Antoran Wastes: WorldMapArea 830/882/885, their parchment art and 14 explored-area overlays. Retail's Argus map (UiMap 905, the three zones on a planet, reached from the Broken Isles map) is F-149's)
 - `.tele` targets from TrinityCore's retail TDB: `.tele Krokuun`, `.tele MacAree`, `.tele Eredath`, `.tele AntoranWastes`, `.tele HopesLanding`... (19; TDB's TempleOfAnguish and EscapeFromArgus are off the map's terrain and left out)
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no quests, flight paths, graveyards, lights or
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no quests, flight paths, lights or
   music
 - Creatures, objects and gathering nodes from LegionCore-Reforged's world database (Legion 7.3.5), made by
   `tools/races/legion_world_port.py --map 1669` (`zz_[AUTO,F-159]_world_*.sql`, `dbc/[F-159]_world_*.sql`), as F-146's:
@@ -24,6 +24,7 @@
     `sql/db-world/extra/[F-159]_retail_skills.sql` puts retail's (any skill) back. Nothing crafts from them yet
 - `[F-159]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 6: the core refuses expansion 5+ to a 3.3.5
   account) and retail's loading screen
+- Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-159]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup
 - Client: WHE-common's `patch-Argus.MPQ` (tiles in `World/Maps/Argus`, minimap in `Textures/Minimap/Argus`, art,
