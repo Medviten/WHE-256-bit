@@ -18,9 +18,17 @@ import retail_world_map as w  # noqa: E402
 
 BUILD = "12.1.5.70961"
 # the continents joined by sea; Outland and Draenor are other worlds, Khaz Algar's underground (2601) is reached by
-# its shafts, the Maelstrom (1469) by its portal; Harandar (2694) by its portal too: retail paints it nowhere, F-162's
-# place for it overlaps EK's north coast, and its map holds several far-apart pieces
-MAPS = (0, 1, 571, 870, 1220, 1643, 1642, 2444, 2552)
+# its shafts; Harandar (2694) by its portal too: retail paints it nowhere, F-162's place for it overlaps EK's north
+# coast, and its map holds several far-apart pieces. The Maelstrom (1469, The Heart of Azeroth) sits on the whirlpool
+# F-149 paints between the Broken Isles and Zandalar (retail_world_map.PAINTED)
+MAPS = (0, 1, 571, 870, 1220, 1643, 1642, 2444, 2552, 1469, 1718, 2175, 860, 2991, 10001)
+# maps retail's World map doesn't place (or only as a button): whole-tile offsets chosen by hand (2026-12-12), each
+# at least MIN_GAP from its neighbours' land. Nazjatar between Zandalar, Kul Tiras and the Broken Isles (retail's
+# button sits on both islands' maps); Exile's Reach west of the Maelstrom, all of map 2175's pieces and the ship
+# intro's lanes (columns 27-41, rows 16-52) inside its land; the Wandering Isle south-east of Pandaria, 13 tiles off
+# (the turtle faces west); Zephras Isle (Forever places it nowhere) east of the turtle; the Risen Depths (Sirus's,
+# F-170) in Kalimdor's north-eastern sea, as Sirus had it
+MANUAL = {1718: (89, 49), 2175: (37, 31), 860: (99, 77), 2991: (109, 81), 10001: (22, -8)}
 LAND = 0.0        # a tile is land if its ground rises above sea level anywhere
 MIN_GAP = 5       # open-sea tiles between two continents' coasts: coast copies, the seam and its overlap strip
 # map -> (columns, rows) added to the World map's placement where coasts clash: Kul Tiras sits in a 22-column gap
@@ -28,7 +36,9 @@ MIN_GAP = 5       # open-sea tiles between two continents' coasts: coast copies,
 NUDGE = {1643: (0, -3)}
 COLOURS = {0: (230, 80, 70), 1: (230, 170, 60), 571: (120, 190, 240), 870: (80, 200, 110), 1220: (170, 110, 220),
            1643: (60, 120, 230), 1642: (210, 200, 60), 2444: (240, 120, 200), 2552: (150, 150, 150),
-           2694: (60, 200, 200)}
+           2694: (60, 200, 200), 1469: (220, 60, 60), 1718: (40, 160, 160), 2175: (200, 140, 90), 860: (120, 230, 120),
+           2991: (240, 240, 240), 10001: (90, 90, 230)}
+NAMES = {1718: "Nazjatar", 2175: "ExilesReach", 860: "WanderingIsle", 2991: "ZephrasIsle", 10001: "RisenDepths"}
 
 
 def offsets(place, land, scale):
@@ -36,6 +46,9 @@ def offsets(place, land, scale):
     tile: a continent drawn at scale k spans k units per tile of its own)."""
     out = {}
     for m in MAPS:
+        if m in MANUAL:
+            out[m] = MANUAL[m]
+            continue
         ox, oy, k, _ = place[m]
         xs, ys = [t[0] for t in land[m]], [t[1] for t in land[m]]
         cx, cy = (min(xs) + max(xs) + 1) / 2, (min(ys) + max(ys) + 1) / 2
@@ -75,11 +88,11 @@ def main():
     land = {m: {t for t, h in tiles[m].items() if h > LAND} for m in MAPS}
     rows = {t: w.table(a.worldmap_cache, t, BUILD) for t in w.TABLES}
     place = w.placement(rows, set(MAPS))
-    missing = [m for m in MAPS if m not in place]
+    missing = [m for m in MAPS if m not in place and m not in MANUAL]
     assert not missing, "not on retail's World map: %s" % missing
     off = offsets(place, land, a.scale)
 
-    names = {m: w.CONTINENTS[m][0] for m in MAPS}
+    names = {m: NAMES.get(m) or w.CONTINENTS[m][0] for m in MAPS}
     print("map            offset (col,row)  land tiles  atlas columns    rows")
     for m in MAPS:
         xs = [x + off[m][0] for x, _ in land[m]]

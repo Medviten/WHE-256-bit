@@ -645,3 +645,18 @@ INSERT INTO `worldmaparea` SET
   `display_map_id` = -1,
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
+
+-- ExilesReachIsle
+DELETE FROM `worldmaparea` WHERE `id` = 21409;
+INSERT INTO `worldmaparea` SET
+  `id` = 21409,
+  `map_id` = 2175,
+  `area_id` = 0,
+  `area_name` = 'ExilesReachIsle',
+  `loc_left` = -518.75,
+  `loc_right` = -3900,
+  `loc_top` = 1433.33,
+  `loc_bottom` = -820.83,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;

@@ -65,7 +65,7 @@ CONTINENTS = {0: ("Azeroth", "Azeroth.wdt"), 1: ("Kalimdor", "Kalimdor.wdt"), 57
               870: ("Pandaria", "HawaiiMainLand.wdt"), 1220: ("BrokenIsles", "troll raid.wdt"),
               1643: ("KulTiras", "kultiras.wdt"), 1642: ("Zandalar", "zandalar.wdt"),
               1469: ("TheMaelstrom", "MaelstromShaman.wdt"), 2444: ("DragonIsles", "DragonIsles.wdt"),
-              2552: ("KhazAlgar", "KhazAlgar.wdt")}
+              2552: ("KhazAlgar", "KhazAlgar.wdt"), 2175: ("ExilesReachIsle", "ExilesReach.wdt")}
 # the continents this modpak adds: map id -> their own UiMap
 NEW = {1220: 619, 1643: 876, 1642: 875, 2444: 1978, 2552: 2274}
 # continents retail's World art paints but places nowhere (no UiMapAssignment on UiMap 947): map id -> (their own
@@ -73,13 +73,19 @@ NEW = {1220: 619, 1643: 876, 1642: 875, 2444: 1978, 2552: 2274}
 # The Maelstrom (map 1469, The Heart of Azeroth) goes on the whirlpool between the Broken Isles and Zandalar, a
 # teleport map of its own (not on Kalimdor), with retail's art of it as its continent map (F-010's zone map,
 # MaelstromShaman, stays Open Azeroth's); the highlight is a ring round the whirlpool
-PAINTED = {1469: (726, (463, 319), 80)}
+# Exile's Reach (map 2175, F-137; 2026-12-12) has no spot on retail's World map: ISLANDS paints it, west of the
+# Maelstrom where F-164's atlas puts it (seamless_atlas.MANUAL: offset 37, 31; an atlas tile is 5.12 pixels here), at
+# that scale (its UiMap 1409 region, 6.34 tiles wide)
+PAINTED = {1469: (726, (463, 319), 80), 2175: (1409, (374.5, 319.6), 32.46)}
+# painted maps whose island the World art lacks: their own UiMap's art, cut to the land of their tiles (WHE-common's
+# tiles under --island-tiles: chunks whose ground rises above sea level), pasted on the painted spot
+ISLANDS = {2175: "ExilesReach"}
 # the ring's radius in pixels of the 1002 x 668 art (the painted whirlpool's arms reach ~50 from its centre); the
 # continent's highlight rectangle (its WorldMapContinent boundaries) gets a tile more on each side to hold it
-RING = {1469: 50}
+RING = {1469: 50, 2175: 22}
 # the map's point (tile column, row) that goes on the painted spot: the whirlpool's eye (world 800, 800, the funnel
 # adt_fill_ocean.py leaves dry), not the middle of the tiles retail's region touches (half a tile off)
-PAINTED_EYE = {1469: (30.5, 30.5)}
+PAINTED_EYE = {1469: (30.5, 30.5), 2175: (36.14, 31.43)}   # Exile's Reach: its UiMap region's middle
 # continents reached from the Cosmic map only, as Outland: map id -> (their own UiMap, folder name, WDT)
 COSMIC_ONLY = {1116: (572, "Draenor", "draenor.wdt"),
                2601: (2274, "KhazAlgarUnderground", "KhazAlgarUnderground.wdt")}
@@ -506,6 +512,63 @@ def box_blur(v, w, h, r):
     return out
 
 
+def land_chunks(tiles_dir, name):
+    """{(chunk column, chunk row) over the map's 1024 x 1024 chunk grid} whose ground rises above sea level."""
+    out = set()
+    for f in os.listdir(tiles_dir):
+        mt = re.fullmatch(r"%s_(\d+)_(\d+)\.adt" % re.escape(name), f, re.I)
+        if not mt:
+            continue
+        tx, ty = int(mt.group(1)), int(mt.group(2))
+        d = open(os.path.join(tiles_dir, f), "rb").read()
+        i = 0
+        while i + 8 <= len(d):
+            tag, size = d[i:i + 4], struct.unpack_from("<I", d, i + 4)[0]
+            if tag == b"KNCM":
+                h = i + 8
+                ix, iy = struct.unpack_from("<II", d, h + 4)
+                base = struct.unpack_from("<f", d, h + 0x70)[0]
+                heights = struct.unpack_from("<145f", d, h + struct.unpack_from("<I", d, h + 0x14)[0])
+                if base + max(heights) > 0.5:
+                    out.add((tx * 16 + ix, ty * 16 + iy))
+            i += 8 + size
+    return out
+
+
+def paint_island(canvas, rows, m, tiles_dir, name, cache, build):
+    """ISLANDS: the map's own UiMap art at its PAINTED size, its land pixels (by the tiles) blended on the World art."""
+    ui, (cx, cy), width = PAINTED[m]
+    own, (xmin, ymin, xmax, ymax) = own_region(rows, ui, m)
+    W, H, px = art_image(rows, ui, cache, build)
+    w, h = round(width * 2), round(width * 2 * H / W)          # twice the size, averaged down: soft coasts
+    small = crop_scale(px, W, 0, 0, W, H, w, h)
+    land = land_chunks(tiles_dir, name)
+    chunk = TILE / 16
+    x0, y0 = cx - w / 4, cy - h / 4
+    acc = {}
+    for v in range(h):
+        for u in range(w):
+            wy = ymax - (u + 0.5) / w * (ymax - ymin)
+            wx = xmax - (v + 0.5) / h * (xmax - xmin)
+            on = (int((32 * TILE - wy) // chunk), int((32 * TILE - wx) // chunk)) in land
+            k = (v * w + u) * 4
+            px_ = (int(x0 + u / 2), int(y0 + v / 2))
+            a_ = acc.setdefault(px_, [0, 0, 0, 0, 0])
+            a_[4] += 1
+            if on:
+                for c in range(3):
+                    a_[c] += small[k + c]
+                a_[3] += 1
+    n = 0
+    for (x, y), (r, g, b, k, total) in acc.items():
+        if k and 0 <= x < 1002 and 0 <= y < 668:
+            o, f = (y * 1024 + x) * 4, k / total
+            for c, v in enumerate((r / k, g / k, b / k)):
+                canvas[o + c] = round(canvas[o + c] * (1 - f) + v * f)
+            n += 1
+    print(f"map {m}: painted {n} pixels of its island at {cx}, {cy}")
+
+
 def paste_oa(canvas, oa, src, dst, area, holes, oa_label, label):
     """Replaces a continent of the World art (canvas, at placement dst) with Open Azeroth's drawing of it (oa, at
     placement src): the land of either, the shelf around it, OA's label (oa_label, in OA's art) and retail's (label),
@@ -580,6 +643,8 @@ def main():
     p.add_argument("--modpaks", default=os.path.join(here, "..", "..", "modpaks"))
     p.add_argument("--oa-world", default="D:/wow-scratch/retail-worldmap/oa",
                    help="Open Azeroth's World1..12.blp (Interface/WorldMap/World in patch-OA-maps.MPQ)")
+    p.add_argument("--island-tiles", default="D:/GitHub/WHE-common/patch-ER.MPQ/World/Maps",
+                   help="the folder holding ISLANDS' tile folders")
     p.add_argument("--preview")
     a = p.parse_args()
     os.makedirs(a.cache, exist_ok=True)
@@ -600,6 +665,8 @@ def main():
                 oa[k:k + 1024] = px[y * 1024:(y + 1) * 1024]
         for m, (src, area, holes, oa_label, label) in OA_PASTE.items():
             paste_oa(canvas, oa, src, place[m][:3], area, holes, oa_label, label)
+        for m, directory in ISLANDS.items():
+            paint_island(canvas, rows, m, os.path.join(a.island_tiles, directory), directory, a.cache, a.build)
         write_tiles(canvas, os.path.join(wm, "World"), "World", pool)
         for m, ui in list(NEW.items()) + [(m, p[0]) for m, p in PAINTED.items()]:
             name = CONTINENTS[m][0]

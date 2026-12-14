@@ -168,3 +168,22 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_x` = 0,
   `taxi_max_y` = 0,
   `world_map_id` = 1;
+
+DELETE FROM `worldmapcontinent` WHERE `map_id` = 2175 AND `id` <> 22;
+-- ExilesReachIsle
+DELETE FROM `worldmapcontinent` WHERE `id` = 22;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 22,
+  `map_id` = 2175,
+  `left_boundary` = 32,
+  `right_boundary` = 39,
+  `top_boundary` = 28,
+  `bottom_boundary` = 34,
+  `continent_offset_x` = -9.23105,
+  `continent_offset_y` = -0.7176,
+  `scale` = 0.32,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 1;
