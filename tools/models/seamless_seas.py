@@ -40,6 +40,7 @@ from collections import deque
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mpq_extract import extract  # noqa: E402
+from adt_fill_ocean import fill  # noqa: E402
 
 OPEN_SEA_Z = -20.0   # as Kalibro's PURE_OCEAN_MAX_Z: a tile whose ground stays below this is open sea
 MARGIN = 6           # sea tiles round the atlas's land, past the outermost coasts
@@ -49,9 +50,18 @@ CHUNK = TILE / 16.0
 HANDOFF_MARGIN = 50.0  # yards inside a foreign-owned tile before the handoff starts (Kalibro's MARGIN)
 ADOPT, STREAM = 1, 0
 DIRS = {0: "Azeroth", 1: "Kalimdor", 571: "Northrend", 870: "HawaiiMainland", 1220: "Troll Raid",
-        1643: "KulTiras", 1642: "Zandalar", 2444: "DragonIsles", 2552: "KhazAlgar"}
+        1643: "KulTiras", 1642: "Zandalar", 2444: "DragonIsles", 2552: "KhazAlgar", 1469: "MaelstromShaman",
+        1718: "Nazjatar", 2175: "ExilesReach", 860: "NewRaceStartZone", 2991: "ZephrasIsle", 10001: "RisenDepths"}
 NAMES = {0: "Eastern Kingdoms", 1: "Kalimdor", 571: "Northrend", 870: "Pandaria", 1220: "the Broken Isles",
-         1643: "Kul Tiras", 1642: "Zandalar", 2444: "the Dragon Isles", 2552: "Khaz Algar"}
+         1643: "Kul Tiras", 1642: "Zandalar", 2444: "the Dragon Isles", 2552: "Khaz Algar", 1469: "the Maelstrom",
+         1718: "Nazjatar", 2175: "Exile's Reach", 860: "the Wandering Isle", 2991: "Zephras Isle", 10001: "the Risen Depths"}
+# continents joined after the first nine: their sea maps come after the open seas, so the earlier ids stay
+LATE = (1469, 1718, 2175, 860, 2991, 10001)   # the Maelstrom (2026-12-10), the islands (2026-12-12)
+# continents whose tiles have no water of their own: every chunk gets a flat ocean of this liquid type at 0 (the
+# client's tiles, written into OUT/client), but the dry funnel (adt_fill_ocean.py: X, Y, radius, below). The
+# Maelstrom: liquid 2000, invisible ocean ([F-164]_liquidtype.sql; the wowdecomp client doesn't draw it), so the
+# whirlpool model shows and is swimmable, as the seas round it
+FILL = {1469: (2000, (800.0, 800.0, 430.0, -100.0))}
 EK_LIGHT = 1         # EK's map-wide light (stock Light.dbc): the open-sea frames light like EK's sea
 TAG = "F-164"
 
@@ -107,22 +117,25 @@ def ownership(atlas, tiles):
 class Frame:
     """A sea map: its id, directory, frame offset in the atlas and continent (None for an open-sea frame)."""
 
-    def __init__(self, map_id, directory, name, offset, continent):
+    def __init__(self, map_id, directory, name, offset, continent, open_index=None):
         self.map_id, self.directory, self.name = map_id, directory, name
-        self.offset, self.continent = offset, continent
+        self.offset, self.continent, self.open_index = offset, continent, open_index
         self.plan = {}   # local tile -> 'ocean' (generated), 'sea' (continent's open-sea tile), 'coast', 'overlap'
 
     def key(self):
-        return self.continent if self.continent is not None else ("sea", self.map_id - SEA_BASE - len(DIRS))
+        return self.continent if self.continent is not None else ("sea", self.open_index)
 
 
 def frames_for(atlas, open_frames):
-    out = []
-    for n, m in enumerate(sorted(atlas)):
-        out.append(Frame(SEA_BASE + n, "SeamlessSea%s" % DIRS[m].replace(" ", ""), "Sea of %s" % NAMES[m],
-                         atlas[m], m))
+    """Continents' seas (in map id order, LATE ones last), the open seas between the two."""
+    early = [m for m in sorted(atlas) if m not in LATE]
+    out = [Frame(SEA_BASE + n, "SeamlessSea%s" % DIRS[m].replace(" ", ""), "Sea of %s" % NAMES[m], atlas[m], m)
+           for n, m in enumerate(early)]
     for k, off in enumerate(open_frames):
-        out.append(Frame(SEA_BASE + len(atlas) + k, "SeamlessOpenSea%d" % k, "The Great Sea", off, None))
+        out.append(Frame(SEA_BASE + len(out), "SeamlessOpenSea%d" % k, "The Great Sea", off, None, k))
+    for m in (m for m in LATE if m in atlas):
+        out.append(Frame(SEA_BASE + len(out), "SeamlessSea%s" % DIRS[m].replace(" ", ""), "Sea of %s" % NAMES[m],
+                         atlas[m], m))
     return out
 
 
@@ -292,13 +305,23 @@ def reindex(adt, x, y, from_xy):
     return bytes(out)
 
 
+def ocean_adt(adt):
+    """Every chunk's first liquid is ocean (type 2): Nazjatar's open water is lake water (1), which would seam."""
+    mh2o = next(o for t, o, _s in chunks(adt) if t == "MH2O") + 8
+    return all(struct.unpack_from("<H", adt, mh2o + struct.unpack_from("<I", adt, mh2o + k * 12)[0])[0] == 2
+               for k in range(256))
+
+
 def template_tile(cd, m, tiles, land):
-    """The continent's deepest tile that is open sea on the client (no doodads, water on every chunk)."""
+    """(map, tile, ADT): the continent's deepest tile that is open ocean on the client (no doodads, ocean on every
+    chunk), else the Eastern Kingdoms' (the Maelstrom's are all doodads and funnel)."""
     d = DIRS[m]
     for t in sorted((t for t in tiles[m] if t not in land[m]), key=lambda t: tiles[m][t]):
         adt = cd.read("World\\Maps\\%s\\%s_%d_%d.adt" % (d, d, t[0], t[1]))
-        if adt and open_sea_adt(adt):
-            return t, adt
+        if adt and open_sea_adt(adt) and ocean_adt(adt):
+            return m, t, adt
+    if m != 0:
+        return template_tile(cd, 0, tiles, land)
     raise SystemExit("map %d: no open-sea tile to copy" % m)
 
 
@@ -359,15 +382,26 @@ def build(a, atlas, tiles):
     templates = {}
     for m in sorted(atlas):
         templates[m] = template_tile(cd, m, tiles, land)
-        print("map %d: ocean template tile %d,%d" % (m, *templates[m][0]))
+        print("map %d: ocean template tile %d,%d of map %d" % (m, *templates[m][1], templates[m][0]))
+    for m, (ltype, dry) in FILL.items():
+        if m not in atlas:
+            continue
+        d = DIRS[m]
+        filled = dried = 0
+        for x, y in sorted(tiles[m]):
+            name = "World\\Maps\\%s\\%s_%d_%d.adt" % (d, d, x, y)
+            path = os.path.join(out, *name.split("\\"))
+            write(path, cd.read(name))
+            f, k = fill(path, 0.0, ltype, dry)
+            filled, dried = filled + f, dried + k
+        print("map %d: %d chunks given liquid %d, %d left dry" % (m, filled, ltype, dried))
     ek_wdt = cd.read("World\\Maps\\Azeroth\\Azeroth.wdt")
     ek_wdl = cd.read("World\\Maps\\Azeroth\\Azeroth.wdl")
     pairs = []
     count = 0
     for f in frames:
         m = f.continent
-        src = m if m is not None else 0
-        (tx, ty), template = templates[src]
+        src, (tx, ty), template = templates[m if m is not None else 0]
         have = set(tiles[m]) if m is not None else set()
         generated = {t for t, kind in f.plan.items() if kind in ("ocean", "overlap") and t not in have}
         base = "World\\Maps\\%s\\%s" % (f.directory, f.directory)
@@ -378,7 +412,9 @@ def build(a, atlas, tiles):
             d = DIRS[m]
             write(os.path.join(out, *(base + ".wdt").split("\\")),
                   wdt_with(cd.read("World\\Maps\\%s\\%s.wdt" % (d, d)), generated))
-            write(os.path.join(out, *(base + ".wdl").split("\\")), cd.read("World\\Maps\\%s\\%s.wdl" % (d, d)))
+            # OA's MaelstromShaman ships no WDL; an empty one keeps the sea's far terrain blank
+            write(os.path.join(out, *(base + ".wdl").split("\\")),
+                  cd.read("World\\Maps\\%s\\%s.wdl" % (d, d)) or empty_wdl(ek_wdl))
             write(os.path.join(out, *(base + ".seamless").split("\\")), ("parent %s\n" % d).encode("ascii"))
             pairs += ["%d:%d" % (m, f.map_id), "%d:%d" % (f.map_id, m)]
         else:
@@ -436,8 +472,15 @@ def build(a, atlas, tiles):
         "`min_y`, `max_y`, `dx`, `dy`) VALUES\n%s;\n\n"
         "CREATE TABLE IF NOT EXISTS `seamless_ocean_sea` (`map` INT UNSIGNED NOT NULL, PRIMARY KEY (`map`)) "
         "ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\nDELETE FROM `seamless_ocean_sea`;\n"
-        "INSERT INTO `seamless_ocean_sea` (`map`) VALUES %s;\n"
-        % (",\n".join(rows), ", ".join("(%d)" % f.map_id for f in frames)))
+        "INSERT INTO `seamless_ocean_sea` (`map`) VALUES %s;\n\n"
+        "-- each map's 64 x 64 grid at its tile offset in the atlas (the nearest graveyard across the maps)\n"
+        "CREATE TABLE IF NOT EXISTS `seamless_ocean_frame` (`map` INT UNSIGNED NOT NULL, `tile_x` INT NOT NULL, "
+        "`tile_y` INT NOT NULL, PRIMARY KEY (`map`)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\n"
+        "DELETE FROM `seamless_ocean_frame`;\n"
+        "INSERT INTO `seamless_ocean_frame` (`map`, `tile_x`, `tile_y`) VALUES %s;\n"
+        % (",\n".join(rows), ", ".join("(%d)" % f.map_id for f in frames),
+           ", ".join("(%d, %d, %d)" % (m, o[0], o[1]) for m, o in sorted(atlas.items()))
+           + "".join(", (%d, %d, %d)" % (f.map_id, f.offset[0], f.offset[1]) for f in frames)))
     write_swap_sql(a.modpak, [(f.map_id, f.continent) for f in frames if f.continent is not None])
     print("%d generated tiles, %d handoff rules, %d sea maps" % (count, len(rules), len(frames)))
 
@@ -459,8 +502,7 @@ def write_minimaps(cd, out, frames, templates):
     The client shows it for any tile with no minimap image of its own (a continent sea's tiles the continent has use
     the continent's images), instead of keeping the texture the slot last held."""
     for f in frames:
-        src = f.continent if f.continent is not None else 0
-        (tx, ty), _adt = templates[src]
+        src, (tx, ty), _adt = templates[f.continent if f.continent is not None else 0]
         data = minimap_image(cd, DIRS[src], tx, ty)
         assert data, "no minimap image for %s tile %d,%d" % (DIRS[src], tx, ty)
         write(os.path.join(out, "Textures", "Minimap", f.directory, "ocean.blp"), data)

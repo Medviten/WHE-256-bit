@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS `terrain_swap_phase` (
   `comment` VARCHAR(255) NOT NULL DEFAULT '',
   PRIMARY KEY (`map_id`, `phasemask`, `terrainswapmap`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='WHE F-152 map-wide terrain swaps by phase';
-DELETE FROM `terrain_swap_phase` WHERE `map_id` IN (9000, 9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008);
+DELETE FROM `terrain_swap_phase` WHERE `map_id` IN (9000, 9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008, 9014, 9015, 9016, 9017, 9018, 9019);
 INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9000, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 0;
 INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9001, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 1;
 INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9002, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 571;
@@ -19,3 +19,9 @@ INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `prio
 INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9006, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 1643;
 INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9007, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 2444;
 INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9008, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 2552;
+INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9014, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 1469;
+INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9015, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 1718;
+INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9016, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 2175;
+INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9017, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 860;
+INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9018, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 2991;
+INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `priority`, `comment`) SELECT 9019, `phasemask`, `terrainswapmap`, `priority`, CONCAT('F-164 sea map: ', `comment`) FROM `terrain_swap_phase` WHERE `map_id` = 10001;

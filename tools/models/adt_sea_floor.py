@@ -11,7 +11,7 @@ sea round it shows the void and the server kills a player under its missing floo
   edges) keep theirs
 - ground below BELOW is lowered to FLOOR (deeper ground stays), its normals pointing up
 - every chunk with ground below BELOW and no liquid gets ocean at 0 (adt_fill_ocean.py's flat instance); chunks of
-  land high above the sea stay dry
+  land high above the sea stay dry, and so do non-void chunks whose ground lies wholly below FLOOR (sunken zones)
 - a tile whose ground is all below BELOW loses its flight box (MFBO): retail's sea tiles cap flight at the map's
   edge (Kul Tiras's at 130, the Dragon Isles' at 555), an invisible wall out on the seamless sea
 Writes in place; safe to rerun. Then rebuild the server's .map files from the tiles (swap_server_maps.py)."""
@@ -32,7 +32,8 @@ def floor_tile(path, below, floor):
             continue
         h = p + 8
         ix, iy = struct.unpack_from("<2I", d, h + 4)
-        if struct.unpack_from("<H", d, h + 0x3C)[0] == 0xFFFF:
+        void = struct.unpack_from("<H", d, h + 0x3C)[0] == 0xFFFF
+        if void:
             struct.pack_into("<H", d, h + 0x3C, 0)
             unholed += 1
         base = struct.unpack_from("<f", d, h + 0x70)[0]
@@ -45,7 +46,9 @@ def floor_tile(path, below, floor):
                 d[mcnr + i * 3:mcnr + i * 3 + 3] = UP
                 lowered += 1
         heights = [base + v for v in struct.unpack_from("<145f", d, mcvt)]
-        if min(heights) < below:
+        # dry ground wholly below the floor is a sunken zone (Nazjatar's basin), not sea floor: ocean over it would
+        # put a player down there underwater
+        if min(heights) < below and (void or max(heights) >= floor):
             sea_chunks.add(iy * 16 + ix)
         if max(heights) >= below:
             high = True

@@ -4,16 +4,23 @@
 ### Features
 - Sail, swim or fly between the continents without a loading screen: Kalibro's seamless ocean (mod-seamless-ocean and
   its core and client parts) over our nine continents: Eastern Kingdoms (0), Kalimdor (1), Northrend (571), Pandaria
-  (870), the Broken Isles (1220), Zandalar (1642), Kul Tiras (1643), the Dragon Isles (2444) and Khaz Algar (2552)
+  (870), the Broken Isles (1220), Zandalar (1642), Kul Tiras (1643), the Dragon Isles (2444) and Khaz Algar (2552),
+  and the Maelstrom (1469, Open Azeroth's MaelstromShaman: The Heart of Azeroth) on the whirlpool F-149's World map
+  paints between the Broken Isles and Zandalar
+- The Maelstrom's tiles get a sea: every chunk without water gets a flat ocean of liquid 2000, "Ocean (invisible)"
+  (`[F-164]_liquidtype.sql`: Ocean with flag 0x8000, which the wowdecomp client swims in but doesn't draw), so the
+  whirlpool model shows and is swimmable; the funnel (430 yards round its eye, ground below -100) stays dry
 - Each continent sits where it lies on retail's world map (scale 0.32), Kul Tiras three tiles further north, with at
   least five tiles of sea between coasts (`tools/models/seamless_atlas.py`, the layout in
   `D:\wow-scratch\seamless\atlas.png`). Harandar (F-162) comes with the Eastern Kingdoms, on whose grid it lies
-- 19 sea maps (Map rows 9000-9018): one per continent (9000-9008, in continent id order) sharing its continent's grid,
-  plus ten open-sea maps (9009-9018) filling the rest of the ocean. A sea tile belongs to the nearest continent's sea
+- 20 sea maps (Map rows 9000-9019): one per continent sharing its continent's grid (9000-9008 for the first nine, in
+  continent id order; 9014-9019 for the Maelstrom, Nazjatar, Exile's Reach, the Wandering Isle, Zephras Isle and the
+  Risen Depths), plus five open-sea maps (9009-9013) filling the rest of the ocean. A sea tile belongs to the nearest continent's sea
   (by tile distance to its land), else to an open sea. Each continent's sea copies its own deepest ocean tile (its
-  area, light and water); the open seas copy the Eastern Kingdoms' and light like its sea (light rows 9009-9018)
+  area, light and water; the Maelstrom has none without doodads, so the Eastern Kingdoms'); the open seas copy the
+  Eastern Kingdoms' and light like its sea (light rows 9009-9013)
 - Crossing a seam hands the player over to the next map in the server (`Map::SeamlessTransfer`, `seamless_ocean_boundary`:
-  19,018 rules, a 50-yard margin); the client keeps the terrain, light and objects loaded and only shifts coordinates
+  20,632 rules, a 50-yard margin); the client keeps the terrain, light and objects loaded and only shifts coordinates
 - Fatigue is off on the sea maps (`seamless_ocean_sea`) and stays on in the continents' own deep water
 - Map-wide terrain swaps stay on at sea: `[F-164]_terrain_swap_phase.sql` copies each continent's F-152 rows (F-153's
   Cataclysm world, F-161's Turtle World) to its sea map, as the sea shares the continent's grid; the server sends a
@@ -34,7 +41,9 @@
   then `tools/models/mpq_build.py <OUT>/client patch-Seamless.MPQ --sector-kb 64`
 - Server: the azerothcore-wotlk-256-bit core with `Map::SeamlessTransfer` (or mod-seamless-ocean's
   `patches/core/seamless-ocean.patch`), mod-seamless-ocean in `modules/`, and the sea maps' grids: run `<OUT>/server.sh`
-  in the server's `data/maps` folder (it copies the template continents' `.map` files to the sea maps' tile names)
+  in the server's `data/maps` folder (it copies the template continents' `.map` files to the sea maps' tile names).
+  The Maelstrom's own grids (`1469*.map`) must be extracted from the filled tiles first (map_extractor, with a
+  LiquidType.dbc that has row 2000), as its sea copies them
 - Needs the continents' modpaks (F-133, F-145..F-148, F-155..F-159) and their client and server maps. Keep it after them
   in the manifest, and after F-152, F-153 and F-161 (their terrain swap rows are copied)
 
@@ -43,3 +52,7 @@
 - Ships and zeppelins still use their own routes
 - Where a continent already has an ocean tile (Open Azeroth's filler ocean), its sea map uses that tile as it is
 - No vmaps or mmaps for the sea maps (open water needs none)
+- Adding the Maelstrom (2026-12-10) gave its sea id 9018 and left one small open-sea frame with no tiles, so the open
+  seas after it moved down an id: a character logged out on one of them comes back in the wrong frame. The islands and
+  retail's blank tiles turned to sea (2026-12-14, adt_sea_floor.py) left five open seas instead of eight, so the ids
+  from 9014 on moved again
