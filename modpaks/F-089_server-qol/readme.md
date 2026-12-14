@@ -9,9 +9,10 @@
 - Achievement progress is saved for criteria ids above 65535, which the exploration achievements in the WHE modpaks use (core patch)
 - The minimum auction deposit is 1 copper instead of 1 silver (core patch; `AuctionHouse.MinimumDeposit = 100` restores stock)
 - Every player can use `.gps` (world SQL)
+- Mounts are allowed in dungeons and raids, wherever the area counts as outdoors (world SQL)
 - A worldserver.conf setting `DBCDir` for the DBC folder, so realms with different DBCs can share one DataDir (core patch; blank keeps `DataDir/dbc`)
 - `/follow` works on NPCs and enemy players (client patch)
-- No DBC changes and nothing applied by build-dbc.sh, only the core patches, one client patch and one world SQL file
+- No DBC changes and nothing applied by build-dbc.sh, only the core patches, one client patch and two world SQL files
 
 ### Core patches
 build-patch.sh includes the patches in combined-core.patch while F-089 is in the manifest. To leave one out, delete it from `patches/core`.
@@ -33,3 +34,4 @@ needs no change, as following is client-side movement.
 
 ### World SQL
 - `sql/db-world/base/[F-089]_gps_command.sql` sets the `command` table's security for `gps` to 0, so every player can use `.gps`. The core already gives players its RBAC permission (505), but the table row (security 1, moderator) overrides it when commands load. The command shows the position, map, zone and area ids of you or your target; with nothing selected, `.gps <name>` also shows where any online player is, so players can find each other anywhere. Delete the file on a server where that matters.
+- `sql/db-world/base/[F-089]_dungeon_mounts.sql` sets `allowMount` to 1 for every `instance_template` row, so mount spells no longer fail with "You can't mount here" in dungeons and raids. Indoor areas (WMO interiors) still refuse mounts, as in the open world, through the client's and the core's indoors checks. Keep F-089 after every modpak that adds `instance_template` rows (F-137, F-161, ...) so the update covers them. Delete the file for stock behaviour; the worldserver reads `instance_template` at startup only, so a restart is needed either way.
