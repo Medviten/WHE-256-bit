@@ -13,14 +13,19 @@
 - Each continent sits where it lies on retail's world map (scale 0.32), Kul Tiras three tiles further north, with at
   least five tiles of sea between coasts (`tools/models/seamless_atlas.py`, the layout in
   `D:\wow-scratch\seamless\atlas.png`). Harandar (F-162) comes with the Eastern Kingdoms, on whose grid it lies
-- 20 sea maps (Map rows 9000-9019): one per continent sharing its continent's grid (9000-9008 for the first nine, in
-  continent id order; 9014-9019 for the Maelstrom, Nazjatar, Exile's Reach, the Wandering Isle, Zephras Isle and the
-  Risen Depths), plus five open-sea maps (9009-9013) filling the rest of the ocean. A sea tile belongs to the nearest continent's sea
+- 33 sea maps (Map rows 9000-9032): one per continent sharing its continent's grid (9000-9008 for the first nine, in
+  continent id order; 9027-9032 for the Maelstrom, Nazjatar, Exile's Reach, the Wandering Isle, Zephras Isle and the
+  Risen Depths), plus 18 open-sea maps (9009-9026) filling the rest of the ocean. A sea tile belongs to the nearest continent's sea
   (by tile distance to its land), else to an open sea. Each continent's sea copies its own deepest ocean tile (its
   area, light and water; the Maelstrom has none without doodads, so the Eastern Kingdoms'); the open seas copy the
-  Eastern Kingdoms' and light like its sea (light rows 9009-9013)
+  Eastern Kingdoms' and light like its sea (light rows 9009-9026)
 - Crossing a seam hands the player over to the next map in the server (`Map::SeamlessTransfer`, `seamless_ocean_boundary`:
-  20,632 rules, a 50-yard margin); the client keeps the terrain, light and objects loaded and only shifts coordinates
+  29,000 rules, a 50-yard margin); the client keeps the terrain, light and objects loaded and only shifts coordinates
+- The world wraps both ways like a globe (a torus, `WRAP` in seamless_seas.py: 292 x 217 tiles): sail east past the
+  Eastern Kingdoms and you reach Kalimdor's west coast across 92 tiles of sea, as wide as the Great Sea between them;
+  sail south past Pandaria and you come out north of Northrend. North to south the wrap leaves room for the Tuskarr
+  island (the South Pole, 12 rows south of Pandaria, not placed yet) with 97 rows of sea on each side of it. Leaving
+  the north-west corner brings you in at the south-east (no pole flip: the far side can't be shown seamlessly)
 - Fatigue is off on the sea maps (`seamless_ocean_sea`) and stays on in the continents' own deep water
 - Map-wide terrain swaps stay on at sea: `[F-164]_terrain_swap_phase.sql` copies each continent's F-152 rows (F-153's
   Cataclysm world, F-161's Turtle World) to its sea map, as the sea shares the continent's grid; the server sends a
@@ -55,4 +60,8 @@
 - Adding the Maelstrom (2026-12-10) gave its sea id 9018 and left one small open-sea frame with no tiles, so the open
   seas after it moved down an id: a character logged out on one of them comes back in the wrong frame. The islands and
   retail's blank tiles turned to sea (2026-12-14, adt_sea_floor.py) left five open seas instead of eight, so the ids
-  from 9014 on moved again
+  from 9014 on moved again, and the wrap (2026-12-14) made 18 open seas, moving them again
+- The nearest graveyard (mod-seamless-ocean) is measured without the wrap: in the wrap seas the one just across it is
+  not considered
+- The open-sea tiles aren't shipped: the wowdecomp client (b66206cd or later) loads each sea's template ocean tile in
+  their place; an older client can't load the sea maps

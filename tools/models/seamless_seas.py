@@ -11,8 +11,8 @@ Ownership: every atlas tile has one owner, the frame whose map a player there be
   inner 62 x 62 tiles cover the tile (Chebyshev distance to land, ties to the lower map id), so seams lie halfway between two coasts.
 - Tiles no continent frame covers go to open-sea frames: 64 x 64 grids of ocean laid 62 tiles apart over the rest
   of the atlas. Every seam lies at least a tile inside both frames it joins.
-- The atlas is the bounding box of the continents' land plus MARGIN tiles of sea; past it no map has a tile, so the
-  client's invisible barrier holds players in.
+- The atlas wraps both ways (WRAP, a torus): a sea's edge hands the player over to the frame across the wrap, so
+  no map has an edge to stop at.
 
 Sea maps (ids SEA_BASE + n): each continent frame gets one in the same frame. The client loads a continent and its
 sea map as one tile table (frame union), so the sea map's client files are only the ocean tiles the continent lacks;
@@ -44,7 +44,13 @@ from mpq_extract import extract  # noqa: E402
 from adt_fill_ocean import fill  # noqa: E402
 
 OPEN_SEA_Z = -20.0   # as Kalibro's PURE_OCEAN_MAX_Z: a tile whose ground stays below this is open sea
-MARGIN = 6           # sea tiles round the atlas's land, past the outermost coasts
+# The atlas wraps both ways (a torus): columns repeat every WRAP[0], rows every WRAP[1], so the world has no edge.
+# Each wrap's sea is as wide as the gap the same coasts have the other way round: Kalimdor's east coast to EK's west
+# coast is 92 columns, so EK's east coast is 92 columns from Kalimdor's west coast across the wrap (200 + 92); north to
+# south, Northrend's south coast to the Tuskarr island (Iskirr, the South Pole, rows 126-127, 12 rows south of
+# Pandaria) is 97 rows, and so is the island to Northrend's north coast across the wrap (rows 8-127 + 97). The box is
+# centred on the land.
+WRAP = (292, 217)
 SEA_BASE = 9000      # sea map ids (and their Light.dbc ids) from here: continents' seas first, then open-sea frames
 TILE = 1600.0 / 3.0
 CHUNK = TILE / 16.0
@@ -79,8 +85,13 @@ def ownership(atlas, tiles):
     land = {m: {t for t, h in tiles[m].items() if h > OPEN_SEA_Z} for m in atlas}
     gland = {m: {(x + atlas[m][0], y + atlas[m][1]) for x, y in land[m]} for m in atlas}
     every = set().union(*gland.values())
-    x0, x1 = min(p[0] for p in every) - MARGIN, max(p[0] for p in every) + MARGIN
-    y0, y1 = min(p[1] for p in every) - MARGIN, max(p[1] for p in every) + MARGIN
+    lx0, lx1 = min(p[0] for p in every), max(p[0] for p in every)
+    ly0, ly1 = min(p[1] for p in every), max(p[1] for p in every)
+    assert lx1 - lx0 < WRAP[0] - 2 and ly1 - ly0 < WRAP[1] - 2, "the land doesn't fit in the wrap"
+    x0, y0 = lx0 - (WRAP[0] - (lx1 - lx0 + 1)) // 2, ly0 - (WRAP[1] - (ly1 - ly0 + 1)) // 2
+    x1, y1 = x0 + WRAP[0] - 1, y0 + WRAP[1] - 1
+    assert all(x0 <= o[0] and o[0] + 63 <= x1 and y0 <= o[1] and o[1] + 63 <= y1 for o in atlas.values()), \
+        "a continent's frame crosses the wrap"
     dist = {}
     for m in atlas:   # distance to each continent's land: breadth-first over the box, 8-way (Chebyshev)
         d = {p: 0 for p in gland[m] if x0 <= p[0] <= x1 and y0 <= p[1] <= y1}
@@ -115,6 +126,12 @@ def ownership(atlas, tiles):
     return owner, (x0, x1, y0, y1), land, open_frames
 
 
+def canon(box, g):
+    """The atlas tile g is across the wraps: its copy inside the box."""
+    x0, x1, y0, y1 = box
+    return (g[0] - x0) % (x1 - x0 + 1) + x0, (g[1] - y0) % (y1 - y0 + 1) + y0
+
+
 class Frame:
     """A sea map: its id, directory, frame offset in the atlas and continent (None for an open-sea frame)."""
 
@@ -140,13 +157,13 @@ def frames_for(atlas, open_frames):
     return out
 
 
-def plan_frames(atlas, tiles, owner, land, frames):
+def plan_frames(atlas, tiles, owner, land, frames, box):
     by_key = {f.key(): f for f in frames}
     near4 = lambda x, y: ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1))  # noqa: E731
     near8 = lambda x, y: [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1) if i or j]  # noqa: E731
     for f in frames:
         ox, oy = f.offset
-        own = lambda t: 0 <= t[0] < 64 and 0 <= t[1] < 64 and owner.get((t[0] + ox, t[1] + oy)) == f.key()  # noqa
+        own = lambda t: 0 <= t[0] < 64 and 0 <= t[1] < 64 and owner.get(canon(box, (t[0] + ox, t[1] + oy))) == f.key()  # noqa
         mland = land[f.continent] if f.continent is not None else set()
         have = set(tiles[f.continent]) if f.continent is not None else set()
         passable = lambda t: own(t) and t not in mland  # noqa: E731
@@ -166,19 +183,22 @@ def plan_frames(atlas, tiles, owner, land, frames):
         for t in found:   # other frames' tiles next to the sea: the handoff strip
             for n in near8(*t):
                 if 0 <= n[0] < 64 and 0 <= n[1] < 64 and n not in f.plan and \
-                        owner.get((n[0] + ox, n[1] + oy)) not in (None, f.key()):
+                        owner.get(canon(box, (n[0] + ox, n[1] + oy))) not in (None, f.key()):
                     f.plan[n] = "overlap"
     return by_key
 
 
-def target(frames_by_key, owner, f, t):
-    """Where a player on f's map in its tile t belongs when another frame owns t: (frame, its local tile)."""
-    g = (t[0] + f.offset[0], t[1] + f.offset[1])
+def target(frames_by_key, owner, f, t, box):
+    """Where a player on f's map in its tile t belongs when another frame owns t: (frame, its local tile), across the
+    wraps where that is where the owner's frame has it."""
+    g = canon(box, (t[0] + f.offset[0], t[1] + f.offset[1]))
     o = frames_by_key[owner[g]]
-    return o, (g[0] - o.offset[0], g[1] - o.offset[1])
+    ot = ((g[0] - o.offset[0]) % (box[1] - box[0] + 1), (g[1] - o.offset[1]) % (box[3] - box[2] + 1))
+    assert ot[0] < 64 and ot[1] < 64, (f.map_id, t, o.map_id, ot)
+    return o, ot
 
 
-def boundary_rules(atlas, tiles, owner, land, frames, by_key):
+def boundary_rules(atlas, tiles, owner, land, frames, by_key, box):
     """(map, x, y) -> (to_map, mode, dx, dy)."""
     rules = {}
 
@@ -187,7 +207,7 @@ def boundary_rules(atlas, tiles, owner, land, frames, by_key):
         near8 = lambda x, y: [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1) if i or j]  # noqa: E731
         for t, kind in f.plan.items():
             if kind == "overlap":
-                o, ot = target(by_key, owner, f, t)
+                o, ot = target(by_key, owner, f, t, box)
                 # the continent where the target is its coast or its land (land at its frame's edge: F-162's Harandar)
                 dest = o.map_id if o.plan.get(ot) in ("sea", "ocean") or o.continent is None else o.continent
                 dx, dy = ((t[1] - ot[1]) * TILE, (t[0] - ot[0]) * TILE)
@@ -205,9 +225,9 @@ def boundary_rules(atlas, tiles, owner, land, frames, by_key):
             if (f.continent, t[0], t[1]) in rules or t in sea.plan or t in land[f.continent]:
                 continue
             g = (t[0] + f.offset[0], t[1] + f.offset[1])
-            if owner.get(g) in (None, f.continent):
+            if owner.get(canon(box, g)) in (None, f.continent):
                 continue
-            o, ot = target(by_key, owner, f, t)
+            o, ot = target(by_key, owner, f, t, box)
             if o.plan.get(ot) not in ("sea", "ocean"):
                 continue
             rules[(f.continent, t[0], t[1])] = (o.map_id, STREAM, (t[1] - ot[1]) * TILE, (t[0] - ot[0]) * TILE)
@@ -355,8 +375,8 @@ def map_row(f):
 def build(a, atlas, tiles):
     owner, box, land, open_frames = ownership(atlas, tiles)
     frames = frames_for(atlas, open_frames)
-    by_key = plan_frames(atlas, tiles, owner, land, frames)
-    rules = boundary_rules(atlas, tiles, owner, land, frames, by_key)
+    by_key = plan_frames(atlas, tiles, owner, land, frames, box)
+    rules = boundary_rules(atlas, tiles, owner, land, frames, by_key, box)
     cd = ClientData(a.client_data, a.realm)
     out = os.path.join(a.out_dir, "client")
     # hard links, not copies (tens of thousands of 132 KB grids): a sea's tile of its continent links to the
@@ -542,8 +562,8 @@ def write_swap_sql(modpak, seas):
 def plan(atlas, tiles):
     owner, box, land, open_frames = ownership(atlas, tiles)
     frames = frames_for(atlas, open_frames)
-    by_key = plan_frames(atlas, tiles, owner, land, frames)
-    rules = boundary_rules(atlas, tiles, owner, land, frames, by_key)
+    by_key = plan_frames(atlas, tiles, owner, land, frames, box)
+    rules = boundary_rules(atlas, tiles, owner, land, frames, by_key, box)
     print("atlas box: columns %d..%d, rows %d..%d (%d x %d tiles)" % (
         box[0], box[1], box[2], box[3], box[1] - box[0] + 1, box[3] - box[2] + 1))
     total = 0
