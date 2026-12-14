@@ -441,6 +441,18 @@ def build(a, atlas, tiles):
     write(os.path.join(out, "World", "Maps", "SeamlessOcean.txt"), (" ".join(pairs) + "\n").encode("ascii"))
     write_minimaps(cd, out, frames, templates)
     write_world_map_transforms(out, frames, atlas)
+    # the continents' edge tiles carry flight boxes (MFBO) whose floor sits above the sea (Northrend's at 105-207): the
+    # core kills anyone below it as fallen out of the map, GMs too. Clear the grids' flight-bounds flag (0x8) on every
+    # grid a sea uses; links share the file, so the continent's own copy of those tiles loses its edge wall as well
+    server += ["python3 - %s <<'PY'" % " ".join("%d????.map" % f.map_id for f in frames),
+               "import struct, sys",
+               "for f in sys.argv[1:]:",
+               "    with open(f, 'r+b') as h:",
+               "        b = h.read(24); o = struct.unpack_from('<I', b, 20)[0]",
+               "        if not o: continue",
+               "        h.seek(o + 4); fl = struct.unpack('<I', h.read(4))[0]",
+               "        if fl & 8: h.seek(o + 4); h.write(struct.pack('<I', fl & ~8))",
+               "PY"]
     open(os.path.join(a.out_dir, "server.sh"), "w", newline="\n").write("\n".join(server) + "\n")
 
     # SQL
