@@ -10,6 +10,8 @@
 - The Maelstrom's tiles get a sea: every chunk without water gets a flat ocean of liquid 2000, "Ocean (invisible)"
   (`[F-164]_liquidtype.sql`: Ocean with flag 0x8000, which the wowdecomp client swims in but doesn't draw), so the
   whirlpool model shows and is swimmable; the funnel (430 yards round its eye, ground below -100) stays dry
+- The North Sea (3455) and The Veiled Sea (3479), which cover many sea tiles, are made flyable
+  (`[F-164]_areatable.sql`); the 256-bit core only adds its own no-fly flag to 3479 when the DBC doesn't make it flyable
 - Each continent sits where it lies on retail's world map (scale 0.32), Kul Tiras three tiles further north, with at
   least five tiles of sea between coasts (`tools/models/seamless_atlas.py`, the layout in
   `D:\wow-scratch\seamless\atlas.png`). Harandar (F-162) comes with the Eastern Kingdoms, on whose grid it lies
