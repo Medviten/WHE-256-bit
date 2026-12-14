@@ -6,6 +6,7 @@
 - New pet spells that need a target (Firebolt, Bite, Claw, ...) start on autocast, as on retail, so a new imp attacks when told to (core patch; `PetAutocastNewSpells = 0` turns it off)
 - Higher limits on the `.modify speed` commands, `.modify mount` and `.modify scale` (core patch)
 - Death knight Bloodworms stay defensive instead of pulling every mob in range (core patch)
+- Achievement progress is saved for criteria ids above 65535, which the exploration achievements in the WHE modpaks use (core patch)
 - The minimum auction deposit is 1 copper instead of 1 silver (core patch; `AuctionHouse.MinimumDeposit = 100` restores stock)
 - Every player can use `.gps` (world SQL)
 - A worldserver.conf setting `DBCDir` for the DBC folder, so realms with different DBCs can share one DataDir (core patch; blank keeps `DataDir/dbc`)
@@ -20,6 +21,7 @@ build-patch.sh includes the patches in combined-core.patch while F-089 is in the
 - `patches/core/auction-min-deposit.patch` adds the worldserver.conf setting `AuctionHouse.MinimumDeposit`, in copper, with default 1. Stock raises every auction deposit below 1 silver to 1 silver, so a stack of cheap items costs more to list than it sells for. The setting is scaled by `Rate.Auction.Deposit` like the deposit itself. The client's auction window shows its own 1 silver minimum: a client with the matching change (wowdecomp-256-bit from 2026-11-30 on) shows the real deposit, an older one shows 1 silver for deposits below that. Set it to 100 for stock behaviour.
 - `patches/core/dbc-dir.patch` adds the worldserver.conf setting `DBCDir`, with default "" (blank). The server reads its DBCs from there instead of `DataDir/dbc`; everything else in DataDir (maps, vmaps, mmaps, Cameras) stays shared. Realms whose only difference is their DBCs can then use one DataDir: give each realm its own `DBCDir`, and point build-dbc.sh's `SERVER_DBC` for that realm at the same folder. Blank keeps stock behaviour.
 - `patches/core/bloodworms-defensive.patch` fixes a stock bug: Bloodworms were meant to be defensive since 2017, but the guardian setup made them aggressive again right after, so they attacked any hostile creature in aggro range. They still attack the death knight's target and whatever attacks them or the death knight. No setting.
+- `patches/core/achievement-criteria-ids.patch` fixes saving achievement progress for criteria ids above 65535. Stock keeps `character_achievement_progress.criteria` as a smallint, so the server could not save progress on the WHE exploration achievements' criteria (ids from 161000) and logged "Out of range value for column 'criteria'". The patch adds a characters-DB update that widens the column to INT UNSIGNED and reads it as such. No setting.
 
 ### Client patch
 `patches/client/follow-any-unit.patch` applies to the original wowdecomp (moostigre's);
