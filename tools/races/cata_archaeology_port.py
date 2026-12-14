@@ -19,8 +19,12 @@ What it writes, keeping Cataclysm's ids (all of them are free here; a taken one 
 - the solve spells' items and the keystones, as item_template rows (cata_items.py) and Item.dbc rows
 
 Not ported: Survey Mastery, Searching for Artifacts and Track Archaeology Chests (unused in 4.0.6a), the spells the
-reward items use (mounts, pets, toys: their creatures are missing too; listed at the end), and the server side."""
-import argparse, json, os, sys
+reward items use (mounts, pets, toys: their creatures are missing too; listed at the end).
+
+The server side is azerothcore-wotlk-256-bit's Skills/Archaeology: this fills its archaeology_* world tables (from the
+4.3.4 TDB's archaeology_sites and _projects; the four sites Cataclysm never used are left out), the find chests and
+survey tools (gameobject_template, loot, GameObjectDisplayInfo; models in WHE-common) and Survey's script name."""
+import argparse, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -48,6 +52,28 @@ LOC_FLAGS = 16712190                     # stock's flags word on a SkillLine / C
 # 2597, High Elf 791 -> 871, Mag'har 792 -> 2598 (Cataclysm's Archaeology and Gilnean and Goblin languages)
 MOVED = {"SkillLine": {SKILL, 791, 792}}
 ICON_BASE = 15000001                     # new SpellIcon ids, as F-134's 13400001 and up
+TDB = r"D:\GitHub\References\Cataclysm\Cataclysm_DB\TDB_full_world_434.22011_2022_01_09.sql"
+# branch -> its find chest (the 4.3.4 TrinityCore's FindObject); the survey tools, red, yellow and green
+FIND_OBJECTS = {1: 204282, 2: 207188, 3: 206836, 4: 203071, 5: 203078, 6: 207187, 7: 207190, 8: 202655, 27: 207189}
+SURVEY_TOOLS = (206590, 206589, 204272)
+# the core's tables (azerothcore-wotlk-256-bit data/sql/updates/pending_db_world): columns, primary key
+SERVER_TABLES = {
+    "archaeology_branches": ([("Id", "SMALLINT UNSIGNED NOT NULL"), ("FragmentItem", "INT UNSIGNED NOT NULL"),
+                              ("KeystoneItem", "INT UNSIGNED NOT NULL DEFAULT 0"),
+                              ("FindObject", "INT UNSIGNED NOT NULL")], ["Id"]),
+    "archaeology_projects": ([("Id", "SMALLINT UNSIGNED NOT NULL"), ("Branch", "SMALLINT UNSIGNED NOT NULL"),
+                              ("Rarity", "TINYINT UNSIGNED NOT NULL DEFAULT 0"),
+                              ("ReqSkill", "SMALLINT UNSIGNED NOT NULL DEFAULT 0"),
+                              ("Fragments", "INT UNSIGNED NOT NULL"),
+                              ("Keystones", "TINYINT UNSIGNED NOT NULL DEFAULT 0"),
+                              ("Spell", "INT UNSIGNED NOT NULL")], ["Id"]),
+    "archaeology_sites": ([("Id", "SMALLINT UNSIGNED NOT NULL"), ("MapId", "INT UNSIGNED NOT NULL"),
+                           ("ReqSkill", "SMALLINT UNSIGNED NOT NULL DEFAULT 0"),
+                           ("MinLevel", "TINYINT UNSIGNED NOT NULL DEFAULT 0"),
+                           ("Branch", "SMALLINT UNSIGNED NOT NULL")], ["Id"]),
+    "archaeology_site_points": ([("SiteId", "SMALLINT UNSIGNED NOT NULL"), ("Idx", "TINYINT UNSIGNED NOT NULL"),
+                                 ("X", "FLOAT NOT NULL"), ("Y", "FLOAT NOT NULL")], ["SiteId", "Idx"]),
+}
 
 # name -> [(column, DBCTool type)] in the 4.0.6a field order
 NEW_TABLES = {
@@ -291,6 +317,101 @@ class Port:
         self.notes.append("%d items (%d solve rewards, %d keystones), %d fragment items" % (
             len(ids) + len(frags), len(made), len(keystones), len(frags)))
 
+    # ---- server side ----------------------------------------------------------------------------------------------
+    def server(self):
+        """The core's archaeology_* tables (azerothcore-wotlk-256-bit Skills/Archaeology.h) from the 4.3.4 TDB's
+        archaeology_sites / archaeology_projects and the DBCs, the find chests and survey tools with their loot and
+        displays, and Survey's script."""
+        tdb = {"archaeology_sites": [], "archaeology_projects": [], "gameobject_template": []}
+        with open(self.a.tdb, encoding="utf-8", errors="replace") as f:
+            for line in f:
+                for table in tdb:
+                    if line.startswith("INSERT INTO `%s` VALUES" % table):
+                        tdb[table] += re.findall(r"\((\d+),((?:'(?:[^'\\]|\\.)*'|[^()'])*)\)", line)
+        tdb_sites = {int(k): [int(v) for v in rest.split(",")] for k, rest in tdb["archaeology_sites"]}
+        tdb_projects = {int(k): [int(v) for v in rest.split(",")] for k, rest in tdb["archaeology_projects"]}
+        tdb_objects = {int(k): rest for k, rest in tdb["gameobject_template"] if int(k) in FIND_OBJECTS.values()
+                       or int(k) in SURVEY_TOOLS}
+        object_branch = {o: b for b, o in FIND_OBJECTS.items()}
+
+        branches = [r for r in self.branches if r[0] in FIND_OBJECTS]
+        if len(branches) != len(self.branches):
+            raise SystemExit("branches without a find object: %s" % sorted({r[0] for r in self.branches} - set(FIND_OBJECTS)))
+        rows_b = [[r[0], FRAGMENT_ITEM + r[3], r[5], FIND_OBJECTS[r[0]]] for r in branches]
+        rows_p = [[r[0], r[4], r[3], tdb_projects.get(r[0], [0, 0, 0])[2], r[8], r[6], r[5]] for r in self.projects]
+        t = {n: self.c(n) for n in ("ResearchSite", "QuestPOIPoint")}
+        shaped = {r[3] for r in t["QuestPOIPoint"].records}
+        rows_s, rows_pt, unused = [], [], []
+        for r in t["ResearchSite"].records:
+            if r[2] not in shaped:
+                continue
+            if r[0] not in tdb_sites:
+                unused.append("%d %s" % (r[0], t["ResearchSite"].s(r[3])))
+                continue
+            _, _, req_skill, min_level, obj = tdb_sites[r[0]]
+            rows_s.append([r[0], r[1], req_skill, min_level, object_branch[obj]])
+            points = sorted(p for p in t["QuestPOIPoint"].records if p[3] == r[2])
+            rows_pt += [[r[0], i, p[1], p[2]] for i, p in enumerate(points)]
+        self.notes.append("dig sites Cataclysm never used (not in the 4.3.4 TDB), left out of archaeology_sites: "
+                          + ", ".join(unused))
+
+        sql = ["-- Archaeology's server data, generated by tools/races/cata_archaeology_port.py: change the script, "
+               "not this file.\n-- The core creates these tables too (data/sql/updates); they are created here as "
+               "well because the world SQL runs before the worldserver's first start.\n"]
+        for table, cols in SERVER_TABLES.items():
+            sql.append("CREATE TABLE IF NOT EXISTS `%s` (%s, PRIMARY KEY (%s)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\n"
+                       % (table, ", ".join("`%s` %s" % c for c in cols[0]), ", ".join("`%s`" % k for k in cols[1])))
+        sql.append("DELETE FROM `archaeology_site_points`;\nDELETE FROM `archaeology_sites`;\n"
+                   "DELETE FROM `archaeology_projects`;\nDELETE FROM `archaeology_branches`;\n")
+        for table, rows, comment in (
+                ("archaeology_branches", rows_b, "the races: fragment item, keystone, find chest"),
+                ("archaeology_projects", rows_p, "the artifacts: rarity, skill, fragments, keystone sockets, solve spell"),
+                ("archaeology_sites", rows_s, "the dig sites (4.3.4 TDB: skill, level, race)"),
+                ("archaeology_site_points", rows_pt, "their outlines (QuestPOIPoint)")):
+            cols = [c for c, _ in SERVER_TABLES[table][0]]
+            sql.append("-- %s\nINSERT INTO `%s` (%s) VALUES\n%s;\n" % (comment, table, ", ".join("`%s`" % c for c in cols),
+                       ",\n".join("  (" + ", ".join(str(v) for v in r) + ")" for r in rows)))
+
+        # the find chests (lock dropped: 3.3.5a has no Archaeology lock type; the core lets only the surveyor open
+        # them) and the survey tools, with Cataclysm's displays
+        go_rows, loot, displays = [], [], []
+        disp = self.c("GameObjectDisplayInfo")
+        branch_by_id = {r[0]: r for r in branches}
+        for entry in sorted(tdb_objects):
+            vals = [v.strip() for v in re.findall(r"'(?:[^'\\]|\\.)*'|[^,]+", tdb_objects[entry])]
+            gtype, display, size = int(vals[0]), int(vals[1]), float(vals[6])
+            name = vals[2][1:-1].replace("\\'", "'")
+            data = [0] * 24
+            if entry in object_branch:
+                data[1], data[3] = entry, 1         # loot id, consumable
+                b = branch_by_id[object_branch[entry]]
+                loot.append([entry, FRAGMENT_ITEM + b[3], 0, 100, 0, 1, 0, 4, 9, "'fragments'"])
+                if b[5]:
+                    loot.append([entry, b[5], 0, 4, 0, 1, 0, 1, 1, "'keystone'"])
+            go_rows.append([entry, gtype, display, name, "", "", "", size] + data + ["", "", 0])
+            r = disp.get(display)
+            displays.append([display, disp.s(r[1])] + list(r[2:12]) + [c406.f32(v) for v in r[12:18]] + [0])
+        self.free("GameObjectDisplayInfo", [d[0] for d in displays], "survey tools and finds")
+        self.model_files = sorted({d[1] for d in displays})
+        go_cols = ["entry", "type", "displayId", "name", "IconName", "castBarCaption", "unk1", "size"] + \
+            ["Data%d" % i for i in range(24)] + ["AIName", "ScriptName", "VerifiedBuild"]
+        sql.append(insert("gameobject_template", go_cols, go_rows, "the find chests and survey tools", key="entry"))
+        sql.append("-- fragments 4-9 (the 4.3.4 TDB), a keystone 4%% of the time\nDELETE FROM `gameobject_loot_template` "
+                   "WHERE `Entry` IN %s;\nINSERT INTO `gameobject_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, "
+                   "`QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES\n%s;\n" % (
+                       in_list(FIND_OBJECTS.values()),
+                       ",\n".join("  (" + ", ".join(str(v) for v in r) + ")" for r in loot)))
+        sql.append("-- Survey (its effect is a dummy here): azerothcore-wotlk-256-bit's spell_generic.cpp\n"
+                   "DELETE FROM `spell_script_names` WHERE `spell_id` = %d;\nINSERT INTO `spell_script_names` "
+                   "(`spell_id`, `ScriptName`) VALUES (%d, 'spell_archaeology_survey');\n" % (SURVEY, SURVEY))
+        self.write("archaeology", "\n".join(sql), os.path.join("sql", "db-world", "base"))
+        self.write("gameobjectdisplayinfo", insert(
+            "gameobjectdisplayinfo", ["id", "model_name"] + ["sound_%d" % i for i in range(1, 11)] +
+            ["geo_box_min_x", "geo_box_min_y", "geo_box_min_z", "geo_box_max_x", "geo_box_max_y", "geo_box_max_z",
+             "object_effect_package_id"], displays, "the survey tools and finds (models: WHE-common)"))
+        self.notes.append("%d branches, %d projects, %d dig sites (%d outline points), %d objects" % (
+            len(rows_b), len(rows_p), len(rows_s), len(rows_pt), len(go_rows)))
+
     def save(self, out):
         for rel, text in sorted(self.files.items()):
             path = os.path.join(out, rel)
@@ -307,6 +428,7 @@ def main():
     p.add_argument("--stock", default=STOCK_DBC)
     p.add_argument("--base-dbc", default=BASE_DBC)
     p.add_argument("--dbctool-meta")
+    p.add_argument("--tdb", default=TDB, help="the 4.3.4 TDB world dump (archaeology_sites, _projects, objects)")
     a = p.parse_args()
     port = Port(a)
     port.research()
@@ -315,10 +437,12 @@ def main():
     port.skill()
     port.spells(a.modpak)
     port.items()
+    port.server()
     port.save(a.modpak)
     for n in port.notes:
         print(n)
     print("new SpellIcon rows:", len(port.icon_files), "(icon files: WHE-common patch-A.MPQ/Interface/Icons)")
+    print("object models (WHE-common patch-A.MPQ):", ", ".join(port.model_files))
     if port.item_spells:
         print("reward item spells not ported (mounts, pets, toys):", port.item_spells)
 
