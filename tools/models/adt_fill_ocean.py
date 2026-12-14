@@ -21,7 +21,8 @@ def chunks(d):
         i += 8 + struct.unpack_from("<I", d, i + 4)[0]
 
 
-def fill(path, height, ltype, dry):
+def fill(path, height, ltype, dry, only=None):
+    """only: the chunk indices (row * 16 + column) to fill, None for all."""
     d = bytearray(open(path, "rb").read())
     top = {t: (p, n) for t, p, n in chunks(d) if t != b"KNCM"}
     mhdr = top[b"RDHM"][0] + 8
@@ -48,7 +49,7 @@ def fill(path, height, ltype, dry):
             continue
         ix, iy = struct.unpack_from("<2I", d, p + 8 + 4)
         k = iy * 16 + ix
-        if layers[k][0]:
+        if layers[k][0] or (only is not None and k not in only):
             continue
         x, y, z = struct.unpack_from("<3f", d, p + 8 + 0x68)
         if dry:
@@ -61,6 +62,8 @@ def fill(path, height, ltype, dry):
         inst = bytearray(struct.pack("<2H2f4B2I", ltype, 2, height, height, 0, 0, 8, 8, 0, 0))
         layers[k] = ([(inst, None, None)], None)
         filled += 1
+    if not filled:
+        return 0, kept_dry   # nothing to add: the file stays as it is (no stray MH2O per rerun)
     # rebuild: 256 headers, then per chunk its instances, bitmaps, vertices and attributes
     body = bytearray(256 * 12)
     for k, (insts, attrs) in enumerate(layers):
@@ -84,10 +87,11 @@ def fill(path, height, ltype, dry):
             ofs_a = len(body)
             body += attrs
         struct.pack_into("<3I", body, k * 12, ofs_i, len(insts), ofs_a)
-    while len(d) % 4:
-        d += b"\0"
+    # no alignment padding: vmap4_extractor walks chunks back to back and stray bytes derail it
     struct.pack_into("<I", d, mhdr + 0x28, len(d) - mhdr)
     d += b"O2HM" + struct.pack("<I", len(body)) + body
+    last = list(chunks(d))[-1]
+    assert last[0] == b"O2HM" and last[1] + 8 + last[2] == len(d), path
     open(path, "wb").write(d)
     # self-check: every chunk header points inside the new MH2O
     b = len(d) - len(body)
