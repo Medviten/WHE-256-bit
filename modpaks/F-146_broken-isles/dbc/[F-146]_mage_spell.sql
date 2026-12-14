@@ -235,7 +235,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 1,
   `effect_bonus_multiplier_3` = 0,
-  `spell_desc_variable_id` = 'Teleports you to Dalaran in the Broken Isles.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Portal: Dalaran - Broken Isles
@@ -473,7 +473,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 0,
   `effect_bonus_multiplier_3` = 0,
-  `spell_desc_variable_id` = 'Creates a portal, teleporting group members that use it to Dalaran in the Broken Isles.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Portal: Dalaran - Broken Isles
@@ -711,5 +711,5 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 1,
   `effect_bonus_multiplier_3` = 1,
-  `spell_desc_variable_id` = 'Teleports the caster to Dalaran in Broken Isles.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;

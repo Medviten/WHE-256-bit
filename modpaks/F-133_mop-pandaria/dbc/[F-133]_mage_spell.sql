@@ -235,7 +235,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 1,
   `effect_bonus_multiplier_3` = 0,
-  `spell_desc_variable_id` = 'Teleports you to Vale of Eternal Blossoms.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Portal: Vale of Eternal Blossoms
@@ -473,7 +473,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 0,
   `effect_bonus_multiplier_3` = 0,
-  `spell_desc_variable_id` = 'Creates a portal, teleporting group members that use it to Vale of Eternal Blossoms.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Portal Effect: Vale of Eternal Blossoms
@@ -711,7 +711,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 1,
   `effect_bonus_multiplier_3` = 1,
-  `spell_desc_variable_id` = '',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Teleport: Vale of Eternal Blossoms
@@ -949,7 +949,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 1,
   `effect_bonus_multiplier_3` = 0,
-  `spell_desc_variable_id` = 'Teleports you to Vale of Eternal Blossoms.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Portal: Vale of Eternal Blossoms
@@ -1187,7 +1187,7 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 0,
   `effect_bonus_multiplier_3` = 0,
-  `spell_desc_variable_id` = 'Creates a portal, teleporting group members that use it to Vale of Eternal Blossoms.',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
 
 -- Portal Effect: Vale of Eternal Blossoms
@@ -1425,5 +1425,5 @@ INSERT INTO `spell` SET
   `effect_bonus_multiplier_1` = 0,
   `effect_bonus_multiplier_2` = 1,
   `effect_bonus_multiplier_3` = 1,
-  `spell_desc_variable_id` = '',
+  `spell_desc_variable_id` = 0,
   `spell_difficulty_id` = 0;
