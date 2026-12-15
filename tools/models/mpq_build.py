@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """Pack a folder into an MPQ archive (format 1) with LZMA sectors, for the 3.3.5 client.
 
-  python -I mpq_build.py FOLDER OUT.MPQ [--sector-kb 64] [--method best|lzma] [--exclude NAME ...] [--jobs N]
-  python -I mpq_build.py --verify FOLDER OUT.MPQ [--exclude NAME ...]
+  python -I mpq_build.py FOLDER OUT.MPQ [--sector-kb 64] [--method best|lzma] [--exclude NAME ...] [--skip PATTERN ...] [--jobs N]
+  python -I mpq_build.py --verify FOLDER OUT.MPQ [--exclude NAME ...] [--skip PATTERN ...]
 
 Every file under FOLDER is stored under its path relative to FOLDER (backslashes, case as on disk), plus a
 (listfile). Each sector keeps the smallest of LZMA (0x12), zlib level 9 (0x02, with --method best) and the data
 itself; a file that doesn't shrink is stored uncompressed. Larger sectors compress better, but the client reads a
 whole sector for any read inside it. --exclude skips top-level entries of FOLDER by name, case-insensitively (e.g.
---exclude DBFilesClient).
+--exclude DBFilesClient). --skip leaves out files whose name matches a pattern anywhere in the tree, also
+case-insensitively (e.g. --skip '*.bk' Thumbs.db).
 
 The archive has a format 1 header and a hi-block table, so it may pass 4 GB. LZMA sectors use the layout the 3.3.5
 client's Mopaq reader already decodes (see mpq_lzma_repack.py). --verify reads every file back through the
 archive's hash table and compares it with the folder."""
-import argparse, hashlib, multiprocessing, os, struct, sys, time
+import argparse, fnmatch, hashlib, multiprocessing, os, struct, sys, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "checks"))
@@ -23,8 +24,9 @@ from mpq_lzma_repack import FILE_COMPRESS, FILE_EXISTS, FILE_SINGLE_UNIT, compre
 HEADER_SIZE = 44
 
 
-def collect(folder, exclude):
+def collect(folder, exclude, patterns=()):
     skip = {name.lower() for name in exclude}
+    patterns = [p.lower() for p in patterns]
     names = []
     for top in sorted(os.listdir(folder), key=str.lower):
         if top.lower() in skip:
@@ -37,6 +39,7 @@ def collect(folder, exclude):
             dirs.sort(key=str.lower)
             for f in sorted(files, key=str.lower):
                 names.append(os.path.relpath(os.path.join(root, f), folder).replace("/", "\\"))
+    names = [n for n in names if not any(fnmatch.fnmatch(n.rsplit("\\", 1)[-1].lower(), p) for p in patterns)]
     lowered = {}
     for name in names:
         if name.lower() in lowered:
@@ -72,7 +75,7 @@ def jobs(folder, names, listfile, sector_size, method):
 
 
 def build(args):
-    names = collect(args.folder, args.exclude)
+    names = collect(args.folder, args.exclude, args.skip)
     listfile = ("\r\n".join(names) + "\r\n").encode("utf-8")
     entries = names + ["(listfile)"]
     hash_count = 1 << max(4, (len(entries) * 4 // 3).bit_length())
@@ -153,7 +156,7 @@ def read_file(f, hashes, blocks, high, hash_count, sector_size, name):
 
 
 def verify(args):
-    names = collect(args.folder, args.exclude)
+    names = collect(args.folder, args.exclude, args.skip)
     with open(args.output, "rb") as f:
         header = f.read(HEADER_SIZE)
         _, _, _, _, shift, hash_pos, block_pos, hash_count, block_count = struct.unpack_from("<4sIIHHIIII", header)
@@ -193,6 +196,7 @@ def main():
     parser.add_argument("--sector-kb", type=int, default=64)
     parser.add_argument("--method", choices=["best", "lzma"], default="best")
     parser.add_argument("--exclude", nargs="*", default=[])
+    parser.add_argument("--skip", nargs="*", default=[], help="file-name patterns to leave out, anywhere in FOLDER")
     parser.add_argument("--jobs", type=int, default=os.cpu_count())
     args = parser.parse_args()
     if args.verify:
