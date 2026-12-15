@@ -44,8 +44,8 @@ python -I tools/models/adt_big_alpha.py <WHE-common>/patch-TurtleWorld.MPQ/World
   <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle
 python -I tools/models/adt_strip_empty_mcsh.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/<each map>
 # server, in the worldserver's DataDir (reads the base map's .map files and dbc/LiquidType.dbc):
-python3 swap_server_maps.py 3161 AzerothTurtle <DataDir> --base-map 0
-python3 swap_server_maps.py 3162 KalimdorTurtle <DataDir> --base-map 1
+python3 swap_server_maps.py 3161 AzerothTurtle <DataDir> --base-map 0 --own-area
+python3 swap_server_maps.py 3162 KalimdorTurtle <DataDir> --base-map 1 --own-area
 python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln, 816 Dragonmaw, 820 MooCanyon,
                                                                   # 802 Grove, 808 Hateforge, 822 FrostmaneCaverns
 ```
@@ -64,9 +64,6 @@ python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln,
 - Not tried in game yet
 - World maps as F-153's (WorldMapArea 16100 + Turtle's id, overlays 161000 + Turtle's id): only the continent the
   player is on shows Turtle's maps; Crescent Grove and Frostmane Hollow have no world map art in Turtle's patch
-- The server keeps the base tiles' areas under the swap (as F-153): in the phase, Turtle's new zones are the base
-  map's area for the server (zone-wide graveyards, weather and exploration of them don't work there); the client shows
-  Turtle's
 - No collision for Turtle's maps' buildings yet (`--new-map` writes an empty vmtree) and no swap navmesh: NPCs path
   on the base map's navmesh, and in Turtle's maps through walls. Turtle's own install rebuilds vmaps with the
   extractor from a client that has its patch

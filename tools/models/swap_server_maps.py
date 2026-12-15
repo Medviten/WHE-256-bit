@@ -23,6 +23,10 @@ MCNK area ids, as the map_extractor writes it, and an empty vmaps/<map>.vmtree i
 core refuses to put players on a map without one while vmaps are on. The vmtree holds no models (no line-of-sight
 blocking by buildings); the map_extractor and vmap tools can replace both later.
 
+--own-area takes a swap tile's AREA section from its own MCNK area ids too, for swaps with zones of their own (F-161's
+Turtle World: exploring Balor or Gilneas, their graveyards and weather need the server to see their areas). Tiles
+without a base .map are built then as well (sea tiles of a seamless continent's sea map).
+
 A port of Zeppelin-Craft's zpaks/zep-lost-isles-terrain/build_server_maps.py for WHE's converted tiles: their
 liquids are already readable by 3.3.5a, so its liquid remap tables aren't needed."""
 import argparse, os, re, shutil, struct
@@ -211,6 +215,7 @@ def main():
     p.add_argument("--base-map", type=int, default=1)
     p.add_argument("--stage-navmesh")
     p.add_argument("--new-map", action="store_true")
+    p.add_argument("--own-area", action="store_true")
     a = p.parse_args()
     maps_dir = os.path.join(a.data_dir, "maps")
     kinds = liquid_kinds(os.path.join(a.data_dir, "dbc"))
@@ -227,10 +232,11 @@ def main():
             continue
         x, y = int(m.group(1)), int(m.group(2))
         base = os.path.join(maps_dir, map_name(a.base_map, x, y))
-        if not a.new_map and not os.path.exists(base):
+        own = a.new_map or a.own_area
+        if not own and not os.path.exists(base):
             print(f"{f}: no {os.path.basename(base)} to take the area from, skipped")
             continue
-        data, (lo, hi) = convert(os.path.join(a.adt_dir, f), None if a.new_map else base_area(base), kinds)
+        data, (lo, hi) = convert(os.path.join(a.adt_dir, f), None if own else base_area(base), kinds)
         out = os.path.join(maps_dir, map_name(a.swap_map, x, y))
         with open(out, "wb") as fh:
             fh.write(data)
