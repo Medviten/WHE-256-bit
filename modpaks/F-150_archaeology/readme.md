@@ -20,6 +20,12 @@
   fragments (keystones stand in for 12 each, up to the artifact's sockets) and casts the artifact's spell
 - The find chests and survey tools (gameobject_template, loot, GameObjectDisplayInfo 10101-10103 and 10487-10495;
   models from the Open Azeroth dump in WHE-common) and the core's `archaeology_*` world tables
+- Cataclysm's archaeology trainers (trainer 373 and its seven learn spells, 4.3.4 TDB), one per capital: Doktor
+  Professor Ironpants (Ironforge), Harrison Jones (Stormwind's Royal Library), Hammon the Jaded (Darnassus), Stephanie
+  Krutsick (Auberdine; Lor'danel is Cataclysm's), Belloc Brightblade (Orgrimmar, by Makaru in the Drag), Otoh Greyhide
+  (Thunder Bluff), Adam Hossack (Undercity), Elynara (Silvermoon), Boduro the Seeker (Shattrath), Dariness the Learned
+  (Dalaran). Their looks are Cataclysm's displays on stock models, the baked skins in WHE-common
+  (`modpaks/F-150_archaeology/Textures/BakedNpcTextures`); Faena Woolybush is left out (a display newer than 4.0.6a)
 - Cataclysm's ids throughout, except spell icons: other modpaks use Cataclysm's SpellIcon ids for other icons, so the
   new ones are 15000001 and up
 
@@ -42,8 +48,8 @@ empty, so it has no setting.
 checks that SkillLine.dbc has the skill instead. No setting; build-patch.sh includes it while F-150 is in the manifest.
 
 ### Known Issues
-- Not playable yet: no client UI (Archaeology frame, dig sites on the world map, solving) and no trainers; `.learn
-  78670` gives the skill for testing. Untested in game
+- The UI (the Archaeology frame, `/archaeology`, and dig sites on the world map) needs wowdecomp-256-bit's client
+  and WHE-common's FrameXML. Untested in game
 - Survey's effect is a dummy (Cataclysm's effect 105, survey, summons a gameobject in 3.3.5a); the core's script does
   the survey
 - The four dig sites Cataclysm never used (Quel'Dormir Gardens, Nar'shola, Biel'aran Ridge, Grim Batol: not in the
@@ -57,6 +63,4 @@ checks that SkillLine.dbc has the skill instead. No setting; build-patch.sh incl
   Arkkoran, Ethel Rethor, Oneiros, River Delta and others), and Slitherblade Shore entirely (stock's Desolace coast
   there is sea too). The three Vashj'ir sites are on the sea floor, as in Cataclysm. Grim Batol's ground has Wetlands'
   area ids, not Twilight Highlands'. The server picks each find's spot on dry ground when it can
-- The archaeology frame's art (`Interface\Archeology`: race badges, rare artifact sketches) isn't in WHE-common yet;
-  it comes with the UI
 - 256-bit only so far

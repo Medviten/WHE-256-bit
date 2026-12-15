@@ -23,7 +23,11 @@ reward items use (mounts, pets, toys: their creatures are missing too; listed at
 
 The server side is azerothcore-wotlk-256-bit's Skills/Archaeology: this fills its archaeology_* world tables (from the
 4.3.4 TDB's archaeology_sites and _projects; the four sites Cataclysm never used are left out), the find chests and
-survey tools (gameobject_template, loot, GameObjectDisplayInfo; models in WHE-common) and Survey's script name."""
+survey tools (gameobject_template, loot, GameObjectDisplayInfo; models in WHE-common) and Survey's script name.
+
+The trainers: Cataclysm's archaeology trainer 373 (its seven learn spells go into Spell.dbc) and the NPCs teaching it,
+with their menus, gear and spawns (TRAINER_SPOTS moves three into WotLK's cities), and their displays
+(CreatureDisplayInfo / -Extra; the baked skins go in WHE-common, the run lists them)."""
 import argparse, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -56,6 +60,18 @@ TDB = r"D:\GitHub\References\Cataclysm\Cataclysm_DB\TDB_full_world_434.22011_202
 # branch -> its find chest (the 4.3.4 TrinityCore's FindObject); the survey tools, red, yellow and green
 FIND_OBJECTS = {1: 204282, 2: 207188, 3: 206836, 4: 203071, 5: 203078, 6: 207187, 7: 207190, 8: 202655, 27: 207189}
 SURVEY_TOOLS = (206590, 206589, 204272)
+# Cataclysm's archaeology trainers (4.3.4 TDB trainer 373): its learn spells teach the ranks
+TRAINER = 373
+TRAINER_SPELLS = [80836, 89129, 89723, 89724, 89725, 89726, 89727]
+TRAINER_GUID = 15000001
+LEARN_VISUAL = 107
+# entry -> (map, x, y, z, o) where the Cataclysm spot doesn't fit WotLK's city: Harrison Jones to Stormwind's Royal
+# Library (Old Town's Cata spot), Belloc to Makaru in the Drag (Cata's Orgrimmar floor is 35 yd lower), Stephanie
+# Krutsick to Archaeologist Hollee in Auberdine (Lor'danel is Cataclysm's)
+TRAINER_SPOTS = {44238: (0, -8346.2, 388.0, 122.374, 2.242), 47571: (1, 2026.5, -4703.0, 27.13, 3.351),
+                 51997: (1, 6508.5, 486.5, 6.82, 4.311)}
+TRAINER_FACTION = {2163: 80}             # Gilneas (Cataclysm's) -> Darnassus
+SKIP_TRAINERS = {53421}                  # Faena Woolybush: her display 38328 is newer than 4.0.6a
 # the core's tables (azerothcore-wotlk-256-bit data/sql/updates/pending_db_world): columns, primary key
 SERVER_TABLES = {
     "archaeology_branches": ([("Id", "SMALLINT UNSIGNED NOT NULL"), ("FragmentItem", "INT UNSIGNED NOT NULL"),
@@ -204,17 +220,22 @@ class Port:
                                  "character_points_2"],
             [[r[0], SKILL, r[2], 0, 0, 0, 0, 0, 0, 0, r[7], r[8], r[9], r[10], r[11], 0, 0] for r in sla],
             "the Archaeology ranks, Survey and the solve spells"))
-        self.spell_ids = sorted(keep)
+        self.spell_ids = sorted(keep | set(TRAINER_SPELLS))   # the trainer's learn spells: no SkillLineAbility row
 
     # ---- spells ---------------------------------------------------------------------------------------------------
     def spells(self, out):
         self.free("Spell", self.spell_ids, "Archaeology")
         # the visuals are new (Survey 19438, solving 19444) but use old kits Cataclysm reworked: keep stock's
         ns = argparse.Namespace(effect_name=[], no_sound=[], sound_map=[], sound_ext=None,
-                                skip_kit=list(dbc(self.a.stock, "SpellVisualKit").rows), skip_visual=[])
+                                skip_kit=list(dbc(self.a.stock, "SpellVisualKit").rows),
+                                skip_visual=[LEARN_VISUAL])
         port = c406.Port(self.a.cata, self.a.stock, ns)
         port.spells(self.spell_ids)
         spells = {k: c for k, (c, _) in port.out["spell"].items()}
+        for k, c in spells.items():              # Cataclysm's learn visual is another one in stock: none
+            if LEARN_VISUAL in (c["spell_visual_1"], c["spell_visual_2"]):
+                assert k in TRAINER_SPELLS and c["spell_visual_2"] == 0, k
+                c["spell_visual_1"] = 0
         # 4.x's effect 105 is Survey; in 3.3.5a it summons a gameobject (slot 2). The server script does the survey
         assert spells[SURVEY]["effect_1"] == 105
         spells[SURVEY]["effect_1"], spells[SURVEY]["effect_misc_value_a_1"] = 3, 0
@@ -308,12 +329,8 @@ class Port:
             "item", "id class subclass sound_override_subclass material display_id inventory_type sheath".split(),
             [[t["entry"], t["class"], t["subclass"], t["SoundOverrideSubclass"], t["Material"], t["displayid"],
               t["InventoryType"], t["sheath"]] for t in tmpl], "Item.dbc rows of the items above"))
-        if items.added:
-            self.write("cata_itemdisplayinfo", insert("itemdisplayinfo", DISPLAY_COLUMNS,
-                                                      [list(row.values()) for _, row in items.display_rows()],
-                                                      "Cataclysm item displays the rewards use"))
+        self.items = items                       # trainers() adds the displays of their gear; item_displays() writes
         self.item_spells = sorted(items.spells_used)
-        self.item_icons = sorted({row["icon_1"] for _, row in items.display_rows()})
         self.notes.append("%d items (%d solve rewards, %d keystones), %d fragment items" % (
             len(ids) + len(frags), len(made), len(keystones), len(frags)))
 
@@ -412,6 +429,145 @@ class Port:
         self.notes.append("%d branches, %d projects, %d dig sites (%d outline points), %d objects" % (
             len(rows_b), len(rows_p), len(rows_s), len(rows_pt), len(go_rows)))
 
+    def item_displays(self):
+        if self.items.added:
+            self.write("cata_itemdisplayinfo", insert("itemdisplayinfo", DISPLAY_COLUMNS,
+                                                      [list(row.values()) for _, row in self.items.display_rows()],
+                                                      "Cataclysm item displays the rewards and trainers' looks use"))
+        self.item_icons = sorted({row["icon_1"] for _, row in self.items.display_rows()} - {""})
+
+    # ---- trainers -----------------------------------------------------------------------------------------------
+    def trainers(self):
+        """Cataclysm's archaeology trainers (trainer 373) with their gossip, looks and spawns, from the 4.3.4 TDB.
+        Their npc_text rows are in AzerothCore's world already (same ids and text)."""
+        want = ("creature_template", "creature", "creature_template_addon", "creature_equip_template",
+                "creature_model_info", "creature_trainer", "gossip_menu", "gossip_menu_option", "trainer",
+                "trainer_spell")
+        tdb = {t: [] for t in want}
+        tup = re.compile(r"\(((?:[^()']|'(?:[^'\\]|\\.)*')*)\)")
+        with open(self.a.tdb, encoding="utf-8", errors="replace") as f:
+            for line in f:
+                m = re.match(r"INSERT INTO `(\w+)` VALUES ", line)
+                if m and m.group(1) in tdb:
+                    tdb[m.group(1)] += [[v.strip() for v in re.findall(r"'(?:[^'\\]|\\.)*'|[^,]+", t)]
+                                        for t in tup.findall(line[m.end():])]
+        num = lambda v: float(v) if "." in v or "e" in v.lower() else int(v)
+        text = lambda v: v[1:-1].replace("\\'", "'") if v.startswith("'") else ""
+        entries = sorted({int(r[0]) for r in tdb["creature_trainer"] if int(r[1]) == TRAINER} - SKIP_TRAINERS)
+        tmpl = {int(r[0]): r for r in tdb["creature_template"] if int(r[0]) in entries}
+        menus = {int(tmpl[e][14]) for e in entries} - {0}
+
+        trainer = [r for r in tdb["trainer"] if int(r[0]) == TRAINER][0]
+        spells = [r for r in tdb["trainer_spell"] if int(r[0]) == TRAINER]
+        if sorted(int(r[1]) for r in spells) != sorted(TRAINER_SPELLS):
+            raise SystemExit("trainer %d teaches %s, not TRAINER_SPELLS" % (TRAINER, [r[1] for r in spells]))
+        sql = ["-- Cataclysm's archaeology trainers (4.3.4 TDB trainer %d), generated by "
+               "tools/races/cata_archaeology_port.py: change the script, not this file.\n" % TRAINER]
+        sql.append(insert("trainer", ["Id", "Type", "Requirement", "Greeting", "VerifiedBuild"],
+                          [[TRAINER, int(trainer[1]), int(trainer[2]), text(trainer[3]), 0]], "the trainer", key="Id"))
+        sql.append(insert("trainer_spell", ["TrainerId", "SpellId", "MoneyCost", "ReqSkillLine", "ReqSkillRank",
+                                            "ReqAbility1", "ReqAbility2", "ReqAbility3", "ReqLevel", "VerifiedBuild"],
+                          [[int(v) for v in r[:9]] + [0] for r in spells], "the learn spells of the seven ranks",
+                          key="TrainerId"))
+
+        rows, models, addon, equip, ctrain, spawns = [], [], [], [], [], []
+        displays = set()
+        for e in entries:
+            r = tmpl[e]
+            faction = TRAINER_FACTION.get(int(r[19]), int(r[19]))
+            rows.append([e, text(r[10]), text(r[12]) or None, text(r[13]) or None, int(r[14]), int(r[15]), int(r[16]),
+                         faction, int(r[20]), float(r[21]), float(r[22]), int(r[30]) or 1,
+                         int(r[31]), int(r[32]), int(r[38]), "", 0])
+            for i, d in enumerate(int(v) for v in r[6:10] if int(v)):
+                models.append([e, i, d, float(r[23]) or 1, 1, 0])
+                displays.add(d)
+            ctrain.append([e, TRAINER])
+        for r in tdb["creature_template_addon"]:
+            if int(r[0]) in entries:
+                addon.append([int(r[0]), 0, int(r[3]), int(r[4]), int(r[5]), int(r[6]), 0, text(r[11])])
+        for r in tdb["creature_equip_template"]:
+            if int(r[0]) in entries:
+                equip.append([int(v) for v in r[:5]] + [0])
+        placed = set()
+        for r in tdb["creature"]:
+            e = int(r[1])
+            if e not in entries:
+                continue
+            if e in placed:
+                raise SystemExit("trainer %d is spawned twice in the TDB" % e)
+            placed.add(e)
+            m, x, y, z, o = TRAINER_SPOTS.get(e, (int(r[2]), num(r[13]), num(r[14]), num(r[15]), num(r[16])))
+            gear = 1 if any(q[0] == e for q in equip) else 0
+            spawns.append([TRAINER_GUID + len(spawns), e, m, 0, 0, 1, 1, gear, x, y, z, o, 300, 0, 0, 1, 0, 0, 0, 0, 0,
+                           "", 0, 1, "[gen F-150 archaeology trainer]"])
+        info = {int(r[0]): r for r in tdb["creature_model_info"]}
+        model_info = [[d, float(info[d][1]), float(info[d][2]), int(info[d][3]), 0, 0] for d in sorted(displays)
+                      if d in info]
+
+        tc = "entry name subname IconName gossip_menu_id minlevel maxlevel faction npcflag speed_walk speed_run " \
+             "unit_class unit_flags unit_flags2 type AIName VerifiedBuild".split()
+        sql.append(insert("creature_template", tc, rows, "the trainers", key="entry"))
+        sql.append(insert("creature_template_model", "CreatureID Idx CreatureDisplayID DisplayScale Probability "
+                          "VerifiedBuild".split(), models, "their looks", key="CreatureID"))
+        sql.append(insert("creature_model_info", "DisplayID BoundingRadius CombatReach Gender DisplayID_Other_Gender "
+                          "VerifiedBuild".split(), model_info, "the looks' sizes", key="DisplayID"))
+        sql.append(insert("creature_template_addon", "entry path_id mount bytes1 bytes2 emote visibilityDistanceType "
+                          "auras".split(), addon, "stance and auras", key="entry"))
+        sql.append(insert("creature_equip_template", "CreatureID ID ItemID1 ItemID2 ItemID3 VerifiedBuild".split(),
+                          equip, "their gear", key="CreatureID"))
+        sql.append(insert("creature_default_trainer", ["CreatureId", "TrainerId"], ctrain, "each teaches trainer %d"
+                          % TRAINER, key="CreatureId"))
+        sql.append(insert("creature", "guid id map zoneId areaId spawnMask phaseMask equipment_id position_x "
+                          "position_y position_z orientation spawntimesecs wander_distance currentwaypoint curhealth "
+                          "curmana MovementType npcflag unit_flags dynamicflags ScriptName VerifiedBuild CreateObject "
+                          "Comment".split(), spawns, "one in each capital (Cataclysm's spots, except TRAINER_SPOTS)",
+                          key="guid"))
+        gm = [[int(r[0]), int(r[1])] for r in tdb["gossip_menu"] if int(r[0]) in menus]
+        sql.append("-- their menus (the npc_text rows are AzerothCore's)\nDELETE FROM `gossip_menu` WHERE `MenuID` IN "
+                   "%s;\nINSERT INTO `gossip_menu` (`MenuID`, `TextID`) VALUES\n%s;\n" % (
+                       in_list(menus), ",\n".join("  (%d, %d)" % (a, b) for a, b in gm)))
+        go = []
+        for r in tdb["gossip_menu_option"]:
+            if int(r[0]) in menus and int(r[5]) == 5:            # the train option (12850's vendor is Faena's)
+                go.append([int(r[0]), int(r[1]), int(r[2]), text(r[3]), 0, 5, 16, 0, 0, 0, 0, "", 0])
+        sql.append("DELETE FROM `gossip_menu_option` WHERE `MenuID` IN %s;\nINSERT INTO `gossip_menu_option` "
+                   "(`MenuID`, `OptionID`, `OptionIcon`, `OptionText`, `OptionBroadcastTextID`, `OptionType`, "
+                   "`OptionNpcFlag`, `ActionMenuID`, `ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, "
+                   "`BoxBroadcastTextID`) VALUES\n%s;\n" % (
+                       in_list(menus), ",\n".join("  (" + ", ".join(sql_value(v) for v in o) + ")" for o in go)))
+        self.write("archaeology_trainers", "\n".join(sql), os.path.join("sql", "db-world", "base"))
+        self.trainer_displays(displays)
+        self.notes.append("%d trainers (%s), %d spawns; skipped %s" % (
+            len(rows), ", ".join(r[1] for r in rows), len(spawns), sorted(SKIP_TRAINERS)))
+
+    def trainer_displays(self, ids):
+        """CreatureDisplayInfo / -Extra rows of the trainers' looks (stock models, Cataclysm's baked NPC skins)."""
+        cd, ce = self.c("CreatureDisplayInfo"), self.c("CreatureDisplayInfoExtra")
+        self.free("CreatureDisplayInfo", ids, "trainer looks")
+        disp, extra, self.bakes = [], [], []
+        for d in sorted(ids):
+            r = cd.get(d)
+            if r[1] not in self.taken("CreatureModelData"):
+                raise SystemExit("display %d: model %d isn't in stock" % (d, r[1]))
+            disp.append([d, r[1], 0, r[3], c406.f32(r[4]), r[5], cd.s(r[6]), cd.s(r[7]), cd.s(r[8]), cd.s(r[9]),
+                         r[10], r[11], r[12], r[13], r[14], 0])
+            if r[3]:
+                x = ce.get(r[3])
+                gear = [self.items.display_id(v) if v > 0 else 0 for v in x[8:19]]
+                extra.append([r[3]] + list(x[1:8]) + gear + [x[19], ce.s(x[20])])
+                self.bakes.append(ce.s(x[20]))
+        self.free("CreatureDisplayInfoExtra", [x[0] for x in extra], "trainer looks")
+        self.write("trainer_creaturedisplayinfo", insert(
+            "creaturedisplayinfo", "id model_id sound_id extended_display_info_id creature_model_scale "
+            "creature_model_alpha texture_variation_1 texture_variation_2 texture_variation_3 portrait_texture_name "
+            "blood_level blood_id npc_sound_id praticle_color_id creature_geoset_data obj_effect_package_id".split(),
+            disp, "the archaeology trainers' looks (4.0.6a)"))
+        self.write("trainer_creaturedisplayinfoextra", insert(
+            "creaturedisplayinfoextra", "id race gender skin_color face_type hair_style hair_color facial_hair helm_id "
+            "shoulders_id shirt_id chest_id belt_id legs_id boots_id wrists_id gloves_id tabard_id cape_id can_equip "
+            "texture".split(), extra, "their NPC looks; the bakes are Textures\\BakedNpcTextures\\<texture> "
+            "(WHE-common modpaks/F-150_archaeology)"))
+
     def save(self, out):
         for rel, text in sorted(self.files.items()):
             path = os.path.join(out, rel)
@@ -438,11 +594,14 @@ def main():
     port.spells(a.modpak)
     port.items()
     port.server()
+    port.trainers()
+    port.item_displays()
     port.save(a.modpak)
     for n in port.notes:
         print(n)
     print("new SpellIcon rows:", len(port.icon_files), "(icon files: WHE-common patch-A.MPQ/Interface/Icons)")
     print("object models (WHE-common patch-A.MPQ):", ", ".join(port.model_files))
+    print("trainer bakes (WHE-common modpaks/F-150_archaeology/Textures/BakedNpcTextures):", ", ".join(port.bakes))
     if port.item_spells:
         print("reward item spells not ported (mounts, pets, toys):", port.item_spells)
 
