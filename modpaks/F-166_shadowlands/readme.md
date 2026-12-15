@@ -9,6 +9,9 @@
   flying (F-006's flags)
 - Retail's loading screen (`[F-166]_loadingscreens.sql`; `LoadScreenShadowlands.blp` and `LoadScreenShadowlandsWide.blp`
   in `patch-Shadowlands.MPQ`, made by `tools/models/retail_loading_screens.py`)
+- Retail's minimap, and its zone maps: UiMaps 1533 Bastion, 1536 Maldraxxus, 1565 Ardenweald, 1525 Revendreth, 1543
+  The Maw, 1961 Korthia (WorldMapArea = the UiMap id, art scaled from 3840 x 2560 with its explored-area overlays) and
+  1670 Oribos (its lower floor, no overlays). Retail's Shadowlands map (UiMap 1550) would be F-149's
 - `.tele` targets from TrinityCore's retail TDB (102): `.tele Oribos`, `.tele Bastion`, `.tele Maldraxxus`,
   `.tele Ardenweald`, `.tele Revendreth`, `.tele TheMaw`, `.tele Korthia`...
 - Creatures, objects and gathering nodes from Shadowlands Dekk-Core's world database (devovh/Shadowlands_Dekk-Core's
@@ -62,5 +65,9 @@
   their 9.2 levels (10.x scales them) and is in TDB's format
 - The `2222.vmtree` is empty, so nothing blocks line of sight and the server doesn't know the buildings' floors (Oribos
   is one): a creature or `.tele` target on a floor stands on it only client-side
-- Not on F-149's World/Cosmic map yet; no minimap yet
+- Not on F-149's World/Cosmic map yet
+- Zone maps: `tools/models/retail_map_art.py <csv dir> <UiMap> <name> <WHE-common>/patch-Shadowlands.MPQ`, then
+  `tools/models/retail_map_overlays.py` (its docstring lists the tables), as F-160's. Revendreth's 18 overlays retail
+  gives no pieces are left out. Minimap: `tools/models/mop_minimaps.py <WHE-common>/patch-Shadowlands.MPQ/World/Maps/Shadowlands
+  Shadowlands <WHE-common>/patch-Shadowlands.MPQ --source 2222 --version 12.1.5.70961`
 - Not ported to the 32-bit flavour
