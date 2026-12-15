@@ -42,6 +42,9 @@ python -I tools/models/swap_wdt.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps
 # Turtle's tiles have 4-bit alpha maps; the swaps are read with Open Azeroth's WDT flags (0xe, big alpha)
 python -I tools/models/adt_big_alpha.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/AzerothTurtle \
   <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle
+# Turtle's uniqueIds clash among its tiles and with the base map's (objects come and go as tiles stream): own range
+python -I tools/models/adt_unique_ids.py 0x46100000 <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/AzerothTurtle \
+  <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle
 python -I tools/models/adt_strip_empty_mcsh.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/<each map>
 # server, in the worldserver's DataDir (reads the base map's .map files and dbc/LiquidType.dbc):
 python3 swap_server_maps.py 3161 AzerothTurtle <DataDir> --base-map 0 --own-area
