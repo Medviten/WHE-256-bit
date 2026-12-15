@@ -8,8 +8,10 @@ For tiles made for a map without the WDT's big alpha flag (0x4) that are drawn a
 client reads every alpha map of such a map as 4096 bytes, so 2048-byte ones come out as garbage.
 
 Each nibble becomes a byte (n * 17, low nibble first). Without MCNK flag 0x8000 the client copies the 63rd row and
-column of a 4-bit map into the 64th; big alpha maps are read as they are, so that copy is made here. Compressed
-layers (MCLY 0x200) and chunks already holding 4096-byte layers are left as they are. Every offset after a chunk's MCAL
+column of a 4-bit map into the 64th; big alpha maps are read as they are, so that copy is made here. Every MCNK then
+gets flag 0x8000: with the WDT's big alpha flag the client unpacks no chunk without it ("UnpackAlphaShadowBits(): Bad
+genformat", also chunks with only shadows). Compressed layers (MCLY 0x200) and chunks already holding 4096-byte layers
+keep their alpha maps. Every offset after a chunk's MCAL
 (MCNK header, MCIN, MHDR) is moved by what the MCAL grew."""
 import os, struct, sys
 
@@ -34,14 +36,16 @@ def convert_mcnk(m):
     h = 8                                       # the 128-byte MCNK header starts after the chunk header
     flags, n_layers = struct.unpack_from("<I", d, h)[0], struct.unpack_from("<I", d, h + 0xC)[0]
     ofs_ly, ofs_al = struct.unpack_from("<I", d, h + 0x1C)[0], struct.unpack_from("<I", d, h + 0x24)[0]
+    if not flags & 0x8000:
+        struct.pack_into("<I", d, h, flags | 0x8000)
     if not n_layers or not ofs_al or d[ofs_al:ofs_al + 4] != b"LACM":
-        return m
+        return bytes(d) if d != m else m
     al_size = struct.unpack_from("<I", d, ofs_al + 4)[0]
     al = d[ofs_al + 8:ofs_al + 8 + al_size]
     layers = [list(struct.unpack_from("<4I", d, ofs_ly + 8 + 16 * k)) for k in range(n_layers)]
     alpha = [ly for ly in layers if ly[1] & 0x100]
     if not alpha or any(ly[1] & 0x200 for ly in alpha) or al_size >= 4096 * len(alpha):
-        return m
+        return bytes(d) if d != m else m
     new, fix = bytearray(), not flags & 0x8000
     for ly in layers:
         if ly[1] & 0x100:
@@ -118,6 +122,9 @@ if __name__ == "__main__":
         a = bytes([0x21] * 2048)
         e = expand(a, True)
         assert e[0] == 17 and e[1] == 34 and len(e) == 4096 and e[63] == e[62]
+        hdr = bytearray(136)
+        hdr[0:8] = b"KNCM" + struct.pack("<I", 128)
+        assert struct.unpack_from("<I", convert_mcnk(bytes(hdr)), 8)[0] == 0x8000
         print("ok")
     else:
         main()
