@@ -591,7 +591,18 @@ class LegionPort(world_extras.Extras, rwp.Port):
         for e in self.entries:
             w = self.wdb[e]
             models += [(e, i - 1, n(w["Displayid%d" % i])) for i in range(1, 5) if n(w["Displayid%d" % i])]
+        self.display_names = collections.defaultdict(set)   # dressed NPCs borrow a stock NPC of the same calling
+        for e in self.entries:
+            w = self.wdb[e]
+            for i in range(1, 5):
+                if n(w["Displayid%d" % i]):
+                    self.display_names[n(w["Displayid%d" % i])] |= rwp.name_words(w["Name1"], w["Title"])
         disp = self.displays({d for _, _, d in models})
+        # retail's anim tier 3 (flying, hovering): AC keeps such creatures up only with gravity off (Flight 1)
+        fly = lambda a: a is not None and n(a["bytes1"]) >> 24 == 3
+        spawn_addon = {r["guid"]: r for r in self.t["creature_addon"]}
+        fliers = {e for e, a in ((n(r["entry"]), r) for r in self.t["creature_template_addon"]) if fly(a)}
+        fliers |= {n(r["id"]) for r in self.spawns if fly(spawn_addon.get(r["guid"]))}
         tmpl, movement, retail = [], [], collections.defaultdict(list)
         for e in self.entries:
             r, w = self.ct[e], self.wdb[e]
@@ -612,7 +623,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
                          n(w["Leader"]), 0, n(r["RegenHealth"], 1), 0, 0, "", 0])
             if self.m.get("extras"):
                 self.template_extra(e, tmpl[-1])
-            movement.append([e, 1, 1, 0])
+            movement.append([e, 1, 1, 1 if e in fliers else 0])
         cols = ("entry difficulty_entry_1 difficulty_entry_2 difficulty_entry_3 KillCredit1 KillCredit2 name subname "
                 "IconName gossip_menu_id minlevel maxlevel exp faction npcflag speed_walk speed_run speed_swim "
                 "speed_flight detection_range rank dmgschool DamageModifier BaseAttackTime RangeAttackTime BaseVariance "

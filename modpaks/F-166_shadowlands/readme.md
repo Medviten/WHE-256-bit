@@ -16,7 +16,8 @@
   (`zz_[AUTO,F-166]_world_*.sql`, `dbc/[F-166]_world_*.sql`): the ~50,800 creature spawns retail shows everyone
   (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs, mailboxes and anvils/forges. No
   scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or creature loot yet; NPCs in retail's
-  dressed (HD) looks show as a stock NPC of their race; the Shadowlands' own factions are hostile (14) or friendly to
+  dressed (HD) looks show as a stock NPC of the same calling where their names share words (Death Knight
+  Vanguard as a Death Knight Initiate), else of their race; retail's flying and hovering creatures fly (Flight 1); the Shadowlands' own factions are hostile (14) or friendly to
   all (35)
   - levels squashed to Northrend's: Bastion 68-72, Maldraxxus 71-75, Ardenweald 74-77, Revendreth 76-78, the Maw
     78-80, Korthia, Oribos and Tazavesh 80 (elites and bosses up to 83). `sql/db-world/extra/[F-166]_retail_levels.sql`

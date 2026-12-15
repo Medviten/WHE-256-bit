@@ -23,7 +23,9 @@ Spawns:
 - displays: stock ids are kept (the stock model, not retail's newer one); the rest are retail's rows with their
   models and textures (all in the model's folder), the model rows numbered from MODEL_BASE (retail's model ids mean
   other models than stock's or MoP's), displays another modpak uses moved to DISPLAY_BASE and up. Dressed NPCs
-  (CreatureDisplayInfoExtra: HD bakes on retail race models) get a stock display of their race and sex for now
+  (CreatureDisplayInfoExtra: HD bakes on retail race models) get a stock display of their race and sex: when the port
+  sets display_names (legion_world_port.py), one whose stock NPCs share words of the name (Death Knight Vanguard ->
+  Death Knight Initiate; another race only on two words), else the race's lowest
 - factions 3.3.5a lacks: retail's hostile ones (enemy group has players) become 14, the rest 35
 - scripts (ScriptName, SmartAI) are dropped, except the creatures the core's exiles_reach.cpp scripts (SCRIPTED);
   texts: TrinityCore's creature_text and the broadcast texts of those and of the scripts' conversations (--hotfixes)
@@ -232,6 +234,14 @@ FAMILIES = {151: 5}              # stag -> boar (F-128's choice), on top of F-13
 CLASSIFICATION = {5: 0, 6: 0}    # trivial / minus mobs are normal in 3.3.5a
 FALLBACK_DISPLAYS = {92803: 17578}   # Hrun the Exiled: a dressed skeleton -> stock skeleton
 # retail race -> the stock race whose look a dressed NPC borrows (allied races, Pandaren, Worgen ...)
+NAME_STOPWORDS = {"the", "of", "and", "an", "a", "to", "in", "on", "at", "for", "de", "la", "le", "von", "van"}
+
+
+def name_words(*texts):
+    """A creature's name and title as a set of lower-case words (for matching NPCs of the same calling)."""
+    return {w for t in texts if t for w in re.findall(r"[a-z']+", t.lower()) if w not in NAME_STOPWORDS and len(w) > 2}
+
+
 STOCK_RACE = {22: 1, 24: 1, 25: 1, 26: 1, 27: 4, 28: 6, 29: 10, 30: 11, 31: 8, 32: 1, 34: 3, 35: 9, 36: 2, 37: 7}
 CLASS_MASK = 0x5FF               # 3.3.5a's classes; Monk (512) is F-100's Hero here, DH and Evoker don't exist
 # TDB leaves most class quests' AllowableClasses 0 (retail restricts them by PlayerCondition): Wowhead's class, by
@@ -664,6 +674,37 @@ class Port:
         return out
 
     # ---- displays -------------------------------------------------------------------------------------------------
+    def stock_named(self):
+        """(race, sex) -> [(stock dressed display, words of the names of the stock creatures that use it)]."""
+        from world_extras import ac_rows                # lazy: world_extras imports this module
+        ce = c406.Dbc(os.path.join(STOCK_DBC, "CreatureDisplayInfoExtra.dbc"))
+        cd = {r[0]: r for r in c406.Dbc(os.path.join(STOCK_DBC, "CreatureDisplayInfo.dbc")).records}
+        names = {r["entry"]: (r["name"], r["subname"]) for r in ac_rows("creature_template")}
+        words = collections.defaultdict(set)
+        for r in ac_rows("creature_template_model"):
+            if r["CreatureID"] in names:
+                words[n(r["CreatureDisplayID"])] |= name_words(*names[r["CreatureID"]])
+        out = collections.defaultdict(list)
+        for d in sorted(words):
+            x = cd.get(d) and cd[d][3] and ce.get(cd[d][3])
+            if x:
+                out[(x[1], x[2])].append((d, words[d]))
+        return out
+
+    def dressed_like(self, d, race, sex):
+        """The stock dressed display whose NPCs share the most name words with retail display d's: its race and sex
+        first, then any race when two words match ("Death Knight"); None without one."""
+        want = getattr(self, "display_names", {}).get(d)
+        if not want:
+            return None
+        if not hasattr(self, "_named"):
+            self._named = self.stock_named()
+        best = lambda cands, need: max(((len(want & w), -s) for s, w in cands if len(want & w) >= need), default=None)
+        hit = best(self._named.get((race, sex), ()), 1)
+        if not hit:
+            hit = best([c for (r, x), l in self._named.items() if x == sex for c in l], 2)
+        return -hit[1] if hit else None
+
     def stock_dressed(self):
         """(race, sex) -> the lowest stock display dressed as that race and sex."""
         cd = c406.Dbc(os.path.join(STOCK_DBC, "CreatureDisplayInfo.dbc"))
@@ -694,6 +735,11 @@ class Port:
                 x = self.cdx.get(r["ExtendedDisplayInfoID"], {})
                 race, sex = n(x.get("DisplayRaceID"), 1), n(x.get("DisplaySexID"))
                 race = STOCK_RACE.get(race, race if race <= 11 else 1)
+                like = self.dressed_like(d, race, sex)
+                if like:
+                    out[d] = like
+                    self.dropped["dressed NPCs shown as a stock NPC of the same calling (names share words)"].append(d)
+                    continue
                 out[d] = dressed.get((race, sex)) or dressed[(1, sex)]
                 self.dropped["dressed NPCs shown as a stock NPC of their race (stage 2)"].append(d)
             else:
