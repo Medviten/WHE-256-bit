@@ -13,15 +13,32 @@
   BfaCore's spawns here), made by `tools/races/legion_world_port.py --map 1718` (`zz_[AUTO,F-160]_world_*.sql`,
   `dbc/[F-160]_world_*.sql`): the ~6,400
   creature spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs,
-  mailboxes and anvils/forges. No scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or creature
-  loot yet; NPCs in retail's dressed (HD) looks show as a stock NPC of their race; the expansion's own factions are
-  hostile (14) or friendly to all (35)
+  mailboxes and anvils/forges. NPCs in retail's dressed (HD) looks show as a stock NPC of their race; the expansion's own
+  factions are hostile (14) or friendly to all (35). No scripts (SmartAI, ScriptName)
+- From the same database (`tools/races/world_extras.py`, the port's extras for maps with `extras` in MAPS):
+  - 78 quests that work without scripts: Dekk-Core's quests whose objectives are kills of spawned, unscripted NPCs,
+    items they or chests drop, spawned objects or retail-placed area triggers, given and taken by spawned NPCs/objects.
+    Titles and texts from TrinityCore's TDB; level 80 (min 78), stock money by XP difficulty; each quest is for the
+    faction retail's race mask names (conditions); quest chains relinked over the quests left out; quest POIs on
+    WorldMapArea 1355. Reward texts only where Dekk-Core has them (10); no request-items texts in either source.
+    Rewards keep only stock or portable items (no retail gear). World quests, rescues, talk-to and scripted quests are
+    left out (the port lists them)
+  - Gossip menus and texts (retail's BroadcastText) under menu ids 1600000+, with the options 3.3.5a has (inn,
+    vendor, flight, trainer, spirit healer)
+  - Vendor wares: retail's where they're stock or portable items, otherwise stock lists by role (innkeeper, food,
+    general goods, trade goods, smith). Vendors of retail currency gear get no wares
+  - Profession trainers (trainer ids 16000+): Dalaran's Grand Master lists of their profession
+  - Flight masters: retail's 7 taxi nodes under free ids (the core's masks end at 2048) with stock gryphon / wyvern
+    mounts, and retail's paths between them (`dbc/[F-160]_world_taxi*.sql`)
+  - Creature loot: retail's quest and material drops plus a stock Northrend table (Ymirheim's) for the rest;
+    chest loot
+  - NPC equipment: stock "Monster -" weapons of the same kind instead of retail's (SD look)
+  - Their item icons and models in `patch-Nazjatar.MPQ`
   - all level 80 (bosses 83), Northrend's top like Argus: Nazjatar comes after Kul Tiras and Zandalar. Dekk-Core's
     creatures scale (no levels of their own), so `sql/db-world/extra/[F-160]_retail_levels.sql` only sets them to 70 / 73
   - Osmenite (450) and Zin'anthid (435) drop their materials, with Anchor Weed (herbs) or Platinum Ore (ores) at 4%.
     `sql/db-world/extra/[F-160]_retail_skills.sql` puts retail's (any skill) back. Nothing crafts from them yet
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no quests, flight paths,
-  lights or music
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no lights or music
 - `[F-160]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 7: the core refuses expansion 5+ to a 3.3.5
   account) and retail's loading screen
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-160]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)

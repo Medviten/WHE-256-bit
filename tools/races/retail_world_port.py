@@ -306,6 +306,8 @@ def n(v, default=0):
         return default
     if not isinstance(v, str):
         return v
+    if v.lstrip("-").isdigit():
+        return int(v)  # exact: float() drops the low bits of 64-bit values (race masks)
     f = float(v)
     return int(f) if f.is_integer() and "." not in v and "e" not in v.lower() else f
 

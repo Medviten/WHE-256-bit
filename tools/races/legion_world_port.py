@@ -23,8 +23,9 @@ TrinityCore's retail TDB tables (retail_world_port.py's cache): LegionCore's nam
 machine translations, so names and titles come from TDB's creature_template and gameobject_template where it has them.
 
 - spawns: those retail shows everyone (no PhaseId), outside the order halls (Acherus, the Dreamgrove); trigger and
-  helper creatures (flags_extra 0x80, bunnies, stalkers, credits, effects, targets) left out. Scripts (SmartAI, ScriptName), gossip,
-  quests, trainers, vendors' wares, flight masters, equipment and creature loot are not ported (money is)
+  helper creatures (flags_extra 0x80, bunnies, stalkers, credits, effects, targets) left out. Scripts (SmartAI, ScriptName) are not ported.
+  Gossip, quests, trainers, vendors' wares, flight masters, equipment and creature loot only for maps whose MAPS entry
+  has `extras` (Nazjatar: world_extras.py, which needs the source's extra tables and --tdb); elsewhere only money
 - levels: Legion's zones scale 98-110, BfA's 110-120, Dragonflight's to 70, Shadowlands' 50-60; here each zone gets a Northrend band in the expansion's zone
   order (zone_levels), the cap (110 / 120 / 70 / 60) and below becoming the band, each level above it one level above the band
   (to 83). Critters and levels under 60 keep theirs. extra/[TAG]_retail_levels.sql puts the source's levels back
@@ -44,6 +45,7 @@ from retail_world_port import n, table  # noqa: E402
 from cata_gilneas_port import insert, in_list, go_rotation  # noqa: E402
 from mop_wandering_isle_port import dbc_ids, taken, base_ids, config_range  # noqa: E402
 import mop_wandering_isle_port as wi  # noqa: E402
+import world_extras  # noqa: E402
 
 TABLES = ("creature", "gameobject", "creature_template", "creature_template_wdb", "gameobject_template",
           "creature_addon", "creature_template_addon", "creature_model_info", "waypoint_data",
@@ -256,7 +258,10 @@ MAPS[1718] = dict(BFA, source="Dekk-Core", build="10.1", cap=70,
                   ores={325875, 325873, 325874},
                   tag="F-160", name="Nazjatar", patch="patch-Nazjatar.MPQ",
                   guid=16000001, path=16000000, display=1600000, go_display=160000, remap=16000000,
-                  zone_levels={10052: (80, 80)}, default_levels=(80, 80))
+                  zone_levels={10052: (80, 80)}, default_levels=(80, 80),
+                  # world_extras.py: quests, loot, gossip, vendors, trainers, flight paths, equipment; menus and texts
+                  # from 1600000, trainers from 16000, WorldMapArea 1355 (the quests' POIs)
+                  extras=dict(zone=10052, world_map_area=1355, menu=1600000, trainer=16000))
 # whole words: "Invisible Stalker" is a helper, a Hillstalker Worg or a Voidstalker Runt isn't
 # (BfaCore leaves spell-effect creatures unflagged: "Effect", "Explosion", "Boulder Target")
 HELPER = re.compile(r"\b(bunny|stalker|trigger|credit|controller|dummy|invisible|dnd|effects?|explosion|target|missile)\b"
@@ -402,7 +407,7 @@ def possessive(name):
     return ("the %s'" if name.endswith("Isles") else "%s'") % name   # the Broken Isles', Kul Tiras'
 
 
-class LegionPort(rwp.Port):
+class LegionPort(world_extras.Extras, rwp.Port):
     def __init__(self, a):
         self.a, self.files, self.dropped = a, {}, collections.defaultdict(list)
         self.m = m = MAPS[a.map]
@@ -471,11 +476,19 @@ class LegionPort(rwp.Port):
                 self.dropped["creatures without a display"].append(e)
             else:
                 self.spawns.append(r)
+        self.keep_gos, self.taxi_ok, self.renamed = set(), False, {"creature_template": {}, "gameobject_template": {}}
+        if m.get("extras"):                             # world_extras.py: quests and the rest (their objects come in)
+            self.stock_locks, self.stock_qinfo = dbc_ids("Lock"), dbc_ids("QuestInfo")
+            x = heidi_tables(a.lc_world, a.cache and a.cache + ".extras", world_extras.EXTRA_TABLES)
+            tq = rwp.tdb_tables(None, a.tdb, world_extras.TDB_TABLES) if a.tdb else {}
+            self.prepare_taxi()
+            self.select(x, tq)
+            self.prepare_equipment()
         for r in t["gameobject"]:
             if n(r["map"]) not in maps or n(r["zoneId"]) in m["skip_zones"]:
                 continue
             e, g = n(r["id"]), self.got.get(n(r["id"]))
-            if e in m["nodes"]:                         # nodes whatever their phase (a few are in world events')
+            if e in m["nodes"] or e in self.keep_gos:   # nodes and quest objects whatever their phase
                 self.gspawns.append(r)
             elif phased(r):
                 continue
@@ -510,6 +523,7 @@ class LegionPort(rwp.Port):
                 if e in other and e not in same:
                     remap.setdefault(e, m["remap"] + len(remap))
                     new = remap[e]
+                    self.renamed[kind][e] = new
                     r["id"] = str(new)
                     self.orig[new] = e
                     tmpl[new] = tmpl[e]
@@ -518,7 +532,8 @@ class LegionPort(rwp.Port):
                 elif e in same:
                     self.reused[kind].append(e)
             if kind == "creature_template":
-                self.entries = sorted({n(r["id"]) for r in self.spawns} - self.stock_creatures - same)
+                extra = getattr(self, "extra_creatures", set()) - other   # quests' kill-credit creatures
+                self.entries = sorted(({n(r["id"]) for r in self.spawns} | extra) - self.stock_creatures - same)
             else:
                 self.goentries = sorted({n(r["id"]) for r in self.gspawns} - self.stock_gos - same)
             for e in remap:
@@ -526,6 +541,8 @@ class LegionPort(rwp.Port):
         for k, v in self.reused.items():
             self.dropped["%s rows another retail port defines (reused)" % k] += v
         self.wanted_items = {i for x in m["nodes"].values() for i in materials(x[2])} | {b[0] for b in self.bonuses()}
+        if m.get("extras"):
+            self.wanted_items |= self.extra_items()
 
     def bonuses(self):
         b = self.m["bonus"]
@@ -593,6 +610,8 @@ class LegionPort(rwp.Port):
                          n(r["mingold"]), n(r["maxgold"]), "", n(r["MovementType"]), n(r["HoverHeight"], 1) or 1,
                          n(w["HpMulti"], 1) or 1, n(w["PowerMulti"], 1) or 1, n(r["Armor_mod"], 1) or 1, 1,
                          n(w["Leader"]), 0, n(r["RegenHealth"], 1), 0, 0, "", 0])
+            if self.m.get("extras"):
+                self.template_extra(e, tmpl[-1])
             movement.append([e, 1, 1, 0])
         cols = ("entry difficulty_entry_1 difficulty_entry_2 difficulty_entry_3 KillCredit1 KillCredit2 name subname "
                 "IconName gossip_menu_id minlevel maxlevel exp faction npcflag speed_walk speed_run speed_swim "
@@ -653,7 +672,8 @@ class LegionPort(rwp.Port):
             move = n(r["MovementType"])
             if move == 2 and not path:
                 move = 0
-            c.append([guid, n(r["id"]), n(r["map"]), 0, 0, 1, 1, 0, n(r["position_x"]), n(r["position_y"]),
+            equip = self.equipment_of(n(r["id"])) if self.m.get("extras") else 0
+            c.append([guid, n(r["id"]), n(r["map"]), 0, 0, 1, 1, equip, n(r["position_x"]), n(r["position_y"]),
                       n(r["position_z"]), n(r["orientation"]), n(r["spawntimesecs"], 300) or 300, n(r["spawndist"]),
                       0, 1, 0, move, 0, 0, 0, "", 0, 1, tag])
             if a:
@@ -720,6 +740,9 @@ class LegionPort(rwp.Port):
                     bonus, bonus_name = self.bonus(e)
                     if bonus not in one_of:             # Anchor Weed's own node already drops it (one row per item)
                         loot.append([e, self.item(bonus), 0, 4, 0, 1, 0, 1, 1, bonus_name])
+            elif self.orig.get(e, e) in self.keep_gos:  # the quests' objects (world_extras.py)
+                typ, data, extra = self.go_extra(e, typ, data)
+                loot += extra
             elif typ == 7:                              # chair: slots, height
                 data = data[:2] + [0] * 22
             elif typ == 8:                              # spell focus: focus, distance
@@ -734,7 +757,8 @@ class LegionPort(rwp.Port):
                                                     "DELETE FROM `gameobject_template` WHERE `entry` IN %s;" % gents))
         self.write("51_gameobject_loot_template", insert(
             "gameobject_loot_template", "Entry Item Reference Chance QuestRequired LootMode GroupId MinCount MaxCount "
-            "Comment".split(), loot, "DELETE FROM `gameobject_loot_template` WHERE `Entry` IN %s;" % in_list(nodes)))
+            "Comment".split(), loot, "DELETE FROM `gameobject_loot_template` WHERE `Entry` IN %s;"
+            % in_list(set(nodes) | {r[0] for r in loot})))
         self.write_dbc("gameobjectdisplayinfo", out, "Retail object displays (12.1.5) of the island's objects")
         herbs = sorted(e for e in nodes if e not in self.m["ores"] and e in self.goentries and nodes[e][1])
         ores = sorted(e for e in nodes if e in self.m["ores"] and e in self.goentries)
@@ -751,7 +775,7 @@ class LegionPort(rwp.Port):
         f = self.files.get(os.path.join("sql", "db-world", "base", "zz_[AUTO,%s]_world_05_item_template.sql" % self.a.tag))
         if f:
             self.files[os.path.join("sql", "db-world", "base", "zz_[AUTO,%s]_world_05_item_template.sql" % self.a.tag)] = \
-                f.replace("Retail's quest items", "%s's gathering materials" % self.m["era"])
+                f.replace("Retail's quest items", "%s's gathering materials%s" % (self.m["era"], " and quest items" if self.m.get("extras") else ""))
         dbc_item = os.path.join("dbc", "[%s]_world_item.sql" % self.a.tag)
         if dbc_item in self.files:
             self.files[dbc_item] = self.files[dbc_item].replace("quest items", "gathering materials").replace(
@@ -759,6 +783,8 @@ class LegionPort(rwp.Port):
         self.creatures()
         self.gameobjects()
         self.spawn_rows()
+        if self.m.get("extras"):
+            self.write_extras()
         self.files["wi_assets.txt"] = "".join(p + "\n" for p in sorted(self.assets))
         prefix = ("zz_[AUTO,%s]_world_" % self.a.tag, "[%s]_world_" % self.a.tag, "[%s]_retail_" % self.a.tag)
         for sub in (os.path.join("sql", "db-world", "base"), os.path.join("sql", "db-world", "extra"), "dbc"):

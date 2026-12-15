@@ -1,0 +1,792 @@
+"""legion_world_port.py's extras for a map whose MAPS entry has `extras` (Nazjatar, F-160): what makes its NPCs work
+beyond standing there, from the same TrinityCore 10.x world database (Dekk-Core) and TrinityCore's retail TDB (English
+texts, quest POIs). Retail's looks give way to stock 3.3.5a's where there is a choice.
+
+- quests: the zone's (QuestSortID) and those its spawned NPCs give, normal and daily ones (QuestInfoID 0, 266; no world
+  quests), whose every objective works without scripts: kills of spawned creatures (or their KillCredit), spawned
+  objects, items a spawned creature or chest drops, area triggers retail places; given and taken by spawned NPCs or
+  objects. Chains skip the quests left out. Texts from TDB where it has them (Dekk-Core's are partly Spanish).
+  Level 80 (min 78), money as stock's level-80 quests of the same XP difficulty, no retail reputation or currency.
+  Gear rewards are left out; the rest of the quests' items come over (icon-only displays)
+- creature loot: retail's quest drops and non-gear (trade goods, reagents, grey junk), plus a stock level-80 Northrend
+  humanoid's (Icecrown's Ymirheim Defender: world-drop reference, food, cloth scraps; Frostweave for humanoids)
+- equipment: each retail weapon / shield becomes a stock "Monster -" item of the same class, subclass and slot
+- gossip: menus, options (retail's option kinds as 3.3.5a's) and NPC texts (retail's broadcast texts, English), under
+  the map's own ids (menu / text base); retail's conditions where 3.3.5a has the condition type
+- vendors: stock Northrend vendors' wares by role (innkeeper, food, general goods, trade supplies, blacksmithing);
+  vendors of retail currency gear keep their gossip but sell nothing
+- trainers: profession trainers teach stock's Grand Master lists (Dalaran's trainers) of their professions, one combined
+  trainer per set of professions (AzerothCore has one trainer per creature)
+- flight paths: retail's TaxiNodes / TaxiPath / TaxiPathNode on the map, under free ids below 2048 (the core's taxi
+  masks), with stock mounts (wind rider, gryphon)
+Not ported: SmartAI and C++ scripts (Dekk-Core scripts Nazjatar in C++), creature texts, skinning, pickpocketing.
+"""
+import collections, hashlib, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import retail_world_port as rwp  # noqa: E402
+from retail_world_port import n, table  # noqa: E402
+from cata_gilneas_port import insert, in_list  # noqa: E402
+from mop_wandering_isle_port import dbc_ids, taken  # noqa: E402
+
+AC_WORLD = os.path.normpath(os.path.join(HERE, "..", "..", "..", "azerothcore-wotlk-256-bit", "data", "sql", "base", "db_world"))
+EXTRA_TABLES = ("creature_loot_template", "npc_vendor", "gossip_menu", "gossip_menu_option", "npc_text",
+                "quest_template", "quest_objectives", "creature_queststarter", "creature_questender",
+                "gameobject_queststarter", "gameobject_questender", "quest_offer_reward", "quest_request_items",
+                "quest_template_addon", "creature_equip_template", "trainer_spell", "creature_trainer", "conditions",
+                "creature_template_gossip", "gameobject_loot_template")
+TDB_TABLES = ("quest_template", "quest_objectives", "quest_offer_reward", "quest_request_items", "quest_details",
+              "quest_poi", "quest_poi_points")
+QUEST_INFO = {0, 266}                   # normal and daily quests; world quests and the like need retail's systems
+ALLIANCE, HORDE = 469, 67
+HUMAN, ORC = 1 << 0, 1 << 1             # retail race mask bits that tell the factions' quests apart
+QUEST_MONEY = {0: 0, 1: 7400, 2: 19000, 3: 37000, 4: 58000, 5: 74000, 6: 148000, 7: 222000}   # stock level-80 quests
+QUEST_GO_TYPES = {2, 3, 5, 10}          # quest giver, chest, generic, goober
+QUEST_CONDITIONS = {8, 9, 14, 28, 47}   # condition types whose first value is a quest
+# the stock level-80 loot every creature with retail loot gets (Ymirheim Defender's, Icecrown), and humanoids' cloth
+STOCK_LOOT = [(0, 1200180, 0, 5, 1, 1), (33445, 0, 2, 0, 1, 1), (33454, 0, 4.8, 0, 1, 1), (0, 1270001, 25, 0, 1, 1),
+              (43851, 0, 15.6, 0, 1, 1), (43852, 0, 12.6, 0, 1, 1)]
+HUMANOID_LOOT = [(33470, 0, 30, 0, 1, 3)]                 # Frostweave Cloth
+VENDOR_ROLES = {"innkeeper": 27042, "food": 29205, "general": 28807, "trade": 28692, "smith": 28716}
+# skill line -> stock trainer (Dalaran's Grand Masters)
+TRAINER_SKILLS = {171: 122, 164: 59, 333: 114, 202: 89, 182: 71, 773: 119, 755: 111, 165: 64, 186: 78, 393: 102,
+                  197: 72, 185: 75}
+# retail GossipOptionNpc -> 3.3.5a (OptionIcon, OptionType, OptionNpcFlag)
+OPTION_NPC = {0: (0, 1, 1), 1: (1, 3, 0x80), 2: (2, 4, 0x2000), 3: (3, 5, 0x10), 4: (0, 6, 0x4000), 5: (5, 8, 0x10000),
+              6: (6, 9, 0x20000), 7: (0, 10, 0x200), 8: (8, 11, 0x80000), 9: (9, 12, 0x100000),
+              10: (0, 13, 0x200000), 12: (0, 14, 0x400000)}
+HORDE_MOUNT, ALLIANCE_MOUNT = 2224, 541       # stock wind rider, gryphon
+TAXI_LIMIT = 2048
+VAL = re.compile(r"\s*('(?:[^'\\]|\\.)*'|NULL|[^,]+)\s*(?:,|$)")
+
+
+def ac_rows(name):
+    """AzerothCore's own world table (its data/sql/base dump, one row per line) as dicts of strings."""
+    txt = open(os.path.join(AC_WORLD, name + ".sql"), encoding="utf8", errors="replace").read()
+    cols = re.findall(r"^\s+`(\w+)`", txt[txt.find("CREATE TABLE"):txt.find("ENGINE=")], re.M)
+    out = []
+    for line in txt.splitlines():
+        if line.startswith("(") and line.rstrip().endswith(("),", ");")):
+            vals = [v.group(1) for v in VAL.finditer(line.rstrip()[1:-2])]
+            vals = [None if v == "NULL" else v[1:-1].replace("\\'", "'") if v.startswith("'") else v for v in vals]
+            if len(vals) == len(cols):
+                out.append(dict(zip(cols, vals)))
+    return out
+
+
+def pick(candidates, key):
+    """A stable choice among candidates for a retail id (the same retail item, the same stock item)."""
+    return candidates[int(hashlib.md5(str(key).encode()).hexdigest(), 16) % len(candidates)]
+
+
+class Extras:
+    """Mixed into LegionPort: select() runs in __init__ between the creature and object spawns, write_extras() last."""
+
+    # ---- selection (before the object spawns and the items) --------------------------------------------------------
+    def select(self, x, tdb):
+        m, ex = self.m, self.m["extras"]
+        self.x, self.tq = x, tdb
+        self.csv_item = table(self.a.csv_dir, "Item")
+        self.csv_sparse = table(self.a.csv_dir, "ItemSparse")
+        S = {n(r["id"]) for r in self.spawns}
+        self.S = S
+        credit = collections.defaultdict(set)
+        for e in S:
+            for k in ("KillCredit1", "KillCredit2"):
+                if n(self.ct[e].get(k)):
+                    credit[n(self.ct[e][k])].add(e)
+        maps = m.get("maps", (self.a.map,))
+        G = {n(r["id"]) for r in self.t["gameobject"] if n(r["map"]) in maps and n(r["zoneId"]) not in m["skip_zones"]}
+        diff = {n(r["Entry"]): r for r in self.t["creature_template_difficulty"] if r["DifficultyID"] == "0"}
+        self.lootid = {e: n(diff[e]["LootID"]) for e in S if e in diff and n(diff[e]["LootID"])}
+        self.cloot = collections.defaultdict(list)
+        for r in x["creature_loot_template"]:
+            self.cloot[n(r["Entry"])].append(r)
+        self.gloot = collections.defaultdict(list)
+        for r in x["gameobject_loot_template"]:
+            self.gloot[n(r["Entry"])].append(r)
+        drops = collections.defaultdict(set)              # item -> ('c', creature) / ('g', chest object)
+        for e, l in self.lootid.items():
+            for r in self.cloot[l]:
+                drops[n(r["Item"])].add(("c", e))
+        for g in G:
+            t = self.got.get(g)
+            if t and n(t["type"]) == 3:
+                for r in self.gloot[n(t["Data1"])]:
+                    drops[n(r["Item"])].add(("g", g))
+        rel = {}
+        for k in ("creature_queststarter", "creature_questender", "gameobject_queststarter", "gameobject_questender"):
+            rel[k] = collections.defaultdict(set)
+            for r in x[k]:
+                rel[k][n(r["quest"])].add(n(r["id"]))
+        qt = {n(r["ID"]): r for r in x["quest_template"]}
+        self.qaddon = {n(r["ID"]): r for r in x["quest_template_addon"]}
+        objs = collections.defaultdict(list)
+        for o in sorted(x["quest_objectives"], key=lambda o: (n(o["QuestID"]), n(o["StorageIndex"]), n(o["Order"]))):
+            objs[n(o["QuestID"])].append(o)
+        at = table(self.a.csv_dir, "AreaTrigger")
+        here_c = lambda ids: ids & S
+        # the core gives kill credit only for kills: scripted (unported) or unattackable NPCs give none
+        killable = lambda e: e in S and not (self.ct[e]["ScriptName"] or self.ct[e]["AIName"]) \
+            and not n(self.ct[e]["unit_flags"]) & (0x2 | 0x100 | 0x200 | 0x2000000)
+        here_g = lambda ids: {g for g in ids & G if n(self.got[g]["type"]) in QUEST_GO_TYPES} if ids else set()
+        cand = {q for q, r in qt.items() if n(r["QuestSortID"]) == ex["zone"]}
+        cand |= {q for q in rel["creature_queststarter"] if rel["creature_queststarter"][q] & S}
+        self.quests, self.keep_gos, self.credits, self.objectives = {}, set(), set(), {}
+        self.extra_creatures = set()
+        for q in sorted(cand):
+            r = qt.get(q)
+            why = None
+            if not r:
+                why = "quests Dekk-Core has no template for"
+            elif n(r["QuestInfoID"]) not in QUEST_INFO:
+                why = "world quests and other retail-only kinds (QuestInfoID %s)" % r["QuestInfoID"]
+            elif n(r["QuestType"]) > 2:
+                why = "world quests (QuestType 3)"
+            elif n(self.qaddon.get(q, {}).get("AllowableClasses")) and \
+                    not n(self.qaddon[q]["AllowableClasses"]) & rwp.CLASS_MASK:
+                why = "quests only for classes 3.3.5a lacks"
+            gos, creatures = set(), set()
+            npc = items = 0
+            for o in objs[q] if not why else ():
+                t, oid = n(o["Type"]), n(o["ObjectID"])
+                if t == 0:
+                    npc += 1
+                    if oid in S and killable(oid):
+                        continue
+                    if any(killable(c) for c in credit.get(oid, ())) and oid in self.ct and oid in self.wdb:
+                        creatures.add(oid)
+                        continue
+                    why = "kill objectives nothing spawned and killable gives (scripted credits, rescues)"
+                elif t == 3:
+                    why = "talk-to objectives (they need scripts)"
+                elif t == 2:
+                    npc += 1
+                    if oid in G and oid in self.got:
+                        gos.add(oid)
+                        continue
+                    why = "object objectives of objects not spawned"
+                elif t == 1:
+                    items += 1
+                    src = drops.get(oid, set())
+                    if src and (oid in self.stock_items or (str(oid) in self.csv_item and str(oid) in self.csv_sparse)):
+                        gos |= {g for k, g in src if k == "g"}
+                        continue
+                    why = "item objectives nothing spawned drops (scripted or given)"
+                elif t == 19:
+                    if str(oid) in at:
+                        continue
+                    why = "area triggers retail doesn't place"
+                else:
+                    why = "objective types 3.3.5a lacks (criteria trees, progress bars, pet battles, ...)"
+                if why:
+                    break
+            if not why and (npc > 4 or items > 6):
+                why = "quests with more objectives than 3.3.5a holds"
+            givers = here_c(rel["creature_queststarter"][q]) | here_g(rel["gameobject_queststarter"][q])
+            takers = here_c(rel["creature_questender"][q]) | here_g(rel["gameobject_questender"][q])
+            if not why and not givers:
+                why = "quests nobody spawned gives (scripts, scenes, followers)"
+            elif not why and not takers:
+                why = "quests nobody spawned takes"
+            if why:
+                self.dropped["quests: " + why].append(q)
+                continue
+            self.quests[q] = r
+            self.objectives[q] = objs[q]
+            self.keep_gos |= gos | here_g(rel["gameobject_queststarter"][q]) | here_g(rel["gameobject_questender"][q])
+            self.extra_creatures |= creatures
+        self.rel = {k: {q: v for q, v in d.items() if q in self.quests} for k, d in rel.items()}
+        # kill credits: the credit targets ported quests ask for
+        targets = {n(o["ObjectID"]) for q in self.quests for o in self.objectives[q] if n(o["Type"]) in (0, 3)}
+        self.credits = targets
+        self.extra_creatures -= S
+        self.prepare_npcs()
+        return self.keep_gos
+
+    def portable(self, i):
+        """Items that work without retail's systems: stock ones, trade goods, reagents, quest items, grey junk."""
+        if i in self.stock_items:
+            return True
+        r = self.csv_item.get(str(i))
+        if not r or n(r["InventoryType"]):
+            return False
+        c, s = n(r["ClassID"]), n(r["SubclassID"])
+        return c in (5, 7, 12) or (c == 15 and s == 0)
+
+    def extra_items(self):
+        """Retail items the quests, loot and chests use (port_items gives them icon-only displays)."""
+        out = set()
+        self.objective_items = {n(o["ObjectID"]) for q in self.quests for o in self.objectives[q] if n(o["Type"]) == 1}
+        for q, s in self.quests.items():
+            out |= {n(s[k]) for k in ["StartItem"] + ["RewardItem%d" % i for i in range(1, 5)]
+                    + ["ItemDrop%d" % i for i in range(1, 5)] + ["RewardChoiceItemID%d" % i for i in range(1, 7)]}
+        out = {i for i in out if i and self.portable(i)} | self.objective_items
+        for rows in [self.cloot[l] for l in self.lootid.values()] + \
+                [self.gloot[n(self.got[g]["Data1"])] for g in self.keep_gos if n(self.got[g]["type"]) == 3]:
+            for r in rows:
+                i = n(r["Item"])
+                if n(r["Reference"]) or not i:
+                    continue
+                if n(r["QuestRequired"]) and i not in self.objective_items:
+                    continue
+                if i in self.objective_items or self.portable(i):
+                    out.add(i)
+        return out - self.stock_items
+
+    # ---- NPC roles (before the templates are written) -------------------------------------------------------------
+    def prepare_npcs(self):
+        x, ex = self.x, self.m["extras"]
+        # gossip: the spawned NPCs' menus and every menu their options lead to
+        first = {}
+        for r in sorted(x["creature_template_gossip"], key=lambda r: n(r["MenuID"])):
+            if n(r["CreatureID"]) in self.S:
+                first.setdefault(n(r["CreatureID"]), n(r["MenuID"]))
+        options = collections.defaultdict(list)
+        for r in x["gossip_menu_option"]:
+            options[n(r["MenuID"])].append(r)
+        menus, todo = set(), list(first.values())
+        while todo:
+            mid = todo.pop()
+            if mid in menus:
+                continue
+            menus.add(mid)
+            todo += [n(o["ActionMenuID"]) for o in options[mid] if n(o["ActionMenuID"])]
+        self.menu_id = {mid: ex["menu"] + k for k, mid in enumerate(sorted(menus))}
+        self.creature_menu = {e: self.menu_id[mid] for e, mid in first.items()}
+        self.options = options
+        # vendors and trainers
+        self.vendor_role, self.trainer_of = {}, {}
+        wares = collections.defaultdict(list)
+        for r in x["npc_vendor"]:
+            if n(r["entry"]) in self.S:
+                wares[n(r["entry"])].append(r)
+        for e, rows in wares.items():
+            self.vendor_role[e] = self.role(e, rows)
+        skills = collections.defaultdict(collections.Counter)
+        for r in x["trainer_spell"]:
+            skills[n(r["TrainerId"])][n(r["ReqSkillLine"])] += 1
+        by_creature = collections.defaultdict(set)
+        for r in x["creature_trainer"]:
+            if n(r["CreatureID"]) in self.S:
+                top = [s for s, _ in skills[n(r["TrainerID"])].most_common() if s in TRAINER_SKILLS]
+                if top:
+                    by_creature[n(r["CreatureID"])].add(top[0])
+        sets = sorted({tuple(sorted(v)) for v in by_creature.values()})
+        self.trainer_sets = {s: ex["trainer"] + k for k, s in enumerate(sets)}
+        self.trainer_of = {e: self.trainer_sets[tuple(sorted(v))] for e, v in by_creature.items()}
+        # quest givers
+        self.questgivers = set().union(*self.rel["creature_queststarter"].values(), *self.rel["creature_questender"].values()) \
+            if self.quests else set()
+
+    def role(self, e, rows):
+        c = self.ct[e]
+        sub = (c.get("subname") or "")
+        if n(c["npcflag"]) & 0x10000 or "Innkeeper" in sub:
+            return "innkeeper"
+        gold = [n(r["item"]) for r in rows if not n(r["ExtendedCost"]) and n(r["type"]) == 1]
+        cls = collections.Counter((n(self.csv_item[str(i)]["ClassID"]), n(self.csv_item[str(i)]["SubclassID"]))
+                                  for i in gold if str(i) in self.csv_item)
+        if "Blacksmithing" in sub:
+            return "smith"
+        if "General Goods" in sub:
+            return "general"
+        if "Food" in sub or "Brew" in sub or (cls and cls.most_common(1)[0][0] == (0, 5)):
+            return "food"
+        if "Profession" in sub or (cls and cls.most_common(1)[0][0][0] == 7):
+            return "trade"
+        return None
+
+    def template_extra(self, e, row):
+        """creature_template row: kill credits, gossip menu, npc flags, loot id."""
+        src = self.orig.get(e, e)
+        c = self.ct[src]
+        credits = [n(c.get(k)) for k in ("KillCredit1", "KillCredit2")]
+        row[4], row[5] = [k if k in self.credits else 0 for k in credits]
+        row[9] = self.creature_menu.get(src, 0)
+        flags = row[14]
+        if src in self.questgivers:
+            flags |= 0x2
+        if src in self.trainer_of:
+            flags |= 0x10 | 0x40
+        if n(c["npcflag"]) & 0x2000 and self.taxi_ok:
+            flags |= 0x2000
+        if not self.vendor_role.get(src):
+            flags &= ~0x80
+        row[14] = flags
+        if src in self.lootid:
+            row[34] = e
+
+    def equipment_of(self, e):
+        return 1 if self.equip.get(self.orig.get(e, e)) else 0
+
+    # ---- writing --------------------------------------------------------------------------------------------------
+    def our(self, kind, retail):
+        return self.renamed[kind].get(retail, retail)
+
+    def write_extras(self):
+        self.write_equipment()
+        self.write_loot()
+        self.write_gossip()
+        self.write_vendors()
+        self.write_trainers()
+        self.write_quests()
+        self.write_taxi()
+        cols = ("SourceTypeOrReferenceId SourceGroup SourceEntry SourceId ElseGroup ConditionTypeOrReference "
+                "ConditionTarget ConditionValue1 ConditionValue2 ConditionValue3 NegativeCondition ErrorType ErrorTextId "
+                "ScriptName Comment").split()
+        ex = self.m["extras"]
+        self.write("60_conditions", insert("conditions", cols, self.conditions,
+                                           "DELETE FROM `conditions` WHERE (`SourceTypeOrReferenceId` = 19 AND `SourceEntry` IN %s)"
+                                           " OR (`SourceTypeOrReferenceId` IN (14, 15) AND `SourceGroup` BETWEEN %d AND %d);"
+                                           % (in_list(self.quests or [0]), ex["menu"], ex["menu"] + 99999),
+                                           "The quests' availability (19, team and retail's) and the gossip's (14, 15)"))
+
+    def prepare_equipment(self):
+        """retail equipment -> stock "Monster -" items of the same class, subclass and slot."""
+        stock = dbc_ids("Item")
+        cand = collections.defaultdict(list)
+        loose = collections.defaultdict(list)
+        for r in ac_rows("item_template"):
+            if (r["name"] or "").startswith("Monster - ") and int(r["entry"]) in stock:
+                k = (int(r["class"]), int(r["subclass"]))
+                cand[k + (int(r["InventoryType"]),)].append(int(r["entry"]))
+                loose[k].append(int(r["entry"]))
+        def stock_item(i):
+            if not i:
+                return 0
+            if i in self.stock_items and i in stock:
+                return i
+            r = self.csv_item.get(str(i))
+            if not r:
+                return 0
+            k = (n(r["ClassID"]), n(r["SubclassID"]))
+            c = cand.get(k + (n(r["InventoryType"]),)) or loose.get(k)
+            return pick(sorted(c), i) if c else 0
+        self.equip = {}
+        for r in self.x["creature_equip_template"]:
+            e = n(r["CreatureID"])
+            if e in self.S and n(r["ID"]) == 1:
+                items = [stock_item(n(r["ItemID%d" % k])) for k in (1, 2, 3)]
+                if any(items):
+                    self.equip[e] = items
+
+    def write_equipment(self):
+        rows = [[self.our("creature_template", e), 1] + items + [0] for e, items in sorted(self.equip.items())]
+        self.write("16_creature_equip_template", insert(
+            "creature_equip_template", "CreatureID ID ItemID1 ItemID2 ItemID3 VerifiedBuild".split(), rows,
+            "DELETE FROM `creature_equip_template` WHERE `CreatureID` IN %s;" % in_list(r[0] for r in rows) if rows else None,
+            "Retail's weapons and shields as stock \"Monster -\" items of the same kind"))
+
+    def loot_rows(self, entry, rows, comment):
+        out = []
+        for r in rows:
+            i = n(r["Item"])
+            if n(r["Reference"]) or not i:
+                continue
+            if n(r["QuestRequired"]) and i not in self.objective_items:
+                continue
+            here = self.item(i)
+            if not here:
+                continue
+            out.append([entry, here, 0, max(n(r["Chance"]), 0.01) if not n(r["GroupId"]) else n(r["Chance"]),
+                        int(bool(n(r["QuestRequired"]))), 1, n(r["GroupId"]), max(1, n(r["MinCount"])),
+                        max(1, n(r["MaxCount"])), comment])
+        return out
+
+    def write_loot(self):
+        rows = []
+        for src, l in sorted(self.lootid.items()):
+            e = self.our("creature_template", src)
+            if e not in self.entries:
+                continue
+            name = self.wdb[src]["Name1"]
+            mine = self.loot_rows(e, self.cloot[l], name)
+            have = {r[1] for r in mine}
+            for item, ref, chance, group, lo, hi in STOCK_LOOT + (HUMANOID_LOOT if n(self.wdb[src]["Type"]) == 7 else []):
+                if item not in have:
+                    mine.append([e, item or ref, ref, chance, 0, 1, group, lo, hi, "%s (stock level-80 loot)" % name])
+            rows += mine
+        self.write("50_creature_loot_template", insert(
+            "creature_loot_template", "Entry Item Reference Chance QuestRequired LootMode GroupId MinCount MaxCount "
+            "Comment".split(), rows,
+            "DELETE FROM `creature_loot_template` WHERE `Entry` IN %s;" % in_list({r[0] for r in rows}) if rows else None,
+            "Retail's quest drops and non-gear loot, and a stock level-80 Northrend creature's"))
+
+    def go_extra(self, e, typ, data):
+        """A quest object's template data (3.3.5a's layout) and its chest loot."""
+        src = self.orig.get(e, e)
+        lock = data[0] if data[0] in self.stock_locks else 0
+        loot = []
+        if typ == 3:
+            loot = self.loot_rows(e, self.gloot[data[1]], self.got[src]["name"])
+            data = [lock, e if loot else 0] + data[2:6] + [0, 0, data[8] if data[8] in self.quests else 0] \
+                + data[9:14] + [0] + data[15:17] + [0] * 7
+        elif typ == 10:
+            data = [lock, data[1] if data[1] in self.quests else 0, 0, data[3], 0, data[5], data[6], 0, 0, 0,
+                    data[10] if data[10] in self.stock_spells else 0, data[11]] + [0] * 12
+        else:
+            data = [lock] + [0] * 23
+        return typ, data, loot
+
+    def menu_text(self, bt_id, fallback):
+        b = self.bt.get(str(bt_id)) if bt_id else None
+        text = (b and (b["Text_lang"] or b["Text1_lang"])) or fallback or ""
+        return text
+
+    def write_gossip(self):
+        x, ex = self.x, self.m["extras"]
+        self.bt = table(self.a.csv_dir, "BroadcastText")
+        texts = {n(r["ID"]): r for r in x["npc_text"]}
+        menus, npc_text, opts = [], [], []
+        text_id = {}
+        for r in sorted(x["gossip_menu"], key=lambda r: (n(r["MenuID"]), n(r["TextID"]))):
+            mid = n(r["MenuID"])
+            if mid not in self.menu_id or n(r["TextID"]) not in texts:
+                continue
+            t = n(r["TextID"])
+            if t not in text_id:
+                text_id[t] = ex["menu"] + len(text_id)
+                row = [text_id[t]]
+                tr = texts[t]
+                for k in range(8):
+                    b = self.bt.get(tr["BroadcastTextID%d" % k]) if n(tr["BroadcastTextID%d" % k]) else None
+                    male = b and (b["Text_lang"] or b["Text1_lang"]) or ""
+                    female = b and (b["Text1_lang"] or b["Text_lang"]) or ""
+                    row += [male or None, female or None, 0, 0, n(tr["Probability%d" % k]) if b else 0] + [0] * 6
+                npc_text.append(row + [0])
+            menus.append([self.menu_id[mid], text_id[t]])
+        for mid in sorted(self.menu_id):
+            seen = set()  # retail repeats options per faction behind conditions this port drops
+            for o in sorted(self.options[mid], key=lambda o: n(o["OptionID"])):
+                key = (o["OptionNpc"], o["OptionText"], o["ActionMenuID"])
+                if key in seen:
+                    continue
+                seen.add(key)
+                kind = OPTION_NPC.get(n(o["OptionNpc"]))
+                if not kind:
+                    self.dropped["gossip options of kinds 3.3.5a lacks"].append("%d %s" % (mid, o["OptionNpc"]))
+                    continue
+                to = n(o["ActionMenuID"])
+                opts.append([self.menu_id[mid], n(o["OptionID"]), kind[0],
+                             self.menu_text(n(o["OptionBroadcastTextID"]), o["OptionText"]), 0, kind[1], kind[2],
+                             self.menu_id.get(to, 0), 0, n(o["BoxCoded"]), n(o["BoxMoney"]),
+                             self.menu_text(n(o["BoxBroadcastTextID"]), o["BoxText"]) or None, 0, 0])
+        lo, hi = ex["menu"], ex["menu"] + 99999
+        self.write("17_gossip_menu", insert("gossip_menu", ["MenuID", "TextID"], menus,
+                                            "DELETE FROM `gossip_menu` WHERE `MenuID` BETWEEN %d AND %d;" % (lo, hi),
+                                            "Retail's gossip menus of the NPCs, under %s's ids" % self.a.tag))
+        cols = ["ID"] + sum((["text%d_0" % k, "text%d_1" % k, "BroadcastTextID%d" % k, "lang%d" % k, "Probability%d" % k]
+                             + ["em%d_%d" % (k, j) for j in range(6)] for k in range(8)), []) + ["VerifiedBuild"]
+        self.write("18_npc_text", insert("npc_text", cols, npc_text,
+                                         "DELETE FROM `npc_text` WHERE `ID` BETWEEN %d AND %d;" % (lo, hi),
+                                         "Their texts: retail's broadcast texts (12.1.5)"))
+        self.write("19_gossip_menu_option", insert(
+            "gossip_menu_option", "MenuID OptionID OptionIcon OptionText OptionBroadcastTextID OptionType OptionNpcFlag "
+            "ActionMenuID ActionPoiID BoxCoded BoxMoney BoxText BoxBroadcastTextID VerifiedBuild".split(), opts,
+            "DELETE FROM `gossip_menu_option` WHERE `MenuID` BETWEEN %d AND %d;" % (lo, hi)))
+        for r in x["conditions"]:
+            st = n(r["SourceTypeOrReferenceId"])
+            if st not in (14, 15) or n(r["SourceGroup"]) not in self.menu_id:
+                continue
+            entry = text_id.get(n(r["SourceEntry"])) if st == 14 else n(r["SourceEntry"])
+            if not entry:
+                continue
+            self.conditions += self.quest_safe(self.convert_conditions(
+                [r], st, self.menu_id[n(r["SourceGroup"])], entry, 0, "gossip %s" % r["SourceGroup"]))
+
+    def quest_safe(self, rows):
+        """Conditions on quests that weren't ported would never change: left out."""
+        out = []
+        for r in rows:
+            if r[5] in QUEST_CONDITIONS and r[7] not in self.quests:
+                self.dropped["conditions on quests not ported"].append("%d %d" % (r[2], r[7]))
+                continue
+            out.append(r)
+        return out
+
+    def write_vendors(self):
+        stock = collections.defaultdict(list)
+        for r in ac_rows("npc_vendor"):
+            if int(r["entry"]) in VENDOR_ROLES.values():
+                stock[int(r["entry"])].append(r)
+        rows = []
+        for src, role in sorted(self.vendor_role.items()):
+            e = self.our("creature_template", src)
+            if not role or e not in self.entries:
+                if not role:
+                    self.dropped["vendors of retail currency gear (no wares)"].append(src)
+                continue
+            for r in sorted(stock[VENDOR_ROLES[role]], key=lambda r: int(r["slot"])):
+                rows.append([e, int(r["slot"]), int(r["item"]), int(r["maxcount"]), int(r["incrtime"]), 0, 0])
+        self.write("21_npc_vendor", insert(
+            "npc_vendor", "entry slot item maxcount incrtime ExtendedCost VerifiedBuild".split(), rows,
+            "DELETE FROM `npc_vendor` WHERE `entry` IN %s;" % in_list({r[0] for r in rows}) if rows else None,
+            "Stock Northrend vendors' wares by role (%s)" % ", ".join("%s %d" % kv for kv in VENDOR_ROLES.items())))
+
+    def write_trainers(self):
+        if not self.trainer_sets:
+            return
+        spells = collections.defaultdict(list)
+        greet = {int(r["Id"]): r["Greeting"] for r in ac_rows("trainer")}
+        for r in ac_rows("trainer_spell"):
+            if int(r["TrainerId"]) in TRAINER_SKILLS.values():
+                spells[int(r["TrainerId"])].append(r)
+        for skill, tid in TRAINER_SKILLS.items():   # the table above names the right trainers
+            assert collections.Counter(int(r["ReqSkillLine"]) for r in spells[tid]).most_common(1)[0][0] in (skill, 0), (skill, tid)
+        tr, ts, ct = [], [], []
+        for skills, tid in sorted(self.trainer_sets.items(), key=lambda kv: kv[1]):
+            tr.append([tid, 2, 0, greet.get(TRAINER_SKILLS[skills[0]]) or "", 0])
+            seen = set()
+            for s in skills:
+                for r in spells[TRAINER_SKILLS[s]]:
+                    if int(r["SpellId"]) not in seen:
+                        seen.add(int(r["SpellId"]))
+                        ts.append([tid] + [int(r[c]) for c in ("SpellId", "MoneyCost", "ReqSkillLine", "ReqSkillRank",
+                                                               "ReqAbility1", "ReqAbility2", "ReqAbility3", "ReqLevel")] + [0])
+        for src, tid in sorted(self.trainer_of.items()):
+            e = self.our("creature_template", src)
+            if e in self.entries:
+                ct.append([e, tid])
+        ids = in_list(self.trainer_sets.values())
+        self.write("22_trainer", insert("trainer", "Id Type Requirement Greeting VerifiedBuild".split(), tr,
+                                        "DELETE FROM `trainer` WHERE `Id` IN %s;" % ids,
+                                        "Profession trainers: stock's Grand Master lists (Dalaran's) of their professions"))
+        self.write("23_trainer_spell", insert(
+            "trainer_spell", "TrainerId SpellId MoneyCost ReqSkillLine ReqSkillRank ReqAbility1 ReqAbility2 ReqAbility3 "
+            "ReqLevel VerifiedBuild".split(), ts, "DELETE FROM `trainer_spell` WHERE `TrainerId` IN %s;" % ids))
+        self.write("24_creature_default_trainer", insert(
+            "creature_default_trainer", ["CreatureId", "TrainerId"], ct,
+            "DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN %s;" % in_list(r[0] for r in ct)))
+
+    # ---- quests ---------------------------------------------------------------------------------------------------
+    def text(self, kind, key, col, fallback):
+        r = self.tdb_rows[kind].get(key)
+        return (r and r.get(col)) or fallback or ""
+
+    def write_quests(self):
+        if not self.quests:
+            return
+        ex = self.m["extras"]
+        self.tdb_rows = {k: {n(r["ID"]): r for r in self.tq.get(k, [])} for k in
+                         ("quest_template", "quest_objectives", "quest_offer_reward", "quest_request_items", "quest_details")}
+        dekk_offer = {n(r["ID"]): r for r in self.x["quest_offer_reward"]}
+        dekk_req = {n(r["ID"]): r for r in self.x["quest_request_items"]}
+        at = table(self.a.csv_dir, "AreaTrigger")
+        taken_at = taken("areatrigger", "id") | dbc_ids("AreaTrigger")
+        stock_factions = dbc_ids("Faction")
+        prev_of = {q: n(self.qaddon.get(q, {}).get("PrevQuestID")) for q in self.qaddon}
+        def ported_prev(q, depth=0):
+            p = prev_of.get(q, 0)
+            while p and abs(p) not in self.quests and depth < 20:
+                p, depth = prev_of.get(abs(p), 0), depth + 1
+            return p if p and abs(p) in self.quests else 0
+        self.objective_slot = {}
+        qt, qa, triggers, involved, offer, req, det = [], [], [], [], [], [], []
+        for q, s in sorted(self.quests.items()):
+            npc, items, texts = [], [], []
+            for o in self.objectives[q]:
+                t, oid = n(o["Type"]), n(o["ObjectID"])
+                desc = self.text("quest_objectives", n(o["ID"]), "Description", o["Description"])
+                if t in (0, 3):
+                    self.objective_slot[n(o["ID"])] = (q, len(npc))
+                    npc.append((self.our("creature_template", oid), n(o["Amount"]) or 1))
+                    texts.append(desc)
+                elif t == 2:
+                    self.objective_slot[n(o["ID"])] = (q, len(npc))
+                    npc.append((-self.our("gameobject_template", oid), n(o["Amount"]) or 1))
+                    texts.append(desc)
+                elif t == 1:
+                    items.append((self.item(oid), n(o["Amount"]) or 1))
+                elif t == 19:
+                    r = at[str(oid)]
+                    if oid in taken_at:
+                        sys.exit("area trigger %d is another modpak's" % oid)
+                    involved.append([oid, q])
+                    if oid not in {x["id"] for x in triggers}:
+                        triggers.append(dict(id=oid, map_id=n(r["ContinentID"]), x=float(r["Pos_0"]), y=float(r["Pos_1"]),
+                                             z=float(r["Pos_2"]), radius=float(r["Radius"]),
+                                             box_length=float(r["Box_length"]), box_width=float(r["Box_width"]),
+                                             box_height=float(r["Box_height"]), box_yaw=float(r["Box_yaw"])))
+            npc, items, texts = (npc + [(0, 0)] * 4)[:4], (items + [(0, 0)] * 6)[:6], (texts + [""] * 4)[:4]
+            nxt = n(s["RewardNextQuest"])
+            xp = min(n(s["RewardXPDifficulty"]), 7)
+            row = [q, 2, 80, 78, ex["zone"], n(s["QuestInfoID"]) if n(s["QuestInfoID"]) in self.stock_qinfo else 0,
+                   n(s["SuggestedGroupNum"]), 0, 0, 0, 0, nxt if nxt in self.quests else 0, xp, QUEST_MONEY[xp], 0,
+                   0, n(s["RewardSpell"]) if n(s["RewardSpell"]) in self.stock_spells else 0, 0, 0, self.item(s["StartItem"]),
+                   n(s["Flags"]) & 0xFFFFF, 0]
+            gear = lambda i: self.item(i) if self.item(i) and self.portable(n(i)) else 0
+            for i in range(1, 5):
+                row += [gear(s["RewardItem%d" % i]), n(s["RewardAmount%d" % i]) if gear(s["RewardItem%d" % i]) else 0]
+            for i in range(1, 5):
+                row += [self.item(s["ItemDrop%d" % i]), n(s["ItemDropQuantity%d" % i]) if self.item(s["ItemDrop%d" % i]) else 0]
+            for i in range(1, 7):
+                row += [gear(s["RewardChoiceItemID%d" % i]),
+                        n(s["RewardChoiceItemQuantity%d" % i]) if gear(s["RewardChoiceItemID%d" % i]) else 0]
+            row += [0, 0, 0, 0, 0, 0, 0]
+            for i in range(1, 6):
+                f = n(s["RewardFactionID%d" % i])
+                f = f if f in stock_factions else 0
+                row += [f, n(s["RewardFactionValue%d" % i]) if f else 0, n(s["RewardFactionOverride%d" % i]) if f else 0]
+            amounts = [n(o["Amount"]) or 1 for o in self.objectives[q]]
+            fix = lambda text: re.sub(r"\$(\d)oa", lambda m: str(amounts[int(m.group(1)) - 1])
+                                      if int(m.group(1)) <= len(amounts) else m.group(0), text or "")
+            row += [n(s["TimeAllowed"]), 0, 0] + [fix(self.text("quest_template", q, c, s[c])) for c in
+                                                  ("LogTitle", "LogDescription", "QuestDescription", "AreaDescription",
+                                                   "QuestCompletionLog")]
+            for e, c in npc:
+                row += [e, c]
+            for i, c in items:
+                row += [i, c]
+            row += [0] + texts + [0]
+            qt.append(row)
+            a = self.qaddon.get(q, {})
+            link = lambda k: n(a.get(k)) if abs(n(a.get(k))) in self.quests else 0
+            qa.append([q, n(a.get("MaxLevel")), n(a.get("AllowableClasses")) & rwp.CLASS_MASK, 0, ported_prev(q),
+                       link("NextQuestID"), n(a.get("ExclusiveGroup")), link("BreadcrumbForQuestId"), 0, 0, 0, 0, 0, 0, 0,
+                       0, n(a.get("ProvidedItemCount")), (n(a.get("SpecialFlags")) & 0xF) | (2 if any(
+                           n(o["Type"]) == 19 for o in self.objectives[q]) else 0)])
+            o = self.tdb_rows["quest_offer_reward"].get(q) or dekk_offer.get(q)
+            if o:
+                offer.append([q] + [self.emote(o["Emote%d" % i]) for i in range(1, 5)]
+                             + [n(o["EmoteDelay%d" % i]) for i in range(1, 5)] + [o["RewardText"] or "", 0])
+            r = self.tdb_rows["quest_request_items"].get(q) or dekk_req.get(q)
+            if r:
+                req.append([q, self.emote(r["EmoteOnComplete"]), self.emote(r["EmoteOnIncomplete"]),
+                            r["CompletionText"] or "", 0])
+            d = self.tdb_rows["quest_details"].get(q)
+            if d:
+                det.append([q] + [self.emote(d["Emote%d" % i]) for i in range(1, 5)]
+                           + [n(d["EmoteDelay%d" % i]) for i in range(1, 5)] + [0])
+            # who: the quest's team (retail's race mask) and retail's own conditions
+            races = n(s["AllowableRaces"])
+            team = ALLIANCE if races & HUMAN and not races & ORC else HORDE if races & ORC and not races & HUMAN else 0
+            retail = [r for r in self.x["conditions"] if n(r["SourceTypeOrReferenceId"]) == 19 and n(r["SourceEntry"]) == q]
+            rows = self.quest_safe(self.convert_conditions(retail, 19, 0, q, 0, "quest %d" % q))
+            groups = sorted({r[4] for r in rows}) or [0]
+            self.conditions += rows + ([[19, 0, q, 0, g, 6, 0, team, 0, 0, 0, 0, 0, "",
+                                         "quest %d: %s only" % (q, "Horde" if team == HORDE else "Alliance")]
+                                        for g in groups] if team else [])
+        cols = ("ID QuestType QuestLevel MinLevel QuestSortID QuestInfoID SuggestedGroupNum RequiredFactionId1 "
+                "RequiredFactionId2 RequiredFactionValue1 RequiredFactionValue2 RewardNextQuest RewardXPDifficulty "
+                "RewardMoney RewardMoneyDifficulty RewardDisplaySpell RewardSpell RewardHonor RewardKillHonor StartItem "
+                "Flags RequiredPlayerKills").split()
+        cols += sum((["RewardItem%d" % i, "RewardAmount%d" % i] for i in range(1, 5)), [])
+        cols += sum((["ItemDrop%d" % i, "ItemDropQuantity%d" % i] for i in range(1, 5)), [])
+        cols += sum((["RewardChoiceItemID%d" % i, "RewardChoiceItemQuantity%d" % i] for i in range(1, 7)), [])
+        cols += "POIContinent POIx POIy POIPriority RewardTitle RewardTalents RewardArenaPoints".split()
+        cols += sum((["RewardFactionID%d" % i, "RewardFactionValue%d" % i, "RewardFactionOverride%d" % i]
+                     for i in range(1, 6)), [])
+        cols += ("TimeAllowed AllowableRaces AllowableRaces_2 LogTitle LogDescription QuestDescription AreaDescription "
+                 "QuestCompletionLog").split()
+        cols += sum((["RequiredNpcOrGo%d" % i, "RequiredNpcOrGoCount%d" % i] for i in range(1, 5)), [])
+        cols += sum((["RequiredItemId%d" % i, "RequiredItemCount%d" % i] for i in range(1, 7)), [])
+        cols += ["Unknown0"] + ["ObjectiveText%d" % i for i in range(1, 5)] + ["VerifiedBuild"]
+        qs = in_list(self.quests)
+        self.write("30_quest_template", insert("quest_template", cols, qt, "DELETE FROM `quest_template` WHERE `ID` IN %s;" % qs,
+                                               "Retail's %s quests that work without scripts (texts from TrinityCore's TDB)"
+                                               % self.m["name"]))
+        self.write("31_quest_template_addon", insert(
+            "quest_template_addon", "ID MaxLevel AllowableClasses SourceSpellID PrevQuestID NextQuestID ExclusiveGroup "
+            "BreadcrumbForQuestId RewardMailTemplateID RewardMailDelay RequiredSkillID RequiredSkillPoints "
+            "RequiredMinRepFaction RequiredMaxRepFaction RequiredMinRepValue RequiredMaxRepValue ProvidedItemCount "
+            "SpecialFlags".split(), qa, "DELETE FROM `quest_template_addon` WHERE `ID` IN %s;" % qs))
+        self.write("32_quest_offer_reward", insert(
+            "quest_offer_reward", "ID Emote1 Emote2 Emote3 Emote4 EmoteDelay1 EmoteDelay2 EmoteDelay3 EmoteDelay4 "
+            "RewardText VerifiedBuild".split(), offer, "DELETE FROM `quest_offer_reward` WHERE `ID` IN %s;" % qs))
+        self.write("33_quest_request_items", insert(
+            "quest_request_items", "ID EmoteOnComplete EmoteOnIncomplete CompletionText VerifiedBuild".split(), req,
+            "DELETE FROM `quest_request_items` WHERE `ID` IN %s;" % qs))
+        self.write("34_quest_details", insert(
+            "quest_details", "ID Emote1 Emote2 Emote3 Emote4 EmoteDelay1 EmoteDelay2 EmoteDelay3 EmoteDelay4 "
+            "VerifiedBuild".split(), det, "DELETE FROM `quest_details` WHERE `ID` IN %s;" % qs))
+        self.write_poi(qs)
+        self.write("37_areatrigger_involvedrelation", insert(
+            "areatrigger_involvedrelation", "id quest".split(), involved,
+            "DELETE FROM `areatrigger_involvedrelation` WHERE `quest` IN %s;" % qs))
+        self.write_dbc("areatrigger", triggers, "Retail's area triggers of the quests' exploration objectives")
+        for k, (t, kind) in enumerate((("creature_queststarter", "creature_template"),
+                                       ("creature_questender", "creature_template"),
+                                       ("gameobject_queststarter", "gameobject_template"),
+                                       ("gameobject_questender", "gameobject_template"))):
+            have = self.S if kind == "creature_template" else self.keep_gos
+            rows = sorted({(self.our(kind, e), q) for q, es in self.rel[t].items() for e in es if e in have})
+            self.write("%d_%s" % (45 + k, t), insert(t, ["id", "quest"], [list(r) for r in rows],
+                                                    "DELETE FROM `%s` WHERE `quest` IN %s;" % (t, qs)))
+
+    def write_poi(self, qs):
+        ex = self.m["extras"]
+        slot = {}
+        for q, objs in self.objectives.items():
+            k_npc = k_item = 0
+            for o in objs:
+                if n(o["Type"]) in (0, 2, 3):
+                    slot[n(o["ID"])], k_npc = k_npc, k_npc + 1
+                elif n(o["Type"]) == 1:
+                    slot[n(o["ID"])], k_item = 4 + k_item, k_item + 1
+        poi, seen = [], set()
+        for r in sorted(self.tq.get("quest_poi", []), key=lambda r: (n(r["QuestID"]), n(r["Idx1"]), n(r["BlobIndex"]))):
+            q = n(r["QuestID"])
+            if q in self.quests and n(r["MapID"]) == self.a.map and (q, n(r["Idx1"])) not in seen:
+                idx = n(r["ObjectiveIndex"])
+                if idx >= 0:
+                    if n(r["QuestObjectiveID"]) not in slot:
+                        continue
+                    idx = slot[n(r["QuestObjectiveID"])]
+                seen.add((q, n(r["Idx1"])))
+                poi.append([q, n(r["Idx1"]), idx, self.a.map, ex["world_map_area"], 0, n(r["Priority"]), n(r["Flags"]), 0])
+        pts = [[n(r["QuestID"]), n(r["Idx1"]), n(r["Idx2"]), n(r["X"]), n(r["Y"]), 0] for r in self.tq.get("quest_poi_points", [])
+               if (n(r["QuestID"]), n(r["Idx1"])) in seen]
+        self.write("35_quest_poi", insert("quest_poi", "QuestID id ObjectiveIndex MapID WorldMapAreaId Floor Priority "
+                                          "Flags VerifiedBuild".split(), poi,
+                                          "DELETE FROM `quest_poi` WHERE `QuestID` IN %s;" % qs))
+        self.write("36_quest_poi_points", insert("quest_poi_points", "QuestID Idx1 Idx2 X Y VerifiedBuild".split(), pts,
+                                                 "DELETE FROM `quest_poi_points` WHERE `QuestID` IN %s;" % qs))
+
+    # ---- flight paths ---------------------------------------------------------------------------------------------
+    def prepare_taxi(self):
+        csvd = self.a.csv_dir
+        maps = self.m.get("maps", (self.a.map,))
+        retail = [r for r in table(csvd, "TaxiNodes").values() if n(r["ContinentID"]) in maps
+                  and (n(r["MountCreatureID_0"]) or n(r["MountCreatureID_1"]))]
+        used = dbc_ids("TaxiNodes") | taken("taxinodes", "id")
+        free = (i for i in range(1, TAXI_LIMIT) if i not in used)
+        self.taxi_nodes = {n(r["ID"]): (next(free), r) for r in sorted(retail, key=lambda r: n(r["ID"]))}
+        self.taxi_ok = bool(self.taxi_nodes)
+
+    def write_taxi(self):
+        if not self.taxi_nodes:
+            return
+        csvd = self.a.csv_dir
+        nodes = []
+        for rid, (i, r) in sorted(self.taxi_nodes.items()):
+            h, al = n(r["MountCreatureID_0"]), n(r["MountCreatureID_1"])
+            nodes.append(dict(id=i, map=n(r["ContinentID"]), x=round(float(r["Pos_0"]), 4), y=round(float(r["Pos_1"]), 4),
+                              z=round(float(r["Pos_2"]), 4), name_enus=r["Name_lang"], name_flags=16712190,
+                              mount_creature_id_1=HORDE_MOUNT if h else 0, mount_creature_id_2=ALLIANCE_MOUNT if al else 0))
+        used = dbc_ids("TaxiPath") | taken("taxipath", "id")
+        free = (i for i in range(1, 1 << 16) if i not in used)
+        paths, pid = [], {}
+        for r in sorted(table(csvd, "TaxiPath").values(), key=lambda r: n(r["ID"])):
+            a, b = n(r["FromTaxiNode"]), n(r["ToTaxiNode"])
+            if a in self.taxi_nodes and b in self.taxi_nodes:
+                pid[n(r["ID"])] = next(free)
+                paths.append(dict(id=pid[n(r["ID"])], from_taxi_node=self.taxi_nodes[a][0],
+                                  to_taxi_node=self.taxi_nodes[b][0], cost=n(r["Cost"])))
+        points = sorted((pid[n(r["PathID"])], n(r["NodeIndex"]), n(r["ContinentID"]), round(float(r["Loc_0"]), 4),
+                         round(float(r["Loc_1"]), 4), round(float(r["Loc_2"]), 4), n(r["Flags"]) & 0x3, n(r["Delay"]))
+                        for r in table(csvd, "TaxiPathNode").values() if n(r["PathID"]) in pid)
+        assert all(nd["id"] < TAXI_LIMIT for nd in nodes)
+        self.write_dbc("taxinodes", nodes, "Retail's taxi nodes of %s under free ids (the core's masks end at %d)"
+                       % (self.m["name"], TAXI_LIMIT))
+        self.write_dbc("taxipath", paths, "Retail's flight paths between them")
+        self.files[os.path.join("dbc", "[%s]_world_taxipathnode.sql" % self.a.tag)] = (
+            "-- The points of those paths (retail's). Generated by tools/races/legion_world_port.py.\n\n"
+            "DELETE FROM `taxipathnode` WHERE `path_id` IN %s;\n"
+            "SET @TaxiPathNodeID = (SELECT COALESCE(MAX(id), 0) FROM `taxipathnode`);\n"
+            "INSERT INTO `taxipathnode` (`id`, `path_id`, `node_index`, `map`, `x`, `y`, `z`, `flags`, `delay`, "
+            "`arrival_event_id`, `departure_event_id`) VALUES\n%s;\n" % (
+                in_list(p["id"] for p in paths),
+                ",\n".join("  (@TaxiPathNodeID := @TaxiPathNodeID + 1, %d, %d, %d, %s, %s, %s, %d, %d, 0, 0)" % q
+                           for q in points)))
