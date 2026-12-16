@@ -12,7 +12,7 @@
   composites retail's picture and logo)
 - `.tele` targets from TrinityCore's retail TDB (41), e.g. `.tele Dornogal`, `.tele IsleOfDorn`, `.tele TheRingingDeeps`,
   `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, lights, music, world map or minimap. The two maps aren't connected here: use `.tele`
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, music, world map or minimap. The two maps aren't connected here: use `.tele`
 - Creatures and objects from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle>
   <retail CSVs> modpaks/F-156_khaz-algar --map 2552 --tdb ""`, both maps in one run): 2,821 creature spawns of 457
   creatures and 946 props, chairs and mailboxes, all TDB has: the Isle of Dorn and Dornogal (2,778), and 43 creatures
@@ -25,6 +25,14 @@
   flight masters, equipment or creature loot; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
   no gathering nodes (TDB has none). TDB is incomplete: better than nothing until a fuller source turns up
 - Mage teleport and portal to Dornogal: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-156]_mage_*.sql`, `[F-156]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
+- Lights: retail's (`dbc/[F-156]_light*.sql` for the surface, `dbc/[F-156,UG]_light*.sql` for the underground), from
+  `tools/races/retail_map_port.py <csv> <stock dbc> <tiles> modpaks modpaks/F-156_khaz-algar --map 2552 --tag F-156
+  --directory KhazAlgar --name "Khaz Algar" --lights-only` and the same with `--map 2601 --tag F-156,UG --directory
+  KhazAlgarUnderground --name "Khaz Algar underground"`, `<csv>` holding wago.tools' Light, LightParams, LightData,
+  ZoneLight and ZoneLightPoint of 12.1.5.70961. Retail lights most of Khaz Algar by zone-light polygons, which 3.3.5a
+  lacks: each becomes a sphere around its polygon and height band (Hallowfall's ocean and fog wall, too big for one,
+  are left out), and the underground, which has no global light, gets the Ringing Deeps' lowest band as one (light
+  10013437), so its caves no longer show light 1's open night sky
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-156]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 
 ### Setup

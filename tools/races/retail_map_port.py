@@ -62,6 +62,38 @@ def pad(values, n):
     return tuple(values) + (0,) * (n - len(values))
 
 
+GLOBAL_LIGHT_BASE = 10000000  # WHE's own light ids: retail light id + this, never a retail id
+ZONE_LIGHT_MAX = 6000  # yards: a bigger zone (Hallowfall's ocean, its fog wall) would light the whole map as a sphere
+GLOBAL_ZONE_LIGHT = {2601: 13437}  # the underground's fallback: the Ringing Deeps' lowest band, not the biggest zone
+
+
+def zone_light_spheres(csv_dir):
+    """Retail's ZoneLight polygons (with ZoneLightPoint, wago.tools' CSVs, if in CSV_DIR) as 3.3.5a's light spheres:
+    {light id: (x, y, z, radius)} around each polygon, z the middle of its height band (within -2000..500 when the
+    band is open) and the radius reaching its top and bottom too. Retail ignores a zone light's own position, so without this those lights are 40-yard spheres
+    somewhere. Two zones on one light: the bigger polygon. Zones over ZONE_LIGHT_MAX
+    keep retail's sphere."""
+    if not os.path.exists(os.path.join(csv_dir, "ZoneLight.csv")):
+        return {}
+    points = {}
+    for p in sorted(rows(csv_dir, "ZoneLightPoint"), key=lambda p: int(p["PointOrder"])):
+        points.setdefault(int(p["ZoneLightID"]), []).append((float(p["Pos_0"]), float(p["Pos_1"])))
+    out = {}
+    for z in rows(csv_dir, "ZoneLight"):
+        pts = points.get(int(z["ID"]))
+        if not pts:
+            continue
+        cx, cy = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+        radius = max(math.hypot(p[0] - cx, p[1] - cy) for p in pts)
+        low, high = max(float(z["Zmin"]), -2000.0), min(float(z["Zmax"]), 500.0)
+        cz = (low + high) / 2
+        radius = math.hypot(radius, (high - low) / 2)  # 3.3.5a's lights are spheres: reach the band's top and bottom
+        lid = int(z["LightID"])
+        if ZONE_LIGHT_MAX >= radius > out.get(lid, (0, 0, 0, 0))[3]:
+            out[lid] = (cx, cy, cz, radius)
+    return out
+
+
 def adapt(csv_dir, name, map_id, directory):
     i = lambda v: int(float(v))
     if name == "Map":
@@ -76,11 +108,30 @@ def adapt(csv_dir, name, map_id, directory):
         return Table(out)
     if name == "Light":
         out = []
+        zones = zone_light_spheres(csv_dir)
         for r in rows(csv_dir, "Light"):
             x, y, z = (float(r[f"GameCoords_{k}"]) for k in range(3))
+            if i(r["ID"]) in zones:
+                x, y, z, radius = zones[i(r["ID"])]
+                r = dict(r, GameFalloffStart=radius * 0.85, GameFalloffEnd=radius * 1.15)
             pos = (0, 0, 0) if not (x or y or z) else (bits((17066.666 - y) * 36), bits(z * 36), bits((17066.666 - x) * 36))
             out.append((i(r["ID"]), i(r["ContinentID"])) + pos + (bits(float(r["GameFalloffStart"]) * 36),
                        bits(float(r["GameFalloffEnd"]) * 36)) + tuple(i(r[f"LightParamsID_{k}"]) for k in range(8)))
+        # a map lit only by zone lights (Khaz Algar's underground) has no global light, and outside every zone the
+        # client falls back to light 1's open sky: the biggest zone's light (or GLOBAL_ZONE_LIGHT's) also becomes the
+        # map's global light
+        biggest = {}
+        for lid, (*_, radius) in zones.items():
+            row = next((o for o in out if o[0] == lid), None)
+            if row and radius > biggest.get(row[1], (0, None))[0]:
+                biggest[row[1]] = (radius, row)
+        for cont, lid in GLOBAL_ZONE_LIGHT.items():
+            row = next((o for o in out if o[0] == lid), None)
+            if row:
+                biggest[cont] = (0, row)
+        for cont, (_, row) in biggest.items():
+            if not any(o[1] == cont and not any(o[2:5]) for o in out):
+                out.append((GLOBAL_LIGHT_BASE + row[0], cont, 0, 0, 0, 0, 0) + row[7:])
         return Table(out)
     if name == "LightParams":
         return Table([(i(r["ID"]), i(r["HighlightSky"]), i(r["LightSkyboxID"]), i(r["CloudTypeID"]), bits(r["Glow"]),
