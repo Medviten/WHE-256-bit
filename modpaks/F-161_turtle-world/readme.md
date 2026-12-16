@@ -16,7 +16,9 @@
 - The world map changes with the phase: Turtle's maps of the Eastern Kingdoms and Kalimdor and of the zones it redrew
   or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
   explored-area overlays
-- The aura lasts until cancelled (right-click) and is kept over logout. Give it with `.aura 14999017` (GMs) for now
+- The aura lasts until cancelled (right-click) and is kept over logout. The Magic Mirror (item 1619000, every
+  character gets one at login while they have none) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
+  `src/turtle_mirror.cpp`. GMs can still use `.aura 14999017`
 
 ### Requirements
 - F-010_patch-open-azeroth (the tiles replace its Eastern Kingdoms and Kalimdor tiles)
@@ -55,6 +57,7 @@ python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln,
 
 ### Ids
 - Phase bit 0x20000000 (the aura's misc value 0x20000001 keeps phase 1); spell 14999017 "Turtle World"
+- Magic Mirror: item, Item.dbc display and SpellIcon 1619000, spell 14999018 (Highborne Soul Mirror icon)
 - Maps 3161 `AzerothTurtle` and 3162 `KalimdorTurtle` (swap maps only, never entered); Turtle's maps keep their ids
 - Turtle's ids stay where nothing else uses them. Moved: 474 creature entries F-133/F-134 use (to 1610000 and up),
   89 items (1610000 and up), 50 creature loot ids (1615000 and up), 127 area ids F-010/F-153 use (16100 and up),
