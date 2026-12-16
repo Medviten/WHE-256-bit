@@ -1,7 +1,7 @@
 # mod-worgoblin-high-elf
 ## F-172_demon-hunter
 
-Work in progress: only the core patch so far. The class data (ChrClasses, spells, talents, items, server SQL) and the
+Work in progress: only the core and playerbots patches so far. The class data (ChrClasses, spells, talents, items, server SQL) and the
 client files come next, ported from a Korean Demon Hunter package.
 
 ### Features
@@ -19,6 +19,10 @@ combined-core.patch while F-172 is in the manifest.
   Death Knight: `HeroicCharactersPerRealm` (counted per class), `CharacterCreating.MinLevelForHeroicCharacter`,
   `StartHeroicPlayerMoney`
 - Retail's class colour (A330C9) in GM name tags, and the class name in `.pinfo`
+
+### Playerbots patch
+`patches/playerbots/demon-hunter.patch`: random bots are never created as Demon Hunters, since the bot AI has no
+strategies for the class yet. Applies with or without F-100_hero_class's playerbots patch before it.
 
 ### Considerations
 - Keep it after F-171_custom-class-support, the race modpaks and F-002_mod-arac in the manifest
