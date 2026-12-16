@@ -20,7 +20,7 @@ don't link it: D: is a USB disk enclosure, and reading the art through a link ma
 Without flags it only reports what is missing and what the listfile can't name. --no-doodads leaves out the M2 doodads
 (the tiles' MMDX and the WMOs' doodad sets), for terrain textures and WMOs only.
 """
-import argparse, glob, os, re, shutil, subprocess, sys, time, urllib.error
+import argparse, glob, os, re, shutil, subprocess, sys, time, http.client, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -175,7 +175,7 @@ def patient_get(url, tries=10):
                 raise
             print("network error (%s), retrying in 60 s" % e, flush=True)
             time.sleep(60)
-        except OSError as e:
+        except (OSError, http.client.HTTPException) as e:  # IncompleteRead is no OSError
             if n + 1 == tries:
                 raise
             print("network error (%s), retrying in 60 s" % e, flush=True)

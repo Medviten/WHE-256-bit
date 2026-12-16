@@ -3,6 +3,10 @@
 Cataclysm 4.3.4 compared tile by tile.
 
   python -I cata_phase_inventory.py OUT_DIR [--client DATA] [--cata DATA] [--stock-dbc DIR]
+  python -I cata_phase_inventory.py OUT_DIR --forever DIR --listfile CSV     # WoW Forever's tiles instead (F-173)
+
+--forever: a folder with azeroth/ and kalimdor/ split tiles (as wdt_fetch.py downloads them), compared in Cataclysm's
+place. Those tiles name textures and models by file id; --listfile (the community listfile) names them.
 
 Open Azeroth's EK and Kalimdor are stock WotLK tiles, Cataclysm's where WotLK had no terrain, and many tiles in
 between (WotLK's edited, or Cataclysm's edited back towards WotLK). The phase swaps every tile where Cataclysm's
@@ -64,6 +68,33 @@ class Source:
             return None
 
 
+class FolderSource:
+    """Split tiles in <dir>/<map>/<map>_x_y[_tex0|_obj0].adt, looked up by the same keys as Source."""
+
+    def __init__(self, root):
+        self.files = {}
+        for m in MAPS:
+            d = os.path.join(root, m.lower())
+            for n in os.listdir(d) if os.path.isdir(d) else ():
+                self.files[f"world\\maps\\{m.lower()}\\{n.lower()}"] = os.path.join(d, n)
+
+    tiles = Source.tiles
+
+    def read(self, key):
+        path = self.files.get(key)
+        return open(path, "rb").read() if path else None
+
+
+def load_listfile(path, wanted=None):
+    names = {}
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            fdid, _, name = line.rstrip("\n").partition(";")
+            if fdid.isdigit():
+                names[int(fdid)] = name.lower().replace("/", "\\")
+    return names
+
+
 def chunks(data):
     i = 0
     while i + 8 <= len(data):
@@ -76,8 +107,9 @@ def names(data, off, size):
     return {n.decode("latin1").lower().replace("/", "\\") for n in data[off:off + size].split(b"\0") if n}
 
 
-def parse(root, tex=None, obj=None):
-    """{'h': {(ix, iy): heights}, 'holes': set, 'liquid': set, 'tex': set, 'models': Counter}"""
+def parse(root, tex=None, obj=None, fdids=None):
+    """{'h': {(ix, iy): heights}, 'holes': set, 'liquid': set, 'tex': set, 'models': Counter}
+    fdids: listfile names for later tiles that name textures (MDID) and models (MDDF/MODF) by file id."""
     out = {"h": {}, "holes": set(), "liquid": set(), "tex": set(), "models": collections.Counter()}
     mmdx, mwmo, mddf, modf = [], [], 0, 0
 
@@ -90,12 +122,18 @@ def parse(root, tex=None, obj=None):
                 mwmo.extend(n.decode("latin1").lower() for n in data[off:off + size].split(b"\0") if n)
             elif tag == b"MDDF":
                 ids = [struct.unpack_from("<I", data, off + 36 * k)[0] for k in range(size // 36)]
-                out["models"].update(mmdx[k] for k in ids if k < len(mmdx))
+                out["models"].update(by_id(ids, mmdx))
                 mddf += size // 36
             elif tag == b"MODF":
                 ids = [struct.unpack_from("<I", data, off + 64 * k)[0] for k in range(size // 64)]
-                out["models"].update(mwmo[k] for k in ids if k < len(mwmo))
+                out["models"].update(by_id(ids, mwmo))
                 modf += size // 64
+
+    def by_id(ids, table):
+        if table or fdids is None:
+            return [table[k] for k in ids if k < len(table)]
+        # shortcut: a .mdx/.m2 name and its retail file id are the same model only if the listfile spells it alike
+        return [re.sub(r"\.mdx$", ".m2", fdids.get(k, f"fdid {k}")) for k in ids]
 
     for tag, off, size in chunks(root):
         if tag == b"MCNK":
@@ -122,6 +160,9 @@ def parse(root, tex=None, obj=None):
         for tag, off, size in chunks(tex):
             if tag == b"MTEX":
                 out["tex"] = names(tex, off, size)
+            elif tag == b"MDID" and fdids is not None and not out["tex"]:
+                ids = struct.unpack_from(f"<{size // 4}I", tex, off)
+                out["tex"] = {re.sub(r"_s\.blp$", ".blp", fdids.get(i, f"fdid {i}")) for i in ids}
     objects(obj if obj is not None else root)
     return out
 
@@ -162,6 +203,8 @@ def main():
     p.add_argument("--client", default=r"C:\Users\Medviten\Desktop\WowSquished-256-bit\Data")
     p.add_argument("--cata", default=r"D:\Downloads\Torrents\World of Warcraft - Cataclysm 4.3.4 (15595)\Data")
     p.add_argument("--stock-dbc", default=os.path.join(HERE, "..", "..", "..", "References", "original-client-dbc"))
+    p.add_argument("--forever", help="WoW Forever's split tiles (azeroth/, kalimdor/) in Cataclysm's place")
+    p.add_argument("--listfile", help="community listfile, for --forever's file ids")
     p.add_argument("--cata-dbc", default=os.path.join(HERE, "..", "..", "..", "References", "Cataclysm", "Cataclysm_data",
                                                       "dbc"), help="for the names of Cataclysm's areas")
     a = p.parse_args()
@@ -169,7 +212,10 @@ def main():
 
     stock = Source([os.path.join(a.client, "patch-3.mpq")])
     oa = Source([os.path.join(a.client, "patch-OA-maps.MPQ")])
-    cata = Source([os.path.join(a.cata, "world.MPQ"), os.path.join(a.cata, "world2.MPQ")])
+    if a.forever:
+        cata, fdids = FolderSource(a.forever), load_listfile(a.listfile)
+    else:
+        cata, fdids = Source([os.path.join(a.cata, "world.MPQ"), os.path.join(a.cata, "world2.MPQ")]), None
     st, ot, ct = stock.tiles(), oa.tiles(), cata.tiles()
     print(f"tiles: stock {len(st)}, OA {len(ot)}, Cataclysm {len(ct)}")
 
@@ -196,7 +242,7 @@ def main():
             base = ct[key][:-4]
             c_root = cata.read(ct[key])
             if c_root:
-                c = parse(c_root, cata.read(base + "_tex0.adt") or b"", cata.read(base + "_obj0.adt") or b"")
+                c = parse(c_root, cata.read(base + "_tex0.adt") or b"", cata.read(base + "_obj0.adt") or b"", fdids)
         row["zone"] = zone(area_of(s_root or o_root or b""))
         if s and o:
             d = compare(s, o)

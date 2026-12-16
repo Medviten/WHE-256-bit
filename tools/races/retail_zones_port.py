@@ -71,8 +71,10 @@ def main():
             if area not in retail:
                 sys.exit(f"area {area} isn't in {a.areatable_csv}")
             while area and area not in ids:
-                if area in elsewhere and area not in stock.rows:
-                    theirs.add(area)  # retail reuses ids: F-168's Siren Isle zone 10416 was Draenor's (F-145)
+                if area in elsewhere:
+                    # retail reuses ids: F-168's Siren Isle zone 10416 was Draenor's (F-145); stock's own areas stay
+                    # stock's (F-173's Forever tiles over the stock continents)
+                    theirs.add(area)
                     break
                 ids.add(area)
                 maps[area] = map_id
