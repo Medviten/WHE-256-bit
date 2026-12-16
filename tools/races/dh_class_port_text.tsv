@@ -1,0 +1,180 @@
+# F-172 Demon Hunter: English text for the koKR package's strings (tools/races/dh_class_port.py).
+# name: Korean spell/skill name -> English. text: Korean description template, numbers as # -> English, same # order.
+name	칼날 춤	Blade Dance
+name	이단 도약	Double Jump
+name	활강	Glide
+name	영웅 날개	Demon Wings
+name	영웅 공중제비	Somersault
+name	안광	Eye Beam
+name	탈태	Metamorphosis
+name	악마의 이빨	Demon's Bite
+name	영웅 칼날 숨 고르기	Blade Respite
+name	혼돈의 일격	Chaos Strike
+name	지옥 돌진	Fel Rush
+name	영웅 지옥 돌진	Fel Rush
+name	지옥칼	Felblade
+name	사냥	The Hunt
+name	영웅 사냥 돌진	The Hunt
+name	영웅 지옥칼	Felblade
+name	제물의 오라	Immolation Aura
+name	지옥 분출	Fel Eruption
+name	정수 파괴	Essence Break
+name	혼돈의 회오리	Chaos Nova
+name	전투 검 투척	Throw Glaive
+name	흐릿함	Blur
+name	복수의 퇴각	Vengeful Retreat
+name	감금	Imprison
+name	황천걸음	Netherwalk
+name	악령 시야	Spectral Sight
+name	악마사냥꾼	Demon Hunter
+name	악마의 식욕	Demonic Appetite
+name	영혼 찢기	Soul Rending
+name	불타는 증오	Burning Hatred
+name	격노의 시선	Furious Gaze
+name	악마	Demonic
+name	진정한 악마	True Demon
+name	지옥 화상	Fel Burn
+name	출혈	Bleed
+name	전투 민첩성	Combat Agility
+name	무력화하는 전투 검	Crippling Glaive
+name	춤추는 그림자	Dancing Shadows
+name	끈질긴 연격	Relentless Onslaught
+name	지옥 칼날 춤	Fel Blade Dance
+name	기회주의자	Opportunist
+name	준비 완료	Prepared
+name	치명적인 기세	Deadly Momentum
+name	기세	Momentum
+name	복수의 굴레	Shackles of Vengeance
+name	풀려난 혼돈	Unbound Chaos
+name	필사적인 본능	Desperate Instincts
+name	지옥 주입 칼날	Fel-Infused Blades
+name	선제공격	Preemptive Strike
+name	포식자의 본능	Predator's Instinct
+name	파멸의 흔적	Trail of Ruin
+name	일리다리 정확성	Illidari Precision
+name	날카로운 이빨	Sharp Fangs
+name	혼돈의 존재	Chaos Presence
+name	혼돈의 탄막	Chaos Barrage
+name	눈먼 분노	Blind Fury
+name	악마의 흉포함	Demonic Ferocity
+name	내면의 악마	Inner Demon
+name	혼돈의 쪼개기	Chaos Cleave
+name	증오의 순환	Cycle of Hatred
+name	악마 베기	Demon Slash
+name	혼돈의 대가	Master of Chaos
+name	쌍수 전문화	Dual Wield Specialization
+name	전투 검 질풍	Glaive Tempest
+name	무기 숙련	Weapon Expertise
+name	톱날 칼날	Serrated Blades
+name	선혈	Fresh Blood
+name	칼날 방어	Blade Ward
+name	집중된 일격	Focused Strikes
+name	피 흘리기	Bloodlet
+name	회전하는 강철	Spinning Steel
+name	불타는 상처	Burning Wounds
+name	전투 검의 대가	Master of the Glaive
+name	채울 수 없는 굶주림	Insatiable Hunger
+name	약자 사냥	Prey on the Weak
+name	일리다리의 신속함	Illidari Swiftness
+name	예리한 칼날	Keen Blades
+name	지옥의 반사신경	Fel Reflexes
+name	지옥노래	Felsong
+name	불길한 부름	Ominous Call
+name	억제되지 않은 분노	Unrestrained Fury
+text	#미터 안의 모든 적을 칼날로 베어 무기 공격력의 $s1%에 $s3을 더한 피해를 입힙니다.	Slashes all enemies within # yards for $s1% weapon damage plus $s3.
+text	공중에서 한 번 더 뛰어오르며 날개를 펼칩니다.	Leap into the air once more and spread your wings.
+text	날개를 펴고 앞으로 미끄러지듯 천천히 내려옵니다. 땅에 닿으면 끝납니다.	Spread your wings and glide slowly forward. Ends when you land.
+text	활강 중입니다.	Gliding.
+text	날개를 펼쳤습니다.	Wings spread.
+text	눈에서 지옥 광선을 내뿜어 #초 동안 전방 원뿔 안의 모든 적에게 #초마다 #의 암흑 피해를 입힙니다. 피해는 전투력에 비례해 증가합니다.	Blasts a fel beam from your eyes for # sec, hitting all enemies in a cone in front of you every # sec for # Shadow damage. Damage increases with attack power.
+text	악마로 변신하며 도약해 내려찍습니다. 착지하는 순간 #초 동안 악마의 모습으로 변해 가속이 #% 증가합니다.	Transform into a demon and leap, slamming down. On landing you take demon form for # sec, increasing haste by #%.
+text	악마의 모습입니다.	Demon form.
+text	적을 베어 무기 공격력의 $s1%에 $s3을 더한 피해를 입히고 기력을 $s2 회복합니다.	Slashes an enemy for $s1% weapon damage plus $s3 and restores $s2 Energy.
+text	두 칼날로 적을 베어 무기 공격력의 $s1%에 $s2을 더한 피해를 입힙니다.	Slashes an enemy with both blades for $s1% weapon damage plus $s2.
+text	앞으로 빠르게 돌진하며 앞쪽 #미터 안의 적에게 $s2의 혼돈 피해를 입힙니다. 피해는 전투력에 비례해 증가합니다.	Rush forward, dealing $s2 Chaos damage to enemies within # yards in front of you. Damage increases with attack power.
+text	#미터 안의 적에게 돌진하여 무기 공격력의 $s2%에 $s3을 더한 피해를 입히고 기력을 # 회복합니다.	Charge an enemy within # yards, dealing $s2% weapon damage plus $s3 and restoring # Energy.
+text	#초 동안 힘을 모은 뒤 #미터 안의 적에게 날아들어 무기 공격력의 #%만큼 혼돈 피해를 입힙니다.	Gather your power for # sec, then fly at an enemy within # yards, dealing #% weapon damage as Chaos damage.
+text	#초 동안 몸을 불태워 #미터 안의 모든 적에게 #초마다 $90981s1의 혼돈 피해를 입힙니다. 시전할 때 기력을 # 얻습니다.	Engulf yourself in flames for # sec, burning all enemies within # yards every # sec for $90981s1 Chaos damage. Generates # Energy when cast.
+text	#초마다 주위의 적에게 혼돈 피해를 입힙니다.	Deals Chaos damage to nearby enemies every # sec.
+text	적을 지옥 불길로 강타해 $s2의 혼돈 피해를 입히고 #초 동안 기절시킵니다. 피해는 전투력에 비례해 증가합니다.	Strikes an enemy with fel fire, dealing $s2 Chaos damage and stunning it for # sec. Damage increases with attack power.
+text	기절했습니다.	Stunned.
+text	적을 베어 무기 공격력의 $s1%에 $s2을 더한 피해를 입히고, #초 동안 자신의 혼돈의 일격과 칼날 춤에 $s3% 더 큰 피해를 받게 합니다.	Slashes an enemy for $s1% weapon damage plus $s2, and for # sec it takes $s3% more damage from your Chaos Strike and Blade Dance.
+text	당신의 혼돈의 일격과 칼날 춤에 받는 피해가 증가합니다.	Takes more damage from your Chaos Strike and Blade Dance.
+text	혼돈의 힘을 터뜨려 #미터 안의 모든 적에게 $s2의 혼돈 피해를 입히고 #초 동안 기절시킵니다.	Unleash chaos, dealing $s2 Chaos damage to all enemies within # yards and stunning them for # sec.
+text	전투 검을 던져 무기 공격력의 $s1%에 $s2을 더한 피해를 입힙니다. 전투 검은 근처의 적 #명에게 튕깁니다.	Throws a glaive for $s1% weapon damage plus $s2. The glaive bounces to # nearby enemies.
+text	#초 동안 회피율이 $s1% 증가하고 받는 피해가 #% 감소합니다.	For # sec, increases your dodge chance by $s1% and reduces damage taken by #%.
+text	회피율이 증가하고 받는 피해가 감소합니다.	Dodge chance increased and damage taken reduced.
+text	뒤로 도약하며 모든 이동 속도 감소 효과를 없애고 기력을 # 얻습니다.	Leap backward, removing all movement slowing effects and gaining # Energy.
+text	악마, 야수, 인간형 적을 #초 동안 무력화합니다. 피해를 입으면 풀려납니다.	Incapacitates a demon, beast or humanoid for # sec. Damage breaks the effect.
+text	무력화되었습니다.	Incapacitated.
+text	#초 동안 모든 피해에 면역이 되고 이동 속도가 #% 증가하지만 공격할 수 없습니다.	For # sec you are immune to all damage and move #% faster, but cannot attack.
+text	피해 면역. 공격할 수 없습니다.	Immune to damage. Cannot attack.
+text	#초 동안 은신하거나 투명한 적을 #미터까지 볼 수 있습니다.	For # sec, lets you see stealthed and invisible enemies up to # yards away.
+text	은신한 적을 볼 수 있습니다.	Can see stealthed enemies.
+text	기력을 얻습니다.	Gaining Energy.
+text	공격 속도가 증가합니다.	Attack speed increased.
+text	가속, 치명타, 적중이 증가합니다.	Haste, critical strike and hit increased.
+text	전투력과 피해가 증가합니다.	Attack power and damage increased.
+text	받는 피해가 증가하고 방어도가 감소합니다.	Damage taken increased and armor reduced.
+text	출혈로 피해를 입습니다.	Bleeding.
+text	이동 속도가 감소합니다.	Movement speed reduced.
+text	받는 주문 피해가 감소합니다.	Spell damage taken reduced.
+text	주는 피해가 증가합니다.	Damage dealt increased.
+text	다음 혼돈의 일격의 치명타율이 증가합니다.	Your next Chaos Strike has an increased critical strike chance.
+text	이동 속도가 감소하고 혼돈 피해를 입습니다.	Movement speed reduced and taking Chaos damage.
+text	가속이 증가합니다.	Haste increased.
+text	다음 지옥 돌진의 피해가 증가합니다.	Your next Fel Rush deals increased damage.
+text	받는 치유 효과가 감소합니다.	Healing received reduced.
+text	근접 공격과 주문의 적중률이 #% 증가합니다.	Increases your chance to hit with melee attacks and spells by #%.
+text	악마의 이빨의 피해가 #% 증가하고 기력을 # 더 회복합니다.	Increases the damage of Demon's Bite by #% and it restores # more Energy.
+text	근접 공격과 주문의 치명타율이 #% 증가합니다.	Increases your critical strike chance with melee attacks and spells by #%.
+text	혼돈의 일격이 적중하면 #% 확률로 생명력을 #% 회복하고 기력을 # 얻습니다. 이 효과는 #초에 한 번만 발생합니다.	Your Chaos Strike hits have a #% chance to restore #% of your health and grant # Energy. This effect cannot occur more than once every # sec.
+text	혼돈의 일격의 치명타 피해가 #% 증가합니다.	Increases the critical strike damage of Chaos Strike by #%.
+text	근접 공격이 적중하면 전투력의 #%만큼 생명력을 회복합니다. #초에 한 번만 발생합니다.	Your melee hits heal you for #% of your attack power. This effect cannot occur more than once every # sec.
+text	혼돈의 일격과 지옥칼이 #초에 걸쳐 기력을 # 회복시킵니다.	Chaos Strike and Felblade restore Energy over # sec, # in total.
+text	안광의 지속시간이 #초 증가합니다.	Increases the duration of Eye Beam by # sec.
+text	안광이 적에게 피해를 입히면 #초 동안 공격 속도가 #% 증가합니다. 이 효과는 #초에 한 번만 발생합니다.	When Eye Beam damages an enemy, for # sec your attack speed is increased by #%. This effect cannot occur more than once every # sec.
+text	전투력이 #% 증가하고 받는 마법 피해가 #% 감소합니다.	Increases your attack power by #% and reduces magic damage taken by #%.
+text	탈태의 재사용 대기시간이 #초 감소합니다.	Reduces the cooldown of Metamorphosis by # sec.
+text	안광을 사용하면 #초 동안 악마의 모습으로 변합니다.	Eye Beam turns you into a demon for # sec.
+text	혼돈의 일격이 근처의 적 #명을 추가로 공격해 #%의 피해를 입히고, 기력 소모량이 # 감소합니다.	Chaos Strike also hits # additional nearby enemies for #% damage, and its Energy cost is reduced by #.
+text	안광의 재사용 대기시간이 #초 감소합니다.	Reduces the cooldown of Eye Beam by # sec.
+text	악마의 이빨이 근처의 적 #명을 추가로 공격하고 피해가 #% 증가합니다.	Demon's Bite also hits # additional nearby enemies, and its damage is increased by #%.
+text	혼돈과 화염 피해가 #% 증가합니다.	Increases Chaos and Fire damage dealt by #%.
+text	탈태의 지속시간이 #초 증가합니다(#초). 탈태하면 #초 동안 가속 #%, 치명타율 #%, 적중률 #%, 전투력 #%, 주는 피해 #%가 증가하고 몸이 #% 커집니다.	Increases the duration of Metamorphosis by # sec (# sec). When you transform, for # sec your haste is increased by #%, critical strike chance by #%, hit chance by #%, attack power by #% and damage dealt by #%, and you grow #% larger.
+text	보조장비 무기의 피해가 #% 증가합니다.	Increases the damage of your off-hand weapon by #%.
+text	공격 속도가 #% 증가합니다.	Increases your attack speed by #%.
+text	숙련도가 # 증가합니다.	Increases your expertise by #.
+text	물리 공격의 치명타 피해가 #% 증가합니다.	Increases the critical strike damage of your physical attacks by #%.
+text	칼날 춤의 피해가 #% 증가합니다.	Increases the damage of Blade Dance by #%.
+text	무기 막기 확률이 #% 증가하고 체력이 #% 증가합니다.	Increases your parry chance by #% and your Stamina by #%.
+text	혼돈의 일격, 지옥칼, 사냥의 피해가 #% 증가합니다.	Increases the damage of Chaos Strike, Felblade and The Hunt by #%.
+text	전투 검 투척이 적에게 #초 동안 출혈을 일으킵니다. 출혈 피해는 전투력에 비례합니다.	Throw Glaive makes the target bleed for # sec. Bleed damage scales with attack power.
+text	자동 공격이 적중하면 #% 확률로 기력을 # 얻습니다.	Your auto attacks have a #% chance to grant # Energy.
+text	전투 검 투척이 #% 확률로 적에게 지옥 화상을 겁니다.	Throw Glaive has a #% chance to apply Fel Burn to the target.
+text	칼날 춤이 적중한 적에게 지옥 화상을 겁니다. 지옥 화상: 받는 피해 #% 증가, 방어도 #% 감소, 최대 #번 중첩, #초.	Blade Dance applies Fel Burn to the enemies it hits. Fel Burn: damage taken increased by #%, armor reduced by #%, stacks up to # times, lasts # sec.
+text	전투 검 투척의 재사용 대기시간이 #초 감소하고, 적중한 적의 이동 속도를 #초 동안 #% 감소시킵니다.	Reduces the cooldown of Throw Glaive by # sec, and for # sec enemies it hits are slowed by #%.
+text	칼날 춤을 사용하면 #초 동안 받는 주문 피해가 #% 감소합니다.	For # sec after you use Blade Dance, spell damage taken is reduced by #%.
+text	민첩성이 #% 증가합니다.	Increases your Agility by #%.
+text	칼날 춤이 치명타로 적중하면 기력을 # 얻습니다. 한 번 사용할 때 한 번만 발생합니다.	Blade Dance critical strikes grant # Energy. This effect can occur only once per use.
+text	주는 피해가 #% 증가합니다.	Increases damage dealt by #%.
+text	칼날 춤이 지옥 화상에 걸린 적에게 적중하면 지옥 화상을 터뜨려 #의 혼돈 피해를 입히고 지옥 화상을 없앱니다. 피해는 전투력에 비례합니다.	When Blade Dance hits an enemy afflicted by Fel Burn, the Fel Burn detonates for # Chaos damage and is removed. Damage scales with attack power.
+text	이동 속도가 #% 증가하고 지옥 돌진의 피해가 #% 증가합니다. 다른 이동 속도 증가 효과와 중첩되지 않습니다.	Increases your movement speed by #% and the damage of Fel Rush by #%. Does not stack with other movement speed increases.
+text	지옥칼과 사냥의 피해가 #% 증가하고 재사용 대기시간이 #초 감소합니다.	Increases the damage of Felblade and The Hunt by #% and reduces their cooldowns by # sec.
+text	지옥 돌진이나 지옥칼이 적중하면 #초 동안 주는 피해가 #% 증가합니다.	When Fel Rush or Felblade hits, for # sec your damage dealt is increased by #%.
+text	회피율이 #% 증가하고 자신에게 걸린 이동 불가와 이동 속도 감소 효과의 지속시간이 #% 감소합니다.	Increases your dodge chance by #% and reduces the duration of root and movement slowing effects on you by #%.
+text	복수의 퇴각을 사용하면 다음 혼돈의 일격의 치명타율이 #% 증가합니다.	Vengeful Retreat increases the critical strike chance of your next Chaos Strike by #%.
+text	경험치나 명예를 주는 적을 처치하면 기력을 # 얻습니다.	Killing an enemy that yields experience or honor grants # Energy.
+text	감금의 재사용 대기시간이 #초 감소합니다.	Reduces the cooldown of Imprison by # sec.
+text	지옥 돌진이 적중한 적은 #초 동안 이동 속도가 #% 감소하고 매초 혼돈 피해를 입습니다. 자신은 #초 동안 가속이 #% 증가합니다.	For # sec, enemies hit by Fel Rush are slowed by #% and take Chaos damage every second. For # sec, your haste is increased by #%.
+text	복수의 퇴각이 #미터 안의 적에게 무기 공격력의 #%만큼 피해를 입히고 #초 동안 이동 속도를 #% 감소시킵니다.	Vengeful Retreat hits enemies within # yards for #% weapon damage and, for # sec, slows them by #%.
+text	지옥칼이나 칼날 춤을 사용하면 다음 지옥 돌진의 피해가 #% 증가합니다.	Felblade and Blade Dance increase the damage of your next Fel Rush by #%.
+text	피해를 받으면 #% 확률로 #초 동안 흐릿함 효과를 얻습니다. 이 효과는 #초에 한 번만 발생합니다.	When you take damage, you have a #% chance to gain Blur for # sec. This effect cannot occur more than once every # sec.
+text	지옥 돌진의 재사용 대기시간이 #초 감소하고, 적중하면 기력을 # 얻습니다.	Reduces the cooldown of Fel Rush by # sec, and its hits grant # Energy.
+text	지옥 돌진, 지옥칼, 사냥이 적중하면 #% 확률로 기력을 # 얻고 적이 받는 치유 효과를 #초 동안 #% 감소시킵니다.	Fel Rush, Felblade and The Hunt hits have a #% chance to grant # Energy and, for # sec, reduce healing received by the target by #%.
+text	지옥 돌진, 지옥칼, 복수의 퇴각, 사냥을 사용하면 #초 동안 주는 피해가 #% 증가합니다.	Fel Rush, Felblade, Vengeful Retreat and The Hunt increase your damage dealt for # sec, by #%.
+text	최대 기력이 # 증가합니다.	Increases your maximum Energy by #.
+name	파멸	Demon Hunter
+name	안광의 길	Path of the Gaze
+name	칼날의 길	Path of the Blade
+name	사냥꾼의 길	Path of the Hunter

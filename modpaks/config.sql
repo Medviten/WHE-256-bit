@@ -4,6 +4,8 @@ SET @ActionbarMacro                                          =       64;
 SET @ActionbarItem                                           =      128;
 
 -- Spell IDs
+-- 14999100-14999499 are F-172_demon-hunter's (tools/races/dh_class_port.py writes them), as are SkillLine 9001-9003,
+-- SkillLineAbility 52001+, SkillRaceClassInfo 1300+, Talent 2300-2360, TalentTab 412-414 and creature guids 17200001+
 SET @SellAutoShot                                            =       75;
 SET @SpellHeroicStrike1                                      =       78;
 SET @SpellFireball1                                          =      133;
@@ -2288,6 +2290,7 @@ SET @GilneasPaladinTrainerCreatureID                           =    @NextCreatur
 SET @GilneasShamanTrainerCreatureID                            =    @NextCreatureID := @NextCreatureID +1; -- 55317; F-130 with F-029
 SET @KezanPaladinTrainerCreatureID                             =    @NextCreatureID := @NextCreatureID +1; -- 55318; F-013 with F-029
 SET @KezanDruidTrainerCreatureID                               =    @NextCreatureID := @NextCreatureID +1; -- 55319; F-013 with F-029
+SET @DemonHunterTrainerCreatureID                            =    @NextCreatureID := @NextCreatureID +1; -- F-172
 
 -- Mount Items
 SET @MechagonMechanostriderItem                                =   174067; -- BfA ID

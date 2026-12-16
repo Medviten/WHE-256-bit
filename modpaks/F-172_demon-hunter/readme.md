@@ -1,14 +1,33 @@
 # mod-worgoblin-high-elf
 ## F-172_demon-hunter
 
-Work in progress: only the core and playerbots patches so far. The class data (ChrClasses, spells, talents, items, server SQL) and the
-client files come next, ported from a Korean Demon Hunter package.
+Work in progress: the core and playerbots patches and the class data are in; the client files (icons, spell effects
+and sounds, the character creation button) are not yet. Ported from a Korean Demon Hunter package
+(`References/DemonHunter-koKR`) by `tools/races/dh_class_port.py`.
 
 ### Features
 - The Demon Hunter as a playable class with retail's class id, 12
 - A hero class like the Death Knight: it starts at a higher level (`StartDemonHunterPlayerLevel`, 55 for now) and follows
   the Death Knight's character creation rules
 - Night Elves, Blood Elves and the other elf races can be Demon Hunters; with F-002_mod-arac, every race
+
+- Starts at level 55 on Shattrath's Terrace of Light, whatever the race (`variables.sql` holds the spot)
+- Three talent trees (Path of the Gaze, Path of the Blade, Path of the Hunter) of 61 talents, and 19 abilities with ranks
+  up to level 80 from Demon Hunter trainers: at the start, and next to the rogue trainers of Darnassus and Silvermoon
+- Energy as its resource, the Rogue's spell family, leather and one-handed weapons, dual wield
+
+### Data
+`tools/races/dh_class_port.py` writes the `[F-172]_` files of `dbc/` other than charbaseinfo, charstartoutfit and
+game_tables, `sql/db-world/base/[F-172]_demon_hunter_spells.sql` and `spell-ids.txt` (package spell to spell here).
+Regenerate them with it rather than editing them. English text is in `tools/races/dh_class_port_text.tsv`.
+- Abilities recreating a retail one take its retail spell id at their first rank (Demon's Bite 162243, Fel Rush 195072,
+  Eye Beam 198013, ...). Later ranks, talents and triggered spells take WHE ids 14999100-14999499
+- Class skill line: retail's 1848. Talent tree skill lines 9001-9003, SkillLineAbility 52001+, SkillRaceClassInfo 1300+,
+  talents and tabs keep the package's ids (2300-2360, 412-414); icons are retail FileDataIDs
+- The game tables get class 12 rows copied from the Rogue's
+- Left out: the package's replacement Night Elf models and its AnimationData renames (342-372, poses for
+  Metamorphosis, glide and double jump), the Illidari Visage morph, the level 80 warglaives and its character-database
+  triggers (replaced by `playercreateinfo_skills` / `playercreateinfo_spell_custom`)
 
 ### Core patch
 `patches/core/demon-hunter.patch` needs F-171_custom-class-support's patch before it. build-patch.sh includes it in
@@ -23,6 +42,11 @@ combined-core.patch while F-172 is in the manifest.
 ### Playerbots patch
 `patches/playerbots/demon-hunter.patch`: random bots are never created as Demon Hunters, since the bot AI has no
 strategies for the class yet. Applies with or without F-100_hero_class's playerbots patch before it.
+
+### Known Issues
+- Untested in game. The client files aren't shipped yet, so icons, effects and the creation screen's class button are
+  missing
+- The trainers in Darnassus and Silvermoon stand a few yards from the rogue trainer, unchecked for walls
 
 ### Considerations
 - Keep it after F-171_custom-class-support, the race modpaks and F-002_mod-arac in the manifest
