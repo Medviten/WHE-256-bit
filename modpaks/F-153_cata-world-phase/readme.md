@@ -17,6 +17,8 @@
 - The aura lasts until cancelled (right-click) and is kept over logout. The Cataclysm Mirror (item 1539000, 1 gold
   from Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in
   combat, scripted in WHE's `src/magic_mirror.cpp`. GMs can still use `.aura 153001`
+- Turtle World and Cataclysm World exclude each other: a mirror that turns its world on removes the other's aura
+  (together, Cataclysm's tiles would win where both have one, a patchwork with Turtle's)
 
 ### Requirements
 - F-010_patch-open-azeroth (the tiles replace its Eastern Kingdoms and Kalimdor tiles)
