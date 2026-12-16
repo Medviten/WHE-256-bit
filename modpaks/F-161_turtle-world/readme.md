@@ -16,8 +16,8 @@
 - The world map changes with the phase: Turtle's maps of the Eastern Kingdoms and Kalimdor and of the zones it redrew
   or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
   explored-area overlays
-- The aura lasts until cancelled (right-click) and is kept over logout. The Magic Mirror (item 1619000, every
-  character gets one at login while they have none) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
+- The aura lasts until cancelled (right-click) and is kept over logout. The Magic Mirror (item 1619000, 1 gold from
+  Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
   `src/turtle_mirror.cpp`. GMs can still use `.aura 14999017`
 
 ### Requirements
