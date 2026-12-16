@@ -12,8 +12,22 @@
   - levels: 80
   - No scripts, quests, gossip, vendor wares or gathering nodes. NPCs in retail's dressed (HD) looks show as a stock
     NPC of their race
+- Zones (`dbc/[F-168]_areatable.sql`, flyable): the areas the island's tiles name that no other modpak has, the sea
+  around it (16108 The Great Sea) and its subzones, made by `tools/races/retail_zones_port.py <AreaTable CSV>
+  ../References/original-client-dbc <the 25 tiles as on map 2552> modpaks modpaks/F-168_siren-isle --map 2552
+  --tag F-168 --name "Siren Isle"`. Retail reuses ids: the zone 10416 Siren Isle is F-145's (Draenor's tiles name it
+  too) and 15539 Ghoststone Diggings F-147's; the subzones hang on 10416. Without these rows the island had no zone
+  and couldn't be flown over
+- Zone map: retail's UiMap 2369 (`dbc/[F-168]_SirenIsle_worldmaparea.sql`, art scaled from 3840 x 2560; retail has no
+  explored-area overlays for it): `tools/models/retail_map_art.py <csv dir> 2369 SirenIsle
+  <WHE-common>/patch-KhazAlgar.MPQ`, then `tools/models/retail_map_overlays.py <csv dir> modpaks/F-168_siren-isle
+  <WHE-common>/patch-KhazAlgar.MPQ --uimap 2369 --map 2552 --name SirenIsle --tag F-168 --version 12.1.5.70961
+  --retail-map 2127 --shift 0 -6`
+- Minimap: retail's `world/minimaps/abandonedmines` tiles (`tools/models/mop_minimaps.py` with `--source
+  abandonedmines`), renamed six rows north into Khaz Algar's `Textures/Minimap/KhazAlgar` in WHE-common's
+  patch-KhazAlgar.MPQ (replacing its open-sea tiles there)
 
 ### Setup
 - Client: the tiles are in WHE-common's `patch-KhazAlgar.MPQ` (with Khaz Algar's WDT and WDL listing them), the
-  creatures' and objects' models too
+  creatures' and objects' models, the zone map and the minimap too
 - Needs F-156 (map 2552) and the server's map 2552 files with the island's tiles

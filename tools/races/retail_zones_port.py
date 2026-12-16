@@ -18,7 +18,9 @@ As run (from the WHE-256-bit root, the tiles unpacked with tools/models/mpq_unpa
 --also MAP=ADT_DIR (repeatable): another map whose areas go into the same file (a modpak with two maps).
 --wmo WMOAREATABLE_CSV [--source FOLDER_OR_MPQ ...]: also the areas retail's WMOAreaTable gives the rooms of the WMOs
   the tiles place (Legion Dalaran 7502 floats over sea chunks, so no chunk names it); as retail_wmoarea_port.py, which
-  then fills those rows' areas. Areas stock or another modpak already has are left to them.
+  then fills those rows' areas. Areas stock or another modpak already has are left to them, the chunks' too (retail
+  reuses ids: Siren Isle's zone 10416 is F-145's, from Draenor's tiles), with this file's subzones hung on them.
+F-168 (Siren Isle, moved onto Khaz Algar): its 25 tiles as they are on map 2552, --map 2552 --tag F-168 --name "Siren Isle"
 
 Writes MODPAK/dbc/[TAG]_areatable.sql: every area the tiles' chunks name, and the zones above them, keeping retail's
 ids (the tiles name them; retail's ids are unique across expansions, so they don't clash with the other retail ports).
@@ -62,12 +64,16 @@ def main():
     wmo_rows = list(csv.DictReader(open(a.wmo, encoding="utf-8"))) if a.wmo else []
     stock_wmos = {r[1] for r in Dbc(os.path.join(a.stock_dbc, "WMOAreaTable.dbc")).records} if a.wmo else set()
     ids, maps, n_wmo = set(), {}, 0
+    theirs = set()  # areas the tiles name that another modpak already has: left to it, subzones still hang on them
     tiles = [(a.map, a.adt_dir)] + [(int(m), d) for m, d in (x.split("=", 1) for x in a.also)]
     for map_id, adt_dir in tiles:
         for area in {c[0] for c in chunks(adt_dir)} - {0}:
             if area not in retail:
                 sys.exit(f"area {area} isn't in {a.areatable_csv}")
             while area and area not in ids:
+                if area in elsewhere and area not in stock.rows:
+                    theirs.add(area)  # retail reuses ids: F-168's Siren Isle zone 10416 was Draenor's (F-145)
+                    break
                 ids.add(area)
                 maps[area] = map_id
                 area = parent(area) if parent(area) in retail else 0
@@ -89,7 +95,7 @@ def main():
         print(f"areas {other} are on other maps in retail; kept on the map whose tiles name them")
 
     def zone(i):
-        while parent(i) in ids:
+        while parent(i) in ids or parent(i) in theirs:
             i = parent(i)
         return i
 
@@ -118,7 +124,8 @@ def main():
     os.makedirs(os.path.join(a.modpak, "dbc"), exist_ok=True)
     with open(os.path.join(a.modpak, "dbc", f"{TAG}_areatable.sql"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(HEADER + f"-- {a.name} (map {', '.join(str(m) for m in sorted(set(maps.values())))}): retail's areas, as the tiles name them\n" + "\n".join(out))
-    print(f"{a.name}: {len(ids)} areas ({n_wmo} from WMOs), {sum(zone(i) == i for i in ids)} zones")
+    print(f"{a.name}: {len(ids)} areas ({n_wmo} from WMOs), {sum(zone(i) == i for i in ids)} zones"
+          + (f"; left to other modpaks: {sorted(theirs)}" if theirs else ""))
 
 
 if __name__ == "__main__":
