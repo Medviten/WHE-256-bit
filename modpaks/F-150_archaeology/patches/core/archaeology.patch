@@ -1183,10 +1183,7 @@ index 004a5a4..e26cf4a 100644
  #include "AreaDefines.h"
  #include "ArenaSpectator.h"
  #include "ArenaTeam.h"
-@@ -164,6 +165,8 @@ Player::Player(WorldSession* session): Unit(), m_mover(this), _cinematicMgr(*thi
-     m_objectType |= TYPEMASK_PLAYER;
-     m_objectTypeId = TYPEID_PLAYER;
- 
+@@ -167,3 +167,5 @@
 +    m_archaeology = std::make_unique<Archaeology>(this); // Custom: WHE F-150 Archaeology
 +
      m_valuesCount = PLAYER_END;
@@ -1263,14 +1260,10 @@ diff --git a/src/server/game/Entities/Player/Player.h b/src/server/game/Entities
 index cc1f42b..98bd888 100644
 --- a/src/server/game/Entities/Player/Player.h
 +++ b/src/server/game/Entities/Player/Player.h
-@@ -52,6 +52,7 @@ struct VendorItem;
- 
- class AchievementMgr;
- class ReputationMgr;
+@@ -55,2 +55,3 @@
 +class Archaeology; // Custom: WHE F-150
  class Channel;
  class CharacterCreateInfo;
- class Creature;
 @@ -891,6 +892,10 @@ enum PlayerLoginQueryIndex
      PLAYER_LOGIN_QUERY_LOAD_OFFLINE_ACHIEVEMENTS_UPDATES = 38,
      PLAYER_LOGIN_QUERY_LOAD_RETAIL_LOOK                  = 39,
@@ -1282,19 +1275,11 @@ index cc1f42b..98bd888 100644
      MAX_PLAYER_LOGIN_QUERY
  };
  
-@@ -1404,6 +1409,7 @@ public:
- 
-     CinematicMgr& GetCinematicMgr() { return _cinematicMgr; }
-     CinematicMgr const& GetCinematicMgr() const { return _cinematicMgr; }
+@@ -1407,2 +1407,3 @@
 +    Archaeology& GetArchaeology() { return *m_archaeology; } // Custom: WHE F-150 Archaeology
  
      void UpdateEnchantTime(uint32 time);
-     void UpdateSoulboundTradeItems();
-@@ -3016,6 +3022,7 @@ private:
-     Item* _LoadItem(CharacterDatabaseTransaction trans, uint32 zoneId, uint32 timeDiff, Field* fields);
- 
-     CinematicMgr _cinematicMgr;
+@@ -3019,2 +3019,3 @@
 +    std::unique_ptr<Archaeology> m_archaeology; // Custom: WHE F-150 Archaeology
  
      typedef GuidSet RefundableItemsSet;
-     RefundableItemsSet m_refundableItems;

@@ -2,10 +2,7 @@ diff --git a/src/server/apps/worldserver/worldserver.conf.dist b/src/server/apps
 index 13e6b72c0..b858d8e9c 100644
 --- a/src/server/apps/worldserver/worldserver.conf.dist
 +++ b/src/server/apps/worldserver/worldserver.conf.dist
-@@ -1444,6 +1444,33 @@ DontCacheRandomMovementPaths = 0
- 
- GoblinStartZone.Enable = 0
- 
+@@ -1426,5 +1426,19 @@
 +#
 +#    GilneasStartZone.Enable
 +#        Description: Core support for the Gilneas (Worgen) start zone (WHE modpak F-130): its
@@ -20,89 +17,50 @@ index 13e6b72c0..b858d8e9c 100644
 +
 +GilneasStartZone.Enable = 0
 +
-+#
-+#    WanderingIsleStartZone.Enable
-+#        Description: Core support for the Wandering Isle (Pandaren) start zone (WHE modpak F-134):
-+#                     new Pandaren characters (except Death Knights) start on the Wandering Isle
-+#                     (map 860) by Master Shang Xi, bound there, with "Much to Learn". The island's
-+#                     phases are phase_definitions, so enabling it also enables everything
-+#                     GoblinStartZone.Enable does and requires that table (from F-134, F-130 or
-+#                     F-013). Needs F-134's server map files for map 860.
-+#        Default:     0 - (Disabled, stock behaviour)
-+#                     1 - (Enabled)
-+
-+WanderingIsleStartZone.Enable = 0
-+
  #
  ###################################################################################################
  
+ ###################################################################################################
+ # WEATHER
 diff --git a/src/server/game/World/World.cpp b/src/server/game/World/World.cpp
 index e6c9b35d7..2b379d9be 100644
 --- a/src/server/game/World/World.cpp
 +++ b/src/server/game/World/World.cpp
-@@ -194,6 +194,15 @@ void World::LoadConfigSettings(bool reload)
- 
-     _worldConfig.Initialize(reload);
- 
+@@ -197,2 +197,7 @@
 +    // F-130: the Gilneas start zone runs on the core support GoblinStartZone.Enable switches on (zone phasing,
 +    // phase conditions, vehicle bars, quest/movie SmartAI events...), so enabling it enables that too
 +    if (getBoolConfig(CONFIG_GILNEAS_START_ZONE))
 +        setBoolConfig(CONFIG_GOBLIN_START_ZONE, true);
 +
-+    // Custom: F-134, the same for the Wandering Isle (its phases are phase_definitions)
-+    if (getBoolConfig(CONFIG_WANDERING_ISLE_START_ZONE))
-+        setBoolConfig(CONFIG_GOBLIN_START_ZONE, true);
-+
      for (uint8 i = 0; i < MAX_MOVE_TYPE; ++i)
          playerBaseMoveSpeed[i] = baseMoveSpeed[i] * getRate(RATE_MOVESPEED_PLAYER);
- 
 diff --git a/src/server/game/World/WorldConfig.cpp b/src/server/game/World/WorldConfig.cpp
 index d04535264..20e3e0a38 100644
 --- a/src/server/game/World/WorldConfig.cpp
 +++ b/src/server/game/World/WorldConfig.cpp
-@@ -305,6 +305,8 @@ void WorldConfig::BuildConfigCache()
-     SetConfigValue<bool>(CONFIG_OBJECT_QUEST_MARKERS, "Visibility.ObjectQuestMarkers", true);
- 
-     SetConfigValue<bool>(CONFIG_GOBLIN_START_ZONE, "GoblinStartZone.Enable", false);
+@@ -302,2 +302,3 @@
 +    SetConfigValue<bool>(CONFIG_GILNEAS_START_ZONE, "GilneasStartZone.Enable", false);
-+    SetConfigValue<bool>(CONFIG_WANDERING_ISLE_START_ZONE, "WanderingIsleStartZone.Enable", false); // Custom: F-134
  
      SetConfigValue<uint32>(CONFIG_MAIL_DELIVERY_DELAY, "MailDeliveryDelay", HOUR);
-     SetConfigValue<bool>(CONFIG_MAIL_PUSH_INBOX_ON_DELIVERY, "Mail.PushInboxOnDelivery", false);
 diff --git a/src/server/game/World/WorldConfig.h b/src/server/game/World/WorldConfig.h
 index d95144194..54dc72a42 100644
 --- a/src/server/game/World/WorldConfig.h
 +++ b/src/server/game/World/WorldConfig.h
-@@ -144,6 +144,8 @@ enum ServerConfigs
-     CONFIG_LOW_LEVEL_REGEN_BOOST,
-     CONFIG_OBJECT_QUEST_MARKERS,
-     CONFIG_GOBLIN_START_ZONE, // F-013 Zeppelin goblin start zone core support
+@@ -142,2 +142,3 @@
 +    CONFIG_GILNEAS_START_ZONE, // F-130 Gilneas (Worgen) start zone; turns CONFIG_GOBLIN_START_ZONE's support on too
-+    CONFIG_WANDERING_ISLE_START_ZONE, // Custom: F-134 Wandering Isle (Pandaren) start; turns CONFIG_GOBLIN_START_ZONE's support on too
      CONFIG_STRICT_NAMES_RESERVED,
      CONFIG_STRICT_NAMES_PROFANITY,
-     CONFIG_CHAT_FILTER_WHISPER,
 diff --git a/src/server/scripts/Custom/custom_script_loader.cpp b/src/server/scripts/Custom/custom_script_loader.cpp
 index b7b61e254..9cf4c4014 100644
 --- a/src/server/scripts/Custom/custom_script_loader.cpp
 +++ b/src/server/scripts/Custom/custom_script_loader.cpp
-@@ -19,6 +19,9 @@
- // void MyExampleScript()
- void AddSC_zeppelin_goblin_start();
- void AddSC_zeppelin_goblin_creatures();
+@@ -20,3 +20,4 @@
 +void AddSC_gilneas_start(); // Custom: F-130 Gilneas start zone
-+void AddSC_wandering_isle_start(); // Custom: F-134 Wandering Isle start
-+void AddSC_wandering_isle(); // Custom: F-134 Wandering Isle scripts
  
  // The name of this function should match:
  // void Add${NameOfDirectory}Scripts()
-@@ -27,4 +30,7 @@ void AddCustomScripts()
-     // MyExampleScript()
-     AddSC_zeppelin_goblin_start();
-     AddSC_zeppelin_goblin_creatures();
+@@ -26,1 +26,2 @@
 +    AddSC_gilneas_start();
-+    AddSC_wandering_isle_start();
-+    AddSC_wandering_isle();
  }
 diff --git a/src/server/scripts/Custom/gilneas_start.cpp b/src/server/scripts/Custom/gilneas_start.cpp
 new file mode 100644

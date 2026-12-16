@@ -2,10 +2,7 @@ diff --git a/src/server/apps/worldserver/worldserver.conf.dist b/src/server/apps
 index 1051edcee..b858d8e9c 100644
 --- a/src/server/apps/worldserver/worldserver.conf.dist
 +++ b/src/server/apps/worldserver/worldserver.conf.dist
-@@ -1458,6 +1458,19 @@ GoblinStartZone.Enable = 0
- 
- GilneasStartZone.Enable = 0
- 
+@@ -1426,5 +1426,18 @@
 +#
 +#    WanderingIsleStartZone.Enable
 +#        Description: Core support for the Wandering Isle (Pandaren) start zone (WHE modpak F-134):
@@ -22,6 +19,8 @@ index 1051edcee..b858d8e9c 100644
  #
  ###################################################################################################
  
+ ###################################################################################################
+ # WEATHER
 diff --git a/src/server/game/Maps/PhaseMgr.cpp b/src/server/game/Maps/PhaseMgr.cpp
 --- a/src/server/game/Maps/PhaseMgr.cpp
 +++ b/src/server/game/Maps/PhaseMgr.cpp
@@ -95,58 +94,40 @@ diff --git a/src/server/game/World/World.cpp b/src/server/game/World/World.cpp
 index 59945d768..2b379d9be 100644
 --- a/src/server/game/World/World.cpp
 +++ b/src/server/game/World/World.cpp
-@@ -199,6 +199,10 @@ void World::LoadConfigSettings(bool reload)
-     if (getBoolConfig(CONFIG_GILNEAS_START_ZONE))
-         setBoolConfig(CONFIG_GOBLIN_START_ZONE, true);
- 
+@@ -197,2 +197,6 @@
 +    // Custom: F-134, the same for the Wandering Isle (its phases are phase_definitions)
 +    if (getBoolConfig(CONFIG_WANDERING_ISLE_START_ZONE))
 +        setBoolConfig(CONFIG_GOBLIN_START_ZONE, true);
 +
      for (uint8 i = 0; i < MAX_MOVE_TYPE; ++i)
          playerBaseMoveSpeed[i] = baseMoveSpeed[i] * getRate(RATE_MOVESPEED_PLAYER);
- 
 diff --git a/src/server/game/World/WorldConfig.cpp b/src/server/game/World/WorldConfig.cpp
 index a61f964f3..20e3e0a38 100644
 --- a/src/server/game/World/WorldConfig.cpp
 +++ b/src/server/game/World/WorldConfig.cpp
-@@ -306,6 +306,7 @@ void WorldConfig::BuildConfigCache()
- 
-     SetConfigValue<bool>(CONFIG_GOBLIN_START_ZONE, "GoblinStartZone.Enable", false);
-     SetConfigValue<bool>(CONFIG_GILNEAS_START_ZONE, "GilneasStartZone.Enable", false);
+@@ -302,2 +302,3 @@
 +    SetConfigValue<bool>(CONFIG_WANDERING_ISLE_START_ZONE, "WanderingIsleStartZone.Enable", false); // Custom: F-134
  
      SetConfigValue<uint32>(CONFIG_MAIL_DELIVERY_DELAY, "MailDeliveryDelay", HOUR);
-     SetConfigValue<bool>(CONFIG_MAIL_PUSH_INBOX_ON_DELIVERY, "Mail.PushInboxOnDelivery", false);
 diff --git a/src/server/game/World/WorldConfig.h b/src/server/game/World/WorldConfig.h
 index d4ea315d6..54dc72a42 100644
 --- a/src/server/game/World/WorldConfig.h
 +++ b/src/server/game/World/WorldConfig.h
-@@ -145,6 +145,7 @@ enum ServerConfigs
-     CONFIG_OBJECT_QUEST_MARKERS,
-     CONFIG_GOBLIN_START_ZONE, // F-013 Zeppelin goblin start zone core support
-     CONFIG_GILNEAS_START_ZONE, // F-130 Gilneas (Worgen) start zone; turns CONFIG_GOBLIN_START_ZONE's support on too
+@@ -142,2 +142,3 @@
 +    CONFIG_WANDERING_ISLE_START_ZONE, // Custom: F-134 Wandering Isle (Pandaren) start; turns CONFIG_GOBLIN_START_ZONE's support on too
      CONFIG_STRICT_NAMES_RESERVED,
      CONFIG_STRICT_NAMES_PROFANITY,
-     CONFIG_CHAT_FILTER_WHISPER,
 diff --git a/src/server/scripts/Custom/custom_script_loader.cpp b/src/server/scripts/Custom/custom_script_loader.cpp
 index 6b8bf1bb2..9cf4c4014 100644
 --- a/src/server/scripts/Custom/custom_script_loader.cpp
 +++ b/src/server/scripts/Custom/custom_script_loader.cpp
-@@ -20,6 +20,8 @@
- void AddSC_zeppelin_goblin_start();
- void AddSC_zeppelin_goblin_creatures();
- void AddSC_gilneas_start(); // Custom: F-130 Gilneas start zone
+@@ -20,3 +20,5 @@
 +void AddSC_wandering_isle_start(); // Custom: F-134 Wandering Isle start
 +void AddSC_wandering_isle(); // Custom: F-134 Wandering Isle scripts
  
  // The name of this function should match:
  // void Add${NameOfDirectory}Scripts()
-@@ -29,4 +31,6 @@ void AddCustomScripts()
-     AddSC_zeppelin_goblin_start();
-     AddSC_zeppelin_goblin_creatures();
-     AddSC_gilneas_start();
+@@ -26,1 +26,3 @@
 +    AddSC_wandering_isle_start();
 +    AddSC_wandering_isle();
  }

@@ -2,10 +2,7 @@ diff --git a/src/server/apps/worldserver/worldserver.conf.dist b/src/server/apps
 index f118bbd9f..38215c3dd 100644
 --- a/src/server/apps/worldserver/worldserver.conf.dist
 +++ b/src/server/apps/worldserver/worldserver.conf.dist
-@@ -1471,6 +1471,20 @@ GilneasStartZone.Enable = 0
- 
- WanderingIsleStartZone.Enable = 0
- 
+@@ -1426,5 +1426,19 @@
 +#
 +#    ExilesReachStartZone.Enable
 +#        Description: Exile's Reach ship start (WHE modpak F-137). F-137 itself moves the start of the
@@ -23,47 +20,35 @@ index f118bbd9f..38215c3dd 100644
  #
  ###################################################################################################
  
+ ###################################################################################################
+ # WEATHER
 diff --git a/src/server/game/World/WorldConfig.cpp b/src/server/game/World/WorldConfig.cpp
 index 82d7e5b09..d4842b8a6 100644
 --- a/src/server/game/World/WorldConfig.cpp
 +++ b/src/server/game/World/WorldConfig.cpp
-@@ -307,6 +307,7 @@ void WorldConfig::BuildConfigCache()
-     SetConfigValue<bool>(CONFIG_GOBLIN_START_ZONE, "GoblinStartZone.Enable", false);
-     SetConfigValue<bool>(CONFIG_GILNEAS_START_ZONE, "GilneasStartZone.Enable", false);
-     SetConfigValue<bool>(CONFIG_WANDERING_ISLE_START_ZONE, "WanderingIsleStartZone.Enable", false); // Custom: F-134
+@@ -302,2 +302,3 @@
 +    SetConfigValue<bool>(CONFIG_EXILES_REACH_START_ZONE, "ExilesReachStartZone.Enable", false); // Custom: F-137
  
      SetConfigValue<uint32>(CONFIG_MAIL_DELIVERY_DELAY, "MailDeliveryDelay", HOUR);
-     SetConfigValue<bool>(CONFIG_MAIL_PUSH_INBOX_ON_DELIVERY, "Mail.PushInboxOnDelivery", false);
 diff --git a/src/server/game/World/WorldConfig.h b/src/server/game/World/WorldConfig.h
 index 8d8e93034..512a9891b 100644
 --- a/src/server/game/World/WorldConfig.h
 +++ b/src/server/game/World/WorldConfig.h
-@@ -147,6 +147,7 @@ enum ServerConfigs
-     CONFIG_GOBLIN_START_ZONE, // F-013 Zeppelin goblin start zone core support
-     CONFIG_GILNEAS_START_ZONE, // F-130 Gilneas (Worgen) start zone; turns CONFIG_GOBLIN_START_ZONE's support on too
-     CONFIG_WANDERING_ISLE_START_ZONE, // Custom: F-134 Wandering Isle (Pandaren) start; turns CONFIG_GOBLIN_START_ZONE's support on too
+@@ -142,2 +142,3 @@
 +    CONFIG_EXILES_REACH_START_ZONE, // Custom: F-137 Exile's Reach start: new characters board their faction's ship
      CONFIG_STRICT_NAMES_RESERVED,
      CONFIG_STRICT_NAMES_PROFANITY,
-     CONFIG_CHAT_FILTER_WHISPER,
 diff --git a/src/server/scripts/Custom/custom_script_loader.cpp b/src/server/scripts/Custom/custom_script_loader.cpp
 index 9cf4c4014..643ddb966 100644
 --- a/src/server/scripts/Custom/custom_script_loader.cpp
 +++ b/src/server/scripts/Custom/custom_script_loader.cpp
-@@ -22,6 +22,8 @@ void AddSC_zeppelin_goblin_creatures();
- void AddSC_gilneas_start(); // Custom: F-130 Gilneas start zone
- void AddSC_wandering_isle_start(); // Custom: F-134 Wandering Isle start
- void AddSC_wandering_isle(); // Custom: F-134 Wandering Isle scripts
+@@ -20,3 +20,5 @@
 +void AddSC_exiles_reach_start(); // Custom: F-137 Exile's Reach start
 +void AddSC_exiles_reach(); // Custom: F-137 Exile's Reach scripts
  
  // The name of this function should match:
  // void Add${NameOfDirectory}Scripts()
-@@ -33,4 +35,6 @@ void AddCustomScripts()
-     AddSC_gilneas_start();
-     AddSC_wandering_isle_start();
-     AddSC_wandering_isle();
+@@ -26,1 +26,3 @@
 +    AddSC_exiles_reach_start();
 +    AddSC_exiles_reach();
  }
