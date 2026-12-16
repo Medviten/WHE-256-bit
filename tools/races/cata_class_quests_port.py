@@ -68,6 +68,7 @@ SECOND_TOWNS = {"Goldshire": (0, -9460, 40), "Kharanos": (0, -5600, -500), "Razo
                 "Bloodhoof Village": (1, -2300, -370), "Brill": (0, 2260, 270), "Falconwing Square": (530, 9500, -6800)}
 STOCK_TARGETS = {16971}                          # Injured Draenei: stock, spawned in Ammen Vale already
 CREDIT = 44175                                   # Spell Practice Credit: the dummies' KillCredit
+CATA_WORLD_AURA = 153001                         # F-153's Cataclysm world phase: practice targets show there too
 
 # Cataclysm class quest bit -> class id
 CLASS_BITS = {1: 1, 2: 2, 4: 3, 8: 4, 16: 5, 64: 7, 128: 8, 256: 9, 1024: 11}
@@ -259,12 +260,36 @@ class Port(G.Port):
             cond.append([19, 0, q, 0, 0, 4, 0, AREAS[area][3], 0, 0, 0, 0, 0, "", "%s only" % area])
             cond.append([19, 0, q, 0, 0, 6, 0, team, 0, 0, 0, 0, 0, "", "%s only" % ("Alliance" if team == 469
                                                                                      else "Horde")])
+        # the practice targets (dummies, wounded NPCs) show only to players on one of their area's quests that needs
+        # them, or in F-153's Cataclysm world (its aura): object visibility conditions, one ElseGroup per way
+        tmpl = {r["entry"]: r for r in self.t["creature_template"]}
+        vis, unused = [], []
+        for s in sorted(self.t["creature"], key=lambda r: r["guid"]):
+            t = tmpl.get(s["id"], {})
+            ids = {s["id"], t.get("KillCredit1"), t.get("KillCredit2")} - {0, None}
+            qs = sorted(q["Id"] for q in self.t["quest_template"] if self.t["quest_area"].get(q["Id"]) == s["area"]
+                        and any(q["RequiredNpcOrGo%d" % i] in ids for i in range(1, 5)))
+            if not qs:
+                if s["id"] not in SECOND_TOWN_TRAINERS:
+                    unused.append(s["id"])
+                continue
+            g = self.cguid[s["guid"]]
+            vis += [[30, 0, s["id"], g, n, 9, 0, q, 0, 0, 0, 0, 0, "", "%s practice target: on quest %d"
+                     % (s["area"], q)] for n, q in enumerate(qs)]
+            vis.append([30, 0, s["id"], g, len(qs), 1, 0, CATA_WORLD_AURA, 0, 0, 0, 0, 0, "",
+                        "%s practice target: in the Cataclysm world" % s["area"]])
+        if unused:
+            print("practice spawns no quest needs (left visible):", sorted(set(unused)))
+        cols = ("SourceTypeOrReferenceId SourceGroup SourceEntry SourceId ElseGroup ConditionTypeOrReference "
+                "ConditionTarget ConditionValue1 ConditionValue2 ConditionValue3 NegativeCondition ErrorType ErrorTextId "
+                "ScriptName Comment").split()
         self.write("70_conditions", G.insert(
-            "conditions", "SourceTypeOrReferenceId SourceGroup SourceEntry SourceId ElseGroup ConditionTypeOrReference "
-            "ConditionTarget ConditionValue1 ConditionValue2 ConditionValue3 NegativeCondition ErrorType ErrorTextId "
-            "ScriptName Comment".split(), cond,
+            "conditions", cols, cond,
             "DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 19 AND `SourceEntry` IN %s;"
-            % G.in_list(self.quests)))
+            % G.in_list(self.quests))
+            + G.insert("conditions", cols, vis,
+                       "DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 30 AND `SourceGroup` = 0 AND "
+                       "`SourceId` BETWEEN %d AND %d;" % (CREATURE_GUID, CREATURE_GUID + 9999)))
         self.write("80_valley_druid_trainer",
                    "-- Zen'tabra (Echo Isles' troll druid trainer) stands where F-029 puts the tauren Gart Mistrunner "
                    "in the Valley of Trials,\n-- with the Horde druid trainer list and stock's Earth Mother gossip.\n"
