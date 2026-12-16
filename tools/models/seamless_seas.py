@@ -71,6 +71,12 @@ LATE = (1469, 1718, 2175, 860, 2991, 10001)   # the Maelstrom (2026-12-10), the 
 FILL = {1469: (2000, (800.0, 800.0, 430.0, -100.0))}
 EK_LIGHT = 1         # EK's map-wide light (stock Light.dbc): the open-sea frames light like EK's sea
 TAG = "F-164"
+# Maps stacked over the same tiles, joined where both have the same building: (map, to map, x/y box on map, z range
+# on map going to the other, z range on the other going back, shift to the other). Khaz Algar's Coreway
+# (11ea_earthen_corridor01.wmo, tile 36_27) is on the surface 2552 at z 154.91 and on the underground 2601 at
+# 1286.24, x/y 0.34/0.82 off: down past surface -350 is underground 781, up past underground 881 is surface -250, so
+# the 100 yards between can't bounce a player back.
+STACKED = [(2552, 2601, (2217.0, 2573.0, -2621.0, -2179.0), (-776.0, -350.0), (881.0, 1402.0), (0.34, 0.82, 1131.33))]
 
 
 def load(atlas_path, land_path):
@@ -471,21 +477,25 @@ def build(a, atlas, tiles):
     rows = []
     for (m, x, y), (to, mode, dx, dy) in sorted(rules.items()):
         rect = ", ".join("%.2f" % v for v in rule_rect(rules, terrain, m, x, y))
-        rows.append("(%d, %d, %d, %d, %d, %s, %.3f, %.3f)" % (m, x, y, to, mode, rect, dx, dy))
+        rows.append("(%d, %d, %d, %d, %d, %s, %.3f, %.3f, %s, %s, 0)" % (m, x, y, to, mode, rect, dx, dy, -1e9, 1e9))
+    rows += stacked_rows()
     sqld = os.path.join(a.modpak, "sql", "db-world", "base")
     os.makedirs(sqld, exist_ok=True)
     open(os.path.join(sqld, "[%s]_seamless_ocean.sql" % TAG), "w", newline="\n").write(
         HEADER + "-- mod-seamless-ocean: the handoff rules (a player on `map` inside the tile's rect goes to `to_map` at "
-        "their position + (dx, dy); mode 1 adopt, 0 stream) and the sea maps (no deep-water fatigue)\n"
-        "CREATE TABLE IF NOT EXISTS `seamless_ocean_boundary` (\n"
+        "their position + (dx, dy, dz) when between min_z and max_z; mode 1 adopt, 0 stream) and the sea maps (no "
+        "deep-water fatigue). Recreated: the height columns came later\n"
+        "DROP TABLE IF EXISTS `seamless_ocean_boundary`;\n"
+        "CREATE TABLE `seamless_ocean_boundary` (\n"
         "  `map` INT UNSIGNED NOT NULL, `tile_x` TINYINT UNSIGNED NOT NULL, `tile_y` TINYINT UNSIGNED NOT NULL,\n"
         "  `to_map` INT UNSIGNED NOT NULL, `mode` TINYINT UNSIGNED NOT NULL,\n"
         "  `min_x` FLOAT NOT NULL, `max_x` FLOAT NOT NULL, `min_y` FLOAT NOT NULL, `max_y` FLOAT NOT NULL,\n"
         "  `dx` FLOAT NOT NULL, `dy` FLOAT NOT NULL,\n"
-        "  PRIMARY KEY (`map`, `tile_x`, `tile_y`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\n"
+        "  `min_z` FLOAT NOT NULL DEFAULT -1e9, `max_z` FLOAT NOT NULL DEFAULT 1e9, `dz` FLOAT NOT NULL DEFAULT 0,\n"
+        "  PRIMARY KEY (`map`, `tile_x`, `tile_y`, `min_z`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\n"
         "DELETE FROM `seamless_ocean_boundary`;\n"
         "INSERT INTO `seamless_ocean_boundary` (`map`, `tile_x`, `tile_y`, `to_map`, `mode`, `min_x`, `max_x`, "
-        "`min_y`, `max_y`, `dx`, `dy`) VALUES\n%s;\n\n"
+        "`min_y`, `max_y`, `dx`, `dy`, `min_z`, `max_z`, `dz`) VALUES\n%s;\n\n"
         "CREATE TABLE IF NOT EXISTS `seamless_ocean_sea` (`map` INT UNSIGNED NOT NULL, PRIMARY KEY (`map`)) "
         "ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;\nDELETE FROM `seamless_ocean_sea`;\n"
         "INSERT INTO `seamless_ocean_sea` (`map`) VALUES %s;\n\n"
@@ -541,6 +551,19 @@ def write_world_map_transforms(out, frames, atlas):
                                 c, dx, dy, 0))
     write(os.path.join(out, "DBFilesClient", "WorldMapTransforms.dbc1-seamless"),
           b"WDBC" + struct.pack("<4I", len(rows), 10, 40, 1) + b"".join(rows) + b"\0")
+
+
+def stacked_rows():
+    """STACKED's handoffs, both ways, one row per tile the box touches (mode 0: the client loads the other map)."""
+    rows = []
+    for m, to, (x0, x1, y0, y1), down, up, (dx, dy, dz) in STACKED:
+        for a, b, box, zr, d in ((m, to, (x0, x1, y0, y1), down, (dx, dy, dz)),
+                                 (to, m, (x0 + dx, x1 + dx, y0 + dy, y1 + dy), up, (-dx, -dy, -dz))):
+            for tx in range(int(32 - box[3] / TILE), int(32 - box[2] / TILE) + 1):      # ADT x runs along world y
+                for ty in range(int(32 - box[1] / TILE), int(32 - box[0] / TILE) + 1):
+                    rows.append("(%d, %d, %d, %d, 0, %.2f, %.2f, %.2f, %.2f, %.3f, %.3f, %.2f, %.2f, %.3f)"
+                                % ((a, tx, ty, b) + box + d[:2] + zr + d[2:]))
+    return rows
 
 
 def write_swap_sql(modpak, seas):

@@ -12,7 +12,7 @@
   composites retail's picture and logo)
 - `.tele` targets from TrinityCore's retail TDB (41), e.g. `.tele Dornogal`, `.tele IsleOfDorn`, `.tele TheRingingDeeps`,
   `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, music, world map or minimap. The two maps aren't connected here: use `.tele`
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, music, world map or minimap. The two maps are joined in Dornogal's Coreway, with no loading screen, when F-164 is on (its `STACKED` rows in `seamless_ocean_boundary`, mod-seamless-ocean with `dz`, a client from 2026-12-17); otherwise use `.tele`
 - Creatures and objects from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle>
   <retail CSVs> modpaks/F-156_khaz-algar --map 2552 --tdb ""`, both maps in one run): 2,821 creature spawns of 457
   creatures and 946 props, chairs and mailboxes, all TDB has: the Isle of Dorn and Dornogal (2,778), and 43 creatures
