@@ -2291,6 +2291,7 @@ SET @GilneasShamanTrainerCreatureID                            =    @NextCreatur
 SET @KezanPaladinTrainerCreatureID                             =    @NextCreatureID := @NextCreatureID +1; -- 55318; F-013 with F-029
 SET @KezanDruidTrainerCreatureID                               =    @NextCreatureID := @NextCreatureID +1; -- 55319; F-013 with F-029
 SET @DemonHunterTrainerCreatureID                            =    @NextCreatureID := @NextCreatureID +1; -- F-172
+SET @DemonHunterMetamorphosisCreatureID                      =    @NextCreatureID := @NextCreatureID +1; -- F-172, Metamorphosis' transform
 
 -- Mount Items
 SET @MechagonMechanostriderItem                                =   174067; -- BfA ID

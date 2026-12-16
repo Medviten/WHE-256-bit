@@ -38,6 +38,9 @@ ICONS = {4376: 1305149, 4377: 1305155, 4378: 1305157, 4379: 1305156, 4380: 12472
          4383: 1305152, 4384: 1305159, 4385: 1305160, 4386: 1305150, 4387: 1305151, 4388: 1305154, 4389: 1247266,
          4390: 135561, 4392: 1344649}
 DROPPED_ANIMS = range(342, 373)
+# package creature the transform auras turn into -> its config.sql variable (the world SQL writes the creature)
+MORPHS = {190100: "@DemonHunterMetamorphosisCreatureID"}
+MORPH_DISPLAYS = (90010,)   # CreatureDisplayInfo and CreatureModelData rows, free here
 LOCALES = ("enus", "kokr", "frfr", "dede", "zhcn", "zhtw", "eses", "esmx", "ruru", "jajp", "ptpt", "itit",
            "unused_1", "unused_2", "unused_3", "unused_4")
 
@@ -83,7 +86,13 @@ class Dbc:
         return row
 
 
+class Raw(str):
+    """An SQL expression written as it is (a variable), not quoted."""
+
+
 def q(v):
+    if isinstance(v, Raw):
+        return str(v)
     if isinstance(v, str):
         return "'" + v.replace("\\", "\\\\").replace("'", "''") + "'"
     return f"{v:g}" if isinstance(v, float) else str(v)
@@ -185,6 +194,10 @@ class Port:
                 v = r[f"effect_misc_value_a_{i}"]
                 if v in self.spell_map and r[f"effect_apply_aura_name_{i}"] in (332, 333):
                     r[f"effect_misc_value_a_{i}"] = self.spell_id(v)
+                if r[f"effect_apply_aura_name_{i}"] == 56:  # transform into a creature
+                    if v not in MORPHS:
+                        raise SystemExit(f"spell {old} transforms into creature {v}: add it to MORPHS")
+                    r[f"effect_misc_value_a_{i}"] = Raw(MORPHS[v])
             for k in ("spell_icon_id", "active_icon_id"):
                 r[k] = self.icon(r[k])
             for f in ("spell_name", "spell_subtext", "spell_desc", "spell_tooltip"):
@@ -430,6 +443,10 @@ class Port:
         files.update({"spellvisual": insert("spellvisual", vis), "spellvisualkit": insert("spellvisualkit", kits),
                       "spellvisualeffectname": insert("spellvisualeffectname", effects),
                       "soundentries": insert("soundentries", sounds)})
+        cdi, cmd = self.dbc("CreatureDisplayInfo").rows, self.dbc("CreatureModelData").rows
+        displays = [dict(cdi[d]) for d in MORPH_DISPLAYS]
+        files["creaturedisplayinfo"] = insert("creaturedisplayinfo", displays)
+        files["creaturemodeldata"] = insert("creaturemodeldata", [dict(cmd[d["model_id"]]) for d in displays])
         icons = self.dbc("SpellIcon").rows
         icon_rows = [{"id": new, "name": icons[old]["name"]} for old, new in sorted(ICONS.items()) if old in icons]
         icon_rows += [{"id": new, "name": icons[old]["name"]} for old, new in sorted(self.custom_icons.items())]

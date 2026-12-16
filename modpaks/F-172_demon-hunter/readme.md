@@ -1,8 +1,7 @@
 # mod-worgoblin-high-elf
 ## F-172_demon-hunter
 
-Work in progress: the core and playerbots patches and the class data are in; the client files (icons, spell effects
-and sounds, the character creation button) are not yet. Ported from a Korean Demon Hunter package
+Work in progress, untested in game. Ported from a Korean Demon Hunter package
 (`References/DemonHunter-koKR`) by `tools/races/dh_class_port.py`.
 
 ### Features
@@ -43,9 +42,24 @@ combined-core.patch while F-172 is in the manifest.
 `patches/playerbots/demon-hunter.patch`: random bots are never created as Demon Hunters, since the bot AI has no
 strategies for the class yet. Applies with or without F-100_hero_class's playerbots patch before it.
 
+### Client files
+- The icons, spell effects, sounds and the Metamorphosis model are in WHE-common's `modpaks/F-172_demon-hunter/`, which
+  deploy-dbc.sh copies into the realm patch while F-172 is in the manifest
+- `interface/Interface`: copy it into your patch folder, or client root for the addon, then add this line to
+  `Interface/GlueXML/GlueXML.toc`, above the `GlueLocalizationPost.xml` line (after F-100's line if you have it):
+
+```text
+DemonHunter_CharacterCreate.lua
+```
+
+  - `Interface/GlueXML/DemonHunter_CharacterCreate.lua`: the class's button and texts in Character Creation. It goes above
+    the top row's right end, as F-100's Hero goes above its left end
+  - `Interface/AddOns/DemonHunterClass`: the class colour and icon cell the stock frames look up
+
 ### Known Issues
-- Untested in game. The client files aren't shipped yet, so icons, effects and the creation screen's class button are
-  missing
+- Untested in game
+- No key binding for Double Jump and Glide: the package rebinds Space in FrameXML's Bindings.xml, left out here. Put them
+  on the action bar
 - The trainers in Darnassus and Silvermoon stand a few yards from the rogue trainer, unchecked for walls
 
 ### Considerations

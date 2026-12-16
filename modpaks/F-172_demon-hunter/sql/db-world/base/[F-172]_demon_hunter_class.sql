@@ -78,3 +78,17 @@ INSERT INTO `creature` (`guid`, `id`, `map`, `spawnMask`, `phaseMask`, `equipmen
 (@DemonHunterGUID + 1, @DemonHunterTrainerCreatureID, @DemonHunterStartMap, 1, 1, 0, -1862.6, 5416.4, -10.38, 1.0, 300, 0, 0, '[F-172] Demon Hunter trainer, Shattrath'),
 (@DemonHunterGUID + 2, @DemonHunterTrainerCreatureID, 1, 1, 1, 0, 10086.2, 2550.2, 1295.12, 4.36, 300, 0, 0, '[F-172] Demon Hunter trainer, Darnassus'),
 (@DemonHunterGUID + 3, @DemonHunterTrainerCreatureID, 0, 1, 1, 0, 7602.6, -5229.6, 24.42, 4.7, 300, 0, 0, '[F-172] Demon Hunter trainer, Silvermoon');
+
+-- What Metamorphosis and Demonic turn a Demon Hunter into: the package's Felshade Form (CreatureDisplayInfo 90010, in
+-- dbc/). A transform only takes the creature's model, so the rest is a copy of the trainer.
+DELETE FROM `creature_template` WHERE `entry` = @DemonHunterMetamorphosisCreatureID;
+DROP TEMPORARY TABLE IF EXISTS `dh_morph`;
+CREATE TEMPORARY TABLE `dh_morph` SELECT * FROM `creature_template` WHERE `entry` = 4163;
+UPDATE `dh_morph` SET `entry` = @DemonHunterMetamorphosisCreatureID, `name` = 'Felshade Form', `subname` = NULL,
+    `gossip_menu_id` = 0, `npcflag` = 0, `faction` = 35;
+INSERT INTO `creature_template` SELECT * FROM `dh_morph`;
+DROP TEMPORARY TABLE `dh_morph`;
+
+DELETE FROM `creature_template_model` WHERE `CreatureID` = @DemonHunterMetamorphosisCreatureID;
+INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`) VALUES
+(@DemonHunterMetamorphosisCreatureID, 0, 90010, 1, 1);
