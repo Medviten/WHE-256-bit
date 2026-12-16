@@ -14,7 +14,9 @@
   tiles touch (flooded Thousand Needles, the split Barrens, ...), with their explored-area overlays and subzone names.
   The Southern Barrens, the Ruins of Gilneas, Stranglethorn Vale and the Cape of Stranglethorn are zones of their own
   meanwhile
-- The aura lasts until cancelled (right-click) and is kept over logout. Give it with `.aura 153001` (GMs) for now
+- The aura lasts until cancelled (right-click) and is kept over logout. The Cataclysm Mirror (item 1539000, 1 gold
+  from Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in
+  combat, scripted in WHE's `src/magic_mirror.cpp`. GMs can still use `.aura 153001`
 
 ### Requirements
 - F-010_patch-open-azeroth (the tiles replace its Eastern Kingdoms and Kalimdor tiles)
@@ -56,6 +58,7 @@ python3 swap_server_maps.py 3154 KalimdorCata <DataDir> --base-map 1
 - Maps 3153 `AzerothCata` and 3154 `KalimdorCata` (swap maps only, never entered)
 - WorldMapArea 31000 + Cataclysm's id (phase versions on maps 3153/3154), WorldMapOverlay 40000 + Cataclysm's id
 - Spell 153001 "Cataclysm World"; phase bit 0x40000000 (the aura's misc value 0x40000001 keeps phase 1)
+- Cataclysm Mirror: item, Item.dbc display and SpellIcon 1539000, spell 14999019 (`rom_fat_medusa_weapon_mirror01` icon)
 
 ### Known Issues
 - Not tried in game yet

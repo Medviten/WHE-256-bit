@@ -26,7 +26,7 @@ INSERT INTO `spell` SET
   `effect_implicit_target_a_1` = 1;
 
 -- The Magic Mirror's spell (item 1619000): a 2 s cast that turns the Turtle World aura on or off (WHE's
--- src/turtle_mirror.cpp does the toggling on its dummy effect). Hearthstone's cast visual, not in combat.
+-- src/magic_mirror.cpp does the toggling on its dummy effect). Hearthstone's cast visual, not in combat.
 DELETE FROM `spell` WHERE `id` = 14999018;
 INSERT INTO `spell` SET
   `id` = 14999018,

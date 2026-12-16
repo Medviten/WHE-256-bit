@@ -4,7 +4,7 @@ void AddSC_kyrian_hover();
 void AddSC_kyrian_racials();
 void AddSC_venthyr_racials();
 void AddSC_starting_pet();
-void AddSC_turtle_mirror();
+void AddSC_magic_mirror();
 
 // AzerothCore calls Add<module folder name, '-' as '_'>Scripts(): the repository's own name (WHE-256-bit)...
 void AddWHE_256_bitScripts()
@@ -14,7 +14,7 @@ void AddWHE_256_bitScripts()
     AddSC_kyrian_racials();
     AddSC_venthyr_racials();
     AddSC_starting_pet();
-    AddSC_turtle_mirror();
+    AddSC_magic_mirror();
 }
 
 // ...or the module's former name, for installs whose folder is still called mod-worgoblin-high-elf
