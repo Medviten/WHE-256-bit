@@ -21,11 +21,17 @@ FLAGS = 0xF   # shortcut: retail's higher WMOAreaTable flag bits are dropped unv
 
 def all_ids(modpaks_dir, table, skip):
     """Ids every modpak's dbc/*<table>.sql inserts, but the file named SKIP (this modpak's own, rewritten here)."""
-    pat = re.compile(r"INSERT INTO `%s` \([^)]*\) VALUES \((\d+)|INSERT INTO `%s` SET\s*`id` = (\d+)" % (table, table))
+    one = re.compile(r"INSERT INTO `%s` SET\s*`id` = (\d+)" % table)
+    # every row of a multi-row INSERT (F-161 writes its areas in one), not only the first
+    many = re.compile(r"INSERT INTO `%s` \([^)]*\) VALUES\s*(.*?);\s*$" % table, re.S | re.M)
+    row = re.compile(r"(?:^|,)\s*\((\d+),")
     ids = set()
     for f in glob.glob(os.path.join(modpaks_dir, "*", "dbc", f"*{table}.sql")):
-        if os.path.basename(f) != skip:
-            ids |= {int(m.group(1) or m.group(2)) for m in pat.finditer(open(f, encoding="utf-8").read())}
+        if os.path.basename(f) != skip and os.path.basename(f).lower().endswith(f"]_{table}.sql"):
+            text = open(f, encoding="utf-8").read()
+            ids |= {int(i) for i in one.findall(text)}
+            for values in many.findall(text):
+                ids |= {int(i) for i in row.findall(values)}
     return ids
 
 
