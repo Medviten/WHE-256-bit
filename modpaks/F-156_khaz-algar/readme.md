@@ -17,7 +17,7 @@
   <retail CSVs> modpaks/F-156_khaz-algar --map 2552 --tdb ""`, both maps in one run): 2,821 creature spawns of 457
   creatures and 946 props, chairs and mailboxes, all TDB has: the Isle of Dorn and Dornogal (2,778), and 43 creatures
   underground (the Ringing Deeps, Hallowfall, Azj-Kahet). Quest phases (the Tranquil Strand's nerubian battle, the
-  story's visitors) are left out
+  story's visitors) are left out. Retail's Hallow's End decorations (395 pumpkins, witch hats, candles) appear only during Hallow's End: `zz_[AUTO,F-156]_world_43_game_event.sql`, from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-156_khaz-algar F-156`
   - levels: the Isle of Dorn 68-72, the Ringing Deeps 71-75, Hallowfall 74-77, Azj-Kahet 76-78, Dornogal and the City
     of Threads 80 (bosses three above). TDB's creatures scale (no levels of their own), so
     `sql/db-world/extra/[F-156]_retail_levels.sql` only sets them to 80 / 83
