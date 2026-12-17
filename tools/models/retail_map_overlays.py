@@ -125,6 +125,8 @@ def main():
     p.add_argument("--wma-id", type=int, help="an existing WorldMapArea (F-149's zone maps): its overlays only, no row")
     p.add_argument("--retail-map", type=int, help="retail's map of the UiMap's assignment, when the tiles were moved to "
                    "--map (adt_move.py): F-162's Harandar, 2694 on 0")
+    p.add_argument("--area", type=int, help="the zone's area where retail's assignment gives none (a floor such as "
+                   "Oribos's UiMap 1670: area 0 would make the row a continent)")
     p.add_argument("--shift", type=int, nargs=2, default=(0, 0), metavar=("DCOL", "DROW"),
                    help="the tiles' move (adt_move.py's DCOL DROW): the bounds move with them")
     a = p.parse_args()
@@ -223,7 +225,7 @@ def main():
     dbc = os.path.join(a.modpak, "dbc")
     if not a.wma_id:
         wma = block("worldmaparea", {
-            "id": wma_id, "map_id": a.map, "area_id": int(own["AreaID"]), "area_name": a.name,
+            "id": wma_id, "map_id": a.map, "area_id": a.area or int(own["AreaID"]), "area_name": a.name,
             "loc_left": round(ymax, 2), "loc_right": round(ymin, 2), "loc_top": round(xmax, 2),
             "loc_bottom": round(xmin, 2), "display_map_id": -1, "default_dungeon_floor": 0, "parent_world_map_id": 0},
             a.name)

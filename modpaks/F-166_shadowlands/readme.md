@@ -5,13 +5,16 @@
 - The Shadowlands (Shadowlands' map 2222, retail directory "2222", here `Shadowlands`) as a visitable map: retail
   12.1.5.70961's 1,155 tiles, converted to 3.3.5a. Oribos, Bastion, Maldraxxus, Ardenweald, Revendreth, the Maw and
   Korthia (Zereth Mortis is map 2374, not included)
-- Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
-  flying (F-006's flags)
+- Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them: `[F-166]_areatable.sql`,
+  239 areas): zone text, exploration and flying (F-006's flags). Ten ids (Bastion, Oribos, the Maw, Maldraxxus,
+  Ardenweald, Korthia...) stray chunks of F-146..F-148's tiles name too: those rows stay theirs
 - Retail's loading screen (`[F-166]_loadingscreens.sql`; `LoadScreenShadowlands.blp` and `LoadScreenShadowlandsWide.blp`
   in `patch-Shadowlands.MPQ`, made by `tools/models/retail_loading_screens.py`)
 - Retail's minimap, and its zone maps: UiMaps 1533 Bastion, 1536 Maldraxxus, 1565 Ardenweald, 1525 Revendreth, 1543
   The Maw, 1961 Korthia (WorldMapArea = the UiMap id, art scaled from 3840 x 2560 with its explored-area overlays) and
-  1670 Oribos (its lower floor, no overlays). Retail's Shadowlands map (UiMap 1550) would be F-149's
+  1670 Oribos (its lower floor, no overlays; retail assigns it no area, so its row gets Oribos's 10565 with
+  `--area`: area 0 would make it the map's continent). Retail's Shadowlands map (UiMap 1550) is F-149's: the
+  continent map, on the Cosmic map as Draenor
 - `.tele` targets from TrinityCore's retail TDB (102): `.tele Oribos`, `.tele Bastion`, `.tele Maldraxxus`,
   `.tele Ardenweald`, `.tele Revendreth`, `.tele TheMaw`, `.tele Korthia`...
 - Creatures, objects and gathering nodes from Shadowlands Dekk-Core's world database (devovh/Shadowlands_Dekk-Core's
@@ -65,7 +68,9 @@
   their 9.2 levels (10.x scales them) and is in TDB's format
 - The `2222.vmtree` is empty, so nothing blocks line of sight and the server doesn't know the buildings' floors (Oribos
   is one): a creature or `.tele` target on a floor stands on it only client-side
-- Not on F-149's World/Cosmic map yet
+- Areas: `python -I -X utf8 tools/races/retail_zones_port.py <AreaTable-12.1.5.70961.csv> ../References/original-client-dbc
+  <WHE-common>/patch-Shadowlands.MPQ/World/Maps/Shadowlands modpaks modpaks/F-166_shadowlands --map 2222 --tag F-166
+  --name "The Shadowlands"`
 - Zone maps: `tools/models/retail_map_art.py <csv dir> <UiMap> <name> <WHE-common>/patch-Shadowlands.MPQ`, then
   `tools/models/retail_map_overlays.py` (its docstring lists the tables), as F-160's. Revendreth's 18 overlays retail
   gives no pieces are left out. Minimap: `tools/models/mop_minimaps.py <WHE-common>/patch-Shadowlands.MPQ/World/Maps/Shadowlands

@@ -5,10 +5,10 @@
 - Retail's World map (The War Within's, with every continent), with Open Azeroth's own drawing of the Eastern Kingdoms
   and Kalimdor (from OA's World map, labels included) in place of retail's. Northrend, Pandaria, the Broken Isles,
   Kul Tiras and Zandalar are retail's. Each is clickable and outlined on hover where the art draws it
-- Retail's Cosmic map: Azeroth, Outland and Draenor are clickable (retail's button rectangles), Shadowlands is only
-  drawn. Zooming out of Draenor goes to the Cosmic map, as from Outland
-- Continent maps for the Broken Isles, Kul Tiras, Zandalar, the Dragon Isles, Khaz Algar and Draenor (retail's
-  continent art), with retail's zone maps
+- Retail's Cosmic map: Azeroth, Outland, Draenor and the Shadowlands are clickable (retail's button rectangles; the
+  Shadowlands' only with F-166). Zooming out of Draenor or the Shadowlands goes to the Cosmic map, as from Outland
+- Continent maps for the Broken Isles, Kul Tiras, Zandalar, the Dragon Isles, Khaz Algar, Draenor and the Shadowlands
+  (retail's continent art), with retail's zone maps (the Shadowlands': F-166's own, only their hover highlights here)
   (art and hover highlights; Tol Dagor has no highlight in retail). Clicking a zone opens it; the player shows on the
   zone map. No explored-area overlays or subzone names on hover yet
 - The Maelstrom (map 1469, The Heart of Azeroth: F-010's teleport map, `.tele Maelstrom`) is on the whirlpool between

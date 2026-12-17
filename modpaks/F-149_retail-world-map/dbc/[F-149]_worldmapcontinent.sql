@@ -132,10 +132,28 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_y` = 0,
   `world_map_id` = 0;
 
--- Argus
+-- Shadowlands
 DELETE FROM `worldmapcontinent` WHERE `id` = 20;
 INSERT INTO `worldmapcontinent` SET
   `id` = 20,
+  `map_id` = 2222,
+  `left_boundary` = 14,
+  `right_boundary` = 46,
+  `top_boundary` = 16,
+  `bottom_boundary` = 50,
+  `continent_offset_x` = 0,
+  `continent_offset_y` = 0,
+  `scale` = 1,
+  `taxi_min_x` = 0,
+  `taxi_min_y` = 0,
+  `taxi_max_x` = 0,
+  `taxi_max_y` = 0,
+  `world_map_id` = 0;
+
+-- Argus
+DELETE FROM `worldmapcontinent` WHERE `id` = 21;
+INSERT INTO `worldmapcontinent` SET
+  `id` = 21,
   `map_id` = 1669,
   `left_boundary` = 0,
   `right_boundary` = 63,
@@ -150,11 +168,11 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_y` = 0,
   `world_map_id` = 0;
 
-DELETE FROM `worldmapcontinent` WHERE `map_id` = 1469 AND `id` <> 21;
+DELETE FROM `worldmapcontinent` WHERE `map_id` = 1469 AND `id` <> 22;
 -- TheMaelstrom
-DELETE FROM `worldmapcontinent` WHERE `id` = 21;
+DELETE FROM `worldmapcontinent` WHERE `id` = 22;
 INSERT INTO `worldmapcontinent` SET
-  `id` = 21,
+  `id` = 22,
   `map_id` = 1469,
   `left_boundary` = 28,
   `right_boundary` = 31,
@@ -169,11 +187,11 @@ INSERT INTO `worldmapcontinent` SET
   `taxi_max_y` = 0,
   `world_map_id` = 1;
 
-DELETE FROM `worldmapcontinent` WHERE `map_id` = 2175 AND `id` <> 22;
+DELETE FROM `worldmapcontinent` WHERE `map_id` = 2175 AND `id` <> 23;
 -- ExilesReachIsle
-DELETE FROM `worldmapcontinent` WHERE `id` = 22;
+DELETE FROM `worldmapcontinent` WHERE `id` = 23;
 INSERT INTO `worldmapcontinent` SET
-  `id` = 22,
+  `id` = 23,
   `map_id` = 2175,
   `left_boundary` = 32,
   `right_boundary` = 39,

@@ -106,6 +106,21 @@ INSERT INTO `worldmaparea` SET
   `default_dungeon_floor` = 0,
   `parent_world_map_id` = 0;
 
+-- Shadowlands
+DELETE FROM `worldmaparea` WHERE `id` = 1550;
+INSERT INTO `worldmaparea` SET
+  `id` = 1550,
+  `map_id` = 2222,
+  `area_id` = 0,
+  `area_name` = 'Shadowlands',
+  `loc_left` = 12568.8,
+  `loc_right` = -11587.5,
+  `loc_top` = 6331.25,
+  `loc_bottom` = -9772.92,
+  `display_map_id` = -1,
+  `default_dungeon_floor` = 0,
+  `parent_world_map_id` = 0;
+
 -- Argus
 DELETE FROM `worldmaparea` WHERE `id` = 905;
 INSERT INTO `worldmaparea` SET

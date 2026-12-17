@@ -5,7 +5,7 @@ DELETE FROM `worldmaparea` WHERE `id` = 1670;
 INSERT INTO `worldmaparea` SET
   `id` = 1670,
   `map_id` = 2222,
-  `area_id` = 0,
+  `area_id` = 10565,
   `area_name` = 'Oribos',
   `loc_left` = 1708.75,
   `loc_right` = 891.25,
