@@ -15,7 +15,8 @@
   Earthen Ring, Draenei Exiles, Wardens of Time), flight paths, area names, buildings, sounds and object models
 - The world map changes with the phase: Turtle's maps of the Eastern Kingdoms and Kalimdor and of the zones it redrew
   or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
-  explored-area overlays
+  explored-area overlays. With F-149, the World map shows Turtle's Eastern Kingdoms and Kalimdor too (the other
+  continents stay), with their highlights (WHE-common's F-149 `WorldTurtle` art; a client from 2026-12-17 on)
 - The aura lasts until cancelled (right-click) and is kept over logout. The Magic Mirror (item 1619000, 1 gold from
   Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
   `src/magic_mirror.cpp`. GMs can still use `.aura 14999017`
@@ -37,6 +38,8 @@
 # the module's SQL and client tables -> this modpak; the id moves for the client tool
 python -I -X utf8 tools/races/turtle_world_port.py <mod-turtle-content> --remap D:/wow-scratch/turtle/remap.json \
   --art-out <WHE-common>/patch-TurtleWorld.MPQ                     # also the world map art
+# F-149's World map with Turtle's continents (World art of the Turtle 3.3.5 port in References)
+python -I tools/models/phase_world_map.py Turtle <WHE-common>/patch-TurtleWorld.MPQ
 # patch-y (extracted) -> WHE-common/patch-TurtleWorld.MPQ, minimap md5translate rows
 python -I -X utf8 tools/models/turtle_client.py "<mod-turtle-content>/client/Extracted MPQ files" \
   <WHE-common>/patch-TurtleWorld.MPQ D:/wow-scratch/turtle/remap.json \

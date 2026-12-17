@@ -571,12 +571,13 @@ def paint_island(canvas, rows, m, tiles_dir, name, cache, build):
     print(f"map {m}: painted {n} pixels of its island at {cx}, {cy}")
 
 
-def paste_oa(canvas, oa, src, dst, area, holes, oa_label, label):
+def paste_oa(canvas, oa, src, dst, area, holes, oa_label, label, land=None, oa_land=None):
     """Replaces a continent of the World art (canvas, at placement dst) with Open Azeroth's drawing of it (oa, at
     placement src): the land of either, the shelf around it, OA's label (oa_label, in OA's art) and retail's (label),
     within area minus holes (x0, y0, x1, y1 rectangles in pixels of the 1002 x 668 art), blended in over a few
     pixels. OA's label comes along, at the placement's scale: its letters are the colour of its coasts and sea lines,
-    so painting them out smears the land."""
+    so painting them out smears the land. land / oa_land: the land tests of either art (is_land by default)."""
+    land, oa_land = land or is_land, oa_land or is_land
     (sox, soy, ssc), (dox, doy, dsc) = src, dst
     k = ssc / dsc
     to_oa = lambda x, y: ((((x + 0.5) / 16 - 31.3125 + 32 * dsc - dox) * k + 31.3125 - 32 * ssc + sox) * 16 - 0.5,
@@ -591,7 +592,7 @@ def paste_oa(canvas, oa, src, dst, area, holes, oa_label, label):
             ox, oy = to_oa(x, y)
             o = (min(667, max(0, round(oy))) * 1024 + min(1001, max(0, round(ox)))) * 4
             c = (y * 1024 + x) * 4
-            if is_land(*canvas[c:c + 3]) or is_land(*oa[o:o + 3]) or inside(x, y, [label]) \
+            if land(*canvas[c:c + 3]) or oa_land(*oa[o:o + 3]) or inside(x, y, [label]) \
                     or inside(ox, oy, [oa_label]):
                 seed[y * W + x] = 1
     mask = box_max(seed, W, H, 10)
