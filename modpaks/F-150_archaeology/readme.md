@@ -26,6 +26,10 @@
   (Thunder Bluff), Adam Hossack (Undercity), Elynara (Silvermoon), Boduro the Seeker (Shattrath), Dariness the Learned
   (Dalaran). Their looks are Cataclysm's displays on stock models, the baked skins in WHE-common
   (`modpaks/F-150_archaeology/Textures/BakedNpcTextures`); Faena Woolybush is left out (a display newer than 4.0.6a)
+- City guards point the way, as in Cataclysm: "Archaeology" is the last option of their profession menu (stock's and
+  F-029's, which this modpak must load after), with a map point on the trainer and Cataclysm's follow-up text
+  (our own where Cataclysm's names another spot or trainer: Darnassus, Orgrimmar, Silvermoon, Shattrath). Not in
+  the Exodar (no trainer there). Our npc_text, gossip menu and map point ids are 15000001 and up
 - Cataclysm's ids throughout, except spell icons: other modpaks use Cataclysm's SpellIcon ids for other icons, so the
   new ones are 15000001 and up
 

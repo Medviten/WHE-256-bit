@@ -126,3 +126,61 @@ INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionTex
   (11821, 0, 3, 'Train me.', 0, 5, 16, 0, 0, 0, 0, '', 0),
   (12410, 0, 3, 'Train me.', 0, 5, 16, 0, 0, 0, 0, '', 0),
   (12725, 0, 3, 'I want to learn about Archaeology.', 0, 5, 16, 0, 0, 0, 0, '', 0);
+
+-- the city guards' Archaeology option (GUARDS): it marks the trainer on the map
+-- our texts, where Cataclysm's names another spot or trainer
+DELETE FROM `npc_text` WHERE `ID` IN (15000001, 15000002, 15000003, 15000004);
+INSERT INTO `npc_text` (`ID`, `text0_0`, `text0_1`, `Probability0`) VALUES
+  (15000001, 'There is a scholar, Hammon the Jaded, who can assist you.  You will find Hammon in the Temple of the Moon.', 'There is a scholar, Hammon the Jaded, who can assist you.  You will find Hammon in the Temple of the Moon.', 1),
+  (15000002, 'There is a blood elf in the Drag, part of a delegation from Silvermoon: Belloc Brightblade.  He is who you want.', 'There is a blood elf in the Drag, part of a delegation from Silvermoon: Belloc Brightblade.  He is who you want.', 1),
+  (15000003, 'Elynara teaches archaeology here in Silvermoon.  I have marked the spot on your map.', 'Elynara teaches archaeology here in Silvermoon.  I have marked the spot on your map.', 1),
+  (15000004, 'Boduro the Seeker teaches archaeology here in Shattrath.  I have marked the spot on your map.', 'Boduro the Seeker teaches archaeology here in Shattrath.  I have marked the spot on your map.', 1);
+
+-- the follow-up menus
+DELETE FROM `gossip_menu` WHERE `MenuID` IN (11866, 12248, 12255, 12306, 12308, 12323, 12327, 12340, 15000001);
+INSERT INTO `gossip_menu` (`MenuID`, `TextID`) VALUES
+  (11866, 16628),
+  (12306, 17299),
+  (12323, 15000001),
+  (12308, 15000002),
+  (12327, 17323),
+  (12255, 17216),
+  (12248, 15000003),
+  (15000001, 15000004),
+  (12340, 17336);
+
+-- the map points, on the trainers' spawns
+DELETE FROM `points_of_interest` WHERE `ID` IN (15000001, 15000002, 15000003, 15000004, 15000005, 15000006, 15000007, 15000008, 15000009);
+INSERT INTO `points_of_interest` (`ID`, `PositionX`, `PositionY`, `Icon`, `Flags`, `Importance`, `Name`) VALUES
+  (15000001, -8346.2, 388, 7, 99, 0, 'Stormwind Archaeology'),
+  (15000002, -4627.8, -1311.3, 7, 99, 0, 'Ironforge Archaeology'),
+  (15000003, 9608.44, 2531.11, 7, 99, 0, 'Darnassus Archaeology'),
+  (15000004, 2026.5, -4703, 7, 99, 0, 'Orgrimmar Archaeology'),
+  (15000005, -1045.32, -266.444, 7, 99, 0, 'Thunder Bluff Archaeology'),
+  (15000006, 1636.61, 149.648, 7, 99, 0, 'Undercity Archaeology'),
+  (15000007, 9638.43, -7387.58, 7, 99, 0, 'Silvermoon City, Archaeology'),
+  (15000008, -2086.39, 5316.66, 7, 99, 0, 'Shattrath Archaeology'),
+  (15000009, 5855.3, 651.028, 7, 99, 0, 'Dalaran Archaeology Trainer');
+
+DELETE FROM `gossip_menu_option` WHERE `OptionID` = 20 AND `MenuID` IN (421, 751, 1942, 2168, 2351, 2847, 7667, 8326, 8403, 8424, 10078, 10767, 932011, 932036, 932061, 932111, 932136, 932161, 932186, 932211);
+INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionText`, `OptionBroadcastTextID`, `OptionType`, `OptionNpcFlag`, `ActionMenuID`, `ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, `BoxBroadcastTextID`) VALUES
+  (421, 20, 0, 'Archaeology', 0, 1, 1, 11866, 15000001, 0, 0, '', 0),
+  (932011, 20, 0, 'Archaeology', 0, 1, 1, 11866, 15000001, 0, 0, '', 0),
+  (2168, 20, 0, 'Archaeology', 0, 1, 1, 12306, 15000002, 0, 0, '', 0),
+  (932036, 20, 0, 'Archaeology', 0, 1, 1, 12306, 15000002, 0, 0, '', 0),
+  (2351, 20, 0, 'Archaeology', 0, 1, 1, 12323, 15000003, 0, 0, '', 0),
+  (932061, 20, 0, 'Archaeology', 0, 1, 1, 12323, 15000003, 0, 0, '', 0),
+  (1942, 20, 0, 'Archaeology', 0, 1, 1, 12308, 15000004, 0, 0, '', 0),
+  (932111, 20, 0, 'Archaeology', 0, 1, 1, 12308, 15000004, 0, 0, '', 0),
+  (751, 20, 0, 'Archaeology', 0, 1, 1, 12327, 15000005, 0, 0, '', 0),
+  (932136, 20, 0, 'Archaeology', 0, 1, 1, 12327, 15000005, 0, 0, '', 0),
+  (2847, 20, 0, 'Archaeology', 0, 1, 1, 12255, 15000006, 0, 0, '', 0),
+  (932211, 20, 0, 'Archaeology', 0, 1, 1, 12255, 15000006, 0, 0, '', 0),
+  (10767, 20, 0, 'Archaeology', 0, 1, 1, 12255, 15000006, 0, 0, '', 0),
+  (932161, 20, 0, 'Archaeology', 0, 1, 1, 12255, 15000006, 0, 0, '', 0),
+  (7667, 20, 0, 'Archaeology', 0, 1, 1, 12248, 15000007, 0, 0, '', 0),
+  (932186, 20, 0, 'Archaeology', 0, 1, 1, 12248, 15000007, 0, 0, '', 0),
+  (8326, 20, 0, 'Archaeology', 0, 1, 1, 15000001, 15000008, 0, 0, '', 0),
+  (8403, 20, 0, 'Archaeology', 0, 1, 1, 15000001, 15000008, 0, 0, '', 0),
+  (8424, 20, 0, 'Archaeology', 0, 1, 1, 15000001, 15000008, 0, 0, '', 0),
+  (10078, 20, 0, 'Archaeology', 0, 1, 1, 12340, 15000009, 0, 0, '', 0);

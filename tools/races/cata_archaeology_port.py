@@ -72,6 +72,28 @@ TRAINER_SPOTS = {44238: (0, -8346.2, 388.0, 122.374, 2.242), 47571: (1, 2026.5, 
                  51997: (1, 6508.5, 486.5, 6.82, 4.311)}
 TRAINER_FACTION = {2163: 80}             # Gilneas (Cataclysm's) -> Darnassus
 SKIP_TRAINERS = {53421}                  # Faena Woolybush: her display 38328 is newer than 4.0.6a
+# the city guards' "Archaeology" option, as Cataclysm's guards have it: (their profession menus: stock's and
+# F-029's 932xxx; the trainer the map point marks; the follow-up menu (Cataclysm's id); its text: AzerothCore's
+# npc_text of Cataclysm's id, or our own where Cataclysm's names another spot or trainer; the point's name).
+# The option goes last (GUARD_OPTION), not alphabetical as in Cataclysm, so F-029's option ids stay as they are.
+# Exodar has no archaeology trainer and Auberdine no guards: neither gets one.
+GUARD_OPTION = 20
+GUARD_IDS = 15000001                     # our npc_text, gossip_menu (Shattrath's) and points_of_interest ids
+GUARDS = [
+    ((421, 932011), 44238, 11866, 16628, "Stormwind Archaeology"),
+    ((2168, 932036), 39718, 12306, 17299, "Ironforge Archaeology"),
+    ((2351, 932061), 47569, 12323, "There is a scholar, Hammon the Jaded, who can assist you.  You will find "
+                                   "Hammon in the Temple of the Moon.", "Darnassus Archaeology"),
+    ((1942, 932111), 47571, 12308, "There is a blood elf in the Drag, part of a delegation from Silvermoon: Belloc "
+                                   "Brightblade.  He is who you want.", "Orgrimmar Archaeology"),
+    ((751, 932136), 47572, 12327, 17323, "Thunder Bluff Archaeology"),
+    ((2847, 932211, 10767, 932161), 47382, 12255, 17216, "Undercity Archaeology"),   # 10767: the Kor'kron's
+    ((7667, 932186), 47346, 12248, "Elynara teaches archaeology here in Silvermoon.  I have marked the spot on "
+                                   "your map.", "Silvermoon City, Archaeology"),
+    ((8326, 8403, 8424), 47575, None, "Boduro the Seeker teaches archaeology here in Shattrath.  I have marked the "
+                                      "spot on your map.", "Shattrath Archaeology"),
+    ((10078,), 47579, 12340, 17336, "Dalaran Archaeology Trainer"),
+]
 # the core's tables (azerothcore-wotlk-256-bit data/sql/updates/pending_db_world): columns, primary key
 SERVER_TABLES = {
     "archaeology_branches": ([("Id", "SMALLINT UNSIGNED NOT NULL"), ("FragmentItem", "INT UNSIGNED NOT NULL"),
@@ -535,10 +557,38 @@ class Port:
                    "`OptionNpcFlag`, `ActionMenuID`, `ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, "
                    "`BoxBroadcastTextID`) VALUES\n%s;\n" % (
                        in_list(menus), ",\n".join("  (" + ", ".join(sql_value(v) for v in o) + ")" for o in go)))
+        sql.append(self.guards({s[1]: (s[8], s[9]) for s in spawns}))
         self.write("archaeology_trainers", "\n".join(sql), os.path.join("sql", "db-world", "base"))
         self.trainer_displays(displays)
         self.notes.append("%d trainers (%s), %d spawns; skipped %s" % (
             len(rows), ", ".join(r[1] for r in rows), len(spawns), sorted(SKIP_TRAINERS)))
+
+    def guards(self, spots):
+        """The city guards' Archaeology option (GUARDS): a map point on the trainer's spawn and a follow-up text."""
+        texts, follow, pois, options = [], [], [], []
+        for i, (guard_menus, trainer, menu, text, name) in enumerate(GUARDS):
+            if isinstance(text, str):
+                texts.append([GUARD_IDS + len(texts), text, text, 1])
+                text = texts[-1][0]
+            menu = menu or GUARD_IDS
+            x, y = spots[trainer]
+            follow.append([menu, text])
+            pois.append([GUARD_IDS + i, x, y, 7, 99, 0, name])
+            options += [[m, GUARD_OPTION, 0, "Archaeology", 0, 1, 1, menu, GUARD_IDS + i, 0, 0, "", 0]
+                        for m in guard_menus]
+        assert len({o[0] for o in options}) == len(options) and len({f[0] for f in follow}) == len(follow)
+        sql = ["-- the city guards' Archaeology option (GUARDS): it marks the trainer on the map"]
+        sql.append(insert("npc_text", "ID text0_0 text0_1 Probability0".split(), texts,
+                          "our texts, where Cataclysm's names another spot or trainer", key="ID"))
+        sql.append(insert("gossip_menu", ["MenuID", "TextID"], follow, "the follow-up menus", key="MenuID"))
+        sql.append(insert("points_of_interest", "ID PositionX PositionY Icon Flags Importance Name".split(), pois, "the map points, on the trainers' spawns", key="ID"))
+        sql.append("DELETE FROM `gossip_menu_option` WHERE `OptionID` = %d AND `MenuID` IN %s;\n" % (
+            GUARD_OPTION, in_list(o[0] for o in options)) + "INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, "
+            "`OptionIcon`, `OptionText`, `OptionBroadcastTextID`, `OptionType`, `OptionNpcFlag`, `ActionMenuID`, "
+            "`ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, `BoxBroadcastTextID`) VALUES\n%s;\n" % ",\n".join(
+                "  (" + ", ".join(sql_value(v) for v in o) + ")" for o in options))
+        self.notes.append("guard Archaeology option in %d menus of %d cities" % (len(options), len(GUARDS)))
+        return "\n".join(sql)
 
     def trainer_displays(self, ids):
         """CreatureDisplayInfo / -Extra rows of the trainers' looks (stock models, Cataclysm's baked NPC skins)."""
