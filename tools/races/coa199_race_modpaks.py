@@ -32,7 +32,7 @@ from coa199_race_prep import race_models   # noqa: E402
 FACTION_BASE = 1401
 # config.sql: race ids from the free ids in 67-128 (the second race-mask word)
 RACE_IDS = [67, 68, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 87, 88, 89, 90, 92, 93, 94]
-SKILL_LINE_BASE, SRCI_BASE, FACTION_TEMPLATE_BASE, REP_INDEX_BASE, CRITERIA_BASE = 848, 1196, 2298, 166, 19446
+SKILL_LINE_BASE, SRCI_BASE, FACTION_TEMPLATE_BASE, REP_INDEX_BASE, CRITERIA_BASE = 848, 1196, 9057, 166, 19446  # faction templates: free ids above retail (were 2298+)
 ACHIEVEMENT_TAKEN = {1556, 1557, 1558, 1559, 1560, 1561, 1563, 1576}   # built Achievement.dbc ids from 1554 on
 # catalog races whose always-shown 200xx geosets only the DLL textures (coa199_race_prep.py hides them)
 BAKED_ARMOUR = {'Saberon', 'Drakonid', 'Drakkin'}
