@@ -81,7 +81,7 @@ def set_combiners(path):
             second = tex_combos[tex + 1] if count == 2 and tex + 1 < len(tex_combos) else None
             uv2 = uv_combos[uv + 1] if second is not None and uv + 1 < len(uv_combos) else None
             ops = (MOD, OPAQUE)[:max(count, 1)]
-            if second is not None and second < nt and uv2 == uv_combos[uv] and (
+            if second is not None and second < nt and uv2 is not None and uv2 == uv_combos[uv] and (
                     kinds[second] == 12 or b'glow' in names[second]):
                 ops = (MOD, ADD)
             elif uv2 == 1 and second != tex_combos[tex] and material < len(blend) and blend[material] == 2:
