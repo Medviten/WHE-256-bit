@@ -11,6 +11,8 @@
 --          Stock maps that kept their continent but changed bounds come here too (flag z[9]), for the player's
 --          position only: Questie's spawn coordinates stay relative to the stock entry
 --   areas: area names Questie lacks (otherwise "Unknown Zone")
+--   world: where the World map draws each continent (from WorldMapContinent): replaces Questie's worldMapData, which
+--          holds stock 3.3.5's layout, so world map pins sit on this server's map; continents it doesn't draw get none
 
 -- Each Realm-<name>.lua sets QuestieWHE_Data[name] and, built with --world, QuestieWHE_DB[name] (names lower case).
 local realm = GetRealmName and GetRealmName() or ""
@@ -44,6 +46,17 @@ local keyByMapAreaId = {}
 
 local function apply()
     local UiMapData = QuestieCompat.UiMapData
+
+    -- In place: HBD keeps a reference to this table
+    local worldMapData = QuestieCompat.worldMapData
+    if data.world and worldMapData then
+        for map in pairs(worldMapData) do
+            worldMapData[map] = nil
+        end
+        for map, w in pairs(data.world) do
+            worldMapData[map] = { w[1], w[2], w[3], w[4] }
+        end
+    end
 
     for _, entry in pairs(UiMapData) do
         local m = entry.mapID and data.moved[entry.mapID]
