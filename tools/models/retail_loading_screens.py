@@ -29,7 +29,7 @@ MAPS = {1116: ("F-145_draenor", "F-145", "patch-Draenor.MPQ", "Draenor"),
         # Khaz Algar's surface and underground maps share retail's screen 626 (one row, one pair of images)
         2552: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar"),
         2601: ("F-156_khaz-algar", "F-156", "patch-KhazAlgar.MPQ", "KhazAlgar"),
-        1064: ("F-158_isle-of-thunder", "F-158", "patch-IsleOfThunder.MPQ", "IsleOfThunder"),
+        1064: ("F-158_isle-of-thunder", "F-158", "patch-MoP.MPQ", "IsleOfThunder"),   # the island is on Pandaria's map 870
         1669: ("F-159_argus", "F-159", "patch-Argus.MPQ", "Argus"),
         1718: ("F-160_nazjatar", "F-160", "patch-Nazjatar.MPQ", "Nazjatar"),
         2694: ("F-162_harandar", "F-162", "patch-Harandar.MPQ", "Harandar"),
