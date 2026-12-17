@@ -77,6 +77,10 @@ SKIP_TRAINERS = {53421}                  # Faena Woolybush: her display 38328 is
 # npc_text of Cataclysm's id, or our own where Cataclysm's names another spot or trainer; the point's name).
 # The option goes last (GUARD_OPTION), not alphabetical as in Cataclysm, so F-029's option ids stay as they are.
 # Exodar has no archaeology trainer and Auberdine no guards: neither gets one.
+# Open Azeroth (F-010's [F-036]_quelthalas_move.sql) moves Quel'Thalas from Outland's map to Eastern Kingdoms before
+# this modpak loads: its bounds on map 530 and its shift (-4 and +4 ADTs); its moved Silvermoon teleport tells
+QUEL_THALAS = (4800, 13866.666, -9566.661, -4266.666)
+QUEL_THALAS_SHIFT = 4 * 533.33333
 GUARD_OPTION = 20
 GUARD_IDS = 15000001                     # our npc_text, gossip_menu (Shattrath's) and points_of_interest ids
 GUARDS = [
@@ -558,6 +562,7 @@ class Port:
                    "`BoxBroadcastTextID`) VALUES\n%s;\n" % (
                        in_list(menus), ",\n".join("  (" + ", ".join(sql_value(v) for v in o) + ")" for o in go)))
         sql.append(self.guards({s[1]: (s[8], s[9]) for s in spawns}))
+        sql.append(self.quel_thalas(spawns))
         self.write("archaeology_trainers", "\n".join(sql), os.path.join("sql", "db-world", "base"))
         self.trainer_displays(displays)
         self.notes.append("%d trainers (%s), %d spawns; skipped %s" % (
@@ -589,6 +594,23 @@ class Port:
                 "  (" + ", ".join(sql_value(v) for v in o) + ")" for o in options))
         self.notes.append("guard Archaeology option in %d menus of %d cities" % (len(options), len(GUARDS)))
         return "\n".join(sql)
+
+    def quel_thalas(self, spawns):
+        """Follow Open Azeroth's Quel'Thalas move (QUEL_THALAS) for our spawns and map points there, when it's on."""
+        x0, x1, y0, y1 = QUEL_THALAS
+        inside = lambda x, y: x0 <= x <= x1 and y0 <= y <= y1
+        guids = [s[0] for s in spawns if s[2] == 530 and inside(s[8], s[9])]
+        pois = [GUARD_IDS + i for i, g in enumerate(GUARDS) if any(
+            s[1] == g[1] and s[2] == 530 and inside(s[8], s[9]) for s in spawns)]
+        assert guids and pois, "nothing of ours in Quel'Thalas: drop quel_thalas()"
+        shift = "%s = %s - %.5f, %s = %s + %.5f" % ("%s", "%s", QUEL_THALAS_SHIFT, "%s", "%s", QUEL_THALAS_SHIFT)
+        return ("-- Open Azeroth (F-010) has moved Quel'Thalas to Eastern Kingdoms before this loads: follow it\n"
+                "SET @quel_thalas_moved = (SELECT COUNT(*) FROM `game_tele` WHERE `name` = 'SilvermoonCity' AND "
+                "`map` = 0);\nUPDATE `creature` SET `map` = 0, %s WHERE `guid` IN %s AND `map` = 530 AND "
+                "@quel_thalas_moved > 0;\nUPDATE `points_of_interest` SET %s WHERE `ID` IN %s AND "
+                "@quel_thalas_moved > 0;\n" % (
+                    shift % ("`position_x`", "`position_x`", "`position_y`", "`position_y`"), in_list(guids),
+                    shift % ("`PositionX`", "`PositionX`", "`PositionY`", "`PositionY`"), in_list(pois)))
 
     def trainer_displays(self, ids):
         """CreatureDisplayInfo / -Extra rows of the trainers' looks (stock models, Cataclysm's baked NPC skins)."""

@@ -184,3 +184,8 @@ INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionTex
   (8403, 20, 0, 'Archaeology', 0, 1, 1, 15000001, 15000008, 0, 0, '', 0),
   (8424, 20, 0, 'Archaeology', 0, 1, 1, 15000001, 15000008, 0, 0, '', 0),
   (10078, 20, 0, 'Archaeology', 0, 1, 1, 12340, 15000009, 0, 0, '', 0);
+
+-- Open Azeroth (F-010) has moved Quel'Thalas to Eastern Kingdoms before this loads: follow it
+SET @quel_thalas_moved = (SELECT COUNT(*) FROM `game_tele` WHERE `name` = 'SilvermoonCity' AND `map` = 0);
+UPDATE `creature` SET `map` = 0, `position_x` = `position_x` - 2133.33332, `position_y` = `position_y` + 2133.33332 WHERE `guid` IN (15000002) AND `map` = 530 AND @quel_thalas_moved > 0;
+UPDATE `points_of_interest` SET `PositionX` = `PositionX` - 2133.33332, `PositionY` = `PositionY` + 2133.33332 WHERE `ID` IN (15000007) AND @quel_thalas_moved > 0;

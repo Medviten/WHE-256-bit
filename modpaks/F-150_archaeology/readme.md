@@ -30,6 +30,8 @@
   F-029's, which this modpak must load after), with a map point on the trainer and Cataclysm's follow-up text
   (our own where Cataclysm's names another spot or trainer: Darnassus, Orgrimmar, Silvermoon, Shattrath). Not in
   the Exodar (no trainer there). Our npc_text, gossip menu and map point ids are 15000001 and up
+- With Open Azeroth (F-010, loaded before this) Quel'Thalas is on Eastern Kingdoms: Elynara and her map point
+  follow its move (F-010's shift, when its Silvermoon teleport is on map 0)
 - Cataclysm's ids throughout, except spell icons: other modpaks use Cataclysm's SpellIcon ids for other icons, so the
   new ones are 15000001 and up
 
