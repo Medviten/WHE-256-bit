@@ -14,7 +14,19 @@
   - `sql/db-world/base/[F-170]_game_tele.sql`: `.tele RisenDepths`, `BloodtideIsland`, `CoralclawIsland`,
     `TelseraiTemple`
 - In F-164's seamless ocean it lies in Kalimdor's empty north-eastern sea, where Sirus put it
-- No creatures, objects, quests or flight paths: terrain, buildings and doodads only
+- Sirus's content, by `tools/races/risen_depths_content.py` from a scrape of Sirus's database API (realm 57, zone
+  10050) and Sirus's client data (for display ids, models and item displays):
+  - 279 NPCs (ids 1700000 + Sirus id % 10000; stock NPCs keep their ids), 3486 spawns at ADT ground height (guids
+    17000001 and up). Swim movement for NPCs spawned underwater
+  - Two versions of the zone, as on Sirus: the naga story (levels 2-13, quests 21202-21259) in phase 1, and the
+    level-80 version (dailies 26315-26326) in phase 0x08000000, which nothing sets yet
+  - 41 quests (1700000 + id % 10000), open to every race; prerequisites outside the zone are dropped
+  - 104 items (1700000 + id - 100000 for 101xxx, 1702000 + id - 371000 for 371xxx), loot, skinning, pickpocket and
+    vendor lists (items not scraped are left out), the Dwarven Chest
+  - Display rows (CreatureDisplayInfo, CreatureModelData, Extra, ItemDisplayInfo 1700000 and up) only where our DBCs
+    lack Sirus's look; `dbc/[F-170]_content_*.sql`. The models and textures they need are in `patch-RisenDepths.MPQ`
+- 17 quests have talk/cast objectives that need scripts (listed by the script); they can be taken but not finished
+- No flight paths or SmartAI; Sirus's spells exist only where our Spell.dbc has the id
 
 ### Setup
 - Client: WHE-common's `patch-RisenDepths.MPQ` (the tiles, WMOs, models and textures, without Sirus's copies of stock
