@@ -34,6 +34,13 @@ from cata_zone_extract import values  # noqa: E402
 from cata_items import CataItems, display_sql, sql_value, fit_item, ITEM_TEMPLATE_COLUMNS  # noqa: E402
 import cata406_dbc_port as c406  # noqa: E402
 
+# Cataclysm's NPC races 12-21 go to F-008's moved ids (their own ids belong to playable races, F-049 Forest Troll = 18,
+# ...); Worgen is a variable, its id differs between the flavours. Gilnean (23) stays a number: 32-bit's @Gilnean (213)
+# is only defined with F-027 in the manifest, and NULL would break the row
+CATA_NPC_RACES = {12: "@NPCFelOrc", 13: "@NPCNaga", 14: "@NPCBroken", 15: "@NPCSkeleton", 16: "@NPCVrykul",
+                  17: "@NPCTuskarr", 18: "@NPCForestTroll", 19: "@NPCTaunka", 20: "@NPCNorthrendSkeleton",
+                  21: "@NPCIceTroll", 22: "@Worgen"}
+
 CATA_DBC = "D:/GitHub/References/Cataclysm/Cataclysm_data/dbc"
 STOCK_DBC = "D:/GitHub/References/original-client-dbc"
 FIXES_DIR = os.path.join(HERE, "cata_gilneas_fixes")
@@ -659,7 +666,7 @@ class Port:
                 x = ce.get(extra)
                 if not x:
                     continue
-                race = "@Worgen" if x[1] == 22 else x[1]
+                race = CATA_NPC_RACES.get(x[1], x[1])
                 out_e.append(dict(id=extra, race=race, gender=x[2], skin_color=x[3], face_type=x[4],
                                   hair_style=x[5], hair_color=x[6], facial_hair=x[7],
                                   **{k: self.items.display_id(v) if v > 0 else 0 for k, v in zip(

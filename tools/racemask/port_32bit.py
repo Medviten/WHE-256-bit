@@ -38,6 +38,10 @@ KEEP_FILES = {
     "F-063_worgen_racial_spells/dbc/[F-063]_spell.sql",
     "F-103_mod-skyborne-alliance/readme.md",                            # the Forever look is 256-bit only
     "F-104_mod-skyborne-horde/readme.md",
+    "F-026_custom-race-support/dbc/[F-026]_charstartoutfit.sql",       # hunter groups for races 1-32 only
+    "F-026_custom-race-support/sql/db-world/base/[BASE,F-026]_spell_area.sql",  # one racemask column, 32 bits
+    "F-100_hero_class/patches/core/hero-class.patch",                   # 32-bit core's context (AllowableRace test)
+    "F-150_archaeology/patches/core/archaeology.patch",                 # 32-bit core has no character_form_look
 }
 # 256-bit shares the Pandaren data through the NPC race F-129; 32-bit keeps F-020 and F-021 as they were, as a race slot is scarce
 SKIP_MODPAKS = {"F-020_mod-pandaren-alliance", "F-021_mod-pandaren-horde", "F-129_mod-pandaren-neutral"}
@@ -70,12 +74,28 @@ CLASS_MASKS = ("Warrior", "Paladin", "Hunter", "Rogue", "Priest", "DeathKnight",
                "Druid", "DemonHunter", "Evoker")
 MASK_DEF = re.compile(r"^SET @(\w+)Mask(\s*)=\s*1\s*<<\s*\(@(\w+)\s*-\s*1\);(.*)$")
 WORD2_LINE = re.compile(r"^.*-- races 65-128\s*$")
-VAR_2 = re.compile(r"@\w+_2\b")
-COL_2 = re.compile(r"`(\w+)_2`")
+VAR_2 = re.compile(r"@\w+_[234]\b")
+COL_2 = re.compile(r"`(\w+_[234])`")
+# a race-mask word variable left in an expression (WHERE (@XMask_2) <> 0, @XMask | @XMask_2): the 32-bit value is 0
+MASK_VAR_2 = re.compile(r"@\w+(?:Mask|Bros|Hunters)_[234]\b")
 
 
 def is_mask_col_2(name):
-    return name.lower().endswith("_2") and name.lower()[:-2] in MASK_COLS
+    """A race-mask column's second to fourth word (`race_mask_2` .. `race_mask_4`), which the 32-bit tables don't have."""
+    n = name.lower()
+    return n[-2:] in ("_2", "_3", "_4") and n[:-2] in MASK_COLS
+
+
+def is_mask_col(name):
+    return name.lower() in MASK_COLS
+
+
+def low_word(value):
+    """A mask literal above 32 bits keeps its races 1-32 (the low word): 18446744073709551615, every race, is 4294967295."""
+    v = value.strip()
+    if re.fullmatch(r"\d{11,}", v) and int(v) > 0xFFFFFFFF:
+        return value.replace(v, str(int(v) & 0xFFFFFFFF))
+    return value
 
 
 # ----------------------------------------------------------------------------------------------- tokenizer
@@ -203,7 +223,14 @@ UPDATE_RE = re.compile(r"^(\s*UPDATE\s+.*?\s+SET\s+)(.*?)(\s+WHERE\s+.*)?$", re.
 INSERT_SET_RE = re.compile(r"^(\s*(?:INSERT|REPLACE)(?:\s+IGNORE)?\s+INTO\s+`?\w+`?\s+SET\s+)(.*)$", re.S | re.I)
 INSERT_RE = re.compile(r"^(\s*(?:INSERT|REPLACE)(?:\s+IGNORE)?\s+INTO\s+`\w+`\s*\()(.*?)(\)\s*)(VALUES\s*.*|SELECT\s.*)$",
                        re.S | re.I)
-WHERE_2 = re.compile(r"\s+AND\s+`(\w+)_2`\s*=\s*@\w+_2\b", re.I)
+WHERE_2_RE = re.compile(r"\s+AND\s+`(\w+_[234])`\s*=\s*(?:\(\s*@\w+_[234]\s*\)|@\w+_[234]\b|0\b)", re.I)
+
+
+class WHERE_2:
+    """`AND <mask column>_2 = @X_2` (or `= (@X_2)`, `= 0`; words 2-4) in a WHERE, for race-mask columns only."""
+    @staticmethod
+    def sub(_, text):
+        return WHERE_2_RE.sub(lambda m: "" if is_mask_col_2(m.group(1)) else m.group(0), text)
 
 
 def col_name(piece):
@@ -257,6 +284,8 @@ def rewrite_insert(stmt):
         vals = top_level_split(inner)
         if len(vals) != len(col_list):
             return stmt
+        lows = {i for i, c in enumerate(col_list) if is_mask_col(c)}
+        inner = ",".join(low_word(v) if i in lows else v for i, (v, _) in enumerate(vals))
         n = iter(range(len(vals)))
         out.append(lead + "(" + drop_pieces(inner, lambda p: next(n) in idx) + ")" + after)
     return head + new_cols + mid + vm.group(1) + ",".join(out) + tail
@@ -302,6 +331,8 @@ def port_sql(text):
             body = rewrite_update(body)
         else:
             body = WHERE_2.sub("", body)
+        if not re.match(r"SET\s", body, re.I):
+            body = MASK_VAR_2.sub("0", body)
         pieces.append(text[last:a] + lead + body + (";" if semi else ""))
         last = b
     pieces.append(text[last:])

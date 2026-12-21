@@ -11885,7 +11885,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 20655;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 20655,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -14261,7 +14261,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 20878;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 20878,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 14,
   `face_type` = 0,
@@ -14285,7 +14285,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 20879;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 20879,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 14,
   `face_type` = 0,
@@ -15125,7 +15125,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 20953;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 20953,
-  `race` = 19,
+  `race` = @NPCTaunka,
   `gender` = 0,
   `skin_color` = 3,
   `face_type` = 0,
@@ -15149,7 +15149,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 20952;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 20952,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 1,
   `skin_color` = 3,
   `face_type` = 0,
@@ -15461,7 +15461,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21019;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21019,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 0,
   `skin_color` = 1,
   `face_type` = 0,
@@ -19685,7 +19685,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21432;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21432,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -19709,7 +19709,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21433;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21433,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -19733,7 +19733,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21434;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21434,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -19757,7 +19757,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21437;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21437,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -19781,7 +19781,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21438;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21438,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -19805,7 +19805,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21439;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21439,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -19973,7 +19973,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21455;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21455,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -20021,7 +20021,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21456;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21456,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -20045,7 +20045,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21457;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21457,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -20069,7 +20069,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21459;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21459,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -20093,7 +20093,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21460;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21460,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 4,
   `face_type` = 0,
@@ -20117,7 +20117,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21461;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21461,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -20429,7 +20429,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21479;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21479,
-  `race` = 21,
+  `race` = @NPCIceTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -21101,7 +21101,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21507;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21507,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 1,
   `face_type` = 1,
@@ -25469,7 +25469,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21833;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21833,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 1,
@@ -25613,7 +25613,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21840;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21840,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 4,
   `face_type` = 2,
@@ -25757,7 +25757,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21861;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21861,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 1,
   `face_type` = 0,
@@ -26525,7 +26525,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21904;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21904,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -26741,7 +26741,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21734;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21734,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 1,
   `skin_color` = 0,
   `face_type` = 0,
@@ -26765,7 +26765,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21733;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21733,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -26789,7 +26789,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21736;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21736,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 1,
   `skin_color` = 2,
   `face_type` = 0,
@@ -26837,7 +26837,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21932;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21932,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 6,
   `face_type` = 0,
@@ -26933,7 +26933,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21846;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21846,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 4,
   `face_type` = 4,
@@ -27005,7 +27005,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21842;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21842,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 3,
@@ -27533,7 +27533,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 22017;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 22017,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -28709,7 +28709,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 22091;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 22091,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 4,
   `face_type` = 0,
@@ -31253,7 +31253,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 22263;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 22263,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -31277,7 +31277,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 22264;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 22264,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 1,
@@ -39869,7 +39869,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 22811;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 22811,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 1,
   `face_type` = 0,
@@ -41717,7 +41717,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 22879;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 22879,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 14,
   `face_type` = 0,
@@ -43301,7 +43301,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21735;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21735,
-  `race` = 13,
+  `race` = @NPCNaga,
   `gender` = 1,
   `skin_color` = 1,
   `face_type` = 0,
@@ -45365,7 +45365,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23332;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23332,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 9,
   `face_type` = 0,
@@ -45485,7 +45485,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23337;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23337,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 0,
@@ -47333,7 +47333,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23557;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23557,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 0,
@@ -47741,7 +47741,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23584;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23584,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -47765,7 +47765,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23585;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23585,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -47789,7 +47789,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23586;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23586,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -47813,7 +47813,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23587;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23587,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 1,
   `face_type` = 0,
@@ -47837,7 +47837,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23588;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23588,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 0,
   `face_type` = 0,
@@ -47861,7 +47861,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23589;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23589,
-  `race` = 14,
+  `race` = @NPCBroken,
   `gender` = 0,
   `skin_color` = 3,
   `face_type` = 0,
@@ -50261,7 +50261,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23782;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23782,
-  `race` = 20,
+  `race` = @NPCNorthrendSkeleton,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -51029,7 +51029,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23769;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23769,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 3,
   `face_type` = 0,
@@ -51173,7 +51173,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23758;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23758,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -51197,7 +51197,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23759;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23759,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 4,
   `face_type` = 0,
@@ -51245,7 +51245,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23761;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23761,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 3,
@@ -51269,7 +51269,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 23762;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 23762,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 3,
@@ -57725,7 +57725,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 21850;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 21850,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 1,
@@ -63845,7 +63845,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25094;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25094,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -63869,7 +63869,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25096;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25096,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 2,
   `face_type` = 0,
@@ -63893,7 +63893,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25097;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25097,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 0,
@@ -63917,7 +63917,7 @@ INSERT INTO `creaturedisplayinfoextra` SET
 DELETE FROM `creaturedisplayinfoextra` WHERE `id` = 25098;
 INSERT INTO `creaturedisplayinfoextra` SET
   `id` = 25098,
-  `race` = 18,
+  `race` = @NPCForestTroll,
   `gender` = 0,
   `skin_color` = 5,
   `face_type` = 0,
