@@ -16,7 +16,7 @@ phase 1; the level-80 version keeps its own phase, PHASE80, until something puts
 
 Ids: Sirus's custom ids clash with retail ones (78xxx are Draenor creatures, 101xxx Pandaria items), so they move to
 1700000 + id % 10000 (creatures, quests, the chest), items 1700000 + id - 100000 / 1702000 + id - 371000; new display,
-model, extra and item display rows 1700000 and up; spawn guids 17000001 and up. Stock NPCs and items (same id and name
+model, extra and item display rows 1700000 and up; spawn guids 16500001 and up. Stock NPCs and items (same id and name
 in AzerothCore's base data) keep their ids. Quest race limits (Sirus's Naga) are dropped: anyone can do them.
 Factions follow how the NPC treats players (Sirus's own factions aren't ported). Not in the API: scripts (talk/cast
 objectives need them), creature equipment, Sirus's spells; these are left out."""
@@ -29,7 +29,7 @@ from mpq_extract import extract  # noqa: E402
 TAG, MAP, ZONE = "F-170", 10001, 30050
 PHASE80 = 0x08000000
 BLOCK = 1700000
-GUID_BASE = 17000001
+GUID_BASE = 16500001                     # under AzerothCore's 0xFFFFFF spawn id cap (F-165 has no spawns)
 CHEST_DISPLAY = 10          # Captain Sanders Chest: Sirus's object has no model in the API
 COMMENT = "[gen F-170 Risen Depths]"
 AC_WORLD = os.path.join(HERE, "..", "..", "..", "azerothcore-wotlk-256-bit", "data", "sql", "base", "db_world")
