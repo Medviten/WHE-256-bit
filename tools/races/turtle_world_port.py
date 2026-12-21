@@ -197,7 +197,9 @@ STOCK_KEYS = {"creature_text": (("CreatureID",), ("CreatureID", "GroupID", "ID")
               "smart_scripts": (("source_type", "entryorguid"), ("source_type", "entryorguid", "id", "link")),
               "creature_loot_template": (("Entry",), ("Entry", "Item")),
               "gameobject_loot_template": (("Entry",), ("Entry", "Item")),
-              "npc_vendor": (("entry",), ("entry", "item", "ExtendedCost"))}
+              "npc_vendor": (("entry",), ("entry", "item", "ExtendedCost")),
+              # Turtle adds quest options to stock flight masters' menus (6944 Darkshire, 4302): keep their stock options
+              "gossip_menu_option": (("MenuID",), ("MenuID", "OptionID"))}
 
 
 def tuple_in(cols, keys):
@@ -283,6 +285,7 @@ class Port:
         self.own_loot = {self.Lt.get(e, e) for e in q("SELECT lootid FROM creature_template") if e}
         self.own_goloot = q("SELECT data1 FROM gameobject_template WHERE type IN (3, 25)")
         self.own_guids = q("SELECT guid FROM creature") | q("SELECT guid FROM gameobject")
+        self.own_menus = q("SELECT MenuID FROM gossip_menu")
 
     # id maps
     def c(self, v):
@@ -660,6 +663,8 @@ INSERT INTO `spell` SET
             return r["Entry"] in self.own_loot
         if table == "gameobject_loot_template":
             return r["Entry"] in self.own_goloot
+        if table == "gossip_menu_option":
+            return r["MenuID"] in self.own_menus
         e, st = r["entryorguid"], r["source_type"]
         if e < 0:
             return -e in self.own_guids
