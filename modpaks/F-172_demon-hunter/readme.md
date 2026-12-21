@@ -26,7 +26,11 @@ Regenerate them with it rather than editing them. English text is in `tools/race
 - The game tables get class 12 rows copied from the Rogue's
 - Left out: the package's replacement Night Elf models and its AnimationData renames (342-372, poses for
   Metamorphosis, glide and double jump), the Illidari Visage morph, the level 80 warglaives and its character-database
-  triggers (replaced by `playercreateinfo_skills` / `playercreateinfo_spell_custom`)
+  triggers (replaced by `playercreateinfo_skills`)
+- `[F-172]_class_masks.sql` (not generated) opens the shared skills to the class: languages, racials, professions, Defense,
+  Unarmed, Cloth and its own weapons and armor. Stock rows for "every class" only list the stock ones. It follows the Rogue
+- The baseline abilities are on the talent tree skill lines, so the spellbook has a tab per tree (`ABILITY_TREES` in the
+  tool). Demon's Bite, Fel Rush, Double Jump and Glide are learned with their line, at the start
 
 ### Core patch
 `patches/core/demon-hunter.patch` needs F-171_custom-class-support's patch before it. build-patch.sh includes it in

@@ -28,6 +28,12 @@ SLA_BASE = 52001
 SRCI_BASE = 1300
 SKILLS = {789: 1848, 790: 9001, 791: 9002, 792: 9003}
 TABS = (412, 413, 414)
+# The package keeps every baseline ability on the class line, so the spellbook had one tab. Here they go to the tree whose
+# talents improve them; the class line keeps the class passives.
+ABILITY_TREES = {"Demon's Bite": 9001, "Chaos Strike": 9001, "Eye Beam": 9001, "Metamorphosis": 9001, "Immolation Aura": 9001,
+                 "Blade Dance": 9002, "Felblade": 9003, "Fel Rush": 9003, "Double Jump": 9003, "Glide": 9003}
+# Known from the start (Demon's Bite, Fel Rush, Double Jump, Glide): learned with their skill line, as stock classes do
+START_SPELLS = (162243, 195072, 196055, 131347)
 CUSTOM_ICON_BASE = 14999100
 # package spell (rank 1) -> retail spell
 RETAIL = {90969: 162243, 90972: 162794, 90975: 232893, 90960: 188499, 90973: 195072, 90965: 198013, 90967: 191427,
@@ -265,8 +271,10 @@ class Port:
         for n, old in enumerate(sorted(self.sla)):
             r = dict(self.sla[old])
             r["id"] = SLA_BASE + n
-            r["skill_line"] = SKILLS[r["skill_line"]]
+            r["skill_line"] = ABILITY_TREES.get(self.name(self.spell[r["spell_id"]]["spell_name_kokr"]), SKILLS[r["skill_line"]])
             r["spell_id"] = self.spell_id(r["spell_id"])
+            if r["spell_id"] in START_SPELLS:
+                r["acquire_method"] = 2
             r["spell_parent_id"] = self.spell_id(r["spell_parent_id"])
             r["required_classes"] = MASK
             out.append(r)

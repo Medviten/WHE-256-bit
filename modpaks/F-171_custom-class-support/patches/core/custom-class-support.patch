@@ -1,8 +1,8 @@
 diff --git a/src/server/game/Entities/Player/Player.cpp b/src/server/game/Entities/Player/Player.cpp
-index eb7e9ae76..af029b0f0 100644
+index 004a5a4..9327cc8 100644
 --- a/src/server/game/Entities/Player/Player.cpp
 +++ b/src/server/game/Entities/Player/Player.cpp
-@@ -487,6 +487,12 @@ void Player::CleanupsBeforeDelete(bool finalCleanup)
+@@ -482,6 +482,12 @@ void Player::CleanupsBeforeDelete(bool finalCleanup)
      Unit::CleanupsBeforeDelete(finalCleanup);
  }
  
@@ -15,7 +15,7 @@ index eb7e9ae76..af029b0f0 100644
  bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo)
  {
      // FIXME: outfitId not used in player creating
-@@ -579,9 +585,10 @@ bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo
+@@ -570,9 +576,10 @@ bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo
      SetUInt32Value(PLAYER_FIELD_YESTERDAY_CONTRIBUTION, 0);
  
      // set starting level
@@ -29,7 +29,7 @@ index eb7e9ae76..af029b0f0 100644
  
      if (GetSession()->HasPermission(rbac::RBAC_PERM_USE_START_GM_LEVEL))
      {
-@@ -594,7 +601,8 @@ bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo
+@@ -585,7 +592,8 @@ bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo
  
      InitRunes();
  
@@ -39,7 +39,7 @@ index eb7e9ae76..af029b0f0 100644
                                           ? sWorld->getIntConfig(CONFIG_START_PLAYER_MONEY)
                                           : sWorld->getIntConfig(CONFIG_START_HEROIC_PLAYER_MONEY));
      SetHonorPoints(sWorld->getIntConfig(CONFIG_START_HONOR_POINTS));
-@@ -659,7 +667,7 @@ bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo
+@@ -650,7 +658,7 @@ bool Player::Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo
                  switch (iProto->Spells[0].SpellCategory)
                  {
                      case SPELL_CATEGORY_FOOD:                                // food
@@ -48,7 +48,7 @@ index eb7e9ae76..af029b0f0 100644
                          break;
                      case SPELL_CATEGORY_DRINK:                                // drink
                          count = 2;
-@@ -5437,8 +5445,9 @@ void Player::GetDodgeFromAgility(float& diminishing, float& nondiminishing)
+@@ -5341,8 +5349,9 @@ void Player::GetDodgeFromAgility(float& diminishing, float& nondiminishing)
      float bonus_agility = GetStat(STAT_AGILITY) - base_agility;
  
      // calculate diminishing (green in char screen) and non-diminishing (white) contribution
@@ -60,11 +60,29 @@ index eb7e9ae76..af029b0f0 100644
  }
  
  float Player::GetSpellCritFromIntellect()
+@@ -12179,7 +12188,7 @@ void Player::LearnDefaultSkill(uint32 skillId, uint16 rank)
+             {
+                 skillValue = maxValue;
+             }
+-            else if (IsClass(CLASS_DEATH_KNIGHT, CLASS_CONTEXT_SKILL))
++            else if (IsClass(CLASS_DEATH_KNIGHT, CLASS_CONTEXT_SKILL) || IsHeroClass(getClass())) // Custom: every hero class
+             {
+                 skillValue = std::min(std::max<uint16>({ 1, uint16((GetLevel() - 1) * 5) }), maxValue);
+             }
+@@ -12212,7 +12221,7 @@ void Player::LearnDefaultSkill(uint32 skillId, uint16 rank)
+             {
+                 skillValue = maxValue;
+             }
+-            else if (IsClass(CLASS_DEATH_KNIGHT, CLASS_CONTEXT_SKILL))
++            else if (IsClass(CLASS_DEATH_KNIGHT, CLASS_CONTEXT_SKILL) || IsHeroClass(getClass())) // Custom: every hero class
+             {
+                 skillValue = std::min(std::max<uint16>({ uint16(1), uint16((GetLevel() - 1) * 5) }), maxValue);
+             }
 diff --git a/src/server/game/Entities/Player/Player.h b/src/server/game/Entities/Player/Player.h
-index 08549c42c..d95a25fe4 100644
+index cc1f42b..36dc8fb 100644
 --- a/src/server/game/Entities/Player/Player.h
 +++ b/src/server/game/Entities/Player/Player.h
-@@ -1135,6 +1135,8 @@ public:
+@@ -1120,6 +1120,8 @@ public:
      [[nodiscard]] time_t GetSummonExpireTimer() const { return m_summon_expire; }
  
      bool Create(ObjectGuid::LowType guidlow, CharacterCreateInfo* createInfo);
@@ -74,10 +92,10 @@ index 08549c42c..d95a25fe4 100644
      void Update(uint32 time) override;
  
 diff --git a/src/server/game/Entities/Unit/StatSystem.cpp b/src/server/game/Entities/Unit/StatSystem.cpp
-index f38c0fdfc..d1781ca40 100644
+index 24c025a..3564735 100644
 --- a/src/server/game/Entities/Unit/StatSystem.cpp
 +++ b/src/server/game/Entities/Unit/StatSystem.cpp
-@@ -750,7 +750,7 @@ float Player::GetMissPercentageFromDefence() const
+@@ -746,7 +746,7 @@ float Player::GetMissPercentageFromDefence() const
      diminishing += (int32(GetRatingBonusValue(CR_DEFENSE_SKILL))) * 0.04f;
  
      // apply diminishing formula to diminishing miss chance
@@ -86,7 +104,7 @@ index f38c0fdfc..d1781ca40 100644
      return nondiminishing + (diminishing * miss_cap[pclass] / (diminishing + miss_cap[pclass] * m_diminishing_k[pclass]));
  }
  
-@@ -774,7 +774,7 @@ void Player::UpdateParryPercentage()
+@@ -770,7 +770,7 @@ void Player::UpdateParryPercentage()
      // No parry
      float value = 0.0f;
      m_realParry = 0.0f;
@@ -95,7 +113,7 @@ index f38c0fdfc..d1781ca40 100644
      if (CanParry() && parry_cap[pclass] > 0.0f)
      {
          float nondiminishing  = 5.0f;
-@@ -827,7 +827,7 @@ void Player::UpdateDodgePercentage()
+@@ -823,7 +823,7 @@ void Player::UpdateDodgePercentage()
      // Dodge from rating
      diminishing += GetRatingBonusValue(CR_DODGE);
      // apply diminishing formula to diminishing dodge chance
@@ -105,7 +123,7 @@ index f38c0fdfc..d1781ca40 100644
  
      m_realDodge = m_realDodge < 0.0f ? 0.0f : m_realDodge;
 diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
-index 8c98e95a9..fc5aef4e7 100644
+index 6f82eb7..d0c408f 100644
 --- a/src/server/game/Globals/ObjectMgr.cpp
 +++ b/src/server/game/Globals/ObjectMgr.cpp
 @@ -37,6 +37,7 @@
@@ -116,7 +134,7 @@ index 8c98e95a9..fc5aef4e7 100644
  #include "PoolMgr.h"
  #include "RaceMgr.h"
  #include "ReputationMgr.h"
-@@ -4888,15 +4889,20 @@ void ObjectMgr::LoadPlayerInfo()
+@@ -4877,15 +4878,20 @@ void ObjectMgr::LoadPlayerInfo()
                  if (sWorld->getIntConfig(CONFIG_EXPANSION) < EXPANSION_WRATH_OF_THE_LICH_KING && class_ == CLASS_DEATH_KNIGHT)
                      continue;
  
@@ -139,7 +157,7 @@ index 8c98e95a9..fc5aef4e7 100644
                  {
                      LOG_ERROR("sql.sql", "Class {} initial level does not have health/mana data!", class_);
                      exit(1);
-@@ -4905,7 +4911,7 @@ void ObjectMgr::LoadPlayerInfo()
+@@ -4894,7 +4900,7 @@ void ObjectMgr::LoadPlayerInfo()
                  // fill level gaps for stats
                  for (uint8 level = 1; level < sWorld->getIntConfig(CONFIG_MAX_PLAYER_LEVEL); ++level)
                  {
@@ -148,7 +166,7 @@ index 8c98e95a9..fc5aef4e7 100644
                      {
                          LOG_ERROR("sql.sql", "Race {} class {} level {} does not have stats data. Using stats data of level {}.", race, class_, level + 1, level);
                          info->levelInfo[level] = info->levelInfo[level - 1];
-@@ -4915,7 +4921,7 @@ void ObjectMgr::LoadPlayerInfo()
+@@ -4904,7 +4910,7 @@ void ObjectMgr::LoadPlayerInfo()
                  // fill level gaps for health/mana
                  for (uint8 level = 1; level < sWorld->getIntConfig(CONFIG_MAX_PLAYER_LEVEL); ++level)
                  {
@@ -158,10 +176,10 @@ index 8c98e95a9..fc5aef4e7 100644
                          LOG_ERROR("sql.sql", "Class {} level {} does not have health/mana data. Using stats data of level {}.", class_, level + 1, level);
                          pClassInfo->levelInfo[level] = pClassInfo->levelInfo[level - 1];
 diff --git a/src/server/game/Handlers/CharacterHandler.cpp b/src/server/game/Handlers/CharacterHandler.cpp
-index 3be4eeff6..cc2035b7a 100644
+index 8a43e20..dd901df 100644
 --- a/src/server/game/Handlers/CharacterHandler.cpp
 +++ b/src/server/game/Handlers/CharacterHandler.cpp
-@@ -449,7 +449,8 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -436,7 +436,8 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
      // speedup check for heroic class disabled case
      uint32 heroic_free_slots = sWorld->getIntConfig(CONFIG_HEROIC_CHARACTERS_PER_REALM);
@@ -171,7 +189,7 @@ index 3be4eeff6..cc2035b7a 100644
      {
          SendCharCreate(CHAR_CREATE_UNIQUE_CLASS_LIMIT);
          return;
-@@ -457,7 +458,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -444,7 +445,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
      // speedup check for heroic class disabled case
      uint32 req_level_for_heroic = sWorld->getIntConfig(CONFIG_CHARACTER_CREATING_MIN_LEVEL_FOR_HEROIC_CHARACTER);
@@ -180,7 +198,7 @@ index 3be4eeff6..cc2035b7a 100644
          && req_level_for_heroic > sWorld->getIntConfig(CONFIG_MAX_PLAYER_LEVEL) && !HasAccountFlag(ACCOUNT_FLAG_DEATH_KNIGHT_OK))
      {
          SendCharCreate(CHAR_CREATE_LEVEL_REQUIREMENT);
-@@ -529,7 +530,9 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -516,7 +517,9 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
              bool hasHeroicReqLevel = (heroicReqLevel == 0) || deathKnightFlagAlreadySet;
              bool allowTwoSideAccounts = !sWorld->IsPvPRealm() || sWorld->getBoolConfig(CONFIG_ALLOW_TWO_SIDE_ACCOUNTS) || HasPermission(rbac::RBAC_PERM_TWO_SIDE_CHARACTER_CREATION);
              uint32 skipCinematics = sWorld->getIntConfig(CONFIG_SKIP_CINEMATICS);
@@ -191,7 +209,7 @@ index 3be4eeff6..cc2035b7a 100644
  
              if (result)
              {
-@@ -542,7 +545,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -529,7 +532,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
                  if (checkDeathKnightReqs)
                  {
                      uint8 accClass = field[2].Get<uint8>();
@@ -200,7 +218,7 @@ index 3be4eeff6..cc2035b7a 100644
                      {
                          if (freeDeathKnightSlots > 0)
                              --freeDeathKnightSlots;
-@@ -579,7 +582,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -566,7 +569,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
                  // search same race for cinematic or same class if need
                  /// @todo check if cinematic already shown? (already logged in?; cinematic field)
@@ -209,7 +227,7 @@ index 3be4eeff6..cc2035b7a 100644
                  {
                      if (!result->NextRow())
                          break;
-@@ -593,7 +596,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -580,7 +583,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
                      if (checkDeathKnightReqs)
                      {
                          uint8 acc_class = field[2].Get<uint8>();
@@ -218,7 +236,7 @@ index 3be4eeff6..cc2035b7a 100644
                          {
                              if (freeDeathKnightSlots > 0)
                                  --freeDeathKnightSlots;
-@@ -697,7 +700,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -684,7 +687,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
              });
          };
  
@@ -227,7 +245,7 @@ index 3be4eeff6..cc2035b7a 100644
          {
              finalizeCharacterCreation(PreparedQueryResult(nullptr));
              return;
-@@ -705,7 +708,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -692,7 +695,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
          CharacterDatabasePreparedStatement* stmt = CharacterDatabase.GetPreparedStatement(CHAR_SEL_CHAR_CREATE_INFO);
          stmt->SetData(0, GetAccountId());
@@ -237,7 +255,7 @@ index 3be4eeff6..cc2035b7a 100644
      }));
  }
 diff --git a/src/server/scripts/Commands/cs_reset.cpp b/src/server/scripts/Commands/cs_reset.cpp
-index bc61aa5e0..6dcfbbb5a 100644
+index bc61aa5..6dcfbbb 100644
 --- a/src/server/scripts/Commands/cs_reset.cpp
 +++ b/src/server/scripts/Commands/cs_reset.cpp
 @@ -147,9 +147,10 @@ public:
@@ -255,10 +273,10 @@ index bc61aa5e0..6dcfbbb5a 100644
          playerTarget->_ApplyAllLevelScaleItemMods(false);
          playerTarget->SetLevel(startLevel);
 diff --git a/src/server/shared/SharedDefines.h b/src/server/shared/SharedDefines.h
-index acdd87e25..8d2a84e4d 100644
+index 502a8a7..94568f8 100644
 --- a/src/server/shared/SharedDefines.h
 +++ b/src/server/shared/SharedDefines.h
-@@ -139,9 +139,35 @@ enum Classes
+@@ -137,9 +137,35 @@ enum Classes
  };
  
  // max+1 for player class

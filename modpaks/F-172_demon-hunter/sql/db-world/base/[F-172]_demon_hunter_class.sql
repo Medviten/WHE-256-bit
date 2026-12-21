@@ -22,18 +22,11 @@ INSERT INTO `playercreateinfo_skills` (`raceMask`, `classMask`, `skill`, `rank`,
 (0, @DemonHunterMask,  118, 0, 'Demon Hunter - Dual Wield'),
 (0, @DemonHunterMask,  414, 0, 'Demon Hunter - Leather');
 
--- What a new Demon Hunter knows; the rest comes from the trainers
-DELETE FROM `playercreateinfo_spell_custom` WHERE `classmask` = @DemonHunterMask;
-INSERT INTO `playercreateinfo_spell_custom` (`racemask`, `classmask`, `Spell`, `Note`) VALUES
-(0, @DemonHunterMask, 162243, 'Demon Hunter - Demon''s Bite'),
-(0, @DemonHunterMask, 195072, 'Demon Hunter - Fel Rush'),
-(0, @DemonHunterMask, 196055, 'Demon Hunter - Double Jump'),
-(0, @DemonHunterMask, 131347, 'Demon Hunter - Glide'),
-(0, @DemonHunterMask,    674, 'Demon Hunter - Dual Wield'),
-(0, @DemonHunterMask,    201, 'Demon Hunter - One-Handed Swords'),
-(0, @DemonHunterMask,   1180, 'Demon Hunter - Daggers'),
-(0, @DemonHunterMask,  15590, 'Demon Hunter - Fist Weapons'),
-(0, @DemonHunterMask,   9077, 'Demon Hunter - Leather');
+-- Its starting spells and proficiencies come with these skills (SkillLineAbility acquire method 2, see dbc/)
+
+-- Items every stock class can use, listed class by class (1535, 2047) instead of -1
+UPDATE `item_template` SET `AllowableClass` = `AllowableClass` | @DemonHunterMask
+WHERE `AllowableClass` != -1 AND `AllowableClass` & 1503 = 1503;
 
 -- The trainer: a class trainer for class 12. Its spell list is in [F-172]_demon_hunter_spells.sql.
 DELETE FROM `trainer` WHERE `Id` = @DemonHunterTrainerID;
