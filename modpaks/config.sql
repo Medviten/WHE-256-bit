@@ -5,7 +5,8 @@ SET @ActionbarItem                                           =      128;
 
 -- Spell IDs
 -- 14999100-14999499 are F-172_demon-hunter's (tools/races/dh_class_port.py writes them), as are SkillLine 9001-9003,
--- SkillLineAbility 52001+, SkillRaceClassInfo 1300+, Talent 2300-2360, TalentTab 412-414 and creature guids 17200001+
+-- SkillLineAbility 52001+, SkillRaceClassInfo 1300+, Talent 2300-2360, TalentTab 412-414, creature guids 17200001+
+-- and items 172001-172100 / item displays 172101-172200 (the start gear, tools/races/dh_start_gear.py)
 SET @SellAutoShot                                            =       75;
 SET @SpellHeroicStrike1                                      =       78;
 SET @SpellFireball1                                          =      133;
@@ -823,7 +824,7 @@ SET @HordeDracthyrMaleModel                                    =    @NextModelID
 SET @HordeDracthyrFemaleModel                                  =    @NextModelID := @NextModelID +1;
 
 -- Display IDs
-SET @NextDisplayID                                             =    40000;
+SET @NextDisplayID                                             =   190000; -- free IDs above retail's (max 148866 in 12.x); was 40000, which F-175's Cataclysm displays (kept on their own IDs) overwrote
 SET @HobgoblinDisplay                                          =    32385; -- Cataclysm ID?
 SET @WorgenMaleDisplay                                         =    29422; -- Cataclysm ID?
 SET @WorgenFemaleDisplay                                       =    29423; -- Cataclysm ID?

@@ -29,6 +29,10 @@ Regenerate them with it rather than editing them. English text is in `tools/race
   triggers (replaced by `playercreateinfo_skills`)
 - `[F-172]_class_masks.sql` (not generated) opens the shared skills to the class: languages, racials, professions, Defense,
   Unarmed, Cloth and its own weapons and armor. Stock rows for "every class" only list the stock ones. It follows the Rogue
+- Start gear: `tools/races/dh_start_gear.py` writes `[F-172]_charstartoutfit.sql`, `[F-172]_start_gear_*.sql` and
+  `sql/db-world/base/[F-172]_start_gear.sql` from retail's Illidari set (Legion 7.3.5): the Night Elf look for Alliance
+  races, the Blood Elf look for Horde ones, uncommon level 55 gear with the Death Knight start set's stats (Agility for
+  Strength), items 172001+ and displays 172101+. The blindfold is an invisible helm: retail draws it as a customization
 - The baseline abilities are on the talent tree skill lines, so the spellbook has a tab per tree (`ABILITY_TREES` in the
   tool). Demon's Bite, Fel Rush, Double Jump and Glide are learned with their line, at the start
 
