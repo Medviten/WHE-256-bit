@@ -1064,6 +1064,40 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 19042 NPC_SkeletalRaptorPet_Clickable (sound\creature\skeletalraptorpet: skeletalraptorpet_clickable01.ogg, skeletalraptorpet_clickable02.ogg, skeletalraptorpet_clickable03.ogg, skeletalraptorpet_clickable04.ogg, skeletalraptorpet_clickable05.ogg, skeletalraptorpet_clickable06.ogg, skeletalraptorpet_clickable07.ogg, skeletalraptorpet_clickable08.ogg, skeletalraptorpet_clickable09.ogg, skeletalraptorpet_clickable10.ogg)
+DELETE FROM `soundentries` WHERE `id` = 19042;
+INSERT INTO `soundentries` SET
+  `id` = 19042,
+  `sound_type` = 17,
+  `name` = 'NPC_SkeletalRaptorPet_Clickable',
+  `file_1` = 'skeletalraptorpet_clickable01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'skeletalraptorpet_clickable02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'skeletalraptorpet_clickable03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'skeletalraptorpet_clickable04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'skeletalraptorpet_clickable05.ogg',
+  `frequency_5` = 1,
+  `file_6` = 'skeletalraptorpet_clickable06.ogg',
+  `frequency_6` = 1,
+  `file_7` = 'skeletalraptorpet_clickable07.ogg',
+  `frequency_7` = 1,
+  `file_8` = 'skeletalraptorpet_clickable08.ogg',
+  `frequency_8` = 1,
+  `file_9` = 'skeletalraptorpet_clickable09.ogg',
+  `frequency_9` = 1,
+  `file_10` = 'skeletalraptorpet_clickable10.ogg',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\creature\\skeletalraptorpet',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 19074 VO_GoblinVenF_Farewell (sound\creature\goblinvendorf: vo_goblinvenf_farewell01.ogg, vo_goblinvenf_farewell02.ogg, vo_goblinvenf_farewell03.ogg, vo_goblinvenf_farewell04.ogg, vo_goblinvenf_farewell05.ogg, vo_goblinvenf_farewell06.ogg, vo_goblinvenf_farewell07.ogg, vo_goblinvenf_farewell08.ogg, vo_goblinvenf_farewell09.ogg, vo_goblinvenf_farewell10.ogg)
 DELETE FROM `soundentries` WHERE `id` = 19074;
 INSERT INTO `soundentries` SET
@@ -1792,6 +1826,32 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 19410 VO_WorgenCivF_Vendor (sound\creature\worgencivf: vo_worgencivf_vendor01.ogg, vo_worgencivf_vendor02.ogg, vo_worgencivf_vendor03.ogg, vo_worgencivf_vendor04.ogg, vo_worgencivf_vendor05.ogg, vo_worgencivf_vendor06.ogg)
+DELETE FROM `soundentries` WHERE `id` = 19410;
+INSERT INTO `soundentries` SET
+  `id` = 19410,
+  `sound_type` = 17,
+  `name` = 'VO_WorgenCivF_Vendor',
+  `file_1` = 'vo_worgencivf_vendor01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_worgencivf_vendor02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_worgencivf_vendor03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_worgencivf_vendor04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_worgencivf_vendor05.ogg',
+  `frequency_5` = 1,
+  `file_6` = 'vo_worgencivf_vendor06.ogg',
+  `frequency_6` = 1,
+  `base_dir` = 'sound\\creature\\worgencivf',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 19421 VO_WorgenCivM_Farewell (sound\creature\worgencivm: vo_worgencivm_farewell01.ogg, vo_worgencivm_farewell02.ogg, vo_worgencivm_farewell03.ogg, vo_worgencivm_farewell04.ogg, vo_worgencivm_farewell05.ogg, vo_worgencivm_farewell06.ogg, vo_worgencivm_farewell07.ogg, vo_worgencivm_farewell08.ogg, vo_worgencivm_farewell09.ogg)
 DELETE FROM `soundentries` WHERE `id` = 19421;
 INSERT INTO `soundentries` SET
@@ -2378,6 +2438,28 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20516 VO_QE_TI_Garrosh_Greeting (sound\creature\garrosh: vo_qe_ti_garrosh_greeting01.ogg, vo_qe_ti_garrosh_greeting02.ogg, vo_qe_ti_garrosh_greeting03.ogg, vo_qe_ti_garrosh_greeting04.ogg)
+DELETE FROM `soundentries` WHERE `id` = 20516;
+INSERT INTO `soundentries` SET
+  `id` = 20516,
+  `sound_type` = 17,
+  `name` = 'VO_QE_TI_Garrosh_Greeting',
+  `file_1` = 'vo_qe_ti_garrosh_greeting01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_ti_garrosh_greeting02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_ti_garrosh_greeting03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_qe_ti_garrosh_greeting04.ogg',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\creature\\garrosh',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20660 VO_GilneanGuardM_FarewellPrequel (sound\creature\gilneanguardm: vo_gilneanguardm_farewell01.ogg, vo_gilneanguardm_farewell02.ogg, vo_gilneanguardm_farewell03.ogg, vo_gilneanguardm_farewell04.ogg, vo_gilneanguardm_farewell05.ogg, vo_gilneanguardm_farewell09.ogg)
 DELETE FROM `soundentries` WHERE `id` = 20660;
 INSERT INTO `soundentries` SET
@@ -2470,6 +2552,24 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20811 VO_QE_Malfurion_Greeting (sound\creature\malfurion: vo_qe_malfurion_greeting01.ogg, vo_qe_malfurion_greeting02.ogg)
+DELETE FROM `soundentries` WHERE `id` = 20811;
+INSERT INTO `soundentries` SET
+  `id` = 20811,
+  `sound_type` = 17,
+  `name` = 'VO_QE_Malfurion_Greeting',
+  `file_1` = 'vo_qe_malfurion_greeting01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_malfurion_greeting02.ogg',
+  `frequency_2` = 1,
+  `base_dir` = 'sound\\creature\\malfurion',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20920 VO_QE_Aranas_Greeting (sound\creature\aranas: vo_qe_aranas_greeting01.ogg, vo_qe_aranas_greeting02.ogg)
 DELETE FROM `soundentries` WHERE `id` = 20920;
 INSERT INTO `soundentries` SET
@@ -2481,6 +2581,28 @@ INSERT INTO `soundentries` SET
   `file_2` = 'vo_qe_aranas_greeting02.ogg',
   `frequency_2` = 1,
   `base_dir` = 'sound\\creature\\aranas',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21077 VO_SW_Anduin_GreetingB (sound\creature\anduin: vo_sw_anduin_greetingb01.ogg, vo_sw_anduin_greetingb02.ogg, vo_sw_anduin_greetingb03.ogg, vo_sw_anduin_greetingb04.ogg)
+DELETE FROM `soundentries` WHERE `id` = 21077;
+INSERT INTO `soundentries` SET
+  `id` = 21077,
+  `sound_type` = 17,
+  `name` = 'VO_SW_Anduin_GreetingB',
+  `file_1` = 'vo_sw_anduin_greetingb01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_sw_anduin_greetingb02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_sw_anduin_greetingb03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_sw_anduin_greetingb04.ogg',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\creature\\anduin',
   `volume` = 0.8,
   `flags` = 0,
   `min_distance` = 8,
@@ -2594,6 +2716,26 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 22425 PET_LilDeathWing_Clickable (sound\creature\dragonwhelp: mDragonWhelpAttackA.ogg, mDragonWhelpAttackB.ogg, mDragonWhelpAttackC.ogg)
+DELETE FROM `soundentries` WHERE `id` = 22425;
+INSERT INTO `soundentries` SET
+  `id` = 22425,
+  `sound_type` = 17,
+  `name` = 'PET_LilDeathWing_Clickable',
+  `file_1` = 'mDragonWhelpAttackA.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'mDragonWhelpAttackB.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'mDragonWhelpAttackC.ogg',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\dragonwhelp',
+  `volume` = 0.69,
+  `flags` = 0,
+  `min_distance` = 5,
+  `distance_cutoff` = 30,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22617 VO_QE_DH_AGGRA_GREETING (sound\creature\aggra: vo_qe_dh_aggra_greeting_01.ogg, vo_qe_dh_aggra_greeting_02.ogg)
 DELETE FROM `soundentries` WHERE `id` = 22617;
 INSERT INTO `soundentries` SET
@@ -2661,6 +2803,36 @@ INSERT INTO `soundentries` SET
   `file_3` = 'mmurlocfidget3a.ogg',
   `frequency_3` = 1,
   `base_dir` = 'sound\\creature\\murloc',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23799 PET_BabyMoonkin_Clickable (sound\creature\babymoonkin: pet_babymoonkin_clickable01.ogg, pet_babymoonkin_clickable02.ogg, pet_babymoonkin_clickable03.ogg, pet_babymoonkin_clickable04.ogg, pet_babymoonkin_clickable05.ogg, pet_babymoonkin_clickable06.ogg, pet_babymoonkin_clickable07.ogg, pet_babymoonkin_clickable08.ogg)
+DELETE FROM `soundentries` WHERE `id` = 23799;
+INSERT INTO `soundentries` SET
+  `id` = 23799,
+  `sound_type` = 17,
+  `name` = 'PET_BabyMoonkin_Clickable',
+  `file_1` = 'pet_babymoonkin_clickable01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'pet_babymoonkin_clickable02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'pet_babymoonkin_clickable03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'pet_babymoonkin_clickable04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'pet_babymoonkin_clickable05.ogg',
+  `frequency_5` = 1,
+  `file_6` = 'pet_babymoonkin_clickable06.ogg',
+  `frequency_6` = 1,
+  `file_7` = 'pet_babymoonkin_clickable07.ogg',
+  `frequency_7` = 1,
+  `file_8` = 'pet_babymoonkin_clickable08.ogg',
+  `frequency_8` = 1,
+  `base_dir` = 'sound\\creature\\babymoonkin',
   `volume` = 0.8,
   `flags` = 0,
   `min_distance` = 8,

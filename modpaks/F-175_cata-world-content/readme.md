@@ -19,12 +19,13 @@
   the phase; the stock quests of those zones Cataclysm dropped or rewrote (300) are not offered there
 - Creatures and objects stock has under the same id and name keep stock's template and get Cataclysm's quests;
   Cataclysm's own come with their SmartAI, texts, gossip, loot, vendors, trainers, vehicles and spell clicks.
-  Cataclysm's spells (2550), items (4315) and their displays, creature displays and NPC voices stock lacks come
-  from the 4.0.6a client data
+  Cataclysm's spells (2550), items (4315) and their displays and NPC voices stock lacks come from the 4.0.6a client
+  data, creature and object displays from 4.3.4's
 - Cataclysm's in-zone quest phases (phase_definitions in 23 zones) apply only with the aura
 
 ### Requirements
 - F-153_cata-world-phase (the aura and its terrain) with what it needs: F-152_terrain-phasing, F-010
+- The client files are in WHE-common's `patch-CataWorld.MPQ` (F-153's patch: copy it into the client again)
 - F-013's core patch (PhaseMgr, the `phase_definitions` table) with `GoblinStartZone.Enable = 1`: it reads the zones'
   phase definitions only then
 - Regenerate it when other modpaks add spawns on maps 0 and 1 or creatures, objects or quests: the generator compares
@@ -45,7 +46,11 @@ bash tools/races/cata_world_snapshot.sh /games/wow/256-bit-ac/etc/worldserver.co
 # back on the PC (the dump is Project Neltharion's source/sql/base/world.zip, unpacked)
 python -I -X utf8 tools/races/cata_world_port.py <snapshot dir> --world <world.sql> --cache <pickle>
 ```
-It replaces `dbc/` and `sql/` here and prints what it left out (spells, items, displays, scripts nothing has). The
+Then `python -I -X utf8 tools/models/cata_world_assets.py --copy --convert` copies or converts the client files the
+displays and items name (`cata_assets.txt` and the item displays) into WHE-common. When that added creature models, run
+the generator again: a display whose model neither WHE-common nor the stock client has falls back to 646.
+
+The generator replaces `dbc/` and `sql/` here and prints what it left out (spells, items, displays, scripts nothing has). The
 snapshot may come from a realm F-175 is already applied to: the ids this modpak's own SQL defines don't count as
 existing.
 
@@ -54,9 +59,9 @@ existing.
   untested
 - No C++ scripts come over: Neltharion's scripted quests (escorts, event controllers, vehicles with scripts: 226
   script names) are listed by the generator, not fixed, and those quests may not complete
-- 480 creature displays whose models 3.3.5a lacks fall back to display 646, and 51 object displays are missing: their
-  models (and the 2537 NPC bakes the ported displays name) still have to be converted from the 4.3.4 client into
-  WHE-common
+- The converted models are checked for missing textures and skins, not looked at in game. The Sunwell fire barrier lost
+  its Cataclysm shaders (default combiner)
+- 23 armour textures and icons the item displays name are in no client (mostly one-sex textures)
 - 1909 items 4.0.6a doesn't have (4.1-4.3 items) are left out, with the loot, vendor and reward rows that name them;
   632 spells neither stock nor 4.0.6a has (Neltharion's server spells, 4.1+ spells) likewise, with the SmartAI,
   auras and conditions that use them

@@ -35,6 +35,9 @@ import cata_zone_extract as X  # noqa: E402
 import cata_gilneas_port as G  # noqa: E402
 import cata406_dbc_port as c406  # noqa: E402
 from turtle_world_port import modpak_ids  # noqa: E402
+sys.path[:0] = [os.path.join(HERE, "..", "checks"), os.path.join(HERE, "..", "models")]
+from check_f013_assets import Archive  # noqa: E402
+from cata_world_assets import STOCK_MPQS  # noqa: E402
 
 TAG = "F-175"
 PHASE = 0x40000000                 # F-153's phase bit
@@ -55,6 +58,13 @@ MENU_BASE = TEXT_BASE = 17500000
 QUEST_HELPERS = {208829, 208880, 282280, 60011, 60014}
 NELTHARION_SERVER = lambda e: e not in QUEST_HELPERS and (e >= 99000 or 60000 <= e < 60400)
 SUMMON_EFFECTS = (28, 56, 90, 134)   # summon, summon pet, kill credit, kill credit 2: their misc value is a creature
+# 4.3.4's CreatureDisplayInfo(Extra), CreatureModelData and GameObjectDisplayInfo, extracted from the 4.3.4 client's
+# locale-enGB.MPQ and wow-update-enGB-*.MPQ (layouts as 4.0.6a's; CreatureModelData appends one field)
+DBC434 = "D:/wow-scratch/cata-world/dbc434"
+COMMON = "D:/GitHub/WHE-common"
+CLIENT = "C:/Users/Medviten/Desktop/WowSquished-256-bit/Data"
+COMMON_ROOTS = ("patch-A.MPQ", "patch-CataWorld.MPQ")   # where a converted Cataclysm model counts as present
+ASSET_LIST = "cata_assets.txt"     # in the modpak: the client files its new displays name, for cata_world_assets.py
 ZONE_CELL = 50.0                   # grid for "which zone is this stock spawn in" (the nearest Cataclysm spawn's)
 
 # SmartAI params that name creatures / objects / quests (TrinityCore 4.3.4 numbering, before the port remaps opcodes)
@@ -590,9 +600,59 @@ class Port(G.Port):
         self.menu = {m: MENU_BASE + i for i, m in enumerate(menus)}
         self.text = {t: TEXT_BASE + i for i, t in enumerate(sorted({r["ID"] for r in self.t["npc_text"]}))}
         self.item_ids, self.spells = {}, set()
+        self.assets = set()
 
     def neltharion_spells(self):
         pass                                              # Gilneas' server spells: F-130's
+
+    def port_displays(self, ids):
+        """Displays from 4.3.4's DBCs (4.0.6a lacks 4.1-4.3's); a model id stock lacks counts when WHE-common has its
+        converted file (tools/models/cata_world_assets.py) or the stock client has the file. Every file the new displays name goes to ASSET_LIST."""
+        cd, ce, cm = (c406.Dbc(os.path.join(DBC434, n + ".dbc")) for n in
+                      ("CreatureDisplayInfo", "CreatureDisplayInfoExtra", "CreatureModelData"))
+        have, stock = common_files(), [Archive(os.path.join(CLIENT, p)) for p in STOCK_MPQS]
+        m2 = lambda p: re.sub(r"\.(mdx|mdl)$", ".m2", p, flags=re.I)  # noqa: E731
+        present = lambda p: p.upper() in have or any(a.has(p) for a in stock)  # noqa: E731
+        G.CATA_MODELS = {r[0] for r in cm.records if r[0] not in self.stock_models and present(m2(cm.s(r[2])))}
+        for d in ids - self.stock_cdisp:
+            r = cd.get(d)
+            if not r:
+                continue
+            model = cm.get(r[1])
+            if model and r[1] not in self.stock_models:
+                self.assets.add(m2(cm.s(model[2])))
+            folder = (m2(cm.s(model[2])) if model else "").rpartition("\\")[0]
+            for o in r[6:9]:
+                if o and folder and cd.s(o):
+                    self.assets.add(folder + "\\" + cd.s(o) + ".blp")
+            x = ce.get(r[3]) if r[3] and r[3] not in self.stock_extra else None
+            if x and ce.s(x[20]):
+                self.assets.add("Textures\\BakedNpcTextures\\" + ce.s(x[20]))
+        old, G.CATA_DBC = G.CATA_DBC, DBC434
+        try:
+            return super().port_displays(ids)
+        finally:
+            G.CATA_DBC = old
+
+    def npc_sounds(self, ids):
+        known = c406.Dbc(os.path.join(G.CATA_DBC_406, "NPCSounds.dbc")).rows
+        old, G.CATA_DBC = G.CATA_DBC, G.CATA_DBC_406      # 4.3.4's sound DBCs aren't extracted: 4.0.6a's voices only
+        try:
+            return super().npc_sounds({i for i in ids if i in known})
+        finally:
+            G.CATA_DBC = old
+
+    def gameobjects(self):
+        gd = c406.Dbc(os.path.join(DBC434, "GameObjectDisplayInfo.dbc"))
+        for r in self.t["gameobject_template"]:
+            x = gd.get(r["displayId"]) if r["displayId"] not in self.stock_gdisp else None
+            if x and gd.s(x[1]):
+                self.assets.add(re.sub(r"\.(mdx|mdl)$", ".m2", gd.s(x[1]), flags=re.I))
+        old, G.CATA_DBC = G.CATA_DBC, DBC434
+        try:
+            return super().gameobjects()
+        finally:
+            G.CATA_DBC = old
 
     def vehicle(self, vid):
         """Stock's or another modpak's vehicle as it is (vehicle ids are retail's: the same vehicle), else the 4.0.6a
@@ -728,6 +788,8 @@ class Port(G.Port):
     def run(self):
         super().run()
         self.extras()
+        with open(os.path.join(self.dest, ASSET_LIST), "w", encoding="utf8", newline="\n") as f:
+            f.writelines(p + "\n" for p in sorted(self.assets))
         for name in ("71_phase_quests", "72_hidden_stock_spawns", "73_phase_definition_aura"):
             sql = self.files.get(os.path.join(G.SQL_DIR, "zz_[AUTO,%s]_%s.sql" % (TAG, name)))
             if not sql:
@@ -735,6 +797,17 @@ class Port(G.Port):
             path = os.path.join(self.dest, G.SQL_DIR, "zz_[AUTO,%s]_%s.sql" % (TAG, name))
             with open(path, "w", encoding="utf8", newline="\n") as f:
                 f.write("-- Generated by tools/races/cata_world_port.py: change the script, not this file.\n\n" + sql)
+
+
+def common_files():
+    """Upper-case client paths of WHE-common's COMMON_ROOTS."""
+    out = set()
+    for root in COMMON_ROOTS:
+        base = os.path.join(COMMON, root)
+        for dirpath, _, names in os.walk(base):
+            rel = os.path.relpath(dirpath, base).replace(os.sep, "\\")
+            out.update(((rel + "\\" + n) if rel != "." else n).upper() for n in names)
+    return out
 
 
 def configure_base_port():
@@ -748,6 +821,7 @@ def configure_base_port():
     G.FIXED_SPELLS = set()
     G.FACTION_FIX, G.SAI_ROW_DROP, G.SAI_ROW_PARAMS = {}, set(), {}
     G.FIXES_DIR = os.path.join(HERE, "cata_world_fixes")
+    G.CATA_DBC_406 = G.CATA_DBC
 
 
 def load(world, cache):
