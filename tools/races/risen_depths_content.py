@@ -328,7 +328,7 @@ def main():
                         "extended_display_info_id": extra, "creature_model_scale": Dbc.f(r[4]),
                         "creature_model_alpha": r[5], "texture_variation_1": s_cdi.s(r[6]),
                         "texture_variation_2": s_cdi.s(r[7]), "texture_variation_3": s_cdi.s(r[8]),
-                        "portrait_texture_name": s_cdi.s(r[9]), "blood_level": r[10], "blood_id": r[11],
+                        "portrait_texture_name": s_cdi.s(r[9]), "blood_level": Dbc.i(r[10]), "blood_id": r[11],
                         "npc_sound_id": r[12] if r[12] in o_npcsound else 0,
                         "praticle_color_id": r[13] if r[13] in o_particle else 0, "creature_geoset_data": r[14],
                         "obj_effect_package_id": 0})
@@ -399,7 +399,7 @@ def main():
                            "spelltrigger_%d" % k: int(it.get("spelltrigger_%d" % k) or 0) if sid in o_spells else 0,
                            "spellcharges_%d" % k: int(it.get("spellcharges_%d" % k) or 0) if sid in o_spells else 0})
         r = s_item.rows[e]
-        item_rows.append({"entry": iid(e), "class": it["class"], "subclass": it["subclass"],
+        item_rows.append({"entry": iid(e), "class": r[1], "subclass": r[2],  # Item.dbc's: the API gives cloaks -6
                           "SoundOverrideSubclass": Dbc.i(r[3]), "name": it["name"],
                           "displayid": item_display[r[5]], "Quality": it["quality"], "Flags": it["flags"],
                           "BuyCount": 1, "BuyPrice": n("price"), "SellPrice": n("sell_price"),
