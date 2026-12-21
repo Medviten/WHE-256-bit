@@ -328,6 +328,17 @@ def retail_text(text):
     return re.sub(r"\|c\w{8}\|H[^|]*\|h\[([^]]*)\]\|h\|r", r"\1", text)
 
 
+def geoset_data(rows):
+    """CreatureDisplayInfo's packed geoset choice (4 bits per group: ApplyMonsterGeosets) from a display's rows of
+    retail's CreatureDisplayInfoGeosetData. Retail hides a group without a row (no hair under a Boralus guard's
+    helmet) where 0 here shows all of it, so those get 15: a geoset models don't have.
+    shortcut: groups past the eighth have no bits, they show everything; widen the client's field if one matters"""
+    if not rows:
+        return 0
+    got = {n(r["GeosetIndex"]): n(r["GeosetValue"]) for r in rows}
+    return sum((got.get(i) or 15) << 4 * i for i in range(8))
+
+
 def table(csv_dir, name, key="ID"):
     csv.field_size_limit(1 << 24)
     with open(os.path.join(csv_dir, name + ".csv"), encoding="utf-8", newline="") as fh:
@@ -747,6 +758,9 @@ class Port:
         files = self.paths([self.cmd[r["ModelID"]]["FileDataID"] for r in rows]
                            + [r["TextureVariationFileDataID_%d" % i] for r in rows for i in range(4)])
         models, out_d, out_m = {}, [], []
+        geosets = collections.defaultdict(list)
+        for g in table(self.a.csv_dir, "CreatureDisplayInfoGeosetData").values():
+            geosets[g["CreatureDisplayInfoID"]].append(g)
         self.gender = {}
         for r in rows:
             d, m = int(r["ID"]), self.cmd[r["ModelID"]]
@@ -786,7 +800,7 @@ class Port:
                               creature_model_alpha=int(r["CreatureModelAlpha"]), texture_variation_1=names[0],
                               texture_variation_2=names[1], texture_variation_3=names[2], portrait_texture_name="",
                               blood_level=0, blood_id=0, npc_sound_id=0, praticle_color_id=0,
-                              creature_geoset_data=0, obj_effect_package_id=0))
+                              creature_geoset_data=geoset_data(geosets.get(r["ID"])), obj_effect_package_id=0))
             self.gender[here] = int(r["Gender"]) if r["Gender"] in ("0", "1") else 2
             out[d] = here
         self.write_dbc("creaturemodeldata", out_m, "Retail creature models (CreatureModelData, 12.1.5) of the island's "

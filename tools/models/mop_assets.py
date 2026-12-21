@@ -230,8 +230,9 @@ def convert(stage, community):
     with open(merged, "w", encoding="utf8", newline="\n") as f:
         for path in (community, os.path.join(stage, "listfile.csv")):
             f.writelines(open(path, encoding="utf8", errors="replace"))
-    cmd = [sys.executable, "-I", "-c", "import sys,runpy; sys.path.insert(0, %r); sys.argv = ['wotlkconv'] + sys.argv[1:]; "
-           "runpy.run_module('wotlkconv', run_name='__main__')" % CONVERTER,
+    cmd = [sys.executable, "-I", "-c", "import sys,runpy; sys.path[:0] = [%r, %r]; import skel_merge_parent; "
+           "skel_merge_parent.apply(); sys.argv = ['wotlkconv'] + sys.argv[1:]; "
+           "runpy.run_module('wotlkconv', run_name='__main__')" % (CONVERTER, HERE),
            "convert", stage, "-o", out, "-l", merged, "-q"]
     subprocess.run(cmd, check=True)
     fixed, anims = 0, 0
