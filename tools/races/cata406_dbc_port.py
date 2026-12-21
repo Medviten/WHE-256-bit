@@ -150,7 +150,7 @@ class Port:
                 "cast_time_index": index("cast", r[SPELL["cast"]], 1),
                 "duration_index": index("dur", r[SPELL["dur"]], 0),
                 "range_index": index("rng", r[SPELL["rng"]], 1),
-                "power_type": r[SPELL["power"]],
+                "power_type": u32(r[SPELL["power"]]),  # health is -2, the column is unsigned
                 "speed": f32(r[SPELL["speed"]]),
                 "spell_visual_1": r[SPELL["vis1"]],
                 "spell_visual_2": r[SPELL["vis2"]],
