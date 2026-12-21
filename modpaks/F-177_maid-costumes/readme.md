@@ -15,7 +15,7 @@ Two maid costumes, plain white cloth items without stats that any race and class
 | Maid Apron Ruffles (shoulders) | 970512 |
 | Maid Headdress | 970513 |
 
-Nothing in the world sells or drops them; a game master can add them with `.additem <id>`.
+Lisbeth Schneider, Stormwind's clothier in the Trade District, and Qixdi Goodstitch in Booty Bay sell them for 1 gold each.
 
 ### Client files
 The textures and models are in WHE-common's `modpaks/F-177_maid-costumes/`. `deploy-dbc.sh` copies them into the realm's

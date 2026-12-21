@@ -199,5 +199,5 @@ F-093_racial-mount-vendors # Goblin and Worgen racial mount vendors, for the rac
 F-151_cata-languages # Cataclysm's and retail's languages, for the race modpaks in the manifest (keep after them); core patch + recompile and DBCTool's languagewords meta, see its readme
 #F-150_archaeology # Off by default (work in progress: Cataclysm's Archaeology data, no server side or UI yet; needs DBCTool's research metas, see its readme)
 #F-128_hunter-starting-pets # Off by default (hunters start with a Cataclysm-style pet per race; needs a recompile, see its readme)
-#F-177_maid-costumes # Off by default (untested; two maid costumes as statless cloth items, .additem only; client files from WHE-common, see its readme)
+#F-177_maid-costumes # Off by default (untested; two maid costumes as statless cloth items, sold in Stormwind and Booty Bay; client files from WHE-common, see its readme)
 # END ADDITIONAL MODS #
