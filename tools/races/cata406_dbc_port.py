@@ -265,6 +265,8 @@ class Port:
         if kid in self.skip_kit or kid in self.out.get("spellvisualkit", {}):
             return
         k = self.cK.get(kid)
+        if k is None:                                     # 4.0.6a lacks the kit too: the visual just has no effect
+            return
         w = list(k[:3] + k[4:])
         for i in KIT_EFFECTS:
             w[i] = self.effect_name(w[i])

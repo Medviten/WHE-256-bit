@@ -1,0 +1,809 @@
+"""F-175 Cataclysm world content: Cataclysm's NPCs, objects and quests of the old world, in F-153's phase.
+
+  python -I -X utf8 cata_world_port.py SNAPSHOT_DIR [--modpak modpaks/F-175_cata-world-content]
+                                       [--world WORLD_SQL] [--cache PICKLE]
+
+WORLD_SQL is Project Neltharion's 4.3.4 world dump (`source/sql/base/world.zip` unpacked, as for cata_zone_extract.py);
+its tables, with spawns on maps 0 and 1 only, are cached in PICKLE (reading the dump takes minutes). SNAPSHOT_DIR holds
+what the realm already has: tab-separated dumps of a world database with every modpak applied (see the readme for the
+queries), so Cataclysm's rows are compared with stock's *and* WHE's.
+
+Players with F-153's "Cataclysm World" aura (spell 153001, phase bit 0x40000000) see the Eastern Kingdoms and
+Kalimdor as the Cataclysm left them, NPCs and quests included; everyone else keeps WotLK's:
+- zones: every zone of maps 0 and 1 Cataclysm has spawns in, except its new 80-85 zones and the ones other modpaks own
+  (EXCLUDED_ZONES)
+- spawns: a Cataclysm spawn with an existing spawn of the same entry within MATCH_DIST yards (and MATCH_DZ in height) is
+  the same NPC or object, and stays as it is, for everyone. Cataclysm's other spawns are added in the phase; the
+  stock spawns of those zones Cataclysm has nothing at are hidden from players with the aura (object visibility
+  conditions, which also keep a hidden creature from seeing them). WHE's own spawns (guids >= STOCK_GUID_MAX) stay
+- creatures and objects: an id stock or another modpak has is the same thing when the names match (its template stays
+  stock's, it only gets Cataclysm's quests); otherwise Cataclysm's is a copy on a new id (NEW_ID+). Ids nothing has
+  keep Cataclysm's
+- quests: a quest stock has under the same id and title stays stock's, for everyone. The others (new, or rewritten
+  under a stock id: those get NEW_ID+) are offered only in the phase (CONDITION_PHASEMASK); stock quests of those
+  zones that Cataclysm dropped or rewrote are not offered in the phase
+- everything else (SmartAI, texts, gossip, loot, spells, items, displays) goes through cata_gilneas_port.Port, after
+  the ids above are rewritten in Neltharion's rows; rows naming things nothing has are dropped and listed
+
+No C++ scripts come over: quests that need Neltharion's scripts are listed, not fixed.
+"""
+import argparse, collections, copy, math, os, pickle, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import cata_zone_extract as X  # noqa: E402
+import cata_gilneas_port as G  # noqa: E402
+import cata406_dbc_port as c406  # noqa: E402
+from turtle_world_port import modpak_ids  # noqa: E402
+
+TAG = "F-175"
+PHASE = 0x40000000                 # F-153's phase bit
+AURA = 153001                      # F-153's "Cataclysm World" aura
+MAPS = (0, 1)
+# Cataclysm's new zones on maps 0 and 1 (Mount Hyjal, Uldum, Twilight Highlands, Vashj'ir), Gilneas (F-130 on 654); GM Island
+EXCLUDED_ZONES = {616, 5034, 4922, 5144, 5145, 4815, 5146, 4714, 876}
+MATCH_DIST, MATCH_DZ = 10.0, 4.0
+STOCK_GUID_MAX = 1500000           # stock AzerothCore's spawn guids are below this, WHE's above
+STOCK_QUEST_MAX = 30000            # likewise quest ids
+NEW_ID = 1750000                   # copies of creatures, objects and quests whose ids stock or a modpak has
+CREATURE_GUID = GAMEOBJECT_GUID = 17500000
+PATH_BASE = 175000000
+MENU_BASE = TEXT_BASE = 17500000
+# Project Neltharion's own server NPCs (solo queue, account manager, tournament vendors, its dev team, a French custom
+# event) are 99000 and up, but for three quest credit / trigger bunnies; 60000-60399 are its archaeology dig-site
+# markers (F-150 has its own) but for the two Captain's Logs triggers
+QUEST_HELPERS = {208829, 208880, 282280, 60011, 60014}
+NELTHARION_SERVER = lambda e: e not in QUEST_HELPERS and (e >= 99000 or 60000 <= e < 60400)
+SUMMON_EFFECTS = (28, 56, 90, 134)   # summon, summon pet, kill credit, kill credit 2: their misc value is a creature
+ZONE_CELL = 50.0                   # grid for "which zone is this stock spawn in" (the nearest Cataclysm spawn's)
+
+# SmartAI params that name creatures / objects / quests (TrinityCore 4.3.4 numbering, before the port remaps opcodes)
+SAI_ACTION_CREATURE = {12, 36, 43, 33}       # summon, update template, mount to entry, killed monster credit
+SAI_ACTION_GO = {50}                         # summon gameobject
+SAI_ACTION_QUEST = {7, 15, 26}               # add quest, area explored / event happens, group event happens
+SAI_ACTION_LIST = {80}
+SAI_ACTION_RANDOM_LISTS = {87}
+SAI_ACTION_LIST_RANGE = {88}
+SAI_TARGET_CREATURE = {9, 11, 19}            # creature range / distance / closest
+SAI_TARGET_GO = {13, 15, 20}
+SAI_EVENT_QUEST = {19, 20}                   # accepted / rewarded quest
+QUEST_CONDITIONS = {8, 9, 14, 28, 47}        # rewarded, taken, not taken, complete, quest state
+
+
+def tsv(snap, name):
+    out = []
+    for line in open(os.path.join(snap, name + ".tsv"), encoding="utf8", errors="replace"):
+        out.append(line.rstrip("\n").split("\t"))
+    return out
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", (s or "").replace("\\'", "'")).strip().lower()
+
+
+class Snapshot:
+    """What the realm has: stock + every applied modpak."""
+
+    def __init__(self, snap, modpaks, own):
+        self.ct = {int(r[0]): (norm(r[1]), int(r[4] or 0)) for r in tsv(snap, "creature_template")}
+        self.gt = {int(r[0]): (norm(r[1]), int(r[2])) for r in tsv(snap, "gameobject_template")}
+        self.qt = {int(r[0]): (norm(r[1]), int(r[2])) for r in tsv(snap, "quest_template")}
+        self.items = {int(r[0]) for r in tsv(snap, "item_template")}
+        self.spawns = {}
+        for kind in ("creature", "gameobject"):
+            self.spawns[kind] = [(int(r[0]), int(r[1]), int(r[2]), float(r[3]), float(r[4]), float(r[5]), int(r[6]))
+                                 for r in tsv(snap, kind)]
+        self.loot = collections.defaultdict(set)
+        for k, e in tsv(snap, "loot"):
+            self.loot[k].add(int(e))
+        self.cond = collections.defaultdict(set)          # (source, group, entry, id) -> else groups
+        for st, g, e, i, eg in tsv(snap, "conditions"):
+            self.cond[(int(st), int(g), int(e), int(i))].add(int(eg))
+        self.sai9 = {int(r[0]) for r in tsv(snap, "sai9")}
+        # a snapshot of a realm F-175 is already applied to has its rows: what this modpak's own SQL defines is not
+        # "existing"
+        if os.path.isdir(own):
+            mine = modpak_ids(own, None, {"creature_template", "gameobject_template", "quest_template",
+                                          "creature_loot_template", "gameobject_loot_template",
+                                          "pickpocketing_loot_template", "skinning_loot_template"})
+            for e in mine["creature_template"]:
+                self.ct.pop(e, None)
+            for e in mine["gameobject_template"]:
+                self.gt.pop(e, None)
+            for q in mine["quest_template"]:
+                self.qt.pop(q, None)
+            for k, t in (("c", "creature_loot_template"), ("g", "gameobject_loot_template"),
+                         ("p", "pickpocketing_loot_template"), ("s", "skinning_loot_template")):
+                self.loot[k] -= mine[t]
+            for kind in ("creature", "gameobject"):
+                self.spawns[kind] = [s for s in self.spawns[kind]
+                                     if not CREATURE_GUID <= s[0] < CREATURE_GUID + 500000]
+        # ids the modpaks' SQL defines, applied here or not: never handed out again
+        self.reserved = modpak_ids(modpaks, own, {"creature_template", "gameobject_template", "quest_template",
+                                                  "item_template", "creature", "gameobject", "waypoint_data",
+                                                  "gossip_menu", "npc_text"})
+
+
+class Plan:
+    """The id decisions: which Cataclysm rows come over, under which ids."""
+
+    def __init__(self, T, S):
+        self.T, self.S = T, S
+        self.zones = {r["zone"] for r in T["creature"] if r["map"] in MAPS} - EXCLUDED_ZONES - {0}
+        self.zones |= {r["zone"] for r in T["gameobject"] if r["map"] in MAPS} - EXCLUDED_ZONES - {0}
+        self.next_id = collections.defaultdict(lambda: NEW_ID)
+        self.cmap, self.gmap, self.qmap = {}, {}, {}      # Cataclysm id -> id here (own, copy or reused stock)
+        self.reuse_c, self.reuse_g, self.keep_q = set(), set(), set()
+        self.report = collections.defaultdict(int)
+
+    def new_id(self, kind, taken):
+        while True:
+            i = self.next_id[kind]
+            self.next_id[kind] += 1
+            if i not in taken:
+                return i
+
+    # ---- spawns --------------------------------------------------------------------------------------------------
+    def match(self, kind):
+        """(Cataclysm spawns to port, existing stock guids to hide in the phase)."""
+        grid = collections.defaultdict(list)
+        for g, e, m, x, y, z, ph in self.S.spawns[kind]:
+            if m in MAPS and ph & 1:
+                grid[(m, int(x // 20), int(y // 20))].append((g, e, x, y, z))
+        matched, port = set(), []
+        cata = [r for r in self.T[kind] if r["map"] in MAPS and r["zone"] in self.zones
+                and r["id"] not in G.NELTHARION_NPCS and not (kind == "creature" and NELTHARION_SERVER(r["id"]))]
+        for r in cata:
+            m, x, y, z = r["map"], r["position_x"], r["position_y"], r["position_z"]
+            best = None
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    for g, e, sx, sy, sz in grid.get((m, int(x // 20) + dx, int(y // 20) + dy), ()):
+                        if e == r["id"] and g not in matched and abs(sz - z) < MATCH_DZ:
+                            d = math.hypot(sx - x, sy - y)
+                            if d < MATCH_DIST and (best is None or d < best[0]):
+                                best = (d, g)
+            if best:
+                matched.add(best[1])
+            else:
+                port.append(r)
+        # the zone of a stock spawn: the nearest Cataclysm spawn's (any, matched or not)
+        zgrid = collections.defaultdict(list)
+        for r in self.T["creature"] + self.T["gameobject"]:
+            if r["map"] in MAPS:
+                zgrid[(r["map"], int(r["position_x"] // ZONE_CELL), int(r["position_y"] // ZONE_CELL))].append(
+                    (r["position_x"], r["position_y"], r["zone"]))
+        hide = []
+        for g, e, m, x, y, z, ph in self.S.spawns[kind]:
+            if m not in MAPS or not ph & 1 or g >= STOCK_GUID_MAX or g in matched:
+                continue
+            best = None
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    for cx, cy, zone in zgrid.get((m, int(x // ZONE_CELL) + dx, int(y // ZONE_CELL) + dy), ()):
+                        d = math.hypot(cx - x, cy - y)
+                        if best is None or d < best[0]:
+                            best = (d, zone)
+            if best and best[1] in self.zones:
+                hide.append((g, e))
+        self.report["%s: Cataclysm spawns in the zones" % kind] = len(cata)
+        self.report["%s: same as an existing spawn (kept for everyone)" % kind] = len(matched)
+        self.report["%s: added in the phase" % kind] = len(port)
+        self.report["%s: stock spawns hidden in the phase" % kind] = len(hide)
+        return port, hide
+
+    # ---- templates -----------------------------------------------------------------------------------------------
+    def creature_closure(self, seeds, quests):
+        """Creatures the ported spawns, their SmartAI, vehicles and the quests need."""
+        T = self.T
+        tmpl = {r["entry"]: r for r in T["creature_template"]}
+        sai = collections.defaultdict(list)
+        for r in T["smart_scripts"]:
+            sai[(r["source_type"], r["entryorguid"])].append(r)
+        acc = collections.defaultdict(list)
+        for r in T["vehicle_template_accessory"]:
+            acc[r["entry"]].append(r["accessory_entry"])
+        summons = self.spell_summons()
+        want = set(seeds)
+        for q in quests:
+            want |= {q["RequiredNpcOrGo%d" % i] for i in range(1, 5) if q["RequiredNpcOrGo%d" % i] > 0}
+            for k in ("RewardSpell", "RewardSpellCast", "SourceSpellId", "RequiredSpellCast1", "RequiredSpellCast2",
+                      "RequiredSpellCast3", "RequiredSpellCast4"):
+                want |= summons.get(q[k], set())
+        todo, done = list(want), set()
+        lists = set()
+        while todo:
+            e = todo.pop()
+            if e in done or e not in tmpl:
+                continue
+            done.add(e)
+            t = tmpl[e]
+            nxt = [t["KillCredit1"], t["KillCredit2"], t["difficulty_entry_1"]] + acc[e]
+            for i in range(1, 9):
+                nxt += summons.get(t["spell%d" % i], ())
+            rows = list(sai[(0, e)])
+            for l in range(e * 100, e * 100 + 100):
+                rows += sai.get((9, l), [])
+            for r in rows:
+                a = r["action_type"]
+                if a in (12, 36, 43):
+                    nxt.append(r["action_param1"])
+                if a in G.SAI_SPELL_ACTIONS:
+                    nxt += summons.get(r["action_param1"], ())
+            todo += [n for n in nxt if n and n not in done and not NELTHARION_SERVER(n)]
+        return done
+
+    def spell_summons(self):
+        """{spell: creatures it summons or credits}, following triggered spells (4.0.6a's SpellEffect)."""
+        direct, trig = collections.defaultdict(set), collections.defaultdict(set)
+        for e in c406.Dbc(os.path.join(G.CATA_DBC, "SpellEffect.dbc")).records:
+            sid = e[c406.EFFECT["spell"]]
+            if e[c406.EFFECT["effect"]] in SUMMON_EFFECTS and e[c406.EFFECT["misc_a"]] > 0:
+                direct[sid].add(e[c406.EFFECT["misc_a"]])
+            if e[c406.EFFECT["trigger"]]:
+                trig[sid].add(e[c406.EFFECT["trigger"]])
+        out = {}
+        for sid in set(direct) | set(trig):
+            seen, todo, got = set(), [sid], set()
+            while todo:
+                x = todo.pop()
+                if x in seen:
+                    continue
+                seen.add(x)
+                got |= direct.get(x, set())
+                todo += trig.get(x, ())
+            if got:
+                out[sid] = got
+        return out
+
+    def decide_creatures(self, entries):
+        tmpl = {r["entry"]: r for r in self.T["creature_template"]}
+        taken = set(self.S.ct) | self.S.reserved["creature_template"]
+        for e in sorted(entries):
+            name = norm(tmpl[e]["name"])
+            if e in self.S.ct and self.S.ct[e][0] == name:
+                self.cmap[e] = e
+                self.reuse_c.add(e)
+            elif e in taken:
+                self.cmap[e] = self.new_id("creature", taken | set(self.cmap.values()))
+            else:
+                self.cmap[e] = e
+        self.report["creature templates: existing ones reused"] = len(self.reuse_c)
+        self.report["creature templates: copies on new ids"] = sum(1 for k, v in self.cmap.items() if k != v)
+        self.report["creature templates: Cataclysm's own"] = sum(1 for k, v in self.cmap.items()
+                                                                 if k == v and k not in self.reuse_c)
+
+    def decide_objects(self, entries):
+        tmpl = {r["entry"]: r for r in self.T["gameobject_template"]}
+        taken = set(self.S.gt) | self.S.reserved["gameobject_template"]
+        for e in sorted(entries):
+            if e not in tmpl:
+                continue
+            key = (norm(tmpl[e]["name"]), tmpl[e]["type"])
+            if e in self.S.gt and self.S.gt[e] == key:
+                self.gmap[e] = e
+                self.reuse_g.add(e)
+            elif e in taken:
+                self.gmap[e] = self.new_id("gameobject", taken | set(self.gmap.values()))
+            else:
+                self.gmap[e] = e
+        self.report["object templates: existing ones reused"] = len(self.reuse_g)
+        self.report["object templates: copies on new ids"] = sum(1 for k, v in self.gmap.items() if k != v)
+
+    def select_quests(self, creatures, objects):
+        """Quests of the zones: sorted under one of them, or given / ended by what comes over; plus their chains."""
+        T = self.T
+        qs = {r["Id"]: r for r in T["quest_template"]}
+        want = {q for q, r in qs.items() if r["ZoneOrSort"] in self.zones}
+        for t, ents in (("creature_questrelation", creatures), ("creature_involvedrelation", creatures),
+                        ("gameobject_questrelation", objects), ("gameobject_involvedrelation", objects)):
+            want |= {r["quest"] for r in T[t] if r["id"] in ents and r["quest"] in qs
+                     and qs[r["quest"]]["ZoneOrSort"] not in EXCLUDED_ZONES}
+        todo = list(want)
+        while todo:
+            q = qs[todo.pop()]
+            for k in ("PrevQuestId", "NextQuestId", "NextQuestIdChain"):
+                n = abs(q[k] or 0)
+                if n in qs and n not in want and qs[n]["ZoneOrSort"] not in EXCLUDED_ZONES:
+                    want.add(n)
+                    todo.append(n)
+        return want
+
+    def decide_quests(self, quests):
+        qs = {r["Id"]: r for r in self.T["quest_template"]}
+        taken = set(self.S.qt) | self.S.reserved["quest_template"]
+        for q in sorted(quests):
+            title = norm(qs[q]["Title"])
+            if q in self.S.qt and self.S.qt[q][0] == title:
+                self.keep_q.add(q)
+                self.qmap[q] = q
+            elif q in taken:
+                self.qmap[q] = self.new_id("quest", taken | set(self.qmap.values()))
+            else:
+                self.qmap[q] = q
+        self.report["quests: stock's kept (same id and title)"] = len(self.keep_q)
+        self.report["quests: rewritten under a stock id (copies on new ids)"] = sum(1 for k, v in self.qmap.items()
+                                                                                    if k != v)
+        self.report["quests: Cataclysm's own ids"] = sum(1 for k, v in self.qmap.items()
+                                                         if k == v and k not in self.keep_q)
+
+
+def remap(T, P, spawns_c, spawns_g):
+    """Neltharion's rows cut down to what comes over, with creature / object / quest ids rewritten."""
+    C = lambda e: P.cmap.get(e, e) if e and e > 0 else e
+    O = lambda e: P.gmap.get(e, e) if e and e > 0 else e
+    Q = lambda q: (P.qmap.get(abs(q), abs(q)) * (1 if q > 0 else -1)) if q else q
+    own_c = {e for e in P.cmap if e not in P.reuse_c}
+    own_g = {e for e in P.gmap if e not in P.reuse_g}
+    port_q = {q for q in P.qmap if q not in P.keep_q}
+    list_id = lambda l: C(l // 100) * 100 + l % 100
+    out = collections.defaultdict(list)
+    cguids = {r["guid"] for r in spawns_c}
+    gguids = {r["guid"] for r in spawns_g}
+    for r in spawns_c:
+        r = dict(r)
+        r["id"] = C(r["id"])
+        out["creature"].append(r)
+    for r in spawns_g:
+        r = dict(r)
+        r["id"] = O(r["id"])
+        out["gameobject"].append(r)
+    # loot ids: a copy's loot moves with it, other loot ids keep theirs unless the realm uses them
+    loot_maps = {}
+    for kind, col in (("c", "lootid"), ("p", "pickpocketloot"), ("s", "skinloot")):
+        m = {}
+        for r in T["creature_template"]:
+            if r["entry"] in own_c and r[col]:
+                l = r[col]
+                if l in P.S.loot[kind] or P.cmap[r["entry"]] != r["entry"]:
+                    m[l] = P.cmap[r["entry"]] if P.cmap[r["entry"]] not in P.S.loot[kind] else None
+        loot_maps[kind] = m
+    gloot = {}
+    for r in T["gameobject_template"]:
+        if r["entry"] in own_g and r["type"] == 3 and r["data1"]:
+            l = r["data1"]
+            if l in P.S.loot["g"] or P.gmap[r["entry"]] != r["entry"]:
+                gloot[l] = P.gmap[r["entry"]] if P.gmap[r["entry"]] not in P.S.loot["g"] else None
+    for r in T["creature_template"]:
+        if r["entry"] not in own_c:
+            continue
+        r = dict(r)
+        r["entry"] = C(r["entry"])
+        for k in ("KillCredit1", "KillCredit2"):
+            r[k] = C(r[k])
+        for k in ("difficulty_entry_1", "difficulty_entry_2", "difficulty_entry_3"):
+            r[k] = 0                                      # old world: no heroic versions
+        for kind, col in (("c", "lootid"), ("p", "pickpocketloot"), ("s", "skinloot")):
+            if r[col] in loot_maps[kind]:
+                r[col] = loot_maps[kind][r[col]] or 0
+        out["creature_template"].append(r)
+    for r in T["gameobject_template"]:
+        if r["entry"] not in own_g:
+            continue
+        r = dict(r)
+        r["entry"] = O(r["entry"])
+        if r["type"] == 3:
+            if r["data1"] in gloot:
+                r["data1"] = gloot[r["data1"]] or 0
+            r["data8"] = Q(r["data8"])                    # chest: quest
+        elif r["type"] == 10:
+            r["data1"] = Q(r["data1"])                    # goober: quest
+        elif r["type"] == 2:
+            pass                                          # questgiver: data3 is the gossip menu (the port maps it)
+        out["gameobject_template"].append(r)
+    for t, key in (("creature_template_addon", "entry"), ("creature_text", "entry"), ("npc_vendor", "entry"),
+                   ("npc_spellclick_spells", "npc_entry"), ("vehicle_template_accessory", "entry")):
+        for r in T[t]:
+            if r[key] in own_c:
+                r = dict(r)
+                r[key] = C(r[key])
+                if t == "vehicle_template_accessory":
+                    r["accessory_entry"] = C(r["accessory_entry"])
+                out[t].append(r)
+    equip = {P.T_equip.get(r["entry"]) for r in T["creature_template"] if r["entry"] in own_c} | \
+            {r["equipment_id"] for r in spawns_c if r["equipment_id"] > 0}
+    out["creature_equip_template"] = [r for r in T["creature_equip_template"] if r["entry"] in equip]
+    out["creature_model_info"] = T["creature_model_info"]
+    out["creature_addon"] = [r for r in T["creature_addon"] if r["guid"] in cguids]
+    paths = {r["path_id"] for r in out["creature_addon"] + out["creature_template_addon"] if r["path_id"]}
+    out["waypoint_data"] = [r for r in T["waypoint_data"] if r["id"] in paths]
+    # quests
+    qrows = {r["Id"]: r for r in T["quest_template"]}
+    for q in sorted(port_q):
+        r = dict(qrows[q])
+        r["Id"] = Q(q)
+        r["MinLevel"] = max(0, r["MinLevel"] or 0)        # TrinityCore's -1; AzerothCore's column is unsigned
+        for k in ("PrevQuestId", "NextQuestId", "NextQuestIdChain", "ExclusiveGroup"):
+            r[k] = Q(r[k]) if abs(r[k] or 0) in P.qmap else (r[k] if k == "ExclusiveGroup" and r[k] else r[k])
+        for i in range(1, 5):
+            v = r["RequiredNpcOrGo%d" % i]
+            r["RequiredNpcOrGo%d" % i] = C(v) if v > 0 else (-O(-v) if v < 0 else 0)
+        out["quest_template"].append(r)
+    for t in ("quest_poi", "quest_poi_points"):
+        out[t] = [dict(r, questId=Q(r["questId"])) for r in T[t] if r["questId"] in port_q]
+    for t, ents, M in (("creature_questrelation", P.cmap, C), ("creature_involvedrelation", P.cmap, C),
+                       ("gameobject_questrelation", P.gmap, O), ("gameobject_involvedrelation", P.gmap, O)):
+        out[t] = [dict(r, id=M(r["id"]), quest=Q(r["quest"])) for r in T[t] if r["quest"] in port_q and r["id"] in ents]
+    # SmartAI: own creatures / objects / their spawns / their action lists / ported quests
+    lists = set()
+    for r in T["smart_scripts"]:
+        if r["action_type"] in SAI_ACTION_LIST:
+            lists.add(r["action_param1"])
+    for r in T["smart_scripts"]:
+        st, e = r["source_type"], r["entryorguid"]
+        ok = ((st == 0 and (e in own_c or -e in cguids)) or (st == 1 and (e in own_g or -e in gguids))
+              or (st == 9 and e // 100 in own_c) or (st == 5 and e in port_q))
+        if not ok:
+            continue
+        r = dict(r)
+        if st == 0 and e > 0:
+            r["entryorguid"] = C(e)
+        elif st == 1 and e > 0:
+            r["entryorguid"] = O(e)
+        elif st == 9:
+            r["entryorguid"] = list_id(e)
+        elif st == 5:
+            r["entryorguid"] = Q(e)
+        a = r["action_type"]
+        if a in SAI_ACTION_CREATURE:
+            r["action_param1"] = C(r["action_param1"])
+        elif a in SAI_ACTION_GO:
+            r["action_param1"] = O(r["action_param1"])
+        elif a in SAI_ACTION_QUEST:
+            r["action_param1"] = Q(r["action_param1"])
+        elif a in SAI_ACTION_LIST:
+            r["action_param1"] = list_id(r["action_param1"]) if r["action_param1"] // 100 in own_c else 0
+        elif a in SAI_ACTION_RANDOM_LISTS:
+            for i in range(1, 7):
+                v = r["action_param%d" % i]
+                r["action_param%d" % i] = list_id(v) if v and v // 100 in own_c else 0
+        elif a in SAI_ACTION_LIST_RANGE:
+            if not (r["action_param1"] // 100 in own_c and r["action_param2"] // 100 in own_c):
+                continue
+            r["action_param1"], r["action_param2"] = list_id(r["action_param1"]), list_id(r["action_param2"])
+        if a in SAI_ACTION_LIST and not r["action_param1"]:
+            continue
+        if r["target_type"] in SAI_TARGET_CREATURE:
+            r["target_param1"] = C(r["target_param1"])
+        elif r["target_type"] in SAI_TARGET_GO:
+            r["target_param1"] = O(r["target_param1"])
+        if r["event_type"] in SAI_EVENT_QUEST:
+            r["event_param1"] = Q(r["event_param1"])
+        out["smart_scripts"].append(r)
+    # conditions on what comes over
+    for r in T["conditions"]:
+        st, g, e, sid = r["SourceTypeOrReferenceId"], r["SourceGroup"], r["SourceEntry"], r["SourceId"]
+        if st == 19 and e not in port_q:
+            continue
+        if st == 22 and not ((sid == 0 and (e in own_c or -e in cguids)) or (sid == 1 and (e in own_g or -e in gguids))
+                             or (sid == 9 and e // 100 in own_c)):
+            continue
+        if st in (16,) and e not in own_c:
+            continue
+        if st == 18 and g not in own_c:
+            continue
+        if st == 25 and g not in P.zones:
+            continue
+        if st not in (13, 14, 15, 16, 17, 18, 19, 22, 23, 25):
+            continue                                      # loot and other sources: not ported
+        r = dict(r)
+        if st == 19:
+            r["SourceEntry"] = Q(e)
+        elif st == 22 and e > 0:
+            r["SourceEntry"] = C(e) if sid == 0 else (O(e) if sid == 1 else list_id(e))
+        elif st == 16:
+            r["SourceEntry"] = C(e)
+        elif st == 18:
+            r["SourceGroup"] = C(g)
+        ct = r["ConditionTypeOrReference"]
+        if ct in QUEST_CONDITIONS:
+            r["ConditionValue1"] = Q(r["ConditionValue1"])
+        elif ct == 29:
+            r["ConditionValue1"] = C(r["ConditionValue1"])
+        elif ct == 30:
+            r["ConditionValue1"] = O(r["ConditionValue1"])
+        elif ct == 31 and r["ConditionValue1"] == 3:
+            r["ConditionValue2"] = C(r["ConditionValue2"])
+        elif ct == 31 and r["ConditionValue1"] == 5:
+            r["ConditionValue2"] = O(r["ConditionValue2"])
+        out["conditions"].append(r)
+    # gossip: the menus the creatures, objects and SmartAI use, and the menus their options lead to
+    menus = {r["gossip_menu_id"] for r in out["creature_template"] if r["gossip_menu_id"]}
+    menus |= {r["data3"] for r in out["gameobject_template"] if r["type"] == 2 and r["data3"]}
+    menus |= {r["action_param1"] for r in out["smart_scripts"] if r["action_type"] == 98}
+    menus |= {r["SourceGroup"] for r in out["conditions"] if r["SourceTypeOrReferenceId"] in (14, 15)}
+    opts = collections.defaultdict(list)
+    for r in T["gossip_menu_option"]:
+        opts[r["menu_id"]].append(r)
+    todo = list(menus)
+    while todo:
+        for o in opts[todo.pop()]:
+            if o["action_menu_id"] and o["action_menu_id"] not in menus:
+                menus.add(o["action_menu_id"])
+                todo.append(o["action_menu_id"])
+    out["gossip_menu"] = [r for r in T["gossip_menu"] if r["entry"] in menus]
+    out["gossip_menu_option"] = [r for r in T["gossip_menu_option"] if r["menu_id"] in menus]
+    texts = {r["text_id"] for r in out["gossip_menu"]} | {r["action_param2"] for r in out["smart_scripts"]
+                                                          if r["action_type"] == 98}
+    out["npc_text"] = [r for r in T["npc_text"] if r["ID"] in texts]
+    out["conditions"] = [r for r in out["conditions"] if r["SourceTypeOrReferenceId"] not in (14, 15)
+                         or r["SourceGroup"] in menus]
+    # loot of the ported templates
+    want = collections.defaultdict(set)
+    for r in out["creature_template"]:
+        want["creature_loot_template"].add(r["lootid"])
+        want["pickpocketing_loot_template"].add(r["pickpocketloot"])
+        want["skinning_loot_template"].add(r["skinloot"])
+    want["gameobject_loot_template"] = {r["data1"] for r in out["gameobject_template"] if r["type"] == 3}
+    back = {"creature_loot_template": {v: k for k, v in loot_maps["c"].items() if v},
+            "pickpocketing_loot_template": {v: k for k, v in loot_maps["p"].items() if v},
+            "skinning_loot_template": {v: k for k, v in loot_maps["s"].items() if v},
+            "gameobject_loot_template": {v: k for k, v in gloot.items() if v}}
+    for t, ids in want.items():
+        src = {back[t].get(i, i): i for i in ids if i}
+        out[t] = [dict(r, entry=src[r["entry"]]) for r in T[t] if r["entry"] in src]
+    # zone phases and area auras of the zones (Cataclysm's in-zone quest phases)
+    out["phase_definitions"] = [r for r in T["phase_definitions"] if r["zoneId"] in P.zones]
+    out["spell_area"] = [dict(r, quest_start=Q(r["quest_start"]), quest_end=Q(r["quest_end"])) for r in T["spell_area"]
+                         if r["area"] in P.zones and (not r["quest_start"] or r["quest_start"] in port_q)
+                         and (not r["quest_end"] or r["quest_end"] in port_q)]
+    # SmartAI waypoint paths (WP_START's second param) the ported scripts walk
+    wps = {r["action_param2"] for r in out["smart_scripts"] if r["action_type"] == 53}
+    out["waypoints"] = [r for r in T["waypoints"] if r["entry"] in wps]
+    for t in ("spell_target_position", "spell_scripts"):
+        out[t] = T[t]                                     # cut to the ported spells in Port.phasing
+    return out
+
+
+class Port(G.Port):
+    """cata_gilneas_port.Port over the remapped rows, with F-175's ids and the phase."""
+
+    def __init__(self, t, dest, plan, hide):
+        self.x, self.dest, self.files = None, dest, {}
+        self.plan, self.hide = plan, hide
+        self.t = collections.defaultdict(list, t)
+        self.stock_spells = G.dbc_ids("Spell") | G.modpak_spells()
+        self.stock_sounds = G.dbc_ids("SoundEntries")
+        self.stock_cdisp = G.dbc_ids("CreatureDisplayInfo")
+        self.stock_extra = G.dbc_ids("CreatureDisplayInfoExtra")
+        self.stock_models = G.dbc_ids("CreatureModelData")
+        self.stock_gdisp = G.dbc_ids("GameObjectDisplayInfo")
+        self.stock_ft = G.dbc_ids("FactionTemplate")
+        self.stock_npcsounds = G.dbc_ids("NPCSounds")
+        self.stock_soundData = G.dbc_ids("CreatureSoundData")
+        self.items = G.CataItems(G.CATA_DBC, G.STOCK_DBC)
+        self.items.stock_items |= plan.S.items
+        self.entries = {r["entry"] for r in self.t["creature_template"]}
+        self.goentries = {r["entry"] for r in self.t["gameobject_template"]}
+        self.quests = {r["Id"] for r in self.t["quest_template"]}
+        self.known_creatures = self.entries | {plan.cmap[e] for e in plan.reuse_c}
+        G.STOCK_CREATURES.clear()
+        G.STOCK_CREATURES.update(plan.cmap[e] for e in plan.reuse_c)
+        G.STOCK_GAMEOBJECTS.clear()
+        G.STOCK_GAMEOBJECTS.update(plan.gmap[e] for e in plan.reuse_g)
+        self.cguid = {r["guid"]: CREATURE_GUID + i for i, r in enumerate(sorted(self.t["creature"],
+                                                                                 key=lambda r: r["guid"]))}
+        self.gguid = {r["guid"]: GAMEOBJECT_GUID + i for i, r in enumerate(sorted(self.t["gameobject"],
+                                                                                  key=lambda r: r["guid"]))}
+        self.paths = {}
+        menus = sorted({r["entry"] for r in self.t["gossip_menu"]} | {r["menu_id"] for r in self.t["gossip_menu_option"]})
+        self.menu = {m: MENU_BASE + i for i, m in enumerate(menus)}
+        self.text = {t: TEXT_BASE + i for i, t in enumerate(sorted({r["ID"] for r in self.t["npc_text"]}))}
+        self.item_ids, self.spells = {}, set()
+
+    def neltharion_spells(self):
+        pass                                              # Gilneas' server spells: F-130's
+
+    def vehicle(self, vid):
+        """Stock's or another modpak's vehicle as it is (vehicle ids are retail's: the same vehicle), else the 4.0.6a
+        row and its seats under Cataclysm's ids."""
+        import mop_wandering_isle_port as wi
+        if not hasattr(self, "vdbc"):
+            self.vdbc = c406.Dbc(os.path.join(G.CATA_DBC, "Vehicle.dbc"))
+            self.sdbc = c406.Dbc(os.path.join(G.CATA_DBC, "VehicleSeat.dbc"))
+            self.stock_vehicles, self.stock_seats, self.vehicles = G.dbc_ids("Vehicle"), G.dbc_ids("VehicleSeat"), {}
+            self.out_vehicles, self.out_seats, self.seat_map = [], [], {}
+            wi.TAG = TAG
+            self.other_vehicles, self.other_seats = wi.taken("vehicle", "id"), wi.taken("vehicleseat", "id")
+            self.taken_vehicles, self.taken_seats = set(), set()
+            self.stock_seats |= self.other_seats
+        if vid in self.other_vehicles:
+            return vid
+        return wi.Port.vehicle(self, vid)
+
+    def spawns(self):
+        c, a = [], []
+        walkers = self.walkers()
+        phase = lambda m: (m & ~1) | (PHASE if m & 1 else 0)
+        for r in sorted(self.t["creature"], key=lambda r: r["guid"]):
+            e = r["id"]
+            if e not in self.known_creatures:
+                continue
+            q = r["equipment_id"]
+            eq = 0 if q < 0 or e in G.STOCK_CREATURES else (self.equip_ids.get((e, q), 0) if q > 0 else
+                                                            (1 if any(k[0] == e for k in self.equip_ids) else 0))
+            mt = r["MovementType"]
+            if mt == 2 and r["guid"] not in walkers[0] and e not in walkers[1]:
+                mt = 0
+            c.append([self.cguid[r["guid"]], e, r["map"], 0, 0, 1, phase(r["phaseMask"]), eq,
+                      r["position_x"], r["position_y"], r["position_z"], r["orientation"], r["spawntimesecs"],
+                      r["spawndist"], 0, 1, 0, mt, 0, 0, 0, "", 0, 1, "[gen %s]" % TAG])
+        for r in self.t["creature_addon"]:
+            g = self.cguid.get(r["guid"])
+            if g:
+                a.append([g, self.path(r["path_id"]), r["mount"], r["bytes1"], r["bytes2"], r["emote"], 0,
+                          self.auras(r["auras"], "spawn %d" % r["guid"])])
+        g = [[self.gguid[r["guid"]], r["id"], r["map"], 0, 0, 1, phase(r["phaseMask"]),
+              r["position_x"], r["position_y"], r["position_z"], r["orientation"]]
+             + G.go_rotation(r["orientation"], r["rotation0"], r["rotation1"], r["rotation2"], r["rotation3"])
+             + [r["spawntimesecs"], r["animprogress"], r["state"], "", 0, "[gen %s]" % TAG]
+             for r in sorted(self.t["gameobject"], key=lambda r: r["guid"]) if r["id"] in self.goentries
+             or r["id"] in G.STOCK_GAMEOBJECTS]
+        self.write("40_creature", G.insert(
+            "creature", "guid id map zoneId areaId spawnMask phaseMask equipment_id position_x position_y position_z "
+            "orientation spawntimesecs wander_distance currentwaypoint curhealth curmana MovementType npcflag "
+            "unit_flags dynamicflags ScriptName VerifiedBuild CreateObject Comment".split(), c,
+            "DELETE FROM `creature` WHERE `guid` BETWEEN %d AND %d;" % (CREATURE_GUID, CREATURE_GUID + 499999)))
+        self.write("41_creature_addon", G.insert(
+            "creature_addon", "guid path_id mount bytes1 bytes2 emote visibilityDistanceType auras".split(), a,
+            "DELETE FROM `creature_addon` WHERE `guid` BETWEEN %d AND %d;" % (CREATURE_GUID, CREATURE_GUID + 499999)))
+        self.write("42_gameobject", G.insert(
+            "gameobject", "guid id map zoneId areaId spawnMask phaseMask position_x position_y position_z orientation "
+            "rotation0 rotation1 rotation2 rotation3 spawntimesecs animprogress state ScriptName VerifiedBuild "
+            "Comment".split(), g,
+            "DELETE FROM `gameobject` WHERE `guid` BETWEEN %d AND %d;" % (GAMEOBJECT_GUID, GAMEOBJECT_GUID + 499999)))
+        wp = [[self.paths[r["id"]], r["point"], r["position_x"], r["position_y"], r["position_z"], r["orientation"], "",
+               r["delay"], r["move_flag"], 0, 100, 0] for r in self.t["waypoint_data"] if r["id"] in self.paths]
+        self.write("43_waypoint_data", G.insert(
+            "waypoint_data", "id point position_x position_y position_z orientation Comment delay move_type action "
+            "action_chance wpguid".split(), wp,
+            "DELETE FROM `waypoint_data` WHERE `id` BETWEEN %d AND %d;" % (PATH_BASE, PATH_BASE + 999999)))
+
+    def path(self, p):
+        if not p:
+            return 0
+        if p not in self.paths:
+            self.paths[p] = PATH_BASE + len(self.paths) + 1
+        return self.paths[p]
+
+    def phasing(self):
+        # spell positions and scripts only of the spells this port adds: stock's own rows stay stock's
+        for t in ("spell_target_position", "spell_scripts"):
+            self.t[t] = [r for r in self.t[t] if r["id"] in self.spells]
+        fixes, G.FIXES_DIR = G.FIXES_DIR, os.path.join(HERE, "cata_gilneas_fixes")   # phase_definitions_table.sql
+        try:
+            super().phasing()
+        finally:
+            G.FIXES_DIR = fixes
+
+    def extras(self):
+        """The phase: Cataclysm's quests only there, stock's replaced ones not there, stock spawns hidden there."""
+        S = self.plan.S
+        cond = []
+        for q in sorted(self.quests):
+            groups = S.cond.get((19, 0, q, 0), {0}) | {r["ElseGroup"] for r in self.t["conditions"]
+                                                       if r["SourceTypeOrReferenceId"] == 19 and r["SourceEntry"] == q}
+            for eg in sorted(groups):
+                cond.append([19, 0, q, 0, eg, 26, 0, PHASE, 0, 0, 0, 0, 0, "", "F-175: Cataclysm World phase only"])
+        stock = sorted(q for q, (title, sort) in S.qt.items() if q < STOCK_QUEST_MAX and sort in self.plan.zones
+                       and q not in self.plan.keep_q)
+        for q in stock:
+            for eg in sorted(S.cond.get((19, 0, q, 0), {0})):
+                cond.append([19, 0, q, 0, eg, 26, 0, PHASE, 0, 1, 0, 0, 0, "",
+                             "F-175: Cataclysm replaced it, not offered in the Cataclysm World phase"])
+        # Cataclysm's in-zone quest phases: only with the aura. A zone with phase definitions is PhaseMgr's (F-013), which
+        # ORs the aura's phase onto what the definitions give, so the aura's bit stays
+        phase_groups = collections.defaultdict(set)
+        for r in self.t["conditions"]:
+            if r["SourceTypeOrReferenceId"] == G.CONDITION_PHASE_SOURCE[0]:
+                phase_groups[(r["SourceGroup"], r["SourceEntry"])].add(r["ElseGroup"])
+        pcond = []
+        for r in self.t["phase_definitions"]:
+            for eg in sorted(phase_groups.get((r["zoneId"], r["entry"]), {0})):
+                pcond.append([G.CONDITION_PHASE_SOURCE[1], r["zoneId"], r["entry"], 0, eg, 1, 0, AURA, 0, 0, 0, 0, 0,
+                              "", "F-175: Cataclysm World phase only"])
+        vis = []
+        for kind, rows_ in (("creature", self.hide["creature"]), ("gameobject", self.hide["gameobject"])):
+            for g, e in rows_:
+                if (30, 0 if kind == "creature" else 1, e, g) in S.cond:
+                    continue                              # has visibility rules of its own
+                vis.append([30, 0 if kind == "creature" else 1, e, g, 0, 1, 0, AURA, 0, 0, 1, 0, 0, "",
+                            "F-175: hidden in the Cataclysm World phase"])
+        cols = ("SourceTypeOrReferenceId SourceGroup SourceEntry SourceId ElseGroup ConditionTypeOrReference "
+                "ConditionTarget ConditionValue1 ConditionValue2 ConditionValue3 NegativeCondition ErrorType ErrorTextId "
+                "ScriptName Comment").split()
+        self.write("71_phase_quests", G.insert(
+            "conditions", cols, cond, "DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 19 AND "
+            "`ConditionTypeOrReference` = 26 AND `ConditionValue1` = %d AND `Comment` LIKE 'F-175:%%';" % PHASE))
+        self.write("73_phase_definition_aura", G.insert(
+            "conditions", cols, pcond, "DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = %d AND "
+            "`ConditionTypeOrReference` = 1 AND `ConditionValue1` = %d AND `Comment` LIKE 'F-175:%%';"
+            % (G.CONDITION_PHASE_SOURCE[1], AURA)))
+        self.write("72_hidden_stock_spawns", G.insert(
+            "conditions", cols, vis, "DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 30 AND "
+            "`ConditionTypeOrReference` = 1 AND `ConditionValue1` = %d AND `Comment` LIKE 'F-175:%%';" % AURA))
+        self.plan.report["quests: stock ones not offered in the phase"] = len(stock)
+        self.plan.report["visibility conditions written"] = len(vis)
+
+    def run(self):
+        super().run()
+        self.extras()
+        for name in ("71_phase_quests", "72_hidden_stock_spawns", "73_phase_definition_aura"):
+            sql = self.files.get(os.path.join(G.SQL_DIR, "zz_[AUTO,%s]_%s.sql" % (TAG, name)))
+            if not sql:
+                continue
+            path = os.path.join(self.dest, G.SQL_DIR, "zz_[AUTO,%s]_%s.sql" % (TAG, name))
+            with open(path, "w", encoding="utf8", newline="\n") as f:
+                f.write("-- Generated by tools/races/cata_world_port.py: change the script, not this file.\n\n" + sql)
+
+
+def configure_base_port():
+    """cata_gilneas_port's module settings, for the world instead of Gilneas."""
+    G.TAG = TAG
+    G.SOURCE_MAPS = ()
+    G.CREATURE_GUID, G.GAMEOBJECT_GUID, G.PATH_BASE = CREATURE_GUID, GAMEOBJECT_GUID, PATH_BASE
+    G.MENU_BASE, G.TEXT_BASE = MENU_BASE, TEXT_BASE
+    G.SCRIPTS = set()                                     # no C++ scripts come over
+    G.SCRIPT_CREATURES, G.SCRIPT_SPELLS = set(), set()
+    G.FIXED_SPELLS = set()
+    G.FACTION_FIX, G.SAI_ROW_DROP, G.SAI_ROW_PARAMS = {}, set(), {}
+    G.FIXES_DIR = os.path.join(HERE, "cata_world_fixes")
+
+
+def load(world, cache):
+    if cache and os.path.exists(cache) and (not world or os.path.getmtime(cache) > os.path.getmtime(world)):
+        return pickle.load(open(cache, "rb"))
+    tabs = X.read_dump(world, set(MAPS))
+    t = {n: [r for r, _ in tabs[n].rows()] for n in X.TABLES}
+    if cache:
+        pickle.dump(t, open(cache, "wb"))
+    return t
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("snapshot")
+    ap.add_argument("--modpak", default=os.path.join(HERE, "..", "..", "modpaks", "F-175_cata-world-content"))
+    ap.add_argument("--world", default="D:/wow-scratch/neltharion-world/world.sql")
+    ap.add_argument("--cache", default="D:/wow-scratch/cata-world/nelth01.pickle")
+    ap.add_argument("--plan-only", action="store_true", help="print the id decisions and counts, write nothing")
+    a = ap.parse_args()
+    configure_base_port()
+    T = load(a.world, a.cache)
+    S = Snapshot(a.snapshot, os.path.join(HERE, "..", "..", "modpaks"), a.modpak)
+    P = Plan(T, S)
+    P.T_equip = {r["entry"]: r["equipment_id"] for r in T["creature_template"]}
+    port_c, hide_c = P.match("creature")
+    port_g, hide_g = P.match("gameobject")
+    seeds_c = {r["id"] for r in port_c}
+    seeds_g = {r["id"] for r in port_g}
+    # quest givers / enders among the kept (matched) spawns count too: they get the phase's quests
+    in_zone_c = {r["id"] for r in T["creature"] if r["map"] in MAPS and r["zone"] in P.zones}
+    in_zone_g = {r["id"] for r in T["gameobject"] if r["map"] in MAPS and r["zone"] in P.zones}
+    quests = P.select_quests(in_zone_c, in_zone_g)
+    qrows = [r for r in T["quest_template"] if r["Id"] in quests]
+    P.decide_creatures(P.creature_closure(seeds_c | {r["id"] for r in T["creature_questrelation"]
+                                                     + T["creature_involvedrelation"] if r["quest"] in quests
+                                                     and r["id"] in in_zone_c}, qrows))
+    P.decide_objects(seeds_g | {-r["RequiredNpcOrGo%d" % i] for r in qrows for i in range(1, 5)
+                                if r["RequiredNpcOrGo%d" % i] < 0}
+                     | {r["id"] for r in T["gameobject_questrelation"] + T["gameobject_involvedrelation"]
+                        if r["quest"] in quests and r["id"] in in_zone_g})
+    P.decide_quests(quests)
+    print("zones (%d): %s" % (len(P.zones), " ".join(map(str, sorted(P.zones)))))
+    for k, v in sorted(P.report.items()):
+        print("  %s: %d" % (k, v))
+    if a.plan_only:
+        return
+    t = remap(T, P, port_c, port_g)
+    for sub in ("dbc", "sql"):
+        import shutil
+        shutil.rmtree(os.path.join(a.modpak, sub), ignore_errors=True)
+    port = Port(t, a.modpak, P, {"creature": hide_c, "gameobject": hide_g})
+    port.run()
+    for k, v in sorted(P.report.items()):
+        print("  %s: %d" % (k, v))
+
+
+if __name__ == "__main__":
+    main()
