@@ -8,6 +8,7 @@
 - Death knight Bloodworms stay defensive instead of pulling every mob in range (core patch)
 - The death knight's Ebon Gargoyle no longer pulls every mob in range either (core patch)
 - Achievement progress is saved for criteria ids above 65535, which the exploration achievements in the WHE modpaks use (core patch)
+- Creature and gameobject spawn ids may pass 16777215, which modpak guid blocks from F-168 on need (core patch)
 - The minimum auction deposit is 1 copper instead of 1 silver (core patch; `AuctionHouse.MinimumDeposit = 100` restores stock)
 - Every player can use `.gps` (world SQL)
 - Mounts are allowed in dungeons and raids, wherever the area counts as outdoors (world SQL)
