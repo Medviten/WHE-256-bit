@@ -259,7 +259,7 @@ def main():
     for i, r in sorted(o_cmd.rows.items()):
         if not BLOCK <= i < BLOCK + 10000:
             our_model.setdefault(norm(o_cmd.s(r[2])), i)
-    look = lambda d, r: (norm(d[1].s(d[2].rows[r[1]][2])) if r[1] in d[2].rows else "?",
+    look = lambda d, r: (norm(d[2].s(d[2].rows[r[1]][2])) if r[1] in d[2].rows else "?",
                          tuple(d[0].s(x).lower() for x in r[6:9]), r[3], round(Dbc.f(r[4]), 2))
     S, O = (s_cdi, s_cmd), (o_cdi, o_cmd)
     our_looks = {}
