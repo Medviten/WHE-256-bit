@@ -19,7 +19,9 @@
 - One active artifact per race, from the race's first find on; a rare one is solved once. Solving spends the
   fragments (keystones stand in for 12 each, up to the artifact's sockets) and casts the artifact's spell
 - The find chests and survey tools (gameobject_template, loot, GameObjectDisplayInfo 10101-10103 and 10487-10495;
-  models from the Open Azeroth dump in WHE-common) and the core's `archaeology_*` world tables
+  models from the Open Azeroth dump in WHE-common) and the core's `archaeology_*` world tables. The finds have the
+  stock Open lock 1691 instead of Cataclysm's Archaeology lock (a lock type 3.3.5 lacks): AzerothCore opens a chest
+  only through its lock, so a lockless find can't be clicked open
 - Cataclysm's archaeology trainers (trainer 373 and its seven learn spells, 4.3.4 TDB), one per capital: Doktor
   Professor Ironpants (Ironforge), Harrison Jones (Stormwind's Royal Library), Hammon the Jaded (Darnassus), Stephanie
   Krutsick (Auberdine; Lor'danel is Cataclysm's), Belloc Brightblade (Orgrimmar, by Makaru in the Drag), Otoh Greyhide

@@ -60,6 +60,7 @@ TDB = r"D:\GitHub\References\Cataclysm\Cataclysm_DB\TDB_full_world_434.22011_202
 # branch -> its find chest (the 4.3.4 TrinityCore's FindObject); the survey tools, red, yellow and green
 FIND_OBJECTS = {1: 204282, 2: 207188, 3: 206836, 4: 203071, 5: 203078, 6: 207187, 7: 207190, 8: 202655, 27: 207189}
 SURVEY_TOOLS = (206590, 206589, 204272)
+FIND_LOCK = 1691                         # stock Lock.dbc: Open, no skill (165 stock chests use it)
 # Cataclysm's archaeology trainers (4.3.4 TDB trainer 373): its learn spells teach the ranks
 TRAINER = 373
 TRAINER_SPELLS = [80836, 89129, 89723, 89724, 89725, 89726, 89727]
@@ -415,8 +416,9 @@ class Port:
             sql.append("-- %s\nINSERT INTO `%s` (%s) VALUES\n%s;\n" % (comment, table, ", ".join("`%s`" % c for c in cols),
                        ",\n".join("  (" + ", ".join(str(v) for v in r) + ")" for r in rows)))
 
-        # the find chests (lock dropped: 3.3.5a has no Archaeology lock type; the core lets only the surveyor open
-        # them) and the survey tools, with Cataclysm's displays
+        # the find chests and the survey tools, with Cataclysm's displays. 3.3.5a has no Archaeology lock type (22), so
+        # the finds get FIND_LOCK, a stock Open lock: clicking casts Opening, which loots (AzerothCore's GameObject::Use
+        # doesn't open a chest without a lock); the core lets only the surveyor loot it
         go_rows, loot, displays = [], [], []
         disp = self.c("GameObjectDisplayInfo")
         branch_by_id = {r[0]: r for r in branches}
@@ -426,7 +428,7 @@ class Port:
             name = vals[2][1:-1].replace("\\'", "'")
             data = [0] * 24
             if entry in object_branch:
-                data[1], data[3] = entry, 1         # loot id, consumable
+                data[0], data[1], data[3] = FIND_LOCK, entry, 1    # lock, loot id, consumable
                 b = branch_by_id[object_branch[entry]]
                 loot.append([entry, FRAGMENT_ITEM + b[3], 0, 100, 0, 1, 0, 4, 9, "'fragments'"])
                 if b[5]:
