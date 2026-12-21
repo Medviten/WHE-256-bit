@@ -196,6 +196,8 @@ class Port:
             for k in ("caster_aura_spell", "target_aura_spell", "excluded_caster_aura_spell", "excluded_target_aura_spell",
                       "modal_next_spell", "effect_trigger_spell_1", "effect_trigger_spell_2", "effect_trigger_spell_3"):
                 r[k] = self.ref(r[k], old, k)
+            if r["id"] == 196055:  # Double Jump: once per jump, blocked by its own Demon Wings aura until landing ends it
+                r["excluded_caster_aura_spell"] = r["effect_trigger_spell_2"]
             for i in (1, 2, 3):
                 v = r[f"effect_misc_value_a_{i}"]
                 if v in self.spell_map and r[f"effect_apply_aura_name_{i}"] in (332, 333):
