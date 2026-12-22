@@ -24,8 +24,8 @@ MODPAK/sql/db-world/base/[TAG]_game_tele.sql.
 - The map as Open Azeroth (F-010) has it, but expansion 2: the core refuses a map whose expansion is above the
   account's. Loading screen 3 (Kalimdor's): MoP's aren't in the client. Time of day override as MoP's.
 - AreaTable: every 5.4.8 row on the map, keeping the ids (the tiles' MCNK area ids name them). Area bits are moved
-  below 4096 (the 3.3.5a explored-zones field holds 128 x 32 bits; MoP's are 4498+), to bits stock and the modpaks
-  don't use. Flags keep MoP's (same meanings for the bits these rows use) plus 0x4400, the flyable flags F-006
+  below MAX_BITS (16384 since the client and core's explored-zones extension; stock 3.3.5a holds 4096, and those are
+  all taken now), to bits stock and the modpaks don't use. Flags keep MoP's (same meanings for the bits these rows use) plus 0x4400, the flyable flags F-006
   sets. Sound provider prefs are 0; exploration level is capped at 80.
 - Music: MoP's SoundAmbience, ZoneMusic and ZoneIntroMusicTable rows of the areas and the SoundEntries they play
   ([TAG]_music_soundentries.sql; fetch the files with zep_goblin_sounds.py --sql). --music-only rewrites these and
@@ -57,7 +57,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cata406_dbc_port import Dbc, block, f32  # noqa: E402
 
 FLYABLE = 0x4400
-MAX_BITS = 128 * 32
+MAX_BITS = 512 * 32    # the explored-zone bits the client and core hold since 2026-11-23 (4096 before)
 # LightData columns (5.4.8) for the 18 LightIntBand bands, in DayNight::LoadLightingBands' order: diffuse, ambient,
 # six sky colours, shadow, five sun and cloud colours, ocean close/far, river close/far (LiquidProcTextures: colours
 # 0-1 go with the ocean alphas, 2-3 with the water ones)
@@ -573,7 +573,7 @@ def write_tele(rows, names, adt_dir, sql_dir, tele_base, MAP, TAG, NAME):
     tele, seen = [f"DELETE FROM `game_tele` WHERE `map` = {MAP};"], set()
     for i, r in enumerate(rows):
         cs = by_area.get(r[0])
-        name = names[r[0]].replace(" ", "").replace(chr(39), "")
+        name = names[r[0]].replace(" ", "").replace(chr(39), "").replace(",", "")
         if not cs or name in seen:
             continue
         seen.add(name)

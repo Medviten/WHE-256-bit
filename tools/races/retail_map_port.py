@@ -166,6 +166,8 @@ def adapt(csv_dir, name, map_id, directory):
         return Table(out)
     if name in ("WorldMapOverlay", "WorldMapContinent"):
         return Table([])
+    if name in ("SoundAmbience", "ZoneMusic", "ZoneIntroMusicTable"):
+        return Table([])        # retail's music comes from retail_music.py (as F-137's), not mop_map_port.py's step
     if name == "WorldSafeLocs":
         out = []
         for line in open(GRAVEYARDS, encoding="utf-8") if GRAVEYARDS else ():

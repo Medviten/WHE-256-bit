@@ -184,6 +184,7 @@ F-171_custom-class-support # Classes past the stock ones (core patch in patches/
 #F-144_open-sea-transports # Off by default (tentative, untested; the stock transports between Kalimdor, the Eastern Kingdoms and Northrend sail and fly the whole way; requires F-010 and Open Azeroth's sea tiles, see its readme; keep after F-010; not with F-076's vanilla_transports, which sends The Bravery to Menethil)
 #F-100_hero_class # Off by default (tentative, untested; a class that can use any trainer and any talent tree; needs the core and client patches and its interface files; keep after the race modpaks, F-002 and F-010)
 #F-172_demon-hunter # Off by default (work in progress, untested; the Demon Hunter, class 12, a hero class for the elf races; core patch so far; keep after F-171, the race modpaks and F-002)
+#F-179_mardum # Off by default (work in progress, untested; the Demon Hunter's opening: Mardum, map 1481, and the Vault of the Wardens, map 1468, with LegionCore's creatures, objects, gossip and its quests; needs the core with Custom/mardum.cpp, client files from WHE-common's patch-Mardum.MPQ, server map files, see its readme; keep after F-010 and F-172)
 #F-087_undead_paladin # Off by default (playable Undead paladins with Forsaken paladin mounts; keep after F-026 and F-002)
 #F-003_mod-faction-free # Off by default (core patch in patches/core)
 #F-088_mod-two-names # Off by default (hooks for the separate mod-two-names module; core patch in patches/core, client patch in patches/client)
