@@ -22,7 +22,7 @@ SOURCES = {1116: ("F-145", "Draenor"), 1220: ("F-146", "the Broken Isles"), 1643
            2601: ("F-156", "Khaz Algar"), 2991: ("F-157", "Zephras Isle"), 1064: ("F-158", "the Isle of Thunder"),
            1669: ("F-159", "Argus"), 1718: ("F-160", "Nazjatar"), 2694: ("F-162", "Harandar"),
            2222: ("F-166", "the Shadowlands"), 1469: ("F-167", "the Maelstrom"), 2127: ("F-168", "Siren Isle"),
-           2738: ("F-169", "K'aresh")}
+           2738: ("F-169", "K'aresh"), 1481: ("F-179", "Mardum"), 1468: ("F-179", "Mardum")}
 MOVES = {1064: (870, 0.0, 0.0)}   # F-158: the Isle of Thunder's tiles lie on Pandaria where they lie on map 1064
 MOVES.update({m: c["move"] for m, c in MAPS.items() if "move" in c})
 FACTIONS = (469, 67)              # team condition values = graveyard_zone's Faction (Alliance, Horde)
