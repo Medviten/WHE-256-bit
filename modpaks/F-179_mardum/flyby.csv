@@ -1,0 +1,8 @@
+# The Demon Hunter's flyby over Mardum (tools/models/m2_flyby_camera.py): ms, camera x y z, looked-at x y z.
+# From over the Fel Hammer and Inferno Peak north across the Molten Shore to the Illidari Foothold's demon hunters.
+0,     1950, 1250, 380,   1640, 1414, 250
+6000,  1700, 1650, 300,   1500, 1900, 120
+12000, 1450, 2100, 240,   1250, 2500, 40
+18000, 1260, 2550, 170,   1180, 2950, 0
+24000, 1185, 2950, 125,   1178, 3200, 61
+30000, 1178, 3150, 80,    1176, 3207, 61
