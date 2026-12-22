@@ -434,7 +434,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967284,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 42655;
@@ -776,7 +776,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 66620;
@@ -890,7 +890,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67258;
@@ -909,7 +909,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67345;
@@ -928,7 +928,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967060,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 67527;
@@ -966,7 +966,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 68644;
@@ -1080,7 +1080,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 791760706,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 74005;
@@ -1422,7 +1422,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 1600009;
@@ -1441,7 +1441,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 1600010;
@@ -1460,7 +1460,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 77911;
@@ -1517,7 +1517,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 78240;
@@ -1878,7 +1878,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 88024;
@@ -1954,7 +1954,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 88872;
@@ -2144,7 +2144,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90517;
@@ -2163,7 +2163,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90518;
@@ -2182,7 +2182,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90521;
@@ -2201,7 +2201,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90522;
@@ -2220,7 +2220,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90523;
@@ -2239,7 +2239,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90524;
@@ -2258,7 +2258,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90579;
@@ -2277,7 +2277,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90675;
@@ -2391,7 +2391,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90701;
@@ -2410,7 +2410,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90702;
@@ -2448,7 +2448,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90729;
@@ -2790,7 +2790,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963954,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90905;
@@ -2809,7 +2809,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294906355,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90914;
@@ -2828,7 +2828,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294914579,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90918;
@@ -2847,7 +2847,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963733,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90925;
@@ -2866,7 +2866,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294906164,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90931;
@@ -2885,7 +2885,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963473,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90932;
@@ -2904,7 +2904,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963474,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90934;
@@ -2923,7 +2923,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963473,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90938;
@@ -2942,7 +2942,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963492,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90940;
@@ -2961,7 +2961,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963764,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90944;
@@ -3113,7 +3113,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 90991;
@@ -3132,7 +3132,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91021;
@@ -3303,7 +3303,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91100;
@@ -3322,7 +3322,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967285,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91101;
@@ -3341,7 +3341,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967284,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91102;
@@ -3360,7 +3360,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967283,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91110;
@@ -3607,7 +3607,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963698,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91303;
@@ -3702,7 +3702,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91368;
@@ -3721,7 +3721,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91369;
@@ -3740,7 +3740,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91370;
@@ -3797,7 +3797,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967058,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91377;
@@ -3816,7 +3816,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967075,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91379;
@@ -3854,7 +3854,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91487;
@@ -3968,7 +3968,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91523;
@@ -3987,7 +3987,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91524;
@@ -4006,7 +4006,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91525;
@@ -4025,7 +4025,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967282,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91568;
@@ -4063,7 +4063,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967074,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91657;
@@ -4082,7 +4082,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963473,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91720;
@@ -4101,7 +4101,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963473,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91721;
@@ -4120,7 +4120,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963473,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91813;
@@ -4139,7 +4139,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963473,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91815;
@@ -4158,7 +4158,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294914578,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91816;
@@ -4177,7 +4177,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963474,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91817;
@@ -4196,7 +4196,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967075,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91832;
@@ -4253,7 +4253,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963729,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91836;
@@ -4272,7 +4272,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963523,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91862;
@@ -4443,7 +4443,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967074,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91883;
@@ -4500,7 +4500,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963955,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91924;
@@ -4519,7 +4519,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967059,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 91926;
@@ -4633,7 +4633,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963746,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92031;
@@ -4652,7 +4652,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963764,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92032;
@@ -4671,7 +4671,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963956,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92034;
@@ -4690,7 +4690,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963746,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92048;
@@ -4747,7 +4747,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963733,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92069;
@@ -4766,7 +4766,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294910501,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92070;
@@ -4785,7 +4785,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963765,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92071;
@@ -4804,7 +4804,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963765,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92080;
@@ -4823,7 +4823,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963730,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92082;
@@ -4842,7 +4842,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963743,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92083;
@@ -4880,7 +4880,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294910450,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92108;
@@ -4956,7 +4956,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963743,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92149;
@@ -4975,7 +4975,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963519,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92152;
@@ -4994,7 +4994,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294914578,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92154;
@@ -5146,7 +5146,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294914546,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92182;
@@ -5165,7 +5165,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963775,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92183;
@@ -5184,7 +5184,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294914613,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92187;
@@ -5260,7 +5260,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963474,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92327;
@@ -5279,7 +5279,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967075,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92336;
@@ -5298,7 +5298,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294906389,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92425;
@@ -5336,7 +5336,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967074,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92453;
@@ -5355,7 +5355,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92454;
@@ -5412,7 +5412,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967074,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92460;
@@ -5431,7 +5431,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967074,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92504;
@@ -5469,7 +5469,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294910450,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92540;
@@ -5621,7 +5621,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294963759,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92566;
@@ -5640,7 +5640,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294914579,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92572;
@@ -5716,7 +5716,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92611;
@@ -5906,7 +5906,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967058,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92644;
@@ -5925,7 +5925,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967058,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92645;
@@ -5944,7 +5944,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967058,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92646;
@@ -5963,7 +5963,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967059,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92647;
@@ -5982,7 +5982,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967059,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92648;
@@ -6039,7 +6039,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92651;
@@ -6058,7 +6058,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92652;
@@ -6077,7 +6077,7 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967057,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 92653;
@@ -6191,5 +6191,5 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
-  `creature_geoset_data` = 0,
+  `creature_geoset_data` = 4294967281,
   `obj_effect_package_id` = 0;

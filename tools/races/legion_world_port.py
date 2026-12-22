@@ -461,7 +461,8 @@ class LegionPort(world_extras.Extras, rwp.Port):
         self.gdi, self.rft = table(a.csv_dir, "GameObjectDisplayInfo"), table(a.csv_dir, "FactionTemplate")
         self.assets, self.quests, self.conditions = set(), set(), []
         self.spawns, self.gspawns = [], []
-        phased = lambda r: r["PhaseId"] and n(r["PhaseId"]) not in m.get("phases", ())   # quest phases, not the map's own
+        # quest phases, not the map's own; LegionCore lists several phases space-separated
+        phased = lambda r: any(int(p) not in m.get("phases", ()) for p in str(r["PhaseId"] or "").split())
         maps = m.get("maps", (a.map,))                 # Khaz Algar: surface and underground in one modpak
         for r in t["creature"]:
             if n(r["map"]) not in maps or phased(r) or n(r["zoneId"]) in m["skip_zones"]:
@@ -684,7 +685,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
             if move == 2 and not path:
                 move = 0
             equip = self.equipment_of(n(r["id"])) if self.m.get("extras") else 0
-            c.append([guid, n(r["id"]), n(r["map"]), 0, 0, 1, 1, equip, n(r["position_x"]), n(r["position_y"]),
+            c.append([guid, n(r["id"]), n(r["map"]), 0, 0, 1, self.m.get("phase_mask", 1), equip, n(r["position_x"]), n(r["position_y"]),
                       n(r["position_z"]), n(r["orientation"]), n(r["spawntimesecs"], 300) or 300, n(r["spawndist"]),
                       0, 1, 0, move, 0, 0, 0, "", 0, 1, tag])
             if a:
@@ -707,7 +708,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
             "DELETE FROM `waypoint_data` WHERE `id` BETWEEN %d AND %d;" % (PATH_BASE, PATH_BASE + 99999)))
         g = []
         for r in self.gspawns:
-            g.append([self.gguid[r["guid"]], n(r["id"]), n(r["map"]), 0, 0, 1, 1, n(r["position_x"]), n(r["position_y"]),
+            g.append([self.gguid[r["guid"]], n(r["id"]), n(r["map"]), 0, 0, 1, self.m.get("phase_mask", 1), n(r["position_x"]), n(r["position_y"]),
                       n(r["position_z"]), n(r["orientation"])]
                      + [n(x) for x in go_rotation(r["orientation"], r["rotation0"], r["rotation1"], r["rotation2"], r["rotation3"])]
                      + [n(r["spawntimesecs"], 300) or 300, 255, 1, "", 0, tag])
