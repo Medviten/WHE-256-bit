@@ -15,7 +15,25 @@ TABLES = {"creature": ("guid",), "gameobject": ("guid",), "creature_template": (
           "creature_template_model": ("CreatureID", "Idx"), "creature_template_difficulty": ("Entry", "DifficultyID"),
           "creature_classic_level": ("entry",), "gameobject_template": ("entry",), "creature_addon": ("guid",),
           "creature_template_addon": ("entry",), "creature_model_info": ("DisplayID",),
-          "gameobject_loot_template": ("Entry", "ItemType", "Item")}
+          "gameobject_loot_template": ("Entry", "ItemType", "Item"),
+          # quests, texts, scripts and gossip: F-178's forever_world_port.py (a base pickle without them starts empty)
+          **{t: ("ID",) for t in ("quest_template", "quest_template_addon", "quest_objectives", "quest_offer_reward",
+                                  "quest_request_items", "quest_details", "npc_text", "page_text")},
+          **{t: ("id", "quest") for t in ("creature_queststarter", "creature_questender", "gameobject_queststarter",
+                                          "gameobject_questender")},
+          "creature_text": ("CreatureID", "GroupID", "ID"), "smart_scripts": ("entryorguid", "source_type", "id", "link"),
+          "conditions": ("SourceTypeOrReferenceId", "SourceGroup", "SourceEntry", "SourceId", "ElseGroup",
+                         "ConditionTypeOrReference", "ConditionTarget", "ConditionValue1", "ConditionValue2",
+                         "ConditionValue3", "ConditionStringValue1"),
+          "gossip_menu": ("MenuID", "TextID"), "gossip_menu_option": ("MenuID", "OptionID"),
+          "creature_template_gossip": ("CreatureID", "MenuID"), "creature_equip_template": ("CreatureID", "ID"),
+          "creature_loot_template": ("Entry", "ItemType", "Item"), "reference_loot_template": ("Entry", "ItemType", "Item"),
+          "item_loot_template": ("Entry", "ItemType", "Item"), "npc_vendor": ("entry", "item", "ExtendedCost", "type"),
+          "waypoint_path": ("PathId",), "waypoint_path_node": ("PathId", "NodeId"), "gameobject_addon": ("guid",),
+          "quest_poi": ("QuestID", "BlobIndex", "Idx1"), "quest_poi_points": ("QuestID", "Idx1", "Idx2"),
+          "areatrigger_involvedrelation": ("id",), "areatrigger_scripts": ("entry",), "quest_greeting": ("ID", "Type"),
+          "game_event_creature": ("guid", "eventEntry"), "game_event_gameobject": ("guid", "eventEntry"),
+          "quest_template_classic_level": ("ID",)}          # Forever's own: the quest log's level
 CLASSIC_LEVEL = ["entry", "level_min", "level_max"]   # its own files name them so
 VAL = re.compile(r"\s*(?:'((?:[^'\\]|\\.)*)'|(NULL)|([^,]+?))\s*(?:,|$)", re.S)
 TUP = re.compile(r"\(((?:[^()']|'(?:[^'\\]|\\.)*')*)\)", re.S)

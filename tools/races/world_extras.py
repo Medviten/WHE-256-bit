@@ -91,6 +91,8 @@ class Extras:
         self.csv_sparse = table(self.a.csv_dir, "ItemSparse")
         S = {n(r["id"]) for r in self.spawns}
         self.S = S
+        # NPCs and objects the realm already spawns there (F-178: quests of stock NPCs): givers, takers, kills
+        present, present_g = ex.get("present", set()), ex.get("present_gos", set())
         credit = collections.defaultdict(set)
         for e in S:
             for k in ("KillCredit1", "KillCredit2"):
@@ -98,8 +100,9 @@ class Extras:
                     credit[n(self.ct[e][k])].add(e)
         maps = m.get("maps", (self.a.map,))
         G = {n(r["id"]) for r in self.t["gameobject"] if n(r["map"]) in maps and n(r["zoneId"]) not in m["skip_zones"]}
+        G |= present_g
         diff = {n(r["Entry"]): r for r in self.t["creature_template_difficulty"] if r["DifficultyID"] == "0"}
-        self.lootid = {e: n(diff[e]["LootID"]) for e in S if e in diff and n(diff[e]["LootID"])}
+        self.lootid = {e: n(diff[e]["LootID"]) for e in S | present if e in diff and n(diff[e]["LootID"])}
         self.cloot = collections.defaultdict(list)
         for r in x["creature_loot_template"]:
             self.cloot[n(r["Entry"])].append(r)
@@ -126,13 +129,14 @@ class Extras:
         for o in sorted(x["quest_objectives"], key=lambda o: (n(o["QuestID"]), n(o["StorageIndex"]), n(o["Order"]))):
             objs[n(o["QuestID"])].append(o)
         at = table(self.a.csv_dir, "AreaTrigger")
-        here_c = lambda ids: ids & S
+        here_c = lambda ids: ids & (S | present)
         # the core gives kill credit only for kills: scripted (unported) or unattackable NPCs give none
-        killable = lambda e: e in S and not (self.ct[e]["ScriptName"] or self.ct[e]["AIName"]) \
+        killable = lambda e: (e in S or e in present) and not (self.ct[e]["ScriptName"] or self.ct[e]["AIName"]) \
             and not n(self.ct[e]["unit_flags"]) & (0x2 | 0x100 | 0x200 | 0x2000000)
         here_g = lambda ids: {g for g in ids & G if n(self.got[g]["type"]) in QUEST_GO_TYPES} if ids else set()
         cand = {q for q, r in qt.items() if n(r["QuestSortID"]) == ex["zone"]}
-        cand |= {q for q in rel["creature_queststarter"] if rel["creature_queststarter"][q] & S}
+        cand |= {q for q in rel["creature_queststarter"] if rel["creature_queststarter"][q] & (S | present)}
+        cand -= ex.get("skip_quests", set())
         self.quests, self.keep_gos, self.credits, self.objectives = {}, set(), set(), {}
         self.extra_creatures = set()
         for q in sorted(cand):
@@ -561,6 +565,13 @@ class Extras:
             "DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN %s;" % in_list(r[0] for r in ct)))
 
     # ---- quests ---------------------------------------------------------------------------------------------------
+    def quest_level(self, q, s):
+        """(QuestLevel, MinLevel, QuestSortID): the map's level-80 quests in its zone."""
+        return 80, 78, self.m["extras"]["zone"]
+
+    def quest_money(self, q, s, xp, level):
+        return QUEST_MONEY[xp]
+
     def text(self, kind, key, col, fallback):
         r = self.tdb_rows[kind].get(key)
         return (r and r.get(col)) or fallback or ""
@@ -612,8 +623,9 @@ class Extras:
             npc, items, texts = (npc + [(0, 0)] * 4)[:4], (items + [(0, 0)] * 6)[:6], (texts + [""] * 4)[:4]
             nxt = n(s["RewardNextQuest"])
             xp = min(n(s["RewardXPDifficulty"]), 7)
-            row = [q, 2, 80, 78, ex["zone"], n(s["QuestInfoID"]) if n(s["QuestInfoID"]) in self.stock_qinfo else 0,
-                   n(s["SuggestedGroupNum"]), 0, 0, 0, 0, nxt if nxt in self.quests else 0, xp, QUEST_MONEY[xp], 0,
+            level, min_level, sort = self.quest_level(q, s)
+            row = [q, 2, level, min_level, sort, n(s["QuestInfoID"]) if n(s["QuestInfoID"]) in self.stock_qinfo else 0,
+                   n(s["SuggestedGroupNum"]), 0, 0, 0, 0, nxt if nxt in self.quests else 0, xp, self.quest_money(q, s, xp, level), 0,
                    0, n(s["RewardSpell"]) if n(s["RewardSpell"]) in self.stock_spells else 0, 0, 0, self.item(s["StartItem"]),
                    n(s["Flags"]) & 0xFFFFF, 0]
             gear = lambda i: self.item(i) if self.item(i) and self.portable(n(i)) else 0
@@ -710,7 +722,7 @@ class Extras:
                                        ("creature_questender", "creature_template"),
                                        ("gameobject_queststarter", "gameobject_template"),
                                        ("gameobject_questender", "gameobject_template"))):
-            have = self.S if kind == "creature_template" else self.keep_gos
+            have = self.S | ex.get("present", set()) if kind == "creature_template" else self.keep_gos
             rows = sorted({(self.our(kind, e), q) for q, es in self.rel[t].items() for e in es if e in have})
             self.write("%d_%s" % (45 + k, t), insert(t, ["id", "quest"], [list(r) for r in rows],
                                                     "DELETE FROM `%s` WHERE `quest` IN %s;" % (t, qs)))
