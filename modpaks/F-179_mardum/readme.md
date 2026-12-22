@@ -35,7 +35,9 @@ The Demon Hunter's retail opening (Legion): Mardum, the Shattered Abyss (map 148
 - Not ported: Assault on Mardum and Their Numbers Are Legion (retail's bonus objectives), the choice of Kayn or Altruis
   changes nothing, the specialization quests don't change talents
 - Exploration bits are above 4095: they need the explored-zones extension (client and core since 2026-11-23)
-- Needs the core with `Custom/mardum.cpp`: without it the quests can't be finished and Demon Hunters stay on Mardum
+- Needs the core with `Custom/mardum.cpp` (`patches/core/mardum.patch`; azerothcore-wotlk-256-bit has it): without it
+  the quests can't be finished and Demon Hunters stay on Mardum. The phased NPCs show as quests change only with F-137's
+  `quest-visibility-refresh.patch` (or the 256-bit core); otherwise after moving
 
 ### Considerations
 - Keep it after F-010_patch-open-azeroth (its map rows) and F-172_demon-hunter in the manifest

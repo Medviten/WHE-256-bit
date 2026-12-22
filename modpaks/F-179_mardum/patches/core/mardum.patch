@@ -1,0 +1,366 @@
+diff --git a/src/server/scripts/Custom/custom_script_loader.cpp b/src/server/scripts/Custom/custom_script_loader.cpp
+--- a/src/server/scripts/Custom/custom_script_loader.cpp
++++ b/src/server/scripts/Custom/custom_script_loader.cpp
+@@ -20,3 +20,4 @@
++void AddSC_mardum(); // Custom: F-179 Mardum, the Demon Hunter's opening
+ 
+ // The name of this function should match:
+ // void Add${NameOfDirectory}Scripts()
+@@ -26,1 +26,2 @@
++    AddSC_mardum();
+ }
+diff --git a/src/server/scripts/Custom/mardum.cpp b/src/server/scripts/Custom/mardum.cpp
+new file mode 100644
+index 000000000..4eefbcd29
+--- /dev/null
++++ b/src/server/scripts/Custom/mardum.cpp
+@@ -0,0 +1,349 @@
++/*
++ * Custom: F-179 Mardum, the Demon Hunter's opening (Mardum, map 1481, and the Vault of the Wardens, map 1468), after
++ * LegionCore-Reforged's mardum.cpp and warden_prison.cpp.
++ *
++ * Retail plays the opening as scenes, conversations, vehicles, spell clicks and personal phases. Here each quest
++ * objective is given by something 3.3.5a has: talking to an NPC (a gossip option where retail clicks or uses a
++ * spell), using an object, killing a creature, or reaching a place; retail's rides (felbats, the elevator) are
++ * teleports, and its two quests without a quest ender (Breaking Out, Return to the Black Temple) reward themselves
++ * once done. Illidari, We Are Leaving ends the opening in Shattrath (retail: Stormwind or Orgrimmar, then the Broken
++ * Isles), bound there.
++ *
++ * F-179's tools/races/mardum_world_port.py gives the NPCs here ScriptName npc_mardum and the objects go_mardum; the
++ * kills and places need none (MardumPlayerScript). Creature, object and credit ids are retail's, except Inquisitor
++ * Baleful's (a custom modpak's retail id: F-179 renumbers it).
++ */
++
++#include "AreaDefines.h"
++#include "CreatureScript.h"
++#include "GameObjectScript.h"
++#include "ObjectAccessor.h"
++#include "ObjectMgr.h"
++#include "Player.h"
++#include "PlayerScript.h"
++#include "ScriptedCreature.h"
++#include "ScriptedGossip.h"
++#include <array>
++#include <span>
++
++namespace Mardum
++{
++    enum Maps : uint32
++    {
++        MAP_MARDUM = 1481,
++        MAP_VAULT  = 1468,
++    };
++
++    enum Quests : uint32
++    {
++        QUEST_ENTER_ASHTONGUE       = 40378,
++        QUEST_ENTER_COILSKAR        = 40379,
++        QUEST_EYE_ON_THE_PRIZE      = 39049,
++        QUEST_SET_THEM_FREE         = 38759,
++        QUEST_MEETING_THE_QUEEN     = 39050,
++        QUEST_ENTER_SHIVARRA        = 38765,
++        QUEST_BEFORE_OVERRUN        = 38766,
++        QUEST_ORDERS_CAPTAINS       = 38813,
++        QUEST_SIGHT_BEYOND_SIGHT    = 39262,
++        QUEST_HIDDEN_NO_MORE        = 39495,
++        QUEST_STOP_BOMBARDMENT      = 38727,
++        QUEST_IMP_MOTHERS_TOME      = 40222,
++        QUEST_VENGEANCE             = 39515,
++        QUEST_HAVOC                 = 39516,
++        QUEST_FELBAT_WINGS          = 39663,
++        QUEST_KEYSTONE              = 38728,
++        QUEST_RETURN_BLACK_TEMPLE   = 38729,
++        QUEST_OUR_LAST_HOPE_GLAIVES = 38669,
++        QUEST_BREAKING_OUT          = 38672,
++        QUEST_FEL_INFUSION          = 38689,
++        QUEST_RISE_OF_THE_ILLIDARI  = 38690,
++        QUEST_STOP_GULDAN           = 38723,
++        QUEST_GRAND_THEFT_FELBAT    = 39682,
++        QUEST_FORGED_IN_FIRE        = 39683,
++        QUEST_BEAM_ME_UP            = 39684,
++        QUEST_FROZEN_IN_TIME        = 39685,
++        QUEST_ALL_THE_WAY_UP        = 39686,
++        QUEST_NEW_DIRECTION         = 40373,
++        QUEST_BETWEEN_US_A          = 39688,
++        QUEST_BETWEEN_US_H          = 39694,
++        QUEST_WE_ARE_LEAVING_A      = 39689,
++        QUEST_WE_ARE_LEAVING_H      = 39690,
++    };
++
++    enum Misc : uint32
++    {
++        NPC_KHADGAR                 = 97978,
++        NPC_CRUSHER                 = 97632,
++        NPC_SLEDGE                  = 92990,
++        CREDIT_FEL_ENERGY           = 89297,    // Fel Infusion: 100 energy from fallen demons
++        CREDIT_PRISONER             = 96762,    // Rise of the Illidari: 8 prisoners
++        ITEM_SOULWROUGHT_KEY        = 128227,   // Set Them Free's cages open with it (an Anguish Jailer's drop)
++        GOSSIP_ACTION_CREDIT        = GOSSIP_ACTION_INFO_DEF + 1,
++        GOSSIP_ACTION_CREDIT_2      = GOSSIP_ACTION_INFO_DEF + 2,
++    };
++
++    // where retail's rides end
++    Position const FelHammer       = { 1465.5f, 1411.0f, 243.94f, 0.02f };          // On Felbat Wings: beside Cyana
++    Position const UpperVault      = { 4452.5f, -393.5f, 126.0f, 3.2f };            // Grand Theft Felbat: Allari, Kor'vas
++    Position const HallOfJudgment  = { 4287.5f, -451.8f, 259.7f, 3.1f };            // All The Way Up: Kor'vas
++    WorldLocation const VaultCell(MAP_VAULT, 4325.95f, -608.75f, -281.76f, 1.55f);   // Return to the Black Temple: before Maiev
++    WorldLocation const Shattrath(530, -1857.9f, 5417.0f, -10.2f, 2.15f);           // the Terrace of Light (F-172's start)
++
++    struct Credit
++    {
++        uint32 entry;                           // the NPC talked to or the object used
++        uint32 quest;
++        std::array<uint32, 3> credits;          // 0: none
++        char const* option = nullptr;           // gossip text (NPCs)
++        Position const* ride = nullptr;         // a teleport on this map afterwards
++    };
++
++    // talking to them
++    Credit const NpcCredits[] =
++    {
++        { 94410,  QUEST_ENTER_ASHTONGUE,    { 94410, 101518, 101534 }, "Allari, the forces are on their way." },
++        { 99914,  QUEST_ENTER_COILSKAR,     { 99914 },                 "Feed the mystic's soul to the Gateway Activator." },
++        { 99915,  QUEST_ENTER_SHIVARRA,     { 99915 },                 "Sevis, make the sacrifice." },
++        { 96654,  QUEST_ENTER_SHIVARRA,     { 96654 },                 "Belath, we need you at the gateway." },
++        { 90247,  QUEST_ORDERS_CAPTAINS,    { 90247 },                 "Battlelord, take your forces to the Soul Engine." },
++        { 93693,  QUEST_ORDERS_CAPTAINS,    { 93693 },                 "Lady S'theno, attack the Forge of Corruption." },
++        { 94435,  QUEST_ORDERS_CAPTAINS,    { 94435 },                 "Matron Mother, strike at the Doom Fortress." },
++        { 96436,  QUEST_SIGHT_BEYOND_SIGHT, { 96436, 96437 },          "Show me where the demons hide, Jace." },
++        { 96653,  QUEST_FELBAT_WINGS,       { 96653 },                 "I need a felbat to the Fel Hammer.", &FelHammer },
++        { 103655, QUEST_BREAKING_OUT,       { 92849, 112277, 112287 }, "Break Altruis's cell open." },
++        { 103658, QUEST_BREAKING_OUT,       { 92848, 112276, 99326 },  "Break Kayn's cell open." },
++        { 96659,  QUEST_GRAND_THEFT_FELBAT, { 96659 },                 "Ride the felbat to the upper vault.", &UpperVault },
++        { 99709,  QUEST_FROZEN_IN_TIME,     { 99709 },                 "Activate the countermeasure." },
++        { 99731,  QUEST_FROZEN_IN_TIME,     { 99731 },                 "Activate the countermeasure." },
++        { 99732,  QUEST_FROZEN_IN_TIME,     { 99732 },                 "Activate the countermeasure." },
++        { 96675,  QUEST_ALL_THE_WAY_UP,     { 96814 },                 "Take the elevator up to the Hall of Judgment.", &HallOfJudgment },
++    };
++
++    // the five demon hunters taught a specialization (Vengeance or Havoc: the same five)
++    uint32 const Students[] = { 96655, 96420, 93127, 99045, 96652 };
++
++    // using them
++    Credit const GoCredits[] =
++    {
++        { 241751, QUEST_ENTER_ASHTONGUE,       { 88872, 97831 } },  // Legion Gateway Activator: the Ashtongue
++        { 241756, QUEST_ENTER_COILSKAR,        { 94406, 97831 } },  // the Coilskar
++        { 241757, QUEST_ENTER_SHIVARRA,        { 94407, 97831 } },  // the Shivarra
++        { 242987, QUEST_SET_THEM_FREE,         { 93117 } },         // Jailer Cages: Izal Whitemoon
++        { 242989, QUEST_SET_THEM_FREE,         { 94400 } },         // Belath Dawnblade
++        { 242990, QUEST_SET_THEM_FREE,         { 93230 } },         // Mannethrel Darkstar
++        { 244916, QUEST_SET_THEM_FREE,         { 94377 } },         // Cyana Nightglaive
++        { 243335, QUEST_MEETING_THE_QUEEN,     { 100722 } },        // Nether Crucible
++        { 243965, QUEST_STOP_BOMBARDMENT,      { 96692, 93762 } },  // Illidari Banners: the Soul Engine's Devastator
++        { 243967, QUEST_STOP_BOMBARDMENT,      { 96733, 96731 } },  // the Forge of Corruption's
++        { 243968, QUEST_STOP_BOMBARDMENT,      { 96734, 96732 } },  // the Doom Fortress's
++        { 245728, QUEST_RETURN_BLACK_TEMPLE,   { 100651 } },        // Sargerite Keystone
++        { 241553, QUEST_OUR_LAST_HOPE_GLAIVES, { 97574, 98369 } },  // the warglaives' rack
++        { 244455, QUEST_NEW_DIRECTION,         { 100166 } },        // Pool of Judgment
++    };
++
++    // Rise of the Illidari: whom each Warden Cell sets free, the first not yet freed
++    uint32 const Prisoners[] = { 97614, 97622, 97618, 97616, 97615, 97620, 97617, 97619 };
++
++    // the bosses' "slain & power taken" credits
++    struct KillCredit { uint32 entry; uint32 quest; std::array<uint32, 2> credits; };
++    KillCredit const Kills[] =
++    {
++        { 15400000, QUEST_EYE_ON_THE_PRIZE,  { 96159, 105946 } },   // Inquisitor Baleful (retail 93105)
++        { 93221,    QUEST_BEFORE_OVERRUN,    { 106003 } },          // Doom Commander Beliash
++        { 96441,    QUEST_HIDDEN_NO_MORE,    { 106014 } },          // Fel Lord Caza
++        { 96682,    QUEST_FORGED_IN_FIRE,    { 106254 } },          // Immolanth
++        { 96680,    QUEST_BEAM_ME_UP,        { 96680 } },           // Glazer (retail: his shield broken by a mirror)
++        { 96783,    QUEST_BETWEEN_US_A,      { 106255, 113812 } },  // Bastillax
++        { 96783,    QUEST_BETWEEN_US_H,      { 106255, 113812 } },
++    };
++
++    // reached on foot
++    struct PlaceCredit { uint32 quest; uint32 credit; uint32 map; Position pos; float radius; };
++    PlaceCredit const Places[] =
++    {
++        { QUEST_IMP_MOTHERS_TOME, 103429, MAP_MARDUM, { 1770.94f, 1269.66f, 90.64f }, 25.0f },  // the Foul Creche's cave
++        { QUEST_KEYSTONE,         101760, MAP_MARDUM, { 1626.92f, 1413.98f, 208.82f }, 25.0f }, // the portal chamber
++        { QUEST_STOP_GULDAN,      99303,  MAP_VAULT,  { 4084.27f, -298.11f, -282.07f }, 20.0f },// the Vault of the Betrayer
++    };
++
++    bool OnMaps(Player* player) { return player->GetMapId() == MAP_MARDUM || player->GetMapId() == MAP_VAULT; }
++
++    bool Incomplete(Player* player, uint32 quest) { return player->GetQuestStatus(quest) == QUEST_STATUS_INCOMPLETE; }
++
++    bool Missing(Player* player, uint32 quest, uint32 credit)
++    {
++        return Incomplete(player, quest) && !player->GetReqKillOrCastCurrentCount(quest, credit);
++    }
++
++    // the quests no NPC takes reward themselves once done; Return to the Black Temple then wakes up in the Vault
++    void Give(Player* player, uint32 quest, std::span<uint32 const> credits)
++    {
++        for (uint32 credit : credits)
++            if (credit)
++                player->KilledMonsterCredit(credit);
++        if ((quest != QUEST_BREAKING_OUT && quest != QUEST_RETURN_BLACK_TEMPLE) || !player->CanCompleteQuest(quest))
++            return;
++        player->CompleteQuest(quest);
++        if (Quest const* q = sObjectMgr->GetQuestTemplate(quest))
++            player->RewardQuest(q, 0, player);
++        if (quest == QUEST_RETURN_BLACK_TEMPLE)
++        {
++            ObjectGuid guid = player->GetGUID();
++            player->m_Events.AddEventAtOffset([guid]()
++            {
++                if (Player* p = ObjectAccessor::FindPlayer(guid))
++                    p->TeleportTo(VaultCell);
++            }, 2s);
++        }
++    }
++}
++
++using namespace Mardum;
++
++class npc_mardum : public CreatureScript
++{
++public:
++    npc_mardum() : CreatureScript("npc_mardum") { }
++
++    bool OnGossipHello(Player* player, Creature* creature) override
++    {
++        uint32 action = 0;
++        char const* text = nullptr;
++        char const* text2 = nullptr;
++        for (Credit const& c : NpcCredits)
++            if (c.entry == creature->GetEntry() && Missing(player, c.quest, c.credits[0]))
++                action = GOSSIP_ACTION_CREDIT, text = c.option;
++        for (uint32 quest : { QUEST_VENGEANCE, QUEST_HAVOC })
++            for (uint32 student : Students)
++                if (student == creature->GetEntry() && Missing(player, quest, student))
++                    action = GOSSIP_ACTION_CREDIT, text = quest == QUEST_VENGEANCE
++                        ? "Let me teach you the ways of Vengeance." : "Let me teach you the ways of Havoc.";
++        if (creature->GetEntry() == 97644 && Missing(player, QUEST_NEW_DIRECTION, 99278))
++            action = GOSSIP_ACTION_CREDIT, text = "I will follow Kayn.", text2 = "I will follow Altruis.";
++        if (!action)
++            return false;
++        if (creature->IsQuestGiver())
++            player->PrepareQuestMenu(creature->GetGUID());
++        AddGossipItemFor(player, GOSSIP_ICON_CHAT, text, GOSSIP_SENDER_MAIN, GOSSIP_ACTION_CREDIT);
++        if (text2)  // shortcut: the choice of leader changes nothing yet (retail: the order hall's champion)
++            AddGossipItemFor(player, GOSSIP_ICON_CHAT, text2, GOSSIP_SENDER_MAIN, GOSSIP_ACTION_CREDIT_2);
++        SendGossipMenuFor(player, player->GetGossipTextId(creature), creature->GetGUID());
++        return true;
++    }
++
++    bool OnGossipSelect(Player* player, Creature* creature, uint32 /*sender*/, uint32 action) override
++    {
++        CloseGossipMenuFor(player);
++        if (action != GOSSIP_ACTION_CREDIT && action != GOSSIP_ACTION_CREDIT_2)
++            return false;
++        for (Credit const& c : NpcCredits)
++        {
++            if (c.entry != creature->GetEntry() || !Missing(player, c.quest, c.credits[0]))
++                continue;
++            Give(player, c.quest, c.credits);
++            if (c.ride)
++                player->NearTeleportTo(c.ride->GetPositionX(), c.ride->GetPositionY(), c.ride->GetPositionZ(),
++                                       c.ride->GetOrientation());
++            return true;
++        }
++        for (uint32 quest : { QUEST_VENGEANCE, QUEST_HAVOC })
++            if (Missing(player, quest, creature->GetEntry()))
++                player->KilledMonsterCredit(creature->GetEntry());
++        if (creature->GetEntry() == 97644 && Missing(player, QUEST_NEW_DIRECTION, 99278))
++            player->KilledMonsterCredit(99278);
++        return true;
++    }
++
++    // Illidari, We Are Leaving: out of the Vault to Shattrath, bound there
++    bool OnQuestReward(Player* player, Creature* creature, Quest const* quest, uint32 /*opt*/) override
++    {
++        if (creature->GetEntry() != NPC_KHADGAR ||
++            (quest->GetQuestId() != QUEST_WE_ARE_LEAVING_A && quest->GetQuestId() != QUEST_WE_ARE_LEAVING_H))
++            return false;
++        player->SetHomebind(Shattrath, AREA_SHATTRATH_CITY);
++        ObjectGuid guid = player->GetGUID();
++        player->m_Events.AddEventAtOffset([guid]()
++        {
++            if (Player* p = ObjectAccessor::FindPlayer(guid))
++                p->TeleportTo(Shattrath);
++        }, 2s);
++        return false;
++    }
++};
++
++class go_mardum : public GameObjectScript
++{
++public:
++    go_mardum() : GameObjectScript("go_mardum") { }
++
++    bool OnGossipHello(Player* player, GameObject* go) override
++    {
++        if (go->GetEntry() == 244588)          // a Warden Cell
++        {
++            if (!Incomplete(player, QUEST_RISE_OF_THE_ILLIDARI))
++                return true;
++            // shortcut: one player can open the same cell again (retail hides it for 25 s), the quest still needs 8
++            for (uint32 prisoner : Prisoners)
++                if (!player->GetReqKillOrCastCurrentCount(QUEST_RISE_OF_THE_ILLIDARI, prisoner))
++                {
++                    player->KilledMonsterCredit(prisoner);
++                    break;
++                }
++            player->KilledMonsterCredit(CREDIT_PRISONER);
++            return true;
++        }
++        for (Credit const& c : GoCredits)
++        {
++            if (c.entry != go->GetEntry())
++                continue;
++            if (!Missing(player, c.quest, c.credits[0]))
++                return true;
++            if (c.quest == QUEST_SET_THEM_FREE && !player->HasItemCount(ITEM_SOULWROUGHT_KEY))
++                return true;
++            Give(player, c.quest, c.credits);
++            return true;
++        }
++        return false;
++    }
++};
++
++class MardumPlayerScript : public PlayerScript
++{
++public:
++    MardumPlayerScript() : PlayerScript("MardumPlayerScript",
++        { PLAYERHOOK_ON_CREATURE_KILL_CREDIT, PLAYERHOOK_ON_UPDATE }) { }
++
++    void OnPlayerCreatureKillCredit(Player* player, Creature* killed) override
++    {
++        if (!OnMaps(player))
++            return;
++        for (KillCredit const& k : Kills)
++            if (k.entry == killed->GetEntry() && Incomplete(player, k.quest))
++                Give(player, k.quest, k.credits);
++        // Stop Gul'dan!: Crusher and Sledge, whichever falls last
++        if ((killed->GetEntry() == NPC_CRUSHER || killed->GetEntry() == NPC_SLEDGE) && Incomplete(player, QUEST_STOP_GULDAN)
++            && !killed->FindNearestCreature(killed->GetEntry() == NPC_CRUSHER ? NPC_SLEDGE : NPC_CRUSHER, 100.0f, true))
++            player->KilledMonsterCredit(106241);
++        // Fel Infusion: each demon of the Vault gives 10 energy
++        if (player->GetMapId() == MAP_VAULT && Incomplete(player, QUEST_FEL_INFUSION) && killed->GetCreatureType() != CREATURE_TYPE_CRITTER)
++            for (uint8 i = 0; i < 10; ++i)
++                player->KilledMonsterCredit(CREDIT_FEL_ENERGY);
++    }
++
++    void OnPlayerUpdate(Player* player, uint32 /*diff*/) override
++    {
++        if (!OnMaps(player))
++            return;
++        for (PlaceCredit const& p : Places)
++            if (p.map == player->GetMapId() && Missing(player, p.quest, p.credit) &&
++                player->GetExactDist(&p.pos) < p.radius)
++                player->KilledMonsterCredit(p.credit);
++    }
++};
++
++void AddSC_mardum()
++{
++    new npc_mardum();
++    new go_mardum();
++    new MardumPlayerScript();
++}
