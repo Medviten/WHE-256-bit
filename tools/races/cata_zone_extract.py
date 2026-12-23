@@ -102,7 +102,7 @@ def read_dump(path, maps):
     return tables
 
 
-def extract(tables, maps, zones, seeds=()):
+def extract(tables, maps, zones, seeds=(), seed_spells=()):
     T = tables
     keep = collections.defaultdict(dict)         # table -> {raw line: row}
 
@@ -285,6 +285,7 @@ def extract(tables, maps, zones, seeds=()):
         spells |= {v for k, v in r.items() if v and re.match(r"(RewSpell|RewSpellCast|RewardSpell\w*|SourceSpellid|SourceSpellID|RequiredSpellCast\d|RequiredSpell)$", k)}
     spells |= {r["spell"] for r in keep["spell_area"].values()}
     spells |= {r["data10"] for r in keep["gameobject_template"].values() if r["type"] == 10}   # goober spell
+    spells |= set(seed_spells)
     spells.discard(0)
     take("spell_scripts", lambda r: r["id"] in spells)
     take("conditions", cond_mine)
@@ -333,6 +334,8 @@ def main():
     ap.add_argument("--zone", type=int, action="append", required=True)
     ap.add_argument("--creature", default="", help="comma-separated creatures to add: ones only spells summon, which "
                     "the port reports")
+    ap.add_argument("--spell", default="", help="comma-separated spells whose conditions and spell_scripts to add: "
+                    "ones only other spells trigger (the dump has no spell effects to follow)")
     a = ap.parse_args()
     tables = read_dump(a.world_sql, set(a.map))
     missing = [t for t in TABLES if tables[t].cols is None]
@@ -342,7 +345,7 @@ def main():
         if tables[t].cols is None:
             tables[t].cols = []
     seeds = [int(x) for x in a.creature.split(",") if x]
-    keep, scope = extract(tables, set(a.map), set(a.zone), seeds)
+    keep, scope = extract(tables, set(a.map), set(a.zone), seeds, [int(x) for x in a.spell.split(",") if x])
     write(tables, keep, scope, a.out_dir)
     print(open(os.path.join(a.out_dir, "scope.txt"), encoding="utf8").read().split("\n\n")[0])
 

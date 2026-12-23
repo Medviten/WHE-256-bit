@@ -36,9 +36,13 @@ The SQL is generated; make changes in the scripts or `tools/races/cata_gilneas_f
 1. Extract the zone from Neltharion's world database (`source/sql/base/world.zip`, unpacked; ~3 minutes, ~30 s once the file is cached):
    ```
    python tools/races/cata_zone_extract.py <world.sql> <extract> --map 654 --map 655 --zone 4714 --zone 4755 \
-     --creature 35170,35188,35230,35231,35370,35631,35753,35905,35907,36331,36450,36451,36555,36560,36741,37927,37953,38148,38286,38538,38540,38612,38756,38765,38766,38767,38768,43338,50415,50420,75138
+     --creature 35170,35188,35230,35231,35370,35631,35753,35905,35907,36331,36450,36451,36555,36560,36741,37927,37953,38148,38286,38507,38530,38533,38537,38538,38540,38612,38756,38765,38766,38767,38768,43338,50415,50420,75138 \
+     --spell 151192,151193,151194
    ```
-   The `--creature` ones are summoned only by spells or by the core patch's scripts; the port lists any it still misses.
+   The `--creature` ones are summoned only by spells or by the core patch's scripts; the port lists any it still misses
+   (not all: Tobias Mistmantle 38507 and The Hunt for Sylvanas's scene, 38530/38533/38537, were found by
+   `tools/checks/quest_check.py`). The `--spell` ones are reached only through another spell's effects (151191's
+   force casts), which the dump doesn't hold, so their target conditions need naming.
 2. Port it: `python tools/races/cata_gilneas_port.py <extract> modpaks/F-130_cata-gilneas-start`. It reads the 4.0.6a client DBCs (`References/Cataclysm/Cataclysm_data/dbc`) and stock 3.3.5a's, rewrites `dbc/` and `sql/`, and prints what it had to leave out.
 
 What the port does (details at the top of the script):

@@ -82,7 +82,7 @@ SCRIPT_SPELLS = {46598, 63313, 50630, 64630, 42716, 56685, 50345, 55034, 47433, 
 SPELL_SUBSTITUTES = {97239: 6660}
 # Spells the fixes folder writes (Neltharion's server spells, the 4.3.4-only ones)
 FIXED_SPELLS = {98914, 97995, 100615, 101644, 151049, 151111, 151159, 151168, 151170, 151174, 151180, 151189,
-                151190, 151200, 151205, 151235, 151171}
+                151190, 151191, 151192, 151193, 151194, 151200, 151205, 151235, 151171}
 SCRIPT_CAST_SPELL, SCRIPT_KILL_CREDIT = 15, 8         # spell_scripts commands
 
 # Cataclysm class -> stock trainer id of that class (AzerothCore's `trainer`)
@@ -321,7 +321,8 @@ class Port:
             self.sdbc = c406.Dbc(os.path.join(CATA_DBC, "VehicleSeat.dbc"))
             self.stock_vehicles, self.stock_seats, self.vehicles = dbc_ids("Vehicle"), dbc_ids("VehicleSeat"), {}
             self.out_vehicles, self.out_seats, self.seat_map = [], [], {}
-            wi.TAG, self.taken_vehicles, self.taken_seats = TAG, wi.taken("vehicle", "id"), wi.taken("vehicleseat", "id")
+            wi.TAG = TAG                                  # first: taken() skips TAG's own files (vehicle 463)
+            self.taken_vehicles, self.taken_seats = wi.taken("vehicle", "id"), wi.taken("vehicleseat", "id")
         new = wi.Port.vehicle(self, vid)
         if new and new != vid or any(v and v != k for k, v in self.seat_map.items()):
             sys.exit("vehicle %s or one of its seats is another modpak's id" % vid)
@@ -464,6 +465,13 @@ class Port:
             151189: ("Gilneas ping 151189", hidden, 1, 7, [dict(effect=3, radius=28, target_a=22, target_b=7)]),
             # Cataclysm summon properties 3122 and 2993 aren't in 3.3.5a: 64 is a plain guardian-less summon
             151190: ("Gilneas summon 38507", hidden, 6, 13, [dict(effect=28, misc=38507, misc_b=64, target_a=17)]),
+            # The Hunt for Sylvanas: Tobias, on data 2, makes himself summon Sylvanas and her two generals at their
+            # bunnies (target 46, the entry from conditions); Neltharion's duration 558 is Cataclysm's, 6 as 151190
+            151191: ("Gilneas summon Sylvanas scene", hidden, 6, 13,
+                     [dict(effect=140, trigger=t, target_a=1) for t in (151192, 151193, 151194)]),
+            151192: ("Gilneas summon 38533", hidden, 6, 13, [dict(effect=28, misc=38533, misc_b=64, radius=12, target_a=46)]),
+            151193: ("Gilneas summon 38530", hidden, 6, 13, [dict(effect=28, misc=38530, misc_b=64, radius=12, target_a=46)]),
+            151194: ("Gilneas summon 38537", hidden, 6, 13, [dict(effect=28, misc=38537, misc_b=64, radius=12, target_a=46)]),
             151200: ("Gilneas to Darnassus", hidden, 1, 1, [dict(effect=5, target_a=1, target_b=17)]),
             151205: ("Gilneas summon 36292", hidden, 21, 1, [dict(effect=28, misc=36292, misc_b=64, target_a=32)]),
             151235: ("Dismount and Cancel All Shapeshifts", hidden, 1, 1, [dict(effect=77, target_a=1)]),
@@ -473,7 +481,7 @@ class Port:
         names = dict(effect="effect_%d", aura="effect_apply_aura_name_%d", misc="effect_misc_value_a_%d",
                      misc_b="effect_misc_value_b_%d", target_a="effect_implicit_target_a_%d",
                      target_b="effect_implicit_target_b_%d", radius="effect_radius_index_%d",
-                     amplitude="effect_amplitude_%d")
+                     amplitude="effect_amplitude_%d", trigger="effect_trigger_spell_%d")
         for sid, (name, at, dur, rng, effects) in defs.items():
             row = dict(base)
             row.update(id=str(sid), spell_name_enus=q(name), duration_index=str(dur), range_index=str(rng))

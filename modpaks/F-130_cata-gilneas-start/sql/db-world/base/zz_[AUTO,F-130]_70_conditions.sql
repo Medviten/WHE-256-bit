@@ -16,14 +16,17 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 1 AND `SourceEntry` = 151170 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 1 AND `SourceEntry` = 151180 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 1 AND `SourceEntry` = 151189 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 1 AND `SourceEntry` = 151192 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 1 AND `SourceEntry` = 151193 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 1 AND `SourceEntry` = 151194 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 2 AND `SourceEntry` = 69296 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 2 AND `SourceEntry` = 70797 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 7 AND `SourceEntry` = 67063 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520001 AND `SourceEntry` = 6960 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520001 AND `SourceEntry` = 6961 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520002 AND `SourceEntry` = 7017 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520002 AND `SourceEntry` = 7021 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520003 AND `SourceEntry` = 7026 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520001 AND `SourceEntry` = 520002 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520001 AND `SourceEntry` = 520003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520002 AND `SourceEntry` = 520006 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520002 AND `SourceEntry` = 520007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 520003 AND `SourceEntry` = 520008 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 520027 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 520029 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 520034 AND `SourceEntry` = 0 AND `SourceId` = 0;
@@ -108,9 +111,9 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 26 AND `SourceGroup` 
 INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry`, `SourceId`, `ElseGroup`, `ConditionTypeOrReference`, `ConditionTarget`, `ConditionValue1`, `ConditionValue2`, `ConditionValue3`, `NegativeCondition`, `ErrorType`, `ErrorTextId`, `ScriptName`, `Comment`) VALUES
   (13, 1, 33805, 0, 0, 31, 0, 3, 19387, 0, 0, 0, 0, '', ''),
   (13, 1, 33806, 0, 0, 31, 0, 3, 19388, 0, 0, 0, 0, '', ''),
-  (14, 520001, 6960, 0, 0, 7, 0, 356, 225, 0, 0, 0, 0, '', 'Show different gossip if player has fishing skill 225'),
-  (14, 520001, 6961, 0, 0, 7, 0, 356, 225, 0, 1, 0, 0, '', 'Show gossip if player has not fishing skill 225'),
-  (14, 520002, 7021, 0, 0, 7, 0, 185, 1, 0, 0, 0, 0, '', 'Show different gossip if player has cooking profession'),
+  (14, 520001, 520002, 0, 0, 7, 0, 356, 225, 0, 0, 0, 0, '', 'Show different gossip if player has fishing skill 225'),
+  (14, 520001, 520003, 0, 0, 7, 0, 356, 225, 0, 1, 0, 0, '', 'Show gossip if player has not fishing skill 225'),
+  (14, 520002, 520007, 0, 0, 7, 0, 185, 1, 0, 0, 0, 0, '', 'Show different gossip if player has cooking profession'),
   (19, 0, 24930, 0, 0, 8, 0, 14286, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 24930, 0, 1, 8, 0, 14285, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 24930, 0, 2, 8, 0, 14287, 0, 0, 0, 0, 0, '', ''),
@@ -143,10 +146,10 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 73556, 0, 0, 31, 0, 3, 35374, 0, 0, 0, 0, '', ''),
   (22, 1, 129990, 0, 0, 29, 1, 43336, 100, 0, 1, 0, 0, '', ''),
   (13, 1, 67805, 0, 0, 31, 0, 3, 35463, 0, 0, 0, 0, '', ''),
-  (14, 520001, 6960, 0, 0, 7, 0, 356, 200, 0, 0, 0, 0, '', ''),
-  (14, 520001, 6960, 0, 0, 7, 0, 356, 201, 0, 0, 0, 0, '', ''),
-  (14, 520002, 7017, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
-  (14, 520003, 7026, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
+  (14, 520001, 520002, 0, 0, 7, 0, 356, 200, 0, 0, 0, 0, '', ''),
+  (14, 520001, 520002, 0, 0, 7, 0, 356, 201, 0, 0, 0, 0, '', ''),
+  (14, 520002, 520006, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
+  (14, 520003, 520008, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
   (13, 1, 33805, 0, 0, 31, 0, 3, 19384, 0, 0, 0, 0, '', ''),
   (13, 1, 33805, 0, 1, 31, 0, 3, 19387, 0, 0, 0, 0, '', ''),
   (13, 1, 33806, 0, 0, 31, 0, 3, 19384, 0, 0, 0, 0, '', ''),
@@ -253,6 +256,9 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 6, 38022, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (1, 37701, 49881, 0, 0, 9, 0, 24575, 0, 0, 0, 0, 0, '', ''),
   (15, 520027, 0, 0, 0, 9, 0, 24904, 0, 0, 0, 0, 0, '', ''),
+  (13, 1, 151192, 0, 0, 31, 0, 3, 75042, 0, 0, 0, 0, '', ''),
+  (13, 1, 151193, 0, 0, 31, 0, 3, 75044, 0, 0, 0, 0, '', ''),
+  (13, 1, 151194, 0, 0, 31, 0, 3, 75045, 0, 0, 0, 0, '', ''),
   (13, 1, 151189, 0, 0, 31, 0, 3, 38507, 0, 0, 0, 0, '', ''),
   (13, 1, 151189, 0, 0, 33, 0, 1, 3, 0, 0, 0, 0, '', ''),
   (22, 1, 75137, 0, 0, 9, 0, 24902, 0, 0, 0, 0, 0, '', ''),
