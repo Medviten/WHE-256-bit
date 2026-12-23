@@ -30,7 +30,8 @@ shifted into its frame (stream). A continent tile out in another frame's water (
 over the same way.
 
 build writes into OUT_DIR:
-  client/   World\\Maps\\<Dir>\\ (.wdt, .wdl, .seamless, the Maelstrom's filled tiles), World\\Maps\\SeamlessOcean.txt, each sea's
+  client/   World\\Maps\\<Dir>\\ (.wdt, .wdl, .seamless, the Maelstrom's filled tiles), World\\Maps\\SeamlessOcean.txt,
+            World\\Maps\\SeamlessFrames.txt (write_frames; also alone: frames ATLAS LANDTILES OUT_DIR), each sea's
             Textures\\Minimap\\<Dir>\\ocean.blp and DBFilesClient\\WorldMapTransforms.dbc1-seamless; pack it
             with mpq_build.py into Data\\patch-Seamless.MPQ (flat ocean packs to ~6 KB a tile)
   server.sh hard-links the sea maps' server grids to the continents' grids and frozen template copies (run in the maps folder)
@@ -445,6 +446,7 @@ def build(a, atlas, tiles):
                 server.append("ln seamless-%s %s" % (grid(src, tx, ty), grid(f.map_id, x, y)))
         print("map %d %-26s %4d tiles (%4d generated)" % (f.map_id, f.directory, len(f.plan), len(generated)))
     write(os.path.join(out, "World", "Maps", "SeamlessOcean.txt"), (" ".join(pairs) + "\n").encode("ascii"))
+    write_frames(out, frames, atlas)
     write_minimaps(cd, out, frames, templates)
     write_world_map_transforms(out, frames, atlas)
     # the server's kill floor (grid_flight_floor.py, run inline): the continents' edge tiles have flight-box floors above
@@ -539,6 +541,15 @@ def nearest_continent(atlas, f):
     return min(sorted(atlas), key=lambda m: max(abs(atlas[m][0] - f.offset[0]), abs(atlas[m][1] - f.offset[1])))
 
 
+def write_frames(out, frames, atlas):
+    """World\\Maps\\SeamlessFrames.txt: the wrap, then every map's frame offset in the atlas ("map column row"),
+    continents first. The client draws the continents of the frames near the player's on the horizon, shifted into
+    its frame (CMapLowDetail::LoadNeighbors), so a continent shows long before its handoff."""
+    lines = ["wrap %d %d" % WRAP] + ["%d %d %d" % (m, atlas[m][0], atlas[m][1]) for m in sorted(atlas)]
+    lines += ["%d %d %d" % (f.map_id, f.offset[0], f.offset[1]) for f in frames]
+    write(os.path.join(out, "World", "Maps", "SeamlessFrames.txt"), ("\n".join(lines) + "\n").encode("ascii"))
+
+
 def write_world_map_transforms(out, frames, atlas):
     """DBFilesClient\\WorldMapTransforms.dbc1-seamless (a continuation DBC the wowdecomp client layers over the stock
     table): each sea map shows on a continent's world map. A continent's sea shares its grid (no offset); an open sea
@@ -606,7 +617,7 @@ def plan(atlas, tiles):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("action", choices=["plan", "build"])
+    ap.add_argument("action", choices=["plan", "build", "frames"])
     ap.add_argument("atlas")
     ap.add_argument("landtiles")
     ap.add_argument("client_data", nargs="?")
@@ -617,6 +628,9 @@ def main():
     atlas, tiles = load(a.atlas, a.landtiles)
     if a.action == "plan":
         plan(atlas, tiles)
+    elif a.action == "frames":   # OUT_DIR is the second optional argument's place: frames ATLAS LANDTILES OUT_DIR
+        owner, box, land, open_frames = ownership(atlas, tiles)
+        write_frames(a.client_data, frames_for(atlas, open_frames), atlas)
     else:
         assert a.client_data and a.out_dir and a.modpak, "build needs CLIENT_DATA OUT_DIR MODPAK"
         build(a, atlas, tiles)
