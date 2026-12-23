@@ -4,6 +4,8 @@
 ### Features
 - Walk into and out of the Deeprun Tram from Stormwind and Ironforge without a loading screen
 - The swirling portals in the entrance corridors are gone, on both sides
+- So are the invisible walls Blizzard put across the corridors behind them (`Ironforge_081.wmo`, `Subway_009.wmo`,
+  `Subway_015.wmo`; Open Azeroth's Stormwind has none), made with `tools/models/wmo_drop_faces.py`
 
 ### How it works
 Blizzard built the same entrance corridor twice at each end: once in the city and once in the tram's map (369), each
