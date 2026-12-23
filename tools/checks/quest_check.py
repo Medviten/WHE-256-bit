@@ -4,6 +4,7 @@
     python quest_check.py --zone 4737 --race 9 --class 1            # Kezan, goblin warrior
     python quest_check.py --zone 4737 --race 9 --refresh            # fetch the realm's tables again first
     python quest_check.py --zone 4755,4714 --race 22                # Gilneas City + Gilneas, one chain, Worgen
+    python quest_check.py --zone 12 --race 1 --world war_world --aura 153001   # Elwynn in the Cataclysm phase
     python quest_check.py --selftest
 
 Reads a realm's deployed data: its world DB and the built `dbc` database (Spell, AreaTable) on gai1gai1, fetched once
@@ -258,6 +259,7 @@ class World:
 class Player:
     def __init__(self, race, cls):
         self.race, self.cls, self.status, self.zone, self.active = race, cls, {}, 0, 0
+        self.held = set()                       # auras the player always has (--aura: F-153's Cataclysm World)
 
     def st(self, q):
         return self.status.get(q, ST_NONE)
@@ -332,6 +334,7 @@ def in_zone(world, area, zone):
 
 def auras(world, player):
     out = {n(r["spell"]) for r in world.spell_area if in_zone(world, n(r["area"]), player.zone) and area_spell_on(r, player)}
+    out |= player.held
     if player.active and player.st(player.active) in (ST_INCOMPLETE, ST_COMPLETE):
         out.add(n(world.addon.get(player.active, {}).get("SourceSpellID")))
     return out
@@ -726,9 +729,10 @@ def giver_seen(world, player, q, zones):
     return seen
 
 
-def walk(world, zones, race, cls):
+def walk(world, zones, race, cls, held=()):
     """zones: one chain may cross zones (Gilneas City and Gilneas); the player stands in each quest's own zone."""
     player = Player(race, cls)
+    player.held = set(held)
     player.zones = set(zones)
     zone_q = {q for q, r in world.quests.items() if n(r["QuestSortID"]) in player.zones and has_starter(world, q)}
     while True:                                 # a link sorted elsewhere (Alas, Gilneas! is QuestSortID 0) stays in
@@ -841,6 +845,8 @@ def main():
     ap.add_argument("--cache", default=r"D:\wow-scratch\questcheck")
     ap.add_argument("--core", default=r"D:\GitHub\azerothcore-wotlk-256-bit")
     ap.add_argument("--module", action="append", default=[r"D:\GitHub\mod-playerbots-256-bit"])
+    ap.add_argument("--aura", type=lambda v: [int(x) for x in v.split(",")], default=[],
+                    help="auras the player always has, comma-separated (153001: F-153's Cataclysm World)")
     ap.add_argument("--refresh", action="store_true", help="fetch the tables again")
     ap.add_argument("--out", help="write the report here (default: cache/<zone>-<race>-<class>.md)")
     ap.add_argument("--selftest", action="store_true")
@@ -857,7 +863,7 @@ def main():
     names, numbers = script_index([r for r in roots if os.path.isdir(r)], cache)
     world = World(cache, names, numbers)
     prepare(world)
-    results, never, _ = walk(world, a.zone, a.race, a.cls)
+    results, never, _ = walk(world, a.zone, a.race, a.cls, a.aura)
     text = report(world, results, never, a.zone, a.race, a.cls)
     out = a.out or os.path.join(cache, "%s-%d-%d.md" % ("+".join(map(str, a.zone)), a.race, a.cls))
     open(out, "w", encoding="utf-8").write(text)
