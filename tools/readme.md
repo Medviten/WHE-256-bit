@@ -14,6 +14,10 @@
 
 - `checks/check_f013_assets.py <paths file> <patch-A.MPQ> <archive.mpq> ...`: lists the client files from a list of paths
   that neither the unpacked patch-A nor the archives have. No MPQ library needed.
+- `checks/quest_check.py --zone <QuestSortID> --race <id> [--class <id>] [--world 256_world] [--refresh]`: walks a
+  zone's quests as one race and class over a realm's deployed world DB and built Spell/AreaTable (fetched over SSH
+  into `D:\wow-scratch\questcheck`) and reports quests a player can't finish: givers/enders/targets missing in the
+  player's phase, items nothing gives, missing spells, unregistered scripts. Data only; it can't see behaviour.
 - `races/zep_goblin_port.py <zep-goblin-start> <F-013 folder>`: ports Zeppelin-Craft's Goblin starting zone to F-013.
 
 - `races/alpha_race_modpaks.py <package> <stock DBFilesClient> <WHE-common patch-A.MPQ>`: makes F-094..F-097 from the Alpha-Worgen
