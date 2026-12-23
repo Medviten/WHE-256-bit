@@ -2361,1156 +2361,1156 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 7 AND `SourceEntry` = 93264 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 7 AND `SourceEntry` = 93265 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 13 AND `SourceGroup` = 7 AND `SourceEntry` = 93266 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500001 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500001 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500002 AND `SourceEntry` = 564 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500002 AND `SourceEntry` = 565 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500003 AND `SourceEntry` = 581 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500003 AND `SourceEntry` = 4796 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500008 AND `SourceEntry` = 638 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500008 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500008 AND `SourceEntry` = 4794 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500016 AND `SourceEntry` = 878 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500016 AND `SourceEntry` = 4795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500016 AND `SourceEntry` = 4799 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500028 AND `SourceEntry` = 4795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500028 AND `SourceEntry` = 4797 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500029 AND `SourceEntry` = 908 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500029 AND `SourceEntry` = 4798 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500038 AND `SourceEntry` = 934 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500038 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500038 AND `SourceEntry` = 4794 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500042 AND `SourceEntry` = 1040 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500042 AND `SourceEntry` = 4985 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500060 AND `SourceEntry` = 1203 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500061 AND `SourceEntry` = 1205 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500061 AND `SourceEntry` = 6959 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500062 AND `SourceEntry` = 7017 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500063 AND `SourceEntry` = 1210 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500065 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500065 AND `SourceEntry` = 4973 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500066 AND `SourceEntry` = 1219 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500066 AND `SourceEntry` = 4984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500068 AND `SourceEntry` = 1225 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500086 AND `SourceEntry` = 1391 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500092 AND `SourceEntry` = 1123 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500092 AND `SourceEntry` = 1133 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500093 AND `SourceEntry` = 1643 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500093 AND `SourceEntry` = 1753 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500094 AND `SourceEntry` = 1649 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500094 AND `SourceEntry` = 1755 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500095 AND `SourceEntry` = 1651 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500095 AND `SourceEntry` = 1756 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500096 AND `SourceEntry` = 1654 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500120 AND `SourceEntry` = 2037 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500120 AND `SourceEntry` = 4786 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500123 AND `SourceEntry` = 2175 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500123 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500124 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500124 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500135 AND `SourceEntry` = 2289 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500136 AND `SourceEntry` = 2434 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500137 AND `SourceEntry` = 2474 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500163 AND `SourceEntry` = 2568 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500196 AND `SourceEntry` = 2810 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500196 AND `SourceEntry` = 2933 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500197 AND `SourceEntry` = 2810 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500197 AND `SourceEntry` = 2933 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500198 AND `SourceEntry` = 2810 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500198 AND `SourceEntry` = 2933 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500204 AND `SourceEntry` = 2999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500204 AND `SourceEntry` = 3975 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500206 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500206 AND `SourceEntry` = 5723 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500207 AND `SourceEntry` = 5714 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500207 AND `SourceEntry` = 5715 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500208 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500208 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500211 AND `SourceEntry` = 3158 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500213 AND `SourceEntry` = 3377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500214 AND `SourceEntry` = 3495 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500224 AND `SourceEntry` = 3585 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500225 AND `SourceEntry` = 3755 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500225 AND `SourceEntry` = 3757 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500227 AND `SourceEntry` = 3794 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500227 AND `SourceEntry` = 3795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500233 AND `SourceEntry` = 4788 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500235 AND `SourceEntry` = 3893 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500236 AND `SourceEntry` = 3896 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500237 AND `SourceEntry` = 4040 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500238 AND `SourceEntry` = 3942 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500239 AND `SourceEntry` = 3945 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500240 AND `SourceEntry` = 3979 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500245 AND `SourceEntry` = 3985 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500251 AND `SourceEntry` = 4953 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500252 AND `SourceEntry` = 4673 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500253 AND `SourceEntry` = 4436 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500253 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500254 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500254 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500255 AND `SourceEntry` = 4440 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500255 AND `SourceEntry` = 4441 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500256 AND `SourceEntry` = 4439 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500256 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500265 AND `SourceEntry` = 4774 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500265 AND `SourceEntry` = 4775 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500266 AND `SourceEntry` = 4780 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500266 AND `SourceEntry` = 4781 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500267 AND `SourceEntry` = 4781 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500267 AND `SourceEntry` = 4782 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500268 AND `SourceEntry` = 4783 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500268 AND `SourceEntry` = 4784 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500269 AND `SourceEntry` = 4785 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500269 AND `SourceEntry` = 4786 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500270 AND `SourceEntry` = 4838 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500270 AND `SourceEntry` = 4839 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500271 AND `SourceEntry` = 4855 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500272 AND `SourceEntry` = 4859 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500273 AND `SourceEntry` = 4869 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500274 AND `SourceEntry` = 4862 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500275 AND `SourceEntry` = 4999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500275 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500276 AND `SourceEntry` = 4863 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500276 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500277 AND `SourceEntry` = 4316 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500277 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500278 AND `SourceEntry` = 4866 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500278 AND `SourceEntry` = 5003 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500279 AND `SourceEntry` = 4867 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500279 AND `SourceEntry` = 4997 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500279 AND `SourceEntry` = 4998 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500280 AND `SourceEntry` = 4868 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500280 AND `SourceEntry` = 4998 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500281 AND `SourceEntry` = 4888 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500281 AND `SourceEntry` = 4998 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500282 AND `SourceEntry` = 4889 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500282 AND `SourceEntry` = 4996 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500282 AND `SourceEntry` = 4997 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500289 AND `SourceEntry` = 4991 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500289 AND `SourceEntry` = 4992 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500289 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500290 AND `SourceEntry` = 4867 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500290 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500291 AND `SourceEntry` = 5001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500291 AND `SourceEntry` = 5002 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500292 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500292 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500293 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500293 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500296 AND `SourceEntry` = 5285 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500306 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500306 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500307 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500307 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500308 AND `SourceEntry` = 4433 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500308 AND `SourceEntry` = 4434 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500309 AND `SourceEntry` = 4433 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500309 AND `SourceEntry` = 4434 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500310 AND `SourceEntry` = 4433 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500310 AND `SourceEntry` = 4434 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500311 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500311 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500312 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500312 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500313 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500313 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500314 AND `SourceEntry` = 4893 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500314 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500315 AND `SourceEntry` = 4893 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500315 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500316 AND `SourceEntry` = 4893 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500316 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500317 AND `SourceEntry` = 1216 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500317 AND `SourceEntry` = 5721 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500318 AND `SourceEntry` = 1216 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500318 AND `SourceEntry` = 5721 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500319 AND `SourceEntry` = 1216 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500319 AND `SourceEntry` = 5721 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500320 AND `SourceEntry` = 538 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500320 AND `SourceEntry` = 539 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500321 AND `SourceEntry` = 538 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500321 AND `SourceEntry` = 539 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500322 AND `SourceEntry` = 538 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500322 AND `SourceEntry` = 539 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500323 AND `SourceEntry` = 4835 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500323 AND `SourceEntry` = 4837 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500324 AND `SourceEntry` = 5693 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500324 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500325 AND `SourceEntry` = 5693 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500325 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500326 AND `SourceEntry` = 5693 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500326 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500327 AND `SourceEntry` = 4987 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500327 AND `SourceEntry` = 5004 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500328 AND `SourceEntry` = 4783 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500328 AND `SourceEntry` = 4784 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500329 AND `SourceEntry` = 4783 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500329 AND `SourceEntry` = 4784 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500330 AND `SourceEntry` = 1040 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500330 AND `SourceEntry` = 4985 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500331 AND `SourceEntry` = 4986 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500331 AND `SourceEntry` = 4987 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500332 AND `SourceEntry` = 1040 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500332 AND `SourceEntry` = 4985 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500333 AND `SourceEntry` = 638 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500333 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500334 AND `SourceEntry` = 638 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500334 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500335 AND `SourceEntry` = 5007 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500335 AND `SourceEntry` = 5008 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500336 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500336 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500337 AND `SourceEntry` = 564 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500337 AND `SourceEntry` = 565 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500338 AND `SourceEntry` = 564 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500338 AND `SourceEntry` = 565 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500339 AND `SourceEntry` = 564 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500339 AND `SourceEntry` = 565 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500340 AND `SourceEntry` = 564 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500340 AND `SourceEntry` = 565 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500341 AND `SourceEntry` = 4440 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500341 AND `SourceEntry` = 4441 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500342 AND `SourceEntry` = 4440 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500342 AND `SourceEntry` = 4441 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500343 AND `SourceEntry` = 4440 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500343 AND `SourceEntry` = 4441 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500344 AND `SourceEntry` = 4997 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500344 AND `SourceEntry` = 4998 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500345 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500345 AND `SourceEntry` = 4973 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500346 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500346 AND `SourceEntry` = 4973 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500347 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500347 AND `SourceEntry` = 4973 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500348 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500348 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500349 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500349 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500350 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500350 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500351 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500351 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500352 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500352 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500353 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500353 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500354 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500354 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500355 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500355 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500356 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500356 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500357 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500357 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500358 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500358 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500359 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500359 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500360 AND `SourceEntry` = 581 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500360 AND `SourceEntry` = 4796 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500361 AND `SourceEntry` = 581 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500361 AND `SourceEntry` = 4796 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500362 AND `SourceEntry` = 581 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500362 AND `SourceEntry` = 4796 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500363 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500363 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500364 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500364 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500365 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500365 AND `SourceEntry` = 4442 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500366 AND `SourceEntry` = 1219 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500366 AND `SourceEntry` = 4984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500367 AND `SourceEntry` = 1219 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500367 AND `SourceEntry` = 4984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500368 AND `SourceEntry` = 1219 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500368 AND `SourceEntry` = 4984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500369 AND `SourceEntry` = 4999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500369 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500370 AND `SourceEntry` = 4890 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500370 AND `SourceEntry` = 4999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500370 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500371 AND `SourceEntry` = 4999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500371 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500372 AND `SourceEntry` = 560 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500372 AND `SourceEntry` = 561 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500373 AND `SourceEntry` = 560 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500373 AND `SourceEntry` = 561 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500374 AND `SourceEntry` = 560 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500374 AND `SourceEntry` = 561 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500375 AND `SourceEntry` = 560 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500375 AND `SourceEntry` = 561 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500376 AND `SourceEntry` = 3974 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500376 AND `SourceEntry` = 3975 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500377 AND `SourceEntry` = 3974 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500377 AND `SourceEntry` = 3975 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500378 AND `SourceEntry` = 4436 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500378 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500379 AND `SourceEntry` = 4436 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500379 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500380 AND `SourceEntry` = 4436 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500380 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500381 AND `SourceEntry` = 4833 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500381 AND `SourceEntry` = 5695 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500382 AND `SourceEntry` = 4833 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500382 AND `SourceEntry` = 4834 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500383 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500383 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500384 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500384 AND `SourceEntry` = 5723 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500385 AND `SourceEntry` = 4988 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500385 AND `SourceEntry` = 4989 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500386 AND `SourceEntry` = 1215 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500386 AND `SourceEntry` = 5724 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500387 AND `SourceEntry` = 1215 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500387 AND `SourceEntry` = 1217 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500387 AND `SourceEntry` = 5724 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500388 AND `SourceEntry` = 4781 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500388 AND `SourceEntry` = 4782 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500389 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500389 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500390 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500390 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500391 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500391 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500392 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500392 AND `SourceEntry` = 4795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500393 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500393 AND `SourceEntry` = 4794 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500393 AND `SourceEntry` = 4795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500394 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500394 AND `SourceEntry` = 4795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500395 AND `SourceEntry` = 1217 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500395 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500395 AND `SourceEntry` = 5725 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500396 AND `SourceEntry` = 1217 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500396 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500396 AND `SourceEntry` = 5725 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500397 AND `SourceEntry` = 1217 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500397 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500397 AND `SourceEntry` = 5725 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500399 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500399 AND `SourceEntry` = 5723 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500400 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500400 AND `SourceEntry` = 5723 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500401 AND `SourceEntry` = 5716 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500401 AND `SourceEntry` = 5717 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500402 AND `SourceEntry` = 5716 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500402 AND `SourceEntry` = 5717 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500403 AND `SourceEntry` = 5716 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500403 AND `SourceEntry` = 5717 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500405 AND `SourceEntry` = 5719 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500405 AND `SourceEntry` = 5720 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500406 AND `SourceEntry` = 5719 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500406 AND `SourceEntry` = 5720 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500407 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500407 AND `SourceEntry` = 4994 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500408 AND `SourceEntry` = 5714 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500408 AND `SourceEntry` = 5715 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500409 AND `SourceEntry` = 5714 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500409 AND `SourceEntry` = 5715 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500410 AND `SourceEntry` = 5714 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500410 AND `SourceEntry` = 5715 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500411 AND `SourceEntry` = 5716 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500411 AND `SourceEntry` = 5717 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500412 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500412 AND `SourceEntry` = 4973 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500413 AND `SourceEntry` = 5716 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500413 AND `SourceEntry` = 5717 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500414 AND `SourceEntry` = 4997 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500414 AND `SourceEntry` = 4998 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500415 AND `SourceEntry` = 4987 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500415 AND `SourceEntry` = 5004 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500416 AND `SourceEntry` = 1216 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500416 AND `SourceEntry` = 5721 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500417 AND `SourceEntry` = 1216 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500417 AND `SourceEntry` = 5721 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500418 AND `SourceEntry` = 564 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500418 AND `SourceEntry` = 565 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500419 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500419 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500420 AND `SourceEntry` = 1219 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500420 AND `SourceEntry` = 4984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500421 AND `SourceEntry` = 562 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500421 AND `SourceEntry` = 563 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500422 AND `SourceEntry` = 5719 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500422 AND `SourceEntry` = 5720 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500423 AND `SourceEntry` = 5719 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500423 AND `SourceEntry` = 5720 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500424 AND `SourceEntry` = 5001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500424 AND `SourceEntry` = 5002 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500425 AND `SourceEntry` = 6164 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500425 AND `SourceEntry` = 6165 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500426 AND `SourceEntry` = 4835 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500426 AND `SourceEntry` = 4837 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500427 AND `SourceEntry` = 538 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500427 AND `SourceEntry` = 539 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500428 AND `SourceEntry` = 538 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500428 AND `SourceEntry` = 539 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500429 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500429 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500430 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500430 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500431 AND `SourceEntry` = 3976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500431 AND `SourceEntry` = 3977 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500432 AND `SourceEntry` = 4433 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500432 AND `SourceEntry` = 4434 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500433 AND `SourceEntry` = 4433 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500433 AND `SourceEntry` = 4434 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500434 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500434 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500435 AND `SourceEntry` = 4999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500435 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500436 AND `SourceEntry` = 4999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500436 AND `SourceEntry` = 5000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500437 AND `SourceEntry` = 4833 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500437 AND `SourceEntry` = 4835 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500438 AND `SourceEntry` = 3974 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500438 AND `SourceEntry` = 3975 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500439 AND `SourceEntry` = 3974 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500439 AND `SourceEntry` = 3975 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500440 AND `SourceEntry` = 4436 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500440 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500441 AND `SourceEntry` = 4435 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500441 AND `SourceEntry` = 4436 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500442 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500442 AND `SourceEntry` = 5723 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500443 AND `SourceEntry` = 2193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500443 AND `SourceEntry` = 5722 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500444 AND `SourceEntry` = 1215 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500444 AND `SourceEntry` = 5724 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500445 AND `SourceEntry` = 1215 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500445 AND `SourceEntry` = 5724 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500446 AND `SourceEntry` = 558 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500446 AND `SourceEntry` = 559 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500447 AND `SourceEntry` = 560 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500447 AND `SourceEntry` = 561 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500448 AND `SourceEntry` = 4783 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500448 AND `SourceEntry` = 4784 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500449 AND `SourceEntry` = 4783 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500449 AND `SourceEntry` = 4784 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500450 AND `SourceEntry` = 4793 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500450 AND `SourceEntry` = 4795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500450 AND `SourceEntry` = 4796 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500451 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500451 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500452 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500452 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500453 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500453 AND `SourceEntry` = 6160 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500454 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500454 AND `SourceEntry` = 6160 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500455 AND `SourceEntry` = 4863 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500455 AND `SourceEntry` = 4993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500456 AND `SourceEntry` = 1217 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500456 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500456 AND `SourceEntry` = 5725 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500457 AND `SourceEntry` = 1217 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500457 AND `SourceEntry` = 1218 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500457 AND `SourceEntry` = 5725 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500458 AND `SourceEntry` = 5795 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500458 AND `SourceEntry` = 5816 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500458 AND `SourceEntry` = 5817 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500460 AND `SourceEntry` = 7017 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500462 AND `SourceEntry` = 5822 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500463 AND `SourceEntry` = 5838 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500463 AND `SourceEntry` = 5839 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500464 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500464 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500465 AND `SourceEntry` = 5874 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500466 AND `SourceEntry` = 5876 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500467 AND `SourceEntry` = 5878 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500468 AND `SourceEntry` = 5880 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500469 AND `SourceEntry` = 5881 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500470 AND `SourceEntry` = 5884 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500471 AND `SourceEntry` = 5886 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500472 AND `SourceEntry` = 5933 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500472 AND `SourceEntry` = 5934 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500473 AND `SourceEntry` = 5938 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500473 AND `SourceEntry` = 5939 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500477 AND `SourceEntry` = 4835 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500477 AND `SourceEntry` = 4837 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500478 AND `SourceEntry` = 5005 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500478 AND `SourceEntry` = 5006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500479 AND `SourceEntry` = 6573 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500480 AND `SourceEntry` = 6414 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500481 AND `SourceEntry` = 6553 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500481 AND `SourceEntry` = 6555 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500482 AND `SourceEntry` = 6960 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500482 AND `SourceEntry` = 6961 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 6929 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 6930 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 6931 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 6932 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500490 AND `SourceEntry` = 7017 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500490 AND `SourceEntry` = 7021 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500491 AND `SourceEntry` = 7015 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500492 AND `SourceEntry` = 7026 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500493 AND `SourceEntry` = 7024 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500496 AND `SourceEntry` = 7121 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500497 AND `SourceEntry` = 7155 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500502 AND `SourceEntry` = 7336 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500502 AND `SourceEntry` = 11482 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500503 AND `SourceEntry` = 7481 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500507 AND `SourceEntry` = 7636 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500508 AND `SourceEntry` = 7640 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500509 AND `SourceEntry` = 7652 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500510 AND `SourceEntry` = 7653 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500511 AND `SourceEntry` = 7654 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500512 AND `SourceEntry` = 7655 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500513 AND `SourceEntry` = 7656 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500514 AND `SourceEntry` = 7657 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500515 AND `SourceEntry` = 7683 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500516 AND `SourceEntry` = 7659 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500517 AND `SourceEntry` = 7660 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500518 AND `SourceEntry` = 7661 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500519 AND `SourceEntry` = 7662 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500520 AND `SourceEntry` = 7663 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500521 AND `SourceEntry` = 7642 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500521 AND `SourceEntry` = 7700 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500522 AND `SourceEntry` = 7665 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500523 AND `SourceEntry` = 7666 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500524 AND `SourceEntry` = 7667 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500525 AND `SourceEntry` = 7668 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500526 AND `SourceEntry` = 7679 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500527 AND `SourceEntry` = 7684 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500527 AND `SourceEntry` = 10570 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500528 AND `SourceEntry` = 7689 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500528 AND `SourceEntry` = 10572 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500529 AND `SourceEntry` = 7699 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500530 AND `SourceEntry` = 7700 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500531 AND `SourceEntry` = 7705 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500531 AND `SourceEntry` = 10566 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500534 AND `SourceEntry` = 7737 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500534 AND `SourceEntry` = 7738 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500535 AND `SourceEntry` = 7744 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500535 AND `SourceEntry` = 7771 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500536 AND `SourceEntry` = 7749 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500536 AND `SourceEntry` = 7772 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500536 AND `SourceEntry` = 7773 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 68 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 7754 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 7775 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 7776 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500541 AND `SourceEntry` = 7869 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500542 AND `SourceEntry` = 7821 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500546 AND `SourceEntry` = 7796 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500546 AND `SourceEntry` = 11220 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500548 AND `SourceEntry` = 7882 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500548 AND `SourceEntry` = 7903 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500550 AND `SourceEntry` = 7904 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500550 AND `SourceEntry` = 9193 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500551 AND `SourceEntry` = 9191 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500551 AND `SourceEntry` = 9192 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500552 AND `SourceEntry` = 9007 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500552 AND `SourceEntry` = 9186 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500553 AND `SourceEntry` = 9187 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500553 AND `SourceEntry` = 9188 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500554 AND `SourceEntry` = 9189 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500554 AND `SourceEntry` = 9190 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500555 AND `SourceEntry` = 7917 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500559 AND `SourceEntry` = 13062 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500565 AND `SourceEntry` = 8121 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500565 AND `SourceEntry` = 8122 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500636 AND `SourceEntry` = 8348 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500636 AND `SourceEntry` = 8349 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500640 AND `SourceEntry` = 8426 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500641 AND `SourceEntry` = 8428 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500642 AND `SourceEntry` = 8494 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500643 AND `SourceEntry` = 8431 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500643 AND `SourceEntry` = 8432 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500644 AND `SourceEntry` = 8440 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500653 AND `SourceEntry` = 8466 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500654 AND `SourceEntry` = 8475 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500655 AND `SourceEntry` = 8490 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500657 AND `SourceEntry` = 8550 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500658 AND `SourceEntry` = 8553 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500659 AND `SourceEntry` = 8557 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500660 AND `SourceEntry` = 8571 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500661 AND `SourceEntry` = 8582 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500661 AND `SourceEntry` = 8584 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500662 AND `SourceEntry` = 8585 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500662 AND `SourceEntry` = 8586 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500663 AND `SourceEntry` = 8587 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500663 AND `SourceEntry` = 8588 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500664 AND `SourceEntry` = 8589 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500664 AND `SourceEntry` = 8590 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500665 AND `SourceEntry` = 8591 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500665 AND `SourceEntry` = 8592 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500670 AND `SourceEntry` = 8760 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500671 AND `SourceEntry` = 8591 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500671 AND `SourceEntry` = 8768 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500672 AND `SourceEntry` = 8776 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500672 AND `SourceEntry` = 8777 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500673 AND `SourceEntry` = 8785 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500673 AND `SourceEntry` = 8786 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500674 AND `SourceEntry` = 8799 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500674 AND `SourceEntry` = 8800 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500675 AND `SourceEntry` = 8804 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500675 AND `SourceEntry` = 8823 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500676 AND `SourceEntry` = 9040 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500677 AND `SourceEntry` = 8826 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500677 AND `SourceEntry` = 8827 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500678 AND `SourceEntry` = 8828 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500678 AND `SourceEntry` = 8829 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500679 AND `SourceEntry` = 8830 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500680 AND `SourceEntry` = 8862 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500680 AND `SourceEntry` = 8893 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500681 AND `SourceEntry` = 8865 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500681 AND `SourceEntry` = 8892 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500681 AND `SourceEntry` = 9038 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500682 AND `SourceEntry` = 8868 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500682 AND `SourceEntry` = 8892 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500685 AND `SourceEntry` = 8869 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500685 AND `SourceEntry` = 8880 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500691 AND `SourceEntry` = 8990 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500692 AND `SourceEntry` = 8991 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500693 AND `SourceEntry` = 8992 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500694 AND `SourceEntry` = 8993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500695 AND `SourceEntry` = 8994 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500696 AND `SourceEntry` = 8996 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500697 AND `SourceEntry` = 8997 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500697 AND `SourceEntry` = 9039 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500698 AND `SourceEntry` = 9003 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500699 AND `SourceEntry` = 7903 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500699 AND `SourceEntry` = 9006 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500700 AND `SourceEntry` = 9007 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500700 AND `SourceEntry` = 9186 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500707 AND `SourceEntry` = 9076 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500708 AND `SourceEntry` = 8785 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500708 AND `SourceEntry` = 9050 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500716 AND `SourceEntry` = 8785 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500716 AND `SourceEntry` = 9122 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500718 AND `SourceEntry` = 9134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500718 AND `SourceEntry` = 9136 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500726 AND `SourceEntry` = 9184 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500726 AND `SourceEntry` = 9185 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500727 AND `SourceEntry` = 9194 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500727 AND `SourceEntry` = 9195 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500729 AND `SourceEntry` = 9221 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500729 AND `SourceEntry` = 9256 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500729 AND `SourceEntry` = 9257 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500732 AND `SourceEntry` = 9283 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500732 AND `SourceEntry` = 9284 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500734 AND `SourceEntry` = 9286 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500736 AND `SourceEntry` = 9369 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500747 AND `SourceEntry` = 9444 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500749 AND `SourceEntry` = 9425 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500755 AND `SourceEntry` = 9427 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500779 AND `SourceEntry` = 9584 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500788 AND `SourceEntry` = 9659 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 9626 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 9662 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 11961 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 14232 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 14640 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 9694 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 9696 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 11957 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 14228 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 14636 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 9686 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 9688 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 11958 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 14229 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 14637 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 9702 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 9704 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 11963 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 14234 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 14642 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 9706 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 9708 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 11964 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 14235 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 14643 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 9710 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 9712 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 11966 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 14237 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 14645 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 9715 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 9717 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 11959 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 14230 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 14638 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 9716 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 9718 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 11965 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 14236 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 14644 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500805 AND `SourceEntry` = 10109 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500806 AND `SourceEntry` = 9774 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500808 AND `SourceEntry` = 10027 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500815 AND `SourceEntry` = 9828 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500817 AND `SourceEntry` = 9039 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500825 AND `SourceEntry` = 10045 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500826 AND `SourceEntry` = 9960 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 9962 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 9964 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 11960 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 14231 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 14639 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500829 AND `SourceEntry` = 9978 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500830 AND `SourceEntry` = 10278 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500831 AND `SourceEntry` = 9981 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500832 AND `SourceEntry` = 9982 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500833 AND `SourceEntry` = 7705 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500834 AND `SourceEntry` = 9984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500835 AND `SourceEntry` = 9985 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500837 AND `SourceEntry` = 9990 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500839 AND `SourceEntry` = 10001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500839 AND `SourceEntry` = 10002 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500843 AND `SourceEntry` = 10011 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500846 AND `SourceEntry` = 10026 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500847 AND `SourceEntry` = 10025 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500849 AND `SourceEntry` = 10040 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500849 AND `SourceEntry` = 10041 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500850 AND `SourceEntry` = 10045 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500851 AND `SourceEntry` = 10045 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500852 AND `SourceEntry` = 10055 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500853 AND `SourceEntry` = 10057 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500858 AND `SourceEntry` = 10208 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500859 AND `SourceEntry` = 10215 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500863 AND `SourceEntry` = 10229 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500863 AND `SourceEntry` = 10232 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500864 AND `SourceEntry` = 10246 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500865 AND `SourceEntry` = 10252 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500866 AND `SourceEntry` = 10269 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500867 AND `SourceEntry` = 10272 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500868 AND `SourceEntry` = 10276 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500869 AND `SourceEntry` = 10277 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500870 AND `SourceEntry` = 10278 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500871 AND `SourceEntry` = 10279 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500873 AND `SourceEntry` = 10282 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500874 AND `SourceEntry` = 10283 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500875 AND `SourceEntry` = 10284 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500876 AND `SourceEntry` = 10285 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500877 AND `SourceEntry` = 10286 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500878 AND `SourceEntry` = 10287 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500879 AND `SourceEntry` = 10292 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500882 AND `SourceEntry` = 10569 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500883 AND `SourceEntry` = 10537 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500907 AND `SourceEntry` = 10291 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500907 AND `SourceEntry` = 10292 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500909 AND `SourceEntry` = 10540 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500914 AND `SourceEntry` = 10025 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500914 AND `SourceEntry` = 10558 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500915 AND `SourceEntry` = 7694 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500915 AND `SourceEntry` = 10560 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500918 AND `SourceEntry` = 10655 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500918 AND `SourceEntry` = 10854 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500922 AND `SourceEntry` = 10640 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500926 AND `SourceEntry` = 7026 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500929 AND `SourceEntry` = 10801 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500931 AND `SourceEntry` = 10706 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500933 AND `SourceEntry` = 7778 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500934 AND `SourceEntry` = 7778 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500935 AND `SourceEntry` = 10742 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500935 AND `SourceEntry` = 10743 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500938 AND `SourceEntry` = 10860 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500939 AND `SourceEntry` = 10992 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500939 AND `SourceEntry` = 10994 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500939 AND `SourceEntry` = 10995 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500943 AND `SourceEntry` = 10878 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500944 AND `SourceEntry` = 11057 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 10938 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 10988 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 10989 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 10990 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 10991 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 10997 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 11001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 11002 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 11004 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500948 AND `SourceEntry` = 10951 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500949 AND `SourceEntry` = 10922 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500954 AND `SourceEntry` = 10913 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500954 AND `SourceEntry` = 10921 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 10917 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 10918 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 11013 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 11015 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 11018 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500956 AND `SourceEntry` = 10920 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500956 AND `SourceEntry` = 11027 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500956 AND `SourceEntry` = 11028 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 10923 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 10924 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 10925 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 11019 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 11020 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 11021 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 10926 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 10927 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 11007 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 11009 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 11010 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 11011 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500960 AND `SourceEntry` = 10932 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500962 AND `SourceEntry` = 10932 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500963 AND `SourceEntry` = 10932 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500964 AND `SourceEntry` = 10932 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500975 AND `SourceEntry` = 10955 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500976 AND `SourceEntry` = 10955 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500977 AND `SourceEntry` = 10955 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500978 AND `SourceEntry` = 10955 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500979 AND `SourceEntry` = 10965 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500979 AND `SourceEntry` = 10968 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500979 AND `SourceEntry` = 10969 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 10972 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 10973 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 10974 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 10975 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 10976 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500981 AND `SourceEntry` = 10978 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500982 AND `SourceEntry` = 10979 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 10983 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 10984 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 10985 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 10986 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 10987 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 10993 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 10996 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 10998 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 10999 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 11000 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 11008 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 11012 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 11014 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 11016 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 11017 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 11022 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 11023 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 11024 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 11025 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 11026 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500987 AND `SourceEntry` = 11036 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500987 AND `SourceEntry` = 11037 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500987 AND `SourceEntry` = 11038 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500988 AND `SourceEntry` = 11060 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500988 AND `SourceEntry` = 11061 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500988 AND `SourceEntry` = 11063 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500989 AND `SourceEntry` = 11085 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500990 AND `SourceEntry` = 11085 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500992 AND `SourceEntry` = 11095 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500998 AND `SourceEntry` = 11322 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500999 AND `SourceEntry` = 11330 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501020 AND `SourceEntry` = 12130 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11956 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11957 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11958 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11959 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11961 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11962 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11963 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11964 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11965 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 11966 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501022 AND `SourceEntry` = 12138 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501023 AND `SourceEntry` = 12191 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501024 AND `SourceEntry` = 12185 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501025 AND `SourceEntry` = 12168 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501039 AND `SourceEntry` = 12344 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501040 AND `SourceEntry` = 12350 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501041 AND `SourceEntry` = 12354 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501042 AND `SourceEntry` = 12361 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501043 AND `SourceEntry` = 12363 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501061 AND `SourceEntry` = 12485 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501068 AND `SourceEntry` = 13481 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501080 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501081 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501082 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501083 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501084 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501085 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501086 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501087 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501088 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501089 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501090 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501091 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501092 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501093 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501094 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501095 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501096 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501097 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501098 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501099 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501100 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501101 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501102 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501103 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501104 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501105 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501106 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501107 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501108 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501109 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501110 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501111 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501112 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501113 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501114 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501115 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501116 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501117 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501118 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501119 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501120 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501121 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501122 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501123 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501124 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501125 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501126 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501127 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501128 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501129 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501130 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501131 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501132 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501133 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501134 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501135 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501136 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501137 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501138 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501139 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501140 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501141 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501144 AND `SourceEntry` = 12670 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501154 AND `SourceEntry` = 12775 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501154 AND `SourceEntry` = 12779 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501183 AND `SourceEntry` = 12869 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501184 AND `SourceEntry` = 12882 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501185 AND `SourceEntry` = 12899 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501191 AND `SourceEntry` = 12926 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501192 AND `SourceEntry` = 12929 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501192 AND `SourceEntry` = 12930 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501193 AND `SourceEntry` = 12933 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501194 AND `SourceEntry` = 13471 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501200 AND `SourceEntry` = 13024 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501202 AND `SourceEntry` = 13032 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501203 AND `SourceEntry` = 13033 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501204 AND `SourceEntry` = 13034 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501205 AND `SourceEntry` = 13042 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501207 AND `SourceEntry` = 13059 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501207 AND `SourceEntry` = 13065 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501211 AND `SourceEntry` = 13098 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501211 AND `SourceEntry` = 13119 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501214 AND `SourceEntry` = 13137 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501215 AND `SourceEntry` = 13135 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501217 AND `SourceEntry` = 13368 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501222 AND `SourceEntry` = 13271 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501237 AND `SourceEntry` = 13376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501238 AND `SourceEntry` = 13390 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501238 AND `SourceEntry` = 13391 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501239 AND `SourceEntry` = 13397 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501241 AND `SourceEntry` = 13425 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501248 AND `SourceEntry` = 13455 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501248 AND `SourceEntry` = 13456 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501250 AND `SourceEntry` = 13461 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501260 AND `SourceEntry` = 13503 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501271 AND `SourceEntry` = 13577 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501274 AND `SourceEntry` = 13905 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501278 AND `SourceEntry` = 13642 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501281 AND `SourceEntry` = 13680 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501299 AND `SourceEntry` = 13798 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501299 AND `SourceEntry` = 14172 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501330 AND `SourceEntry` = 13833 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501331 AND `SourceEntry` = 13834 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501332 AND `SourceEntry` = 13845 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501332 AND `SourceEntry` = 13846 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501346 AND `SourceEntry` = 13935 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501347 AND `SourceEntry` = 13948 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501347 AND `SourceEntry` = 14035 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501349 AND `SourceEntry` = 14014 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501434 AND `SourceEntry` = 9902 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501434 AND `SourceEntry` = 14192 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501442 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501443 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501444 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501445 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501446 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501447 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501448 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501449 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501450 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501451 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501452 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501453 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501454 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501455 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501456 AND `SourceEntry` = 12374 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501457 AND `SourceEntry` = 12377 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 9690 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 9692 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 11962 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 12134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 12376 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 13044 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 14233 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 14544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 14641 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501510 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501511 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501512 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501513 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501517 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501524 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501525 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501528 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501529 AND `SourceEntry` = 14489 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501562 AND `SourceEntry` = 14591 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501562 AND `SourceEntry` = 38001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501564 AND `SourceEntry` = 14616 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501570 AND `SourceEntry` = 14670 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501571 AND `SourceEntry` = 14671 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501572 AND `SourceEntry` = 14674 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501573 AND `SourceEntry` = 14675 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501605 AND `SourceEntry` = 14945 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501605 AND `SourceEntry` = 14964 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501605 AND `SourceEntry` = 14971 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501623 AND `SourceEntry` = 15680 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501638 AND `SourceEntry` = 15123 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501638 AND `SourceEntry` = 15134 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501665 AND `SourceEntry` = 15223 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501665 AND `SourceEntry` = 15227 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501670 AND `SourceEntry` = 15431 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501670 AND `SourceEntry` = 15631 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501670 AND `SourceEntry` = 15687 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 15419 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 15428 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 15595 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 15675 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501686 AND `SourceEntry` = 15282 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501698 AND `SourceEntry` = 15313 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501699 AND `SourceEntry` = 15316 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501699 AND `SourceEntry` = 15673 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501699 AND `SourceEntry` = 15678 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501705 AND `SourceEntry` = 15598 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501705 AND `SourceEntry` = 15670 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501714 AND `SourceEntry` = 16143 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501714 AND `SourceEntry` = 16144 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 15363 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 15550 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 15693 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 17698 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 15403 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 15404 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 15418 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 15679 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501719 AND `SourceEntry` = 15387 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501719 AND `SourceEntry` = 15671 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501721 AND `SourceEntry` = 15421 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501721 AND `SourceEntry` = 15422 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501721 AND `SourceEntry` = 15683 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501745 AND `SourceEntry` = 15667 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501752 AND `SourceEntry` = 15697 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501756 AND `SourceEntry` = 15698 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501766 AND `SourceEntry` = 15699 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501778 AND `SourceEntry` = 15680 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501780 AND `SourceEntry` = 15725 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501780 AND `SourceEntry` = 15741 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501792 AND `SourceEntry` = 15794 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501795 AND `SourceEntry` = 15815 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501798 AND `SourceEntry` = 7114 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501798 AND `SourceEntry` = 7116 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501889 AND `SourceEntry` = 16284 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501889 AND `SourceEntry` = 16285 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501916 AND `SourceEntry` = 31020 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501930 AND `SourceEntry` = 16437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501930 AND `SourceEntry` = 16438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501933 AND `SourceEntry` = 16441 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501933 AND `SourceEntry` = 16589 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502044 AND `SourceEntry` = 16956 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502044 AND `SourceEntry` = 16958 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502203 AND `SourceEntry` = 17599 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502204 AND `SourceEntry` = 17598 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502205 AND `SourceEntry` = 17600 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502226 AND `SourceEntry` = 4437 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502226 AND `SourceEntry` = 4438 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502235 AND `SourceEntry` = 15354 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502235 AND `SourceEntry` = 15544 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502235 AND `SourceEntry` = 17680 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502236 AND `SourceEntry` = 15690 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502236 AND `SourceEntry` = 17682 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502236 AND `SourceEntry` = 17685 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502238 AND `SourceEntry` = 15361 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502238 AND `SourceEntry` = 15549 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502238 AND `SourceEntry` = 15692 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502238 AND `SourceEntry` = 17689 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 15516 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 15616 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 15701 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 17692 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 17693 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502241 AND `SourceEntry` = 15543 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502241 AND `SourceEntry` = 15694 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502241 AND `SourceEntry` = 17702 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502252 AND `SourceEntry` = 16486 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502252 AND `SourceEntry` = 17749 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502258 AND `SourceEntry` = 12549 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502258 AND `SourceEntry` = 17816 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502348 AND `SourceEntry` = 18208 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502375 AND `SourceEntry` = 18951 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502531 AND `SourceEntry` = 14192 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502534 AND `SourceEntry` = 7594 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502534 AND `SourceEntry` = 7595 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502548 AND `SourceEntry` = 4533 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502549 AND `SourceEntry` = 4534 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502550 AND `SourceEntry` = 4535 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502551 AND `SourceEntry` = 4536 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502552 AND `SourceEntry` = 7881 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502552 AND `SourceEntry` = 7885 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502552 AND `SourceEntry` = 7901 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502565 AND `SourceEntry` = 15037 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502565 AND `SourceEntry` = 15038 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502606 AND `SourceEntry` = 139001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502606 AND `SourceEntry` = 139002 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502606 AND `SourceEntry` = 139003 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502606 AND `SourceEntry` = 139004 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502674 AND `SourceEntry` = 1124 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502704 AND `SourceEntry` = 57500 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502704 AND `SourceEntry` = 57501 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502704 AND `SourceEntry` = 57502 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500001 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500001 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500002 AND `SourceEntry` = 17500011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500002 AND `SourceEntry` = 17500012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500003 AND `SourceEntry` = 17500013 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500003 AND `SourceEntry` = 17500347 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500008 AND `SourceEntry` = 17500016 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500008 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500008 AND `SourceEntry` = 17500345 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500016 AND `SourceEntry` = 17500025 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500016 AND `SourceEntry` = 17500346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500016 AND `SourceEntry` = 17500350 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500028 AND `SourceEntry` = 17500346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500028 AND `SourceEntry` = 17500348 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500029 AND `SourceEntry` = 17500037 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500029 AND `SourceEntry` = 17500349 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500038 AND `SourceEntry` = 17500046 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500038 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500038 AND `SourceEntry` = 17500345 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500042 AND `SourceEntry` = 17500051 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500042 AND `SourceEntry` = 17500378 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500060 AND `SourceEntry` = 17500073 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500061 AND `SourceEntry` = 17500074 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500061 AND `SourceEntry` = 17500483 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500062 AND `SourceEntry` = 17500493 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500063 AND `SourceEntry` = 17500078 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500065 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500065 AND `SourceEntry` = 17500376 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500066 AND `SourceEntry` = 17500083 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500066 AND `SourceEntry` = 17500377 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500068 AND `SourceEntry` = 17500086 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500086 AND `SourceEntry` = 17500105 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500092 AND `SourceEntry` = 17500069 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500092 AND `SourceEntry` = 17500071 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500093 AND `SourceEntry` = 17500112 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500093 AND `SourceEntry` = 17500118 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500094 AND `SourceEntry` = 17500113 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500094 AND `SourceEntry` = 17500119 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500095 AND `SourceEntry` = 17500114 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500095 AND `SourceEntry` = 17500120 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500096 AND `SourceEntry` = 17500116 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500120 AND `SourceEntry` = 17500138 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500120 AND `SourceEntry` = 17500342 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500123 AND `SourceEntry` = 17500141 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500123 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500124 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500124 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500135 AND `SourceEntry` = 17500154 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500136 AND `SourceEntry` = 17500156 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500137 AND `SourceEntry` = 17500158 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500163 AND `SourceEntry` = 17500186 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500196 AND `SourceEntry` = 17500219 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500196 AND `SourceEntry` = 17500230 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500197 AND `SourceEntry` = 17500219 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500197 AND `SourceEntry` = 17500230 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500198 AND `SourceEntry` = 17500219 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500198 AND `SourceEntry` = 17500230 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500204 AND `SourceEntry` = 17500231 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500204 AND `SourceEntry` = 17500285 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500206 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500206 AND `SourceEntry` = 17500423 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500207 AND `SourceEntry` = 17500415 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500207 AND `SourceEntry` = 17500416 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500208 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500208 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500211 AND `SourceEntry` = 17500235 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500213 AND `SourceEntry` = 17500238 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500214 AND `SourceEntry` = 17500242 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500224 AND `SourceEntry` = 17500260 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500225 AND `SourceEntry` = 17500261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500225 AND `SourceEntry` = 17500263 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500227 AND `SourceEntry` = 17500270 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500227 AND `SourceEntry` = 17500271 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500233 AND `SourceEntry` = 17500343 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500235 AND `SourceEntry` = 17500279 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500236 AND `SourceEntry` = 17500280 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500237 AND `SourceEntry` = 17500300 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500238 AND `SourceEntry` = 17500282 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500239 AND `SourceEntry` = 17500283 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500240 AND `SourceEntry` = 17500289 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500245 AND `SourceEntry` = 17500295 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500251 AND `SourceEntry` = 17500370 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500252 AND `SourceEntry` = 17500329 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500253 AND `SourceEntry` = 17500313 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500253 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500254 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500254 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500255 AND `SourceEntry` = 17500317 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500255 AND `SourceEntry` = 17500318 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500256 AND `SourceEntry` = 17500316 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500256 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500265 AND `SourceEntry` = 17500333 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500265 AND `SourceEntry` = 17500334 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500266 AND `SourceEntry` = 17500336 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500266 AND `SourceEntry` = 17500337 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500267 AND `SourceEntry` = 17500337 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500267 AND `SourceEntry` = 17500338 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500268 AND `SourceEntry` = 17500339 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500268 AND `SourceEntry` = 17500340 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500269 AND `SourceEntry` = 17500341 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500269 AND `SourceEntry` = 17500342 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500270 AND `SourceEntry` = 17500355 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500270 AND `SourceEntry` = 17500356 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500271 AND `SourceEntry` = 17500357 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500272 AND `SourceEntry` = 17500358 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500273 AND `SourceEntry` = 17500364 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500274 AND `SourceEntry` = 17500359 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500275 AND `SourceEntry` = 17500390 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500275 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500276 AND `SourceEntry` = 17500360 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500276 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500277 AND `SourceEntry` = 17500309 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500277 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500278 AND `SourceEntry` = 17500361 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500278 AND `SourceEntry` = 17500394 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500279 AND `SourceEntry` = 17500362 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500279 AND `SourceEntry` = 17500388 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500279 AND `SourceEntry` = 17500389 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500280 AND `SourceEntry` = 17500363 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500280 AND `SourceEntry` = 17500389 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500281 AND `SourceEntry` = 17500365 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500281 AND `SourceEntry` = 17500389 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500282 AND `SourceEntry` = 17500366 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500282 AND `SourceEntry` = 17500387 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500282 AND `SourceEntry` = 17500388 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500289 AND `SourceEntry` = 17500383 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500289 AND `SourceEntry` = 17500384 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500289 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500290 AND `SourceEntry` = 17500362 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500290 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500291 AND `SourceEntry` = 17500392 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500291 AND `SourceEntry` = 17500393 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500292 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500292 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500293 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500293 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500296 AND `SourceEntry` = 17500401 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500306 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500306 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500307 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500307 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500308 AND `SourceEntry` = 17500310 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500308 AND `SourceEntry` = 17500311 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500309 AND `SourceEntry` = 17500310 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500309 AND `SourceEntry` = 17500311 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500310 AND `SourceEntry` = 17500310 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500310 AND `SourceEntry` = 17500311 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500311 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500311 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500312 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500312 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500313 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500313 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500314 AND `SourceEntry` = 17500368 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500314 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500315 AND `SourceEntry` = 17500368 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500315 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500316 AND `SourceEntry` = 17500368 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500316 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500317 AND `SourceEntry` = 17500080 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500317 AND `SourceEntry` = 17500421 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500318 AND `SourceEntry` = 17500080 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500318 AND `SourceEntry` = 17500421 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500319 AND `SourceEntry` = 17500080 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500319 AND `SourceEntry` = 17500421 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500320 AND `SourceEntry` = 17500003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500320 AND `SourceEntry` = 17500004 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500321 AND `SourceEntry` = 17500003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500321 AND `SourceEntry` = 17500004 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500322 AND `SourceEntry` = 17500003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500322 AND `SourceEntry` = 17500004 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500323 AND `SourceEntry` = 17500353 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500323 AND `SourceEntry` = 17500354 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500324 AND `SourceEntry` = 17500413 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500324 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500325 AND `SourceEntry` = 17500413 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500325 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500326 AND `SourceEntry` = 17500413 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500326 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500327 AND `SourceEntry` = 17500380 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500327 AND `SourceEntry` = 17500395 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500328 AND `SourceEntry` = 17500339 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500328 AND `SourceEntry` = 17500340 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500329 AND `SourceEntry` = 17500339 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500329 AND `SourceEntry` = 17500340 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500330 AND `SourceEntry` = 17500051 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500330 AND `SourceEntry` = 17500378 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500331 AND `SourceEntry` = 17500379 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500331 AND `SourceEntry` = 17500380 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500332 AND `SourceEntry` = 17500051 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500332 AND `SourceEntry` = 17500378 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500333 AND `SourceEntry` = 17500016 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500333 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500334 AND `SourceEntry` = 17500016 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500334 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500335 AND `SourceEntry` = 17500398 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500335 AND `SourceEntry` = 17500399 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500336 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500336 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500337 AND `SourceEntry` = 17500011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500337 AND `SourceEntry` = 17500012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500338 AND `SourceEntry` = 17500011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500338 AND `SourceEntry` = 17500012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500339 AND `SourceEntry` = 17500011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500339 AND `SourceEntry` = 17500012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500340 AND `SourceEntry` = 17500011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500340 AND `SourceEntry` = 17500012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500341 AND `SourceEntry` = 17500317 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500341 AND `SourceEntry` = 17500318 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500342 AND `SourceEntry` = 17500317 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500342 AND `SourceEntry` = 17500318 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500343 AND `SourceEntry` = 17500317 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500343 AND `SourceEntry` = 17500318 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500344 AND `SourceEntry` = 17500388 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500344 AND `SourceEntry` = 17500389 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500345 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500345 AND `SourceEntry` = 17500376 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500346 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500346 AND `SourceEntry` = 17500376 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500347 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500347 AND `SourceEntry` = 17500376 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500348 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500348 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500349 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500349 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500350 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500350 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500351 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500351 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500352 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500352 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500353 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500353 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500354 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500354 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500355 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500355 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500356 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500356 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500357 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500357 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500358 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500358 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500359 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500359 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500360 AND `SourceEntry` = 17500013 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500360 AND `SourceEntry` = 17500347 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500361 AND `SourceEntry` = 17500013 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500361 AND `SourceEntry` = 17500347 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500362 AND `SourceEntry` = 17500013 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500362 AND `SourceEntry` = 17500347 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500363 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500363 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500364 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500364 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500365 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500365 AND `SourceEntry` = 17500319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500366 AND `SourceEntry` = 17500083 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500366 AND `SourceEntry` = 17500377 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500367 AND `SourceEntry` = 17500083 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500367 AND `SourceEntry` = 17500377 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500368 AND `SourceEntry` = 17500083 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500368 AND `SourceEntry` = 17500377 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500369 AND `SourceEntry` = 17500390 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500369 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500370 AND `SourceEntry` = 17500367 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500370 AND `SourceEntry` = 17500390 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500370 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500371 AND `SourceEntry` = 17500390 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500371 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500372 AND `SourceEntry` = 17500007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500372 AND `SourceEntry` = 17500008 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500373 AND `SourceEntry` = 17500007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500373 AND `SourceEntry` = 17500008 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500374 AND `SourceEntry` = 17500007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500374 AND `SourceEntry` = 17500008 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500375 AND `SourceEntry` = 17500007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500375 AND `SourceEntry` = 17500008 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500376 AND `SourceEntry` = 17500284 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500376 AND `SourceEntry` = 17500285 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500377 AND `SourceEntry` = 17500284 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500377 AND `SourceEntry` = 17500285 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500378 AND `SourceEntry` = 17500313 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500378 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500379 AND `SourceEntry` = 17500313 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500379 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500380 AND `SourceEntry` = 17500313 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500380 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500381 AND `SourceEntry` = 17500351 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500381 AND `SourceEntry` = 17500414 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500382 AND `SourceEntry` = 17500351 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500382 AND `SourceEntry` = 17500352 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500383 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500383 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500384 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500384 AND `SourceEntry` = 17500423 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500385 AND `SourceEntry` = 17500381 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500385 AND `SourceEntry` = 17500382 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500386 AND `SourceEntry` = 17500079 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500386 AND `SourceEntry` = 17500424 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500387 AND `SourceEntry` = 17500079 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500387 AND `SourceEntry` = 17500081 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500387 AND `SourceEntry` = 17500424 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500388 AND `SourceEntry` = 17500337 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500388 AND `SourceEntry` = 17500338 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500389 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500389 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500390 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500390 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500391 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500391 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500392 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500392 AND `SourceEntry` = 17500346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500393 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500393 AND `SourceEntry` = 17500345 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500393 AND `SourceEntry` = 17500346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500394 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500394 AND `SourceEntry` = 17500346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500395 AND `SourceEntry` = 17500081 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500395 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500395 AND `SourceEntry` = 17500425 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500396 AND `SourceEntry` = 17500081 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500396 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500396 AND `SourceEntry` = 17500425 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500397 AND `SourceEntry` = 17500081 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500397 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500397 AND `SourceEntry` = 17500425 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500399 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500399 AND `SourceEntry` = 17500423 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500400 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500400 AND `SourceEntry` = 17500423 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500401 AND `SourceEntry` = 17500417 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500401 AND `SourceEntry` = 17500418 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500402 AND `SourceEntry` = 17500417 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500402 AND `SourceEntry` = 17500418 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500403 AND `SourceEntry` = 17500417 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500403 AND `SourceEntry` = 17500418 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500405 AND `SourceEntry` = 17500419 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500405 AND `SourceEntry` = 17500420 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500406 AND `SourceEntry` = 17500419 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500406 AND `SourceEntry` = 17500420 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500407 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500407 AND `SourceEntry` = 17500386 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500408 AND `SourceEntry` = 17500415 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500408 AND `SourceEntry` = 17500416 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500409 AND `SourceEntry` = 17500415 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500409 AND `SourceEntry` = 17500416 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500410 AND `SourceEntry` = 17500415 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500410 AND `SourceEntry` = 17500416 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500411 AND `SourceEntry` = 17500417 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500411 AND `SourceEntry` = 17500418 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500412 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500412 AND `SourceEntry` = 17500376 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500413 AND `SourceEntry` = 17500417 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500413 AND `SourceEntry` = 17500418 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500414 AND `SourceEntry` = 17500388 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500414 AND `SourceEntry` = 17500389 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500415 AND `SourceEntry` = 17500380 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500415 AND `SourceEntry` = 17500395 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500416 AND `SourceEntry` = 17500080 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500416 AND `SourceEntry` = 17500421 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500417 AND `SourceEntry` = 17500080 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500417 AND `SourceEntry` = 17500421 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500418 AND `SourceEntry` = 17500011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500418 AND `SourceEntry` = 17500012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500419 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500419 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500420 AND `SourceEntry` = 17500083 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500420 AND `SourceEntry` = 17500377 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500421 AND `SourceEntry` = 17500009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500421 AND `SourceEntry` = 17500010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500422 AND `SourceEntry` = 17500419 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500422 AND `SourceEntry` = 17500420 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500423 AND `SourceEntry` = 17500419 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500423 AND `SourceEntry` = 17500420 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500424 AND `SourceEntry` = 17500392 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500424 AND `SourceEntry` = 17500393 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500425 AND `SourceEntry` = 17500468 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500425 AND `SourceEntry` = 17500469 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500426 AND `SourceEntry` = 17500353 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500426 AND `SourceEntry` = 17500354 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500427 AND `SourceEntry` = 17500003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500427 AND `SourceEntry` = 17500004 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500428 AND `SourceEntry` = 17500003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500428 AND `SourceEntry` = 17500004 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500429 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500429 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500430 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500430 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500431 AND `SourceEntry` = 17500286 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500431 AND `SourceEntry` = 17500287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500432 AND `SourceEntry` = 17500310 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500432 AND `SourceEntry` = 17500311 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500433 AND `SourceEntry` = 17500310 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500433 AND `SourceEntry` = 17500311 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500434 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500434 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500435 AND `SourceEntry` = 17500390 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500435 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500436 AND `SourceEntry` = 17500390 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500436 AND `SourceEntry` = 17500391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500437 AND `SourceEntry` = 17500351 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500437 AND `SourceEntry` = 17500353 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500438 AND `SourceEntry` = 17500284 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500438 AND `SourceEntry` = 17500285 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500439 AND `SourceEntry` = 17500284 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500439 AND `SourceEntry` = 17500285 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500440 AND `SourceEntry` = 17500313 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500440 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500441 AND `SourceEntry` = 17500312 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500441 AND `SourceEntry` = 17500313 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500442 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500442 AND `SourceEntry` = 17500423 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500443 AND `SourceEntry` = 17500142 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500443 AND `SourceEntry` = 17500422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500444 AND `SourceEntry` = 17500079 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500444 AND `SourceEntry` = 17500424 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500445 AND `SourceEntry` = 17500079 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500445 AND `SourceEntry` = 17500424 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500446 AND `SourceEntry` = 17500005 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500446 AND `SourceEntry` = 17500006 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500447 AND `SourceEntry` = 17500007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500447 AND `SourceEntry` = 17500008 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500448 AND `SourceEntry` = 17500339 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500448 AND `SourceEntry` = 17500340 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500449 AND `SourceEntry` = 17500339 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500449 AND `SourceEntry` = 17500340 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500450 AND `SourceEntry` = 17500344 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500450 AND `SourceEntry` = 17500346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500450 AND `SourceEntry` = 17500347 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500451 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500451 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500452 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500452 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500453 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500453 AND `SourceEntry` = 17500467 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500454 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500454 AND `SourceEntry` = 17500467 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500455 AND `SourceEntry` = 17500360 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500455 AND `SourceEntry` = 17500385 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500456 AND `SourceEntry` = 17500081 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500456 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500456 AND `SourceEntry` = 17500425 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500457 AND `SourceEntry` = 17500081 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500457 AND `SourceEntry` = 17500082 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500457 AND `SourceEntry` = 17500425 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500458 AND `SourceEntry` = 17500426 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500458 AND `SourceEntry` = 17500430 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500458 AND `SourceEntry` = 17500431 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500460 AND `SourceEntry` = 17500493 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500462 AND `SourceEntry` = 17500433 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500463 AND `SourceEntry` = 17500434 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500463 AND `SourceEntry` = 17500435 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500464 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500464 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500465 AND `SourceEntry` = 17500445 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500466 AND `SourceEntry` = 17500447 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500467 AND `SourceEntry` = 17500449 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500468 AND `SourceEntry` = 17500451 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500469 AND `SourceEntry` = 17500452 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500470 AND `SourceEntry` = 17500455 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500471 AND `SourceEntry` = 17500457 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500472 AND `SourceEntry` = 17500458 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500472 AND `SourceEntry` = 17500459 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500473 AND `SourceEntry` = 17500461 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500473 AND `SourceEntry` = 17500462 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500477 AND `SourceEntry` = 17500353 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500477 AND `SourceEntry` = 17500354 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500478 AND `SourceEntry` = 17500396 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500478 AND `SourceEntry` = 17500397 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500479 AND `SourceEntry` = 17500475 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500480 AND `SourceEntry` = 17500471 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500481 AND `SourceEntry` = 17500473 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500481 AND `SourceEntry` = 17500474 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500482 AND `SourceEntry` = 17500484 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500482 AND `SourceEntry` = 17500485 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 17500478 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 17500479 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 17500480 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500484 AND `SourceEntry` = 17500481 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500490 AND `SourceEntry` = 17500493 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500490 AND `SourceEntry` = 17500494 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500491 AND `SourceEntry` = 17500491 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500492 AND `SourceEntry` = 17500497 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500493 AND `SourceEntry` = 17500495 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500496 AND `SourceEntry` = 17500505 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500497 AND `SourceEntry` = 17500507 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500502 AND `SourceEntry` = 17500512 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500502 AND `SourceEntry` = 17501232 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500503 AND `SourceEntry` = 17500513 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500507 AND `SourceEntry` = 17500526 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500508 AND `SourceEntry` = 17500528 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500509 AND `SourceEntry` = 17500530 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500510 AND `SourceEntry` = 17500531 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500511 AND `SourceEntry` = 17500532 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500512 AND `SourceEntry` = 17500533 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500513 AND `SourceEntry` = 17500534 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500514 AND `SourceEntry` = 17500535 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500515 AND `SourceEntry` = 17500547 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500516 AND `SourceEntry` = 17500537 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500517 AND `SourceEntry` = 17500538 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500518 AND `SourceEntry` = 17500539 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500519 AND `SourceEntry` = 17500540 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500520 AND `SourceEntry` = 17500541 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500521 AND `SourceEntry` = 17500529 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500521 AND `SourceEntry` = 17500554 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500522 AND `SourceEntry` = 17500542 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500523 AND `SourceEntry` = 17500543 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500524 AND `SourceEntry` = 17500544 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500525 AND `SourceEntry` = 17500545 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500526 AND `SourceEntry` = 17500546 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500527 AND `SourceEntry` = 17500548 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500527 AND `SourceEntry` = 17501060 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500528 AND `SourceEntry` = 17500550 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500528 AND `SourceEntry` = 17501061 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500529 AND `SourceEntry` = 17500553 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500530 AND `SourceEntry` = 17500554 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500531 AND `SourceEntry` = 17500556 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500531 AND `SourceEntry` = 17501058 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500534 AND `SourceEntry` = 17500559 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500534 AND `SourceEntry` = 17500560 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500535 AND `SourceEntry` = 17500561 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500535 AND `SourceEntry` = 17500565 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500536 AND `SourceEntry` = 17500562 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500536 AND `SourceEntry` = 17500566 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500536 AND `SourceEntry` = 17500567 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 17500000 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 17500563 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 17500568 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500537 AND `SourceEntry` = 17500569 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500541 AND `SourceEntry` = 17500581 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500542 AND `SourceEntry` = 17500579 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500546 AND `SourceEntry` = 17500576 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500546 AND `SourceEntry` = 17501219 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500548 AND `SourceEntry` = 17500584 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500548 AND `SourceEntry` = 17500600 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500550 AND `SourceEntry` = 17500601 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500550 AND `SourceEntry` = 17500821 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500551 AND `SourceEntry` = 17500819 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500551 AND `SourceEntry` = 17500820 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500552 AND `SourceEntry` = 17500782 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500552 AND `SourceEntry` = 17500814 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500553 AND `SourceEntry` = 17500815 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500553 AND `SourceEntry` = 17500816 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500554 AND `SourceEntry` = 17500817 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500554 AND `SourceEntry` = 17500818 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500555 AND `SourceEntry` = 17500603 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500559 AND `SourceEntry` = 17501409 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500565 AND `SourceEntry` = 17500615 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500565 AND `SourceEntry` = 17500616 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500636 AND `SourceEntry` = 17500674 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500636 AND `SourceEntry` = 17500675 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500640 AND `SourceEntry` = 17500682 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500641 AND `SourceEntry` = 17500683 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500642 AND `SourceEntry` = 17500703 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500643 AND `SourceEntry` = 17500685 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500643 AND `SourceEntry` = 17500686 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500644 AND `SourceEntry` = 17500688 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500653 AND `SourceEntry` = 17500697 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500654 AND `SourceEntry` = 17500700 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500655 AND `SourceEntry` = 17500702 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500657 AND `SourceEntry` = 17500712 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500658 AND `SourceEntry` = 17500714 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500659 AND `SourceEntry` = 17500716 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500660 AND `SourceEntry` = 17500718 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500661 AND `SourceEntry` = 17500719 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500661 AND `SourceEntry` = 17500720 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500662 AND `SourceEntry` = 17500721 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500662 AND `SourceEntry` = 17500722 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500663 AND `SourceEntry` = 17500723 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500663 AND `SourceEntry` = 17500724 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500664 AND `SourceEntry` = 17500725 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500664 AND `SourceEntry` = 17500726 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500665 AND `SourceEntry` = 17500727 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500665 AND `SourceEntry` = 17500728 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500670 AND `SourceEntry` = 17500734 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500671 AND `SourceEntry` = 17500727 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500671 AND `SourceEntry` = 17500735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500672 AND `SourceEntry` = 17500737 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500672 AND `SourceEntry` = 17500738 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500673 AND `SourceEntry` = 17500739 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500673 AND `SourceEntry` = 17500740 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500674 AND `SourceEntry` = 17500741 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500674 AND `SourceEntry` = 17500742 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500675 AND `SourceEntry` = 17500743 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500675 AND `SourceEntry` = 17500745 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500676 AND `SourceEntry` = 17500791 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500677 AND `SourceEntry` = 17500747 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500677 AND `SourceEntry` = 17500748 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500678 AND `SourceEntry` = 17500749 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500678 AND `SourceEntry` = 17500750 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500679 AND `SourceEntry` = 17500751 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500680 AND `SourceEntry` = 17500754 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500680 AND `SourceEntry` = 17500765 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500681 AND `SourceEntry` = 17500756 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500681 AND `SourceEntry` = 17500764 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500681 AND `SourceEntry` = 17500789 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500682 AND `SourceEntry` = 17500758 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500682 AND `SourceEntry` = 17500764 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500685 AND `SourceEntry` = 17500759 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500685 AND `SourceEntry` = 17500763 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500691 AND `SourceEntry` = 17500772 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500692 AND `SourceEntry` = 17500773 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500693 AND `SourceEntry` = 17500774 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500694 AND `SourceEntry` = 17500775 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500695 AND `SourceEntry` = 17500776 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500696 AND `SourceEntry` = 17500777 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500697 AND `SourceEntry` = 17500778 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500697 AND `SourceEntry` = 17500790 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500698 AND `SourceEntry` = 17500779 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500699 AND `SourceEntry` = 17500600 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500699 AND `SourceEntry` = 17500781 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500700 AND `SourceEntry` = 17500782 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500700 AND `SourceEntry` = 17500814 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500707 AND `SourceEntry` = 17500797 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500708 AND `SourceEntry` = 17500739 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500708 AND `SourceEntry` = 17500793 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500716 AND `SourceEntry` = 17500739 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500716 AND `SourceEntry` = 17500801 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500718 AND `SourceEntry` = 17500803 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500718 AND `SourceEntry` = 17500804 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500726 AND `SourceEntry` = 17500812 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500726 AND `SourceEntry` = 17500813 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500727 AND `SourceEntry` = 17500822 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500727 AND `SourceEntry` = 17500823 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500729 AND `SourceEntry` = 17500826 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500729 AND `SourceEntry` = 17500831 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500729 AND `SourceEntry` = 17500832 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500732 AND `SourceEntry` = 17500834 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500732 AND `SourceEntry` = 17500835 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500734 AND `SourceEntry` = 17500836 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500736 AND `SourceEntry` = 17500850 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500747 AND `SourceEntry` = 17500872 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500749 AND `SourceEntry` = 17500864 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500755 AND `SourceEntry` = 17500865 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500779 AND `SourceEntry` = 17500890 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500788 AND `SourceEntry` = 17500901 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17500896 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17500902 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501253 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501677 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500791 AND `SourceEntry` = 17501781 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17500907 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17500908 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501249 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501673 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500792 AND `SourceEntry` = 17501777 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17500903 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17500904 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501250 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501674 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500793 AND `SourceEntry` = 17501778 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17500909 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17500910 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501255 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501679 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500794 AND `SourceEntry` = 17501783 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17500911 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17500912 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501256 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501680 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500795 AND `SourceEntry` = 17501784 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17500913 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17500914 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501258 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501682 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500796 AND `SourceEntry` = 17501786 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17500915 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17500917 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501251 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501675 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500797 AND `SourceEntry` = 17501779 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17500916 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17500918 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501257 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501681 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500798 AND `SourceEntry` = 17501785 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500805 AND `SourceEntry` = 17500987 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500806 AND `SourceEntry` = 17500922 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500808 AND `SourceEntry` = 17500973 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500815 AND `SourceEntry` = 17500933 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500817 AND `SourceEntry` = 17500790 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500825 AND `SourceEntry` = 17500976 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500826 AND `SourceEntry` = 17500947 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17500948 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17500949 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501252 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501676 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500828 AND `SourceEntry` = 17501780 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500829 AND `SourceEntry` = 17500951 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500830 AND `SourceEntry` = 17501006 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500831 AND `SourceEntry` = 17500953 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500832 AND `SourceEntry` = 17500954 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500833 AND `SourceEntry` = 17500556 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500834 AND `SourceEntry` = 17500956 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500835 AND `SourceEntry` = 17500957 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500837 AND `SourceEntry` = 17500960 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500839 AND `SourceEntry` = 17500963 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500839 AND `SourceEntry` = 17500964 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500843 AND `SourceEntry` = 17500968 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500846 AND `SourceEntry` = 17500972 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500847 AND `SourceEntry` = 17500971 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500849 AND `SourceEntry` = 17500974 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500849 AND `SourceEntry` = 17500975 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500850 AND `SourceEntry` = 17500976 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500851 AND `SourceEntry` = 17500976 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500852 AND `SourceEntry` = 17500980 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500853 AND `SourceEntry` = 17500982 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500858 AND `SourceEntry` = 17500988 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500859 AND `SourceEntry` = 17500990 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500863 AND `SourceEntry` = 17500994 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500863 AND `SourceEntry` = 17500995 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500864 AND `SourceEntry` = 17500997 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500865 AND `SourceEntry` = 17501000 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500866 AND `SourceEntry` = 17501002 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500867 AND `SourceEntry` = 17501003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500868 AND `SourceEntry` = 17501004 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500869 AND `SourceEntry` = 17501005 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500870 AND `SourceEntry` = 17501006 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500871 AND `SourceEntry` = 17501007 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500873 AND `SourceEntry` = 17501009 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500874 AND `SourceEntry` = 17501010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500875 AND `SourceEntry` = 17501011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500876 AND `SourceEntry` = 17501012 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500877 AND `SourceEntry` = 17501013 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500878 AND `SourceEntry` = 17501014 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500879 AND `SourceEntry` = 17501016 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500882 AND `SourceEntry` = 17501059 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500883 AND `SourceEntry` = 17501045 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500907 AND `SourceEntry` = 17501015 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500907 AND `SourceEntry` = 17501016 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500909 AND `SourceEntry` = 17501047 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500914 AND `SourceEntry` = 17500971 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500914 AND `SourceEntry` = 17501053 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500915 AND `SourceEntry` = 17500552 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500915 AND `SourceEntry` = 17501054 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500918 AND `SourceEntry` = 17501072 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500918 AND `SourceEntry` = 17501096 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500922 AND `SourceEntry` = 17501067 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500926 AND `SourceEntry` = 17500497 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500929 AND `SourceEntry` = 17501091 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500931 AND `SourceEntry` = 17501078 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500933 AND `SourceEntry` = 17500570 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500934 AND `SourceEntry` = 17500570 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500935 AND `SourceEntry` = 17501084 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500935 AND `SourceEntry` = 17501085 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500938 AND `SourceEntry` = 17501097 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500939 AND `SourceEntry` = 17501163 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500939 AND `SourceEntry` = 17501165 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500939 AND `SourceEntry` = 17501166 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500943 AND `SourceEntry` = 17501099 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500944 AND `SourceEntry` = 17501202 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 17501127 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 17501159 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 17501160 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 17501161 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500946 AND `SourceEntry` = 17501162 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 17501168 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 17501172 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 17501173 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500947 AND `SourceEntry` = 17501174 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500948 AND `SourceEntry` = 17501137 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500949 AND `SourceEntry` = 17501117 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500954 AND `SourceEntry` = 17501108 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500954 AND `SourceEntry` = 17501116 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 17501112 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 17501113 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 17501181 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 17501183 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500955 AND `SourceEntry` = 17501186 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500956 AND `SourceEntry` = 17501115 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500956 AND `SourceEntry` = 17501195 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500956 AND `SourceEntry` = 17501196 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 17501118 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 17501119 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 17501120 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 17501187 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 17501188 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500957 AND `SourceEntry` = 17501189 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 17501121 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 17501122 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 17501175 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 17501177 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 17501178 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500958 AND `SourceEntry` = 17501179 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500960 AND `SourceEntry` = 17501125 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500962 AND `SourceEntry` = 17501125 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500963 AND `SourceEntry` = 17501125 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500964 AND `SourceEntry` = 17501125 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500975 AND `SourceEntry` = 17501139 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500976 AND `SourceEntry` = 17501139 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500977 AND `SourceEntry` = 17501139 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500978 AND `SourceEntry` = 17501139 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500979 AND `SourceEntry` = 17501140 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500979 AND `SourceEntry` = 17501143 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500979 AND `SourceEntry` = 17501144 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 17501145 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 17501146 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 17501147 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 17501148 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500980 AND `SourceEntry` = 17501149 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500981 AND `SourceEntry` = 17501151 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500982 AND `SourceEntry` = 17501152 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 17501154 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 17501155 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 17501156 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 17501157 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500983 AND `SourceEntry` = 17501158 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 17501164 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 17501167 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 17501169 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 17501170 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500984 AND `SourceEntry` = 17501171 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 17501176 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 17501180 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 17501182 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 17501184 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500985 AND `SourceEntry` = 17501185 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 17501190 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 17501191 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 17501192 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 17501193 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500986 AND `SourceEntry` = 17501194 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500987 AND `SourceEntry` = 17501199 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500987 AND `SourceEntry` = 17501200 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500987 AND `SourceEntry` = 17501201 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500988 AND `SourceEntry` = 17501205 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500988 AND `SourceEntry` = 17501206 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500988 AND `SourceEntry` = 17501207 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500989 AND `SourceEntry` = 17501210 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500990 AND `SourceEntry` = 17501210 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500992 AND `SourceEntry` = 17501214 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500998 AND `SourceEntry` = 17501224 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17500999 AND `SourceEntry` = 17501225 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501020 AND `SourceEntry` = 17501260 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501248 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501249 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501250 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501251 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501253 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501254 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501255 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501256 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501257 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501021 AND `SourceEntry` = 17501258 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501022 AND `SourceEntry` = 17501263 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501023 AND `SourceEntry` = 17501273 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501024 AND `SourceEntry` = 17501272 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501025 AND `SourceEntry` = 17501267 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501039 AND `SourceEntry` = 17501281 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501040 AND `SourceEntry` = 17501283 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501041 AND `SourceEntry` = 17501285 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501042 AND `SourceEntry` = 17501287 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501043 AND `SourceEntry` = 17501289 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501061 AND `SourceEntry` = 17501310 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501068 AND `SourceEntry` = 17501475 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501080 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501081 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501082 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501083 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501084 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501085 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501086 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501087 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501088 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501089 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501090 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501091 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501092 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501093 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501094 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501095 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501096 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501097 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501098 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501099 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501100 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501101 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501102 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501103 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501104 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501105 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501106 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501107 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501108 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501109 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501110 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501111 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501112 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501113 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501114 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501115 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501116 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501117 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501118 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501119 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501120 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501121 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501122 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501123 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501124 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501125 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501126 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501127 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501128 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501129 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501130 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501131 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501132 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501133 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501134 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501135 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501136 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501137 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501138 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501139 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501140 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501141 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501144 AND `SourceEntry` = 17501334 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501154 AND `SourceEntry` = 17501345 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501154 AND `SourceEntry` = 17501346 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501183 AND `SourceEntry` = 17501376 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501184 AND `SourceEntry` = 17501378 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501185 AND `SourceEntry` = 17501380 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501191 AND `SourceEntry` = 17501386 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501192 AND `SourceEntry` = 17501388 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501192 AND `SourceEntry` = 17501389 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501193 AND `SourceEntry` = 17501391 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501194 AND `SourceEntry` = 17501473 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501200 AND `SourceEntry` = 17501400 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501202 AND `SourceEntry` = 17501402 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501203 AND `SourceEntry` = 17501403 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501204 AND `SourceEntry` = 17501404 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501205 AND `SourceEntry` = 17501405 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501207 AND `SourceEntry` = 17501408 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501207 AND `SourceEntry` = 17501410 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501211 AND `SourceEntry` = 17501415 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501211 AND `SourceEntry` = 17501416 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501214 AND `SourceEntry` = 17501422 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501215 AND `SourceEntry` = 17501420 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501217 AND `SourceEntry` = 17501450 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501222 AND `SourceEntry` = 17501434 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501237 AND `SourceEntry` = 17501452 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501238 AND `SourceEntry` = 17501453 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501238 AND `SourceEntry` = 17501454 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501239 AND `SourceEntry` = 17501456 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501241 AND `SourceEntry` = 17501458 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501248 AND `SourceEntry` = 17501465 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501248 AND `SourceEntry` = 17501466 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501250 AND `SourceEntry` = 17501469 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501260 AND `SourceEntry` = 17501479 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501271 AND `SourceEntry` = 17501489 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501274 AND `SourceEntry` = 17501571 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501278 AND `SourceEntry` = 17501499 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501281 AND `SourceEntry` = 17501507 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501299 AND `SourceEntry` = 17501524 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501299 AND `SourceEntry` = 17501661 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501330 AND `SourceEntry` = 17501555 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501331 AND `SourceEntry` = 17501556 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501332 AND `SourceEntry` = 17501558 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501332 AND `SourceEntry` = 17501559 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501346 AND `SourceEntry` = 17501574 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501347 AND `SourceEntry` = 17501578 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501347 AND `SourceEntry` = 17501628 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501349 AND `SourceEntry` = 17501625 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501434 AND `SourceEntry` = 17500943 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501434 AND `SourceEntry` = 17501665 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501442 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501443 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501444 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501445 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501446 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501447 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501448 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501449 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501450 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501451 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501452 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501453 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501454 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501455 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501456 AND `SourceEntry` = 17501291 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501457 AND `SourceEntry` = 17501293 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17500905 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17500906 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501254 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501261 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501292 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501406 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501678 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501757 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501458 AND `SourceEntry` = 17501782 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501510 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501511 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501512 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501513 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501517 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501524 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501525 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501528 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501529 AND `SourceEntry` = 17501735 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501562 AND `SourceEntry` = 17501771 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501562 AND `SourceEntry` = 17502624 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501564 AND `SourceEntry` = 17501773 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501570 AND `SourceEntry` = 17501790 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501571 AND `SourceEntry` = 17501791 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501572 AND `SourceEntry` = 17501793 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501573 AND `SourceEntry` = 17501794 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501605 AND `SourceEntry` = 17501827 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501605 AND `SourceEntry` = 17501828 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501605 AND `SourceEntry` = 17501832 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501623 AND `SourceEntry` = 17502036 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501638 AND `SourceEntry` = 17501859 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501638 AND `SourceEntry` = 17501863 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501665 AND `SourceEntry` = 17501886 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501665 AND `SourceEntry` = 17501887 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501670 AND `SourceEntry` = 17501960 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501670 AND `SourceEntry` = 17502017 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501670 AND `SourceEntry` = 17502038 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 17501955 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 17501959 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 17502010 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501671 AND `SourceEntry` = 17502032 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501686 AND `SourceEntry` = 17501910 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501698 AND `SourceEntry` = 17501919 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501699 AND `SourceEntry` = 17501921 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501699 AND `SourceEntry` = 17502031 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501699 AND `SourceEntry` = 17502034 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501705 AND `SourceEntry` = 17502011 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501705 AND `SourceEntry` = 17502029 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501714 AND `SourceEntry` = 17502136 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501714 AND `SourceEntry` = 17502137 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 17501940 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 17502003 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 17502041 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501715 AND `SourceEntry` = 17502496 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 17501950 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 17501951 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 17501954 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501718 AND `SourceEntry` = 17502035 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501719 AND `SourceEntry` = 17501945 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501719 AND `SourceEntry` = 17502030 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501721 AND `SourceEntry` = 17501957 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501721 AND `SourceEntry` = 17501958 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501721 AND `SourceEntry` = 17502037 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501745 AND `SourceEntry` = 17502027 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501752 AND `SourceEntry` = 17502043 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501756 AND `SourceEntry` = 17502044 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501766 AND `SourceEntry` = 17502045 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501778 AND `SourceEntry` = 17502036 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501780 AND `SourceEntry` = 17502048 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501780 AND `SourceEntry` = 17502050 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501792 AND `SourceEntry` = 17502060 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501795 AND `SourceEntry` = 17502062 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501798 AND `SourceEntry` = 17500502 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501798 AND `SourceEntry` = 17500504 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501889 AND `SourceEntry` = 17502155 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501889 AND `SourceEntry` = 17502156 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501916 AND `SourceEntry` = 17502620 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501930 AND `SourceEntry` = 17502199 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501930 AND `SourceEntry` = 17502200 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501933 AND `SourceEntry` = 17502203 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17501933 AND `SourceEntry` = 17502252 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502044 AND `SourceEntry` = 17502311 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502044 AND `SourceEntry` = 17502312 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502207 AND `SourceEntry` = 17502476 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502208 AND `SourceEntry` = 17502475 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502209 AND `SourceEntry` = 17502477 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502230 AND `SourceEntry` = 17500314 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502230 AND `SourceEntry` = 17500315 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 17501936 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 17502000 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502239 AND `SourceEntry` = 17502488 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502240 AND `SourceEntry` = 17502039 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502240 AND `SourceEntry` = 17502489 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502240 AND `SourceEntry` = 17502490 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502242 AND `SourceEntry` = 17501939 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502242 AND `SourceEntry` = 17502002 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502242 AND `SourceEntry` = 17502040 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502242 AND `SourceEntry` = 17502492 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502243 AND `SourceEntry` = 17501989 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502243 AND `SourceEntry` = 17502014 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502243 AND `SourceEntry` = 17502046 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502243 AND `SourceEntry` = 17502493 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502243 AND `SourceEntry` = 17502494 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502245 AND `SourceEntry` = 17501999 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502245 AND `SourceEntry` = 17502042 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502245 AND `SourceEntry` = 17502498 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502256 AND `SourceEntry` = 17502217 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502256 AND `SourceEntry` = 17502506 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502262 AND `SourceEntry` = 17501319 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502262 AND `SourceEntry` = 17502512 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502352 AND `SourceEntry` = 17502584 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502379 AND `SourceEntry` = 17502607 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502535 AND `SourceEntry` = 17501665 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502538 AND `SourceEntry` = 17500518 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502538 AND `SourceEntry` = 17500519 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502552 AND `SourceEntry` = 17500325 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502553 AND `SourceEntry` = 17500326 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502554 AND `SourceEntry` = 17500327 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502555 AND `SourceEntry` = 17500328 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502556 AND `SourceEntry` = 17500583 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502556 AND `SourceEntry` = 17500585 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502556 AND `SourceEntry` = 17500598 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502569 AND `SourceEntry` = 17501847 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502569 AND `SourceEntry` = 17501848 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502610 AND `SourceEntry` = 17502655 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502610 AND `SourceEntry` = 17502656 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502610 AND `SourceEntry` = 17502657 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502610 AND `SourceEntry` = 17502658 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502678 AND `SourceEntry` = 17500070 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502708 AND `SourceEntry` = 17502650 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502708 AND `SourceEntry` = 17502651 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 14 AND `SourceGroup` = 17502708 AND `SourceEntry` = 17502652 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 5 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 15187 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 50792 AND `SourceEntry` = 0 AND `SourceId` = 0;
@@ -5528,79 +5528,64 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502152 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502155 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502158 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502161 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502162 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502164 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502165 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502166 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502176 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502176 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502181 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502188 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502189 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502193 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502195 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502198 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502200 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502203 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502168 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502170 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502180 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502180 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502185 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502192 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502193 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502197 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502199 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502202 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502204 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502226 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502226 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502226 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502229 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502237 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502239 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502248 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502207 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502208 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502230 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502230 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502230 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502233 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502241 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502243 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502252 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502252 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502277 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502284 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502286 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502293 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502300 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502301 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502307 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502308 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502341 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502343 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502344 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502256 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502256 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502281 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502288 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502290 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502297 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502304 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502305 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502311 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502312 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502345 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502346 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502347 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502347 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502348 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502349 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502350 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502351 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502354 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502355 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502367 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502368 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502371 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502375 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502376 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502389 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502390 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502391 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502392 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502351 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502352 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502354 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502355 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502358 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502359 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502371 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502372 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502375 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502379 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502380 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502393 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502394 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502395 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502395 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502396 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502396 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502397 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502397 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502397 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502397 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502397 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502394 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502395 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502396 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502397 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502398 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502398 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502398 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502398 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502399 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502399 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502400 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502400 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502400 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502400 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502401 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502401 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502401 AND `SourceEntry` = 3 AND `SourceId` = 0;
@@ -5610,109 +5595,111 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502402 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502402 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502402 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502402 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502403 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502403 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502404 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502404 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502404 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502404 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502405 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502405 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502405 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502405 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502405 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502406 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502406 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502406 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502406 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502406 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502407 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502407 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502407 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502407 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502407 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502408 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502408 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502408 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502408 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502409 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502409 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502409 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502409 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502410 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502410 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502410 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502410 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502410 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502411 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502411 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502411 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502411 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502411 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502412 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502412 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502412 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502412 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502412 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502413 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502413 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502413 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502413 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502414 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502414 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502414 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502414 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502414 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502415 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502415 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502415 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 6 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502416 AND `SourceEntry` = 7 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502417 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502417 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502417 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502417 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502417 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502418 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502418 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502418 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502418 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502419 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502419 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502419 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502419 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502419 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502419 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 6 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502420 AND `SourceEntry` = 7 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502421 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502421 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502421 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502421 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502421 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502422 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502422 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502422 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502423 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502423 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502423 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502423 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502423 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502423 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502424 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502424 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502424 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502424 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502424 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502424 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502425 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502425 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502425 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502425 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502425 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502426 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502426 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502426 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502426 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502427 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502427 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502427 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502427 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502428 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502428 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502428 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502428 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502429 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502429 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502429 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502429 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502430 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502430 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502430 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502430 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502431 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502431 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502431 AND `SourceEntry` = 3 AND `SourceId` = 0;
@@ -5723,53 +5710,48 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502432 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502433 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502433 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502433 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502433 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502434 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502434 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502434 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502434 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502434 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502435 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502435 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502435 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502435 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502436 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502436 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502436 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502436 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502437 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502437 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502437 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502437 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502437 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502438 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502438 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502438 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502438 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502438 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502439 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502439 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502439 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502439 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502439 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502439 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502440 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502440 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502441 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502441 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502441 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502441 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502441 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502442 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502442 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502442 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502442 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502443 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502443 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502443 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502443 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502443 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502443 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502444 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502444 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502444 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502444 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502444 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502445 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502445 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502445 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502445 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502446 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502446 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502446 AND `SourceEntry` = 3 AND `SourceId` = 0;
@@ -5779,54 +5761,44 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502447 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502447 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502447 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502447 AND `SourceEntry` = 6 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502447 AND `SourceEntry` = 7 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502448 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502448 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502448 AND `SourceEntry` = 3 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502448 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502524 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502525 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502526 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502526 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502527 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502448 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502449 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502449 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502449 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502449 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502450 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502450 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502450 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502450 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 6 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502451 AND `SourceEntry` = 7 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502452 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502452 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502452 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502452 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502528 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502529 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502530 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502530 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502531 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502533 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502532 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502534 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502535 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502536 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502537 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502538 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502538 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502539 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502540 AND `SourceEntry` = 6 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502541 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502542 AND `SourceEntry` = 6 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502543 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502543 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502543 AND `SourceEntry` = 2 AND `SourceId` = 0;
@@ -5862,44 +5834,72 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502547 AND `SourceEntry` = 4 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502547 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502547 AND `SourceEntry` = 6 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502552 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502565 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502566 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502571 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502580 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502582 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502597 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502548 AND `SourceEntry` = 6 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502549 AND `SourceEntry` = 6 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502550 AND `SourceEntry` = 6 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502551 AND `SourceEntry` = 6 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502556 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502569 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502570 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502575 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502584 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502586 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502601 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502603 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502603 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502603 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502603 AND `SourceEntry` = 3 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502603 AND `SourceEntry` = 4 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502603 AND `SourceEntry` = 5 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502604 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502604 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502605 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502607 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502610 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502610 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502611 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502612 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502620 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502620 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502675 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502687 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502690 AND `SourceEntry` = 2 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502695 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502696 AND `SourceEntry` = 1 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502698 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502607 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502607 AND `SourceEntry` = 2 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502607 AND `SourceEntry` = 3 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502607 AND `SourceEntry` = 4 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502607 AND `SourceEntry` = 5 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502608 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502608 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502611 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502614 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502614 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502615 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502616 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502624 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502624 AND `SourceEntry` = 1 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502679 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502691 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502694 AND `SourceEntry` = 2 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502699 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502700 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502701 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502700 AND `SourceEntry` = 1 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502702 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502703 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502704 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502705 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502706 AND `SourceEntry` = 0 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502708 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502709 AND `SourceEntry` = 0 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502710 AND `SourceEntry` = 50001 AND `SourceId` = 0;
-DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502711 AND `SourceEntry` = 50000 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502712 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502713 AND `SourceEntry` = 0 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502714 AND `SourceEntry` = 50001 AND `SourceId` = 0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 15 AND `SourceGroup` = 17502715 AND `SourceEntry` = 50000 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 16 AND `SourceGroup` = 0 AND `SourceEntry` = 36437 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 17 AND `SourceGroup` = 0 AND `SourceEntry` = 66 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 17 AND `SourceGroup` = 0 AND `SourceEntry` = 642 AND `SourceId` = 0;
@@ -8191,7 +8191,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 30221, 0, 0, 31, 0, 3, 620, 0, 0, 0, 0, '', ''),
   (15, 17500765, 0, 0, 0, 9, 0, 10040, 0, 0, 0, 0, 0, '', 'Show gossip option 7759 if player has quest 10040'),
   (15, 17500039, 0, 0, 0, 23, 0, 1637, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500001, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500001, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
   (17, 0, 69511, 0, 0, 12, 0, 8, 0, 0, 0, 0, 0, '', 'Lovely Charm - Only during event'),
   (13, 1, 64996, 0, 0, 31, 0, 3, 34246, 0, 0, 0, 0, '', 'Algalon the Observer - Reorigination on Azeroth'),
   (13, 1, 62266, 0, 0, 31, 0, 3, 33052, 0, 0, 0, 0, '', 'Algalon Stalker - target Living Constellation'),
@@ -8912,228 +8912,228 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 7, 67751, 0, 1, 31, 0, 3, 35564, 0, 0, 0, 0, '', ''),
   (13, 7, 67751, 0, 2, 31, 0, 3, 35590, 0, 0, 0, 0, '', ''),
   (15, 17501166, 3, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Chancellor Amai: Show Gossip only if on quest "No Mercy for the Captured" '),
-  (15, 17502394, 1, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502395, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502395, 2, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502396, 1, 0, 0, 14, 0, 8654, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502396, 2, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502397, 1, 0, 0, 14, 0, 8715, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502397, 2, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502397, 3, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502397, 4, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502397, 5, 0, 0, 14, 0, 8721, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502398, 1, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502398, 2, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502398, 3, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502398, 4, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502399, 1, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502399, 2, 0, 0, 14, 0, 8672, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502400, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502400, 2, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502400, 3, 0, 0, 14, 0, 8653, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502400, 4, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502398, 1, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502399, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502399, 2, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502400, 1, 0, 0, 14, 0, 8654, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502400, 2, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502401, 1, 0, 0, 14, 0, 8715, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502401, 2, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502401, 3, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502401, 4, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502401, 5, 0, 0, 14, 0, 8721, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502402, 1, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502402, 2, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502402, 3, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502402, 4, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502403, 1, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502403, 2, 0, 0, 14, 0, 8672, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502404, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502404, 2, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502404, 3, 0, 0, 14, 0, 8653, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502404, 4, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
   (15, 17501318, 1, 0, 0, 14, 0, 13017, 0, 0, 0, 0, 0, '', ''),
   (15, 17501318, 2, 0, 0, 14, 0, 13025, 0, 0, 0, 0, 0, '', ''),
   (15, 17501318, 3, 0, 0, 14, 0, 13030, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502401, 1, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502401, 2, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502401, 3, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502401, 4, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502401, 5, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502402, 1, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502402, 2, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502402, 3, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502402, 4, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502402, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502403, 1, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502404, 1, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502404, 2, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502404, 3, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502404, 4, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502405, 1, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502405, 2, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502406, 1, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502405, 1, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502405, 2, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502405, 3, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502405, 4, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502405, 5, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502406, 1, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
   (15, 17502406, 2, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502406, 3, 0, 0, 14, 0, 8642, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502407, 1, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502407, 2, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502407, 3, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502407, 4, 0, 0, 14, 0, 8645, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502407, 5, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502406, 3, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502406, 4, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502406, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502407, 1, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502408, 1, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502408, 2, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502408, 3, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502408, 4, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502409, 1, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502409, 2, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502410, 1, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502410, 2, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502410, 3, 0, 0, 14, 0, 8642, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502411, 1, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502411, 2, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502411, 3, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502411, 4, 0, 0, 14, 0, 8645, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502411, 5, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
   (15, 17501166, 1, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Chancellor Amai: Show Gossip only if on quest "No Mercy for the Captured" '),
-  (15, 17502408, 1, 0, 0, 14, 0, 8685, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502408, 2, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502408, 3, 0, 0, 14, 0, 8635, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502409, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502409, 2, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502409, 3, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502409, 4, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502410, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502410, 2, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502410, 3, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502410, 4, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502410, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502411, 1, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502412, 1, 0, 0, 14, 0, 8685, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502412, 2, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502412, 3, 0, 0, 14, 0, 8635, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502413, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502413, 2, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502413, 3, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502413, 4, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502414, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502414, 2, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502414, 3, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502414, 4, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502414, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502415, 1, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
   (15, 17501307, 1, 0, 0, 14, 0, 13033, 0, 0, 0, 0, 0, '', ''),
   (15, 17501307, 2, 0, 0, 14, 0, 13029, 0, 0, 0, 0, 0, '', ''),
   (15, 17501307, 3, 0, 0, 14, 0, 13012, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502412, 1, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502412, 2, 0, 0, 14, 0, 8653, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502412, 3, 0, 0, 14, 0, 8619, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502412, 4, 0, 0, 14, 0, 8642, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502412, 5, 0, 0, 14, 0, 8644, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502413, 1, 0, 0, 14, 0, 13067, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502413, 2, 0, 0, 14, 0, 13025, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502413, 3, 0, 0, 14, 0, 13030, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502416, 1, 0, 0, 14, 0, 8866, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502416, 2, 0, 0, 14, 0, 8653, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502416, 3, 0, 0, 14, 0, 8619, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502416, 4, 0, 0, 14, 0, 8642, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502416, 5, 0, 0, 14, 0, 8644, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502417, 1, 0, 0, 14, 0, 13067, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502417, 2, 0, 0, 14, 0, 13025, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502417, 3, 0, 0, 14, 0, 13030, 0, 0, 0, 0, 0, '', ''),
   (15, 17501322, 1, 0, 0, 14, 0, 13035, 0, 0, 0, 0, 0, '', ''),
   (15, 17501322, 2, 0, 0, 14, 0, 13027, 0, 0, 0, 0, 0, '', ''),
   (15, 17501322, 3, 0, 0, 14, 0, 13022, 0, 0, 0, 0, 0, '', ''),
   (15, 17501322, 4, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
   (15, 17501167, 0, 0, 0, 28, 0, 12794, 0, 0, 0, 0, 0, '', 'Show gossip option only if player has complete quest 12794'),
-  (15, 17502414, 1, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502414, 2, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502414, 3, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502414, 4, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502415, 1, 0, 0, 14, 0, 8679, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502415, 2, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502415, 3, 0, 0, 14, 0, 8635, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 1, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 2, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 3, 0, 0, 14, 0, 8643, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 4, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 5, 0, 0, 14, 0, 8645, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 6, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502416, 7, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502417, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502417, 2, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502417, 3, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502417, 4, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502417, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502418, 1, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502418, 1, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502418, 2, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502418, 3, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502418, 4, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
   (15, 17502419, 1, 0, 0, 14, 0, 8679, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502419, 2, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502419, 3, 0, 0, 14, 0, 8685, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502419, 4, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502419, 5, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502419, 6, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502419, 2, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502419, 3, 0, 0, 14, 0, 8635, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 1, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 2, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 3, 0, 0, 14, 0, 8643, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 4, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 5, 0, 0, 14, 0, 8645, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 6, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502420, 7, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502421, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502421, 2, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502421, 3, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502421, 4, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502421, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502422, 1, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502423, 1, 0, 0, 14, 0, 8679, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502423, 2, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502423, 3, 0, 0, 14, 0, 8685, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502423, 4, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502423, 5, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502423, 6, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
   (15, 17501025, 0, 0, 0, 2, 0, 34102, 1, 0, 0, 0, 0, '', ''),
-  (15, 17502421, 1, 0, 0, 14, 0, 8726, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502421, 2, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502421, 3, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502421, 4, 0, 0, 14, 0, 8721, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502421, 5, 0, 0, 14, 0, 8672, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502425, 1, 0, 0, 14, 0, 8726, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502425, 2, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502425, 3, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502425, 4, 0, 0, 14, 0, 8721, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502425, 5, 0, 0, 14, 0, 8672, 0, 0, 0, 0, 0, '', ''),
   (15, 17501176, 0, 0, 0, 1, 0, 48750, 0, 0, 1, 0, 0, '', 'Show gossip option only if player doesn''t have aura Burning Depths Necrolyte Image'),
   (15, 17501313, 1, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
   (15, 17501313, 2, 0, 0, 14, 0, 13020, 0, 0, 0, 0, 0, '', ''),
   (15, 17501313, 3, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
   (15, 17501313, 4, 0, 0, 14, 0, 13066, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502422, 1, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502422, 2, 0, 0, 14, 0, 8643, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502422, 3, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502426, 1, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502426, 2, 0, 0, 14, 0, 8643, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502426, 3, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
   (15, 17501324, 1, 0, 0, 14, 0, 13020, 0, 0, 0, 0, 0, '', ''),
   (15, 17501324, 2, 0, 0, 14, 0, 13032, 0, 0, 0, 0, 0, '', ''),
   (15, 17501324, 3, 0, 0, 14, 0, 13066, 0, 0, 0, 0, 0, '', ''),
   (15, 17501011, 1, 0, 0, 9, 0, 11170, 0, 0, 0, 0, 0, '', 'Bathandler Camille - Show gossip option only if player has taken quest 11170'),
-  (15, 17502424, 1, 0, 0, 14, 0, 8719, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502424, 2, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502425, 1, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502425, 2, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502425, 3, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502425, 4, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502426, 1, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502426, 2, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502426, 3, 0, 0, 14, 0, 8721, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502426, 4, 0, 0, 14, 0, 8672, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502427, 1, 0, 0, 14, 0, 8683, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502427, 2, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502427, 3, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502427, 4, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502428, 1, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502428, 2, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502428, 3, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502428, 4, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502428, 1, 0, 0, 14, 0, 8719, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502428, 2, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502429, 1, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502429, 2, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502429, 3, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502429, 4, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502430, 1, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502430, 2, 0, 0, 14, 0, 8720, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502430, 3, 0, 0, 14, 0, 8721, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502430, 4, 0, 0, 14, 0, 8672, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502431, 1, 0, 0, 14, 0, 8683, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502431, 2, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502431, 3, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502431, 4, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502432, 1, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502432, 2, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502432, 3, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502432, 4, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
   (15, 17501059, 0, 0, 0, 9, 0, 11708, 0, 0, 0, 0, 0, '', ''),
   (15, 17501176, 0, 0, 0, 9, 0, 12263, 0, 0, 0, 0, 0, '', 'Show gossip option only if player has taken quest The Best of Intentions'),
-  (15, 17502429, 1, 0, 0, 14, 0, 8653, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502429, 2, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502430, 1, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502430, 2, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502430, 3, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502431, 1, 0, 0, 14, 0, 8715, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502431, 2, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502431, 3, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502431, 4, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502433, 1, 0, 0, 14, 0, 8653, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502433, 2, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502434, 1, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502434, 2, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502434, 3, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502435, 1, 0, 0, 14, 0, 8715, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502435, 2, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502435, 3, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502435, 4, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
   (15, 17501058, 0, 0, 0, 9, 0, 11708, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502432, 1, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502432, 2, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502432, 3, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502432, 4, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502433, 1, 0, 0, 14, 0, 13014, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502433, 2, 0, 0, 14, 0, 13019, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502433, 3, 0, 0, 14, 0, 13022, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502433, 4, 0, 0, 14, 0, 13030, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502434, 1, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502434, 2, 0, 0, 14, 0, 8727, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502434, 3, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502434, 4, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502434, 5, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502435, 1, 0, 0, 14, 0, 8679, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502435, 2, 0, 0, 14, 0, 8685, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502436, 1, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502436, 2, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502437, 1, 0, 0, 14, 0, 8647, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502437, 2, 0, 0, 14, 0, 8716, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502437, 3, 0, 0, 14, 0, 8675, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502437, 4, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502437, 5, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502438, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502438, 2, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502438, 3, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502436, 1, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502436, 2, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502436, 3, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502436, 4, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502437, 1, 0, 0, 14, 0, 13014, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502437, 2, 0, 0, 14, 0, 13019, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502437, 3, 0, 0, 14, 0, 13022, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502437, 4, 0, 0, 14, 0, 13030, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502438, 1, 0, 0, 14, 0, 8652, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502438, 2, 0, 0, 14, 0, 8727, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502438, 3, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502438, 4, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502438, 5, 0, 0, 14, 0, 8688, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502439, 1, 0, 0, 14, 0, 8679, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502439, 2, 0, 0, 14, 0, 8685, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502440, 1, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502440, 2, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502441, 1, 0, 0, 14, 0, 8647, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502441, 2, 0, 0, 14, 0, 8716, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502441, 3, 0, 0, 14, 0, 8675, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502441, 4, 0, 0, 14, 0, 8649, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502441, 5, 0, 0, 14, 0, 8674, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502442, 1, 0, 0, 14, 0, 8718, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502442, 2, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502442, 3, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
   (15, 17501011, 0, 0, 0, 9, 0, 11229, 0, 0, 0, 0, 0, '', 'Bathandler Camille - Show gossip option only if player has taken quest 11229'),
-  (15, 17502440, 1, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502441, 1, 0, 0, 14, 0, 8726, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502441, 2, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502441, 3, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502442, 1, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502442, 2, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502442, 3, 0, 0, 14, 0, 8675, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502442, 4, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502444, 1, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502445, 1, 0, 0, 14, 0, 8726, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502445, 2, 0, 0, 14, 0, 8723, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502445, 3, 0, 0, 14, 0, 8725, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502446, 1, 0, 0, 14, 0, 8646, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502446, 2, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502446, 3, 0, 0, 14, 0, 8675, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502446, 4, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
   (15, 17501166, 2, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Chancellor Amai: Show Gossip only if on quest "No Mercy for the Captured" '),
-  (15, 17502443, 1, 0, 0, 14, 0, 8719, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502443, 2, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502443, 3, 0, 0, 14, 0, 8654, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502443, 4, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502443, 5, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502447, 1, 0, 0, 14, 0, 8719, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502447, 2, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502447, 3, 0, 0, 14, 0, 8654, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502447, 4, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502447, 5, 0, 0, 14, 0, 8676, 0, 0, 0, 0, 0, '', ''),
   (15, 17501168, 0, 0, 0, 28, 0, 12791, 0, 0, 0, 0, 0, '', 'Show gossip option only if player has complete quest 12791'),
-  (15, 17502444, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502444, 2, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502444, 3, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502444, 4, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502444, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502445, 1, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502445, 2, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502445, 3, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502445, 4, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502446, 1, 0, 0, 14, 0, 8727, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502446, 2, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502446, 3, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502446, 4, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 2, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 3, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 4, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 5, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 6, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502447, 7, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502448, 1, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502448, 2, 0, 0, 14, 0, 8675, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502448, 3, 0, 0, 14, 0, 8716, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502448, 4, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502448, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502448, 2, 0, 0, 14, 0, 8648, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502448, 3, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502448, 4, 0, 0, 14, 0, 8651, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502448, 5, 0, 0, 14, 0, 8680, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502449, 1, 0, 0, 14, 0, 8684, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502449, 2, 0, 0, 14, 0, 8671, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502449, 3, 0, 0, 14, 0, 8682, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502449, 4, 0, 0, 14, 0, 8681, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502450, 1, 0, 0, 14, 0, 8727, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502450, 2, 0, 0, 14, 0, 8722, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502450, 3, 0, 0, 14, 0, 8714, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502450, 4, 0, 0, 14, 0, 8650, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 1, 0, 0, 14, 0, 8673, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 2, 0, 0, 14, 0, 8677, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 3, 0, 0, 14, 0, 8686, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 4, 0, 0, 14, 0, 8717, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 5, 0, 0, 14, 0, 8724, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 6, 0, 0, 14, 0, 8678, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502451, 7, 0, 0, 14, 0, 8670, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502452, 1, 0, 0, 14, 0, 8636, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502452, 2, 0, 0, 14, 0, 8675, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502452, 3, 0, 0, 14, 0, 8716, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502452, 4, 0, 0, 14, 0, 8713, 0, 0, 0, 0, 0, '', ''),
   (15, 17501325, 1, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
   (15, 17501325, 2, 0, 0, 14, 0, 13020, 0, 0, 0, 0, 0, '', ''),
   (15, 17501325, 3, 0, 0, 14, 0, 13022, 0, 0, 0, 0, 0, '', ''),
   (15, 17501325, 4, 0, 0, 14, 0, 13032, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502524, 0, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502528, 0, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
   (15, 17501166, 0, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Chancellor Amai: Show Gossip only if on quest "No Mercy for the Captured" '),
   (13, 3, 21014, 0, 0, 31, 0, 5, 186949, 0, 0, 0, 0, '', ''),
   (13, 5, 38729, 0, 0, 31, 0, 5, 185191, 0, 0, 0, 0, '', ''),
@@ -9151,7 +9151,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 65265, 0, 0, 31, 0, 3, 34320, 0, 0, 0, 0, '', ''),
   (17, 0, 43178, 0, 0, 31, 1, 3, 24016, 0, 0, 0, 0, '', ''),
   (13, 1, 61254, 0, 2, 31, 0, 3, 30449, 0, 0, 0, 0, '', 'Sartharions Wille'),
-  (15, 17502527, 0, 0, 0, 1, 0, 50001, 0, 0, 0, 0, 0, '', 'Bload Oath aura for creature 26423 Gossip'),
+  (15, 17502531, 0, 0, 0, 1, 0, 50001, 0, 0, 0, 0, 0, '', 'Bload Oath aura for creature 26423 Gossip'),
   (13, 1, 42703, 0, 0, 31, 0, 5, 186403, 0, 0, 0, 0, '', 'Steelring''s Foolproof Dynamite - limit GO targets to Whisper Gulch Ore'),
   (13, 1, 42703, 0, 1, 31, 0, 5, 186470, 0, 0, 0, 0, '', 'Steelring''s Foolproof Dynamite - limit GO targets to Whisper Gulch Ore'),
   (13, 2, 39844, 0, 0, 31, 0, 5, 185549, 0, 0, 0, 0, '', 'Skyguard Blasting can hit only Monstrous Kaliri Egg'),
@@ -9213,9 +9213,9 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 71070, 0, 0, 31, 0, 3, 37970, 0, 0, 0, 0, '', 'Valanar - Invocation of Blood visual'),
   (13, 1, 71081, 0, 0, 31, 0, 3, 37973, 0, 0, 0, 0, '', 'Taldaram - Invocation of Blood visual'),
   (13, 1, 71080, 0, 0, 31, 0, 3, 37972, 0, 0, 0, 0, '', 'Keleseth - Invocation of Blood visual'),
-  (14, 17500481, 6553, 0, 0, 8, 0, 1750107, 0, 0, 0, 0, 0, '', 'Gossip item requires quest rewarded'),
-  (14, 17500481, 6555, 0, 1, 9, 0, 1750107, 0, 0, 0, 0, 0, '', 'Gossip item requires not completed'),
-  (14, 17500481, 6555, 0, 2, 14, 0, 1750107, 0, 0, 0, 0, 0, '', 'Gossip item requires or not taken'),
+  (14, 17500481, 17500473, 0, 0, 8, 0, 1750107, 0, 0, 0, 0, 0, '', 'Gossip item requires quest rewarded'),
+  (14, 17500481, 17500474, 0, 1, 9, 0, 1750107, 0, 0, 0, 0, 0, '', 'Gossip item requires not completed'),
+  (14, 17500481, 17500474, 0, 2, 14, 0, 1750107, 0, 0, 0, 0, 0, '', 'Gossip item requires or not taken'),
   (13, 1, 49634, 0, 1, 31, 0, 3, 24092, 0, 0, 0, 0, '', ''),
   (13, 2, 46574, 0, 0, 31, 0, 3, 26161, 0, 0, 0, 0, '', ''),
   (17, 0, 46485, 0, 0, 31, 1, 3, 25814, 0, 0, 0, 0, '', ''),
@@ -9232,14 +9232,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 8593, 0, 0, 31, 0, 3, 17542, 0, 0, 0, 0, '', 'Symbol of Life can be casted on Young Furbolg Shaman'),
   (13, 1, 8593, 0, 1, 31, 0, 3, 6172, 0, 0, 0, 0, '', 'Symbol of Life can be casted on Henze Faulk'),
   (13, 1, 8593, 0, 2, 31, 0, 3, 6177, 0, 0, 0, 0, '', 'Symbol of Life can be casted on Narm Faulk'),
-  (14, 17501207, 13065, 0, 0, 1, 0, 50517, 0, 0, 0, 0, 0, '', 'Pirates Day: DeMeza gossip'),
+  (14, 17501207, 17501410, 0, 0, 1, 0, 50517, 0, 0, 0, 0, 0, '', 'Pirates Day: DeMeza gossip'),
   (17, 0, 47324, 0, 0, 23, 0, 4156, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 47325, 0, 0, 23, 0, 4157, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 31225, 0, 0, 31, 0, 3, 17768, 0, 0, 0, 0, '', 'Target for Shimmering Vessel on Sangrias Stillblade'),
   (17, 0, 65728, 0, 0, 27, 0, 58, 3, 0, 0, 172, 66, '', 'Blasted Lands Portal level restriction for Alliance'),
   (17, 0, 65729, 0, 0, 27, 0, 58, 3, 0, 0, 172, 66, '', 'Blasted Lands Portal level restriction for Horde'),
   (13, 3, 50825, 0, 1, 31, 0, 3, 22515, 0, 0, 0, 0, '', ''),
-  (14, 17501222, 13271, 0, 0, 1, 0, 61438, 0, 0, 1, 0, 0, '', 'Stefan Vadu - Show different gossip if player is not affected by aura 61438'),
+  (14, 17501222, 17501434, 0, 0, 1, 0, 61438, 0, 0, 1, 0, 0, '', 'Stefan Vadu - Show different gossip if player is not affected by aura 61438'),
   (17, 0, 43381, 0, 2, 31, 1, 3, 24199, 0, 0, 173, 0, '', 'Plague Spray - Plagued Dragonflayer Handler'),
   (13, 1, 43386, 0, 0, 31, 0, 3, 24284, 0, 0, 0, 0, '', ''),
   (13, 1, 43403, 0, 0, 31, 0, 3, 24290, 0, 0, 0, 0, '', ''),
@@ -9274,16 +9274,16 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 85197, 0, 0, 31, 0, 3, 45608, 0, 0, 0, 0, '', ''),
   (22, 2, 45280, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (22, 2, 46053, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501215, 13135, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Glrglrglr - Show different gossip if player has rewarded quest 11571'),
+  (14, 17501215, 17501420, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Glrglrglr - Show different gossip if player has rewarded quest 11571'),
   (15, 17501236, 2, 0, 4, 2, 0, 38621, 1, 1, 1, 0, 0, '', 'Elder Harkek - Show Gossip if player doesn''t already have Dajiks Worn Chalk'),
   (13, 1, 40978, 0, 0, 31, 0, 3, 23959, 0, 0, 0, 0, '', ''),
   (13, 1, 42564, 0, 2, 31, 0, 3, 23923, 0, 0, 0, 0, '', 'Spell Ever-burning Torch targets Halgrind Torch Bunny 03'),
   (22, 1, 42384, 0, 0, 1, 1, 79451, 0, 0, 1, 0, 0, '', ''),
   (13, 1, 48728, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'The Denouncement: Goodman target'),
   (13, 1, 48345, 0, 0, 31, 0, 3, 27331, 0, 0, 0, 0, '', ''),
-  (14, 17500681, 9038, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', 'Show gossip text 9038 if player has quest 9663'),
-  (14, 17500817, 9039, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', 'Show gossip text 9039 if player has quest 9663'),
-  (14, 17500676, 9040, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', 'Show gossip text 9040 if player has quest 9663'),
+  (14, 17500681, 17500789, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', 'Show gossip text 9038 if player has quest 9663'),
+  (14, 17500817, 17500790, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', 'Show gossip text 9039 if player has quest 9663'),
+  (14, 17500676, 17500791, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', 'Show gossip text 9040 if player has quest 9663'),
   (15, 17501162, 0, 0, 0, 9, 0, 12231, 0, 0, 0, 0, 0, '', 'Kodian - Show gossip option only if player has taken quest 12231'),
   (13, 1, 57963, 0, 0, 31, 0, 3, 27656, 0, 0, 0, 0, '', ''),
   (17, 0, 44323, 0, 0, 31, 1, 3, 24746, 0, 0, 173, 0, '', 'Item Trained Rock Falcon targets only Fjord Turkey'),
@@ -9300,7 +9300,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 3, 63983, 0, 0, 31, 0, 3, 33661, 0, 0, 0, 0, '', 'Arm Sweep (25m) Target'),
   (15, 17500903, 0, 0, 0, 9, 0, 10814, 0, 0, 0, 0, 0, '', 'Show gossip option 0 if player has quest 10814'),
   (15, 17500763, 0, 0, 0, 9, 0, 10040, 0, 0, 0, 0, 0, '', 'Show gossip option 7757 if player has quest 10040'),
-  (15, 17502530, 0, 0, 0, 9, 0, 10040, 0, 0, 0, 0, 0, '', 'Show gossip option 21253 if player has quest 10040'),
+  (15, 17502534, 0, 0, 0, 9, 0, 10040, 0, 0, 0, 0, 0, '', 'Show gossip option 21253 if player has quest 10040'),
   (13, 1, 43468, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Spell 43468 target player'),
   (13, 3, 36325, 0, 3, 31, 0, 3, 22403, 0, 0, 0, 0, '', 'Spell 36325 target creature 22403'),
   (13, 3, 36325, 0, 2, 31, 0, 3, 22402, 0, 0, 0, 0, '', 'Spell 36325 target creature 22402'),
@@ -9328,14 +9328,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 63658, 0, 0, 31, 0, 3, 33233, 0, 0, 0, 0, '', 'Harpoon Shot - Razorscale'),
   (13, 1, 63659, 0, 0, 31, 0, 3, 33233, 0, 0, 0, 0, '', 'Harpoon Shot - Razorscale'),
   (13, 1, 57432, 0, 0, 31, 0, 3, 30161, 0, 0, 0, 0, '', 'Arcane Pulse can hit only drakes'),
-  (14, 17501021, 11956, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11956, 0, 0, 31, 1, 3, 19169, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501248, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501248, 0, 0, 31, 1, 3, 19169, 0, 0, 0, 0, '', ''),
   (15, 17500012, 0, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
   (15, 17500011, 2, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
   (15, 17501793, 0, 0, 0, 9, 0, 25446, 0, 0, 0, 0, 0, '', 'Echo Isles: QFrogs Away: gossip'),
   (15, 17501793, 1, 0, 0, 9, 0, 25461, 0, 0, 0, 0, 0, '', 'Echo Isles: Trollin for Volunteers: gossip'),
   (15, 17501793, 2, 0, 0, 28, 0, 25495, 0, 0, 0, 0, 0, '', 'Echo Isles: Preparin'' For Battle: gossip'),
-  (15, 17502533, 0, 0, 0, 9, 0, 25480, 0, 0, 0, 0, 0, '', 'Hez''tok: Dance of De Spirits: gossip'),
+  (15, 17502537, 0, 0, 0, 9, 0, 25480, 0, 0, 0, 0, 0, '', 'Hez''tok: Dance of De Spirits: gossip'),
   (17, 0, 74977, 0, 0, 1, 0, 74982, 0, 0, 0, 0, 0, '', 'Echo Isles: SFrogs Away'),
   (13, 1, 75319, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Omen Kill Credit - Target player AoE'),
   (15, 17501028, 0, 0, 0, 9, 0, 11466, 0, 0, 0, 0, 0, '', 'Only show first gossip if player is on quest Gambling Debt'),
@@ -9365,7 +9365,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 60535, 0, 8, 31, 0, 5, 192084, 0, 0, 0, 0, '', ''),
   (13, 1, 60535, 0, 1, 31, 0, 5, 191444, 0, 0, 0, 0, '', ''),
   (13, 1, 60535, 0, 10, 31, 0, 5, 192086, 0, 0, 0, 0, '', ''),
-  (14, 17500438, 3974, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500438, 17500284, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
   (17, 0, 61810, 0, 1, 23, 0, 3576, 0, 0, 0, 0, 0, '', 'Egg Rush! - Requires Azure Watch'),
   (17, 0, 61810, 0, 2, 23, 0, 186, 0, 0, 0, 0, 0, '', 'Egg Rush! - Requires Dolanaar'),
   (17, 0, 61810, 0, 3, 23, 0, 87, 0, 0, 0, 0, 0, '', 'Egg Rush! - Requires Goldshire'),
@@ -9397,7 +9397,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 72033, 0, 0, 31, 0, 3, 36789, 0, 0, 0, 0, '', 'Valithria Dreamwalker - Nightmare Cloud'),
   (17, 0, 23301, 0, 3, 31, 1, 3, 30632, 0, 0, 0, 0, '', ''),
   (17, 0, 23301, 0, 2, 31, 1, 3, 30243, 0, 0, 0, 0, '', ''),
-  (14, 17501222, 13271, 0, 0, 9, 0, 12630, 0, 0, 0, 0, 0, '', 'Stefan Vadu - Show different gossip if player has taken quest 12630'),
+  (14, 17501222, 17501434, 0, 0, 9, 0, 12630, 0, 0, 0, 0, 0, '', 'Stefan Vadu - Show different gossip if player has taken quest 12630'),
   (17, 0, 23301, 0, 0, 31, 1, 3, 29880, 0, 0, 0, 0, '', ''),
   (17, 0, 23301, 0, 1, 31, 1, 3, 30037, 0, 0, 0, 0, '', ''),
   (13, 1, 62521, 0, 0, 31, 0, 3, 32906, 0, 0, 0, 0, '', 'Attuned to Nature 25 Dose Reduction'),
@@ -9442,7 +9442,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 84514, 0, 0, 9, 0, 27226, 0, 0, 0, 0, 0, '', ''),
   (22, 4, 45254, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (15, 17500836, 0, 0, 0, 9, 0, 10286, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500805, 10109, 0, 0, 8, 0, 10162, 0, 0, 0, 0, 0, '', 'Show gossip text 10109 if player has rewarded Quest 10349 "The Earthbinder"'),
+  (14, 17500805, 17500987, 0, 0, 8, 0, 10162, 0, 0, 0, 0, 0, '', 'Show gossip text 10109 if player has rewarded Quest 10349 "The Earthbinder"'),
   (13, 1, 24311, 0, 0, 31, 0, 3, 11380, 0, 0, 0, 0, '', 'Powerful Healing Ward - Jin''do the Hexxer'),
   (13, 1, 24734, 0, 3, 31, 0, 5, 180544, 0, 0, 0, 0, '', 'Summon Templar Random - Lesser Wind Stone'),
   (13, 1, 24734, 0, 1, 31, 0, 5, 180518, 0, 0, 0, 0, '', 'Summon Templar Random - Lesser Wind Stone'),
@@ -9513,74 +9513,74 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 71189, 0, 8, 31, 0, 3, 38429, 0, 0, 0, 0, '', 'Dreamwalker''s Rage - target Nightmare Portal (Pre-effect)'),
   (13, 1, 71189, 0, 9, 31, 0, 3, 38430, 0, 0, 0, 0, '', 'Dreamwalker''s Rage - target Nightmare Portal'),
   (13, 1, 71189, 0, 4, 31, 0, 3, 37907, 0, 0, 0, 0, '', 'Dreamwalker''s Rage - target Rot Worm'),
-  (15, 17502536, 0, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show gossip option if player is exalted with Zandalar Tribe (270)'),
-  (15, 17502535, 0, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show gossip option if player is exalted with Zandalar Tribe (270)'),
-  (15, 17502534, 0, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show gossip option if player is exalted with Zandalar Tribe (270)'),
-  (14, 17502534, 7595, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show text_id 7595 if player is exalted with Zandalar Tribe (270)'),
-  (14, 17502534, 7594, 0, 0, 5, 0, 270, 120, 0, 0, 0, 0, '', 'Only show text_id 7594 if player is neutral thru revered with Zandalar Tribe (270)'),
-  (15, 17502539, 0, 0, 0, 8, 0, 8053, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Freethinker''s Armguards is rewarded'),
-  (15, 17502539, 1, 0, 0, 8, 0, 8054, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Freethinker''s Belt is rewarded'),
-  (15, 17502539, 2, 0, 0, 8, 0, 8055, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Freethinker''s Breastplate is rewarded'),
-  (15, 17502539, 3, 0, 0, 8, 0, 8048, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Hero''s Brand is rewarded'),
-  (15, 17502539, 4, 0, 0, 8, 0, 8045, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Heathen''s Brand is rewarded'),
-  (15, 17502539, 5, 0, 0, 8, 0, 8046, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Heathen''s Brand is rewarded'),
-  (15, 17502539, 6, 0, 0, 8, 0, 8047, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Heathen''s Brand is rewarded'),
-  (15, 17502540, 0, 0, 0, 8, 0, 8058, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Vindicator''s Armguards is rewarded'),
-  (15, 17502540, 1, 0, 0, 8, 0, 8078, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Vindicator''s Belt is rewarded'),
-  (15, 17502540, 2, 0, 0, 8, 0, 8079, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Vindicator''s Breastplate is rewarded'),
-  (15, 17502540, 3, 0, 0, 8, 0, 8044, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Rage of Mugamba is rewarded'),
-  (15, 17502540, 4, 0, 0, 8, 0, 8041, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Strength of Mount Mugamba is rewarded'),
-  (15, 17502540, 5, 0, 0, 8, 0, 8042, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Strength of Mount Mugamba is rewarded'),
-  (15, 17502540, 6, 0, 0, 8, 0, 8043, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Strength of Mount Mugamba is rewarded'),
-  (15, 17502541, 0, 0, 0, 8, 0, 8070, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Confessor''s Bindings is rewarded'),
-  (15, 17502541, 1, 0, 0, 8, 0, 8071, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Confessor''s Mantle is rewarded'),
-  (15, 17502541, 2, 0, 0, 8, 0, 8061, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Confessor''s Wraps is rewarded'),
-  (15, 17502541, 3, 0, 0, 8, 0, 8052, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The All-Seeing Eye of Zuldazar is rewarded'),
-  (15, 17502541, 4, 0, 0, 8, 0, 8049, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Eye of Zuldazar is rewarded'),
-  (15, 17502541, 5, 0, 0, 8, 0, 8050, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Eye of Zuldazar is rewarded'),
-  (15, 17502541, 6, 0, 0, 8, 0, 8051, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Eye of Zuldazar is rewarded'),
-  (15, 17502542, 0, 0, 0, 8, 0, 8076, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Demoniac''s Mantle is rewarded'),
-  (15, 17502542, 1, 0, 0, 8, 0, 8077, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Demoniac''s Robes is rewarded'),
-  (15, 17502542, 2, 0, 0, 8, 0, 8059, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Demoniac''s Wraps is rewarded'),
-  (15, 17502542, 3, 0, 0, 8, 0, 8109, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Unstoppable Taint is rewarded'),
-  (15, 17502542, 4, 0, 0, 8, 0, 8106, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Taint is rewarded'),
-  (15, 17502542, 5, 0, 0, 8, 0, 8107, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Taint is rewarded'),
-  (15, 17502542, 6, 0, 0, 8, 0, 8108, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Taint is rewarded'),
-  (15, 17502543, 0, 0, 0, 8, 0, 8068, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Illusionist''s Mantle is rewarded'),
-  (15, 17502543, 1, 0, 0, 8, 0, 8069, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Illusionist''s Robes is rewarded'),
-  (15, 17502543, 2, 0, 0, 8, 0, 8060, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Illusionist''s Wraps is rewarded'),
-  (15, 17502543, 3, 0, 0, 8, 0, 8104, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Jewel of Kajaro is rewarded'),
-  (15, 17502543, 4, 0, 0, 8, 0, 8101, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Pebble of Kajaro is rewarded'),
-  (15, 17502543, 5, 0, 0, 8, 0, 8102, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Pebble of Kajaro is rewarded'),
-  (15, 17502543, 6, 0, 0, 8, 0, 8103, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Pebble of Kajaro is rewarded'),
-  (15, 17502544, 0, 0, 0, 8, 0, 8074, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Augur''s Belt is rewarded'),
-  (15, 17502544, 1, 0, 0, 8, 0, 8056, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Augur''s Bracers is rewarded'),
-  (15, 17502544, 2, 0, 0, 8, 0, 8075, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Augur''s Hauberk is rewarded'),
-  (15, 17502544, 3, 0, 0, 8, 0, 8119, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Unmarred Vision of Voodress is rewarded'),
-  (15, 17502544, 4, 0, 0, 8, 0, 8116, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Vision of Voodress is rewarded'),
-  (15, 17502544, 5, 0, 0, 8, 0, 8117, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Vision of Voodress is rewarded'),
-  (15, 17502544, 6, 0, 0, 8, 0, 8118, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Vision of Voodress is rewarded'),
-  (15, 17502545, 0, 0, 0, 8, 0, 8064, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Haruspex''s Belt is rewarded'),
-  (15, 17502545, 1, 0, 0, 8, 0, 8057, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Haruspex''s Bracers is rewarded'),
-  (15, 17502545, 2, 0, 0, 8, 0, 8065, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Haruspex''s Tunic is rewarded'),
-  (15, 17502545, 3, 0, 0, 8, 0, 8113, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Pristine Enchanted South Seas Kelp is rewarded'),
-  (15, 17502545, 4, 0, 0, 8, 0, 8110, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
-  (15, 17502545, 5, 0, 0, 8, 0, 8111, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
-  (15, 17502545, 6, 0, 0, 8, 0, 8112, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
-  (15, 17502546, 0, 0, 0, 8, 0, 8063, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Bracers is rewarded'),
-  (15, 17502546, 1, 0, 0, 8, 0, 8072, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Mantle is rewarded'),
-  (15, 17502546, 2, 0, 0, 8, 0, 8073, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Tunic is rewarded'),
-  (15, 17502546, 3, 0, 0, 8, 0, 8144, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Mastery Talisman is rewarded'),
-  (15, 17502546, 4, 0, 0, 8, 0, 8141, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
-  (15, 17502546, 5, 0, 0, 8, 0, 8142, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
-  (15, 17502546, 6, 0, 0, 8, 0, 8143, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
-  (15, 17502547, 0, 0, 0, 8, 0, 8066, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Belt is rewarded'),
-  (15, 17502547, 1, 0, 0, 8, 0, 8062, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Bracers is rewarded'),
-  (15, 17502547, 2, 0, 0, 8, 0, 8067, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Mantle is rewarded'),
-  (15, 17502547, 3, 0, 0, 8, 0, 8148, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Maelstrom''s Wrath is rewarded'),
-  (15, 17502547, 4, 0, 0, 8, 0, 8145, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
-  (15, 17502547, 5, 0, 0, 8, 0, 8146, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
-  (15, 17502547, 6, 0, 0, 8, 0, 8147, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
+  (15, 17502540, 0, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show gossip option if player is exalted with Zandalar Tribe (270)'),
+  (15, 17502539, 0, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show gossip option if player is exalted with Zandalar Tribe (270)'),
+  (15, 17502538, 0, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show gossip option if player is exalted with Zandalar Tribe (270)'),
+  (14, 17502538, 17500519, 0, 0, 5, 0, 270, 128, 0, 0, 0, 0, '', 'Only show text_id 7595 if player is exalted with Zandalar Tribe (270)'),
+  (14, 17502538, 17500518, 0, 0, 5, 0, 270, 120, 0, 0, 0, 0, '', 'Only show text_id 7594 if player is neutral thru revered with Zandalar Tribe (270)'),
+  (15, 17502543, 0, 0, 0, 8, 0, 8053, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Freethinker''s Armguards is rewarded'),
+  (15, 17502543, 1, 0, 0, 8, 0, 8054, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Freethinker''s Belt is rewarded'),
+  (15, 17502543, 2, 0, 0, 8, 0, 8055, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Freethinker''s Breastplate is rewarded'),
+  (15, 17502543, 3, 0, 0, 8, 0, 8048, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Hero''s Brand is rewarded'),
+  (15, 17502543, 4, 0, 0, 8, 0, 8045, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Heathen''s Brand is rewarded'),
+  (15, 17502543, 5, 0, 0, 8, 0, 8046, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Heathen''s Brand is rewarded'),
+  (15, 17502543, 6, 0, 0, 8, 0, 8047, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Heathen''s Brand is rewarded'),
+  (15, 17502544, 0, 0, 0, 8, 0, 8058, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Vindicator''s Armguards is rewarded'),
+  (15, 17502544, 1, 0, 0, 8, 0, 8078, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Vindicator''s Belt is rewarded'),
+  (15, 17502544, 2, 0, 0, 8, 0, 8079, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Vindicator''s Breastplate is rewarded'),
+  (15, 17502544, 3, 0, 0, 8, 0, 8044, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Rage of Mugamba is rewarded'),
+  (15, 17502544, 4, 0, 0, 8, 0, 8041, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Strength of Mount Mugamba is rewarded'),
+  (15, 17502544, 5, 0, 0, 8, 0, 8042, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Strength of Mount Mugamba is rewarded'),
+  (15, 17502544, 6, 0, 0, 8, 0, 8043, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Strength of Mount Mugamba is rewarded'),
+  (15, 17502545, 0, 0, 0, 8, 0, 8070, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Confessor''s Bindings is rewarded'),
+  (15, 17502545, 1, 0, 0, 8, 0, 8071, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Confessor''s Mantle is rewarded'),
+  (15, 17502545, 2, 0, 0, 8, 0, 8061, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Confessor''s Wraps is rewarded'),
+  (15, 17502545, 3, 0, 0, 8, 0, 8052, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The All-Seeing Eye of Zuldazar is rewarded'),
+  (15, 17502545, 4, 0, 0, 8, 0, 8049, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Eye of Zuldazar is rewarded'),
+  (15, 17502545, 5, 0, 0, 8, 0, 8050, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Eye of Zuldazar is rewarded'),
+  (15, 17502545, 6, 0, 0, 8, 0, 8051, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Eye of Zuldazar is rewarded'),
+  (15, 17502546, 0, 0, 0, 8, 0, 8076, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Demoniac''s Mantle is rewarded'),
+  (15, 17502546, 1, 0, 0, 8, 0, 8077, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Demoniac''s Robes is rewarded'),
+  (15, 17502546, 2, 0, 0, 8, 0, 8059, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Demoniac''s Wraps is rewarded'),
+  (15, 17502546, 3, 0, 0, 8, 0, 8109, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Unstoppable Taint is rewarded'),
+  (15, 17502546, 4, 0, 0, 8, 0, 8106, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Taint is rewarded'),
+  (15, 17502546, 5, 0, 0, 8, 0, 8107, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Taint is rewarded'),
+  (15, 17502546, 6, 0, 0, 8, 0, 8108, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Kezan''s Taint is rewarded'),
+  (15, 17502547, 0, 0, 0, 8, 0, 8068, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Illusionist''s Mantle is rewarded'),
+  (15, 17502547, 1, 0, 0, 8, 0, 8069, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Illusionist''s Robes is rewarded'),
+  (15, 17502547, 2, 0, 0, 8, 0, 8060, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Illusionist''s Wraps is rewarded'),
+  (15, 17502547, 3, 0, 0, 8, 0, 8104, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Jewel of Kajaro is rewarded'),
+  (15, 17502547, 4, 0, 0, 8, 0, 8101, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Pebble of Kajaro is rewarded'),
+  (15, 17502547, 5, 0, 0, 8, 0, 8102, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Pebble of Kajaro is rewarded'),
+  (15, 17502547, 6, 0, 0, 8, 0, 8103, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Pebble of Kajaro is rewarded'),
+  (15, 17502548, 0, 0, 0, 8, 0, 8074, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Augur''s Belt is rewarded'),
+  (15, 17502548, 1, 0, 0, 8, 0, 8056, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Augur''s Bracers is rewarded'),
+  (15, 17502548, 2, 0, 0, 8, 0, 8075, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Augur''s Hauberk is rewarded'),
+  (15, 17502548, 3, 0, 0, 8, 0, 8119, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Unmarred Vision of Voodress is rewarded'),
+  (15, 17502548, 4, 0, 0, 8, 0, 8116, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Vision of Voodress is rewarded'),
+  (15, 17502548, 5, 0, 0, 8, 0, 8117, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Vision of Voodress is rewarded'),
+  (15, 17502548, 6, 0, 0, 8, 0, 8118, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Vision of Voodress is rewarded'),
+  (15, 17502549, 0, 0, 0, 8, 0, 8064, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Haruspex''s Belt is rewarded'),
+  (15, 17502549, 1, 0, 0, 8, 0, 8057, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Haruspex''s Bracers is rewarded'),
+  (15, 17502549, 2, 0, 0, 8, 0, 8065, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Haruspex''s Tunic is rewarded'),
+  (15, 17502549, 3, 0, 0, 8, 0, 8113, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Pristine Enchanted South Seas Kelp is rewarded'),
+  (15, 17502549, 4, 0, 0, 8, 0, 8110, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
+  (15, 17502549, 5, 0, 0, 8, 0, 8111, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
+  (15, 17502549, 6, 0, 0, 8, 0, 8112, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
+  (15, 17502550, 0, 0, 0, 8, 0, 8063, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Bracers is rewarded'),
+  (15, 17502550, 1, 0, 0, 8, 0, 8072, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Mantle is rewarded'),
+  (15, 17502550, 2, 0, 0, 8, 0, 8073, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Tunic is rewarded'),
+  (15, 17502550, 3, 0, 0, 8, 0, 8144, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Mastery Talisman is rewarded'),
+  (15, 17502550, 4, 0, 0, 8, 0, 8141, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
+  (15, 17502550, 5, 0, 0, 8, 0, 8142, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
+  (15, 17502550, 6, 0, 0, 8, 0, 8143, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
+  (15, 17502551, 0, 0, 0, 8, 0, 8066, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Belt is rewarded'),
+  (15, 17502551, 1, 0, 0, 8, 0, 8062, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Bracers is rewarded'),
+  (15, 17502551, 2, 0, 0, 8, 0, 8067, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Mantle is rewarded'),
+  (15, 17502551, 3, 0, 0, 8, 0, 8148, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Maelstrom''s Wrath is rewarded'),
+  (15, 17502551, 4, 0, 0, 8, 0, 8145, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
+  (15, 17502551, 5, 0, 0, 8, 0, 8146, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
+  (15, 17502551, 6, 0, 0, 8, 0, 8147, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
   (15, 17500504, 0, 0, 0, 8, 0, 8053, 0, 0, 0, 0, 0, '', 'Only allow main gossip to be visible if quest Paragons of Power: The Freethinker''s Armguards is rewarded'),
   (15, 17500504, 0, 0, 1, 8, 0, 8054, 0, 0, 0, 0, 0, '', 'Only allow main gossip to be visible if quest Paragons of Power: The Freethinker''s Belt is rewarded'),
   (15, 17500504, 0, 0, 2, 8, 0, 8055, 0, 0, 0, 0, 0, '', 'Only allow main gossip to be visible if quest Paragons of Power: The Freethinker''s Breastplate is rewarded'),
@@ -9630,20 +9630,20 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500506, 1, 0, 4, 8, 0, 8110, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
   (15, 17500506, 1, 0, 5, 8, 0, 8111, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
   (15, 17500506, 1, 0, 6, 8, 0, 8112, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Enchanted South Seas Kelp is rewarded'),
-  (15, 17502538, 0, 0, 0, 8, 0, 8063, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Bracers is rewarded'),
-  (15, 17502538, 0, 0, 1, 8, 0, 8072, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Mantle is rewarded'),
-  (15, 17502538, 0, 0, 2, 8, 0, 8073, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Tunic is rewarded'),
-  (15, 17502538, 0, 0, 3, 8, 0, 8144, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Mastery Talisman is rewarded'),
-  (15, 17502538, 0, 0, 4, 8, 0, 8141, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
-  (15, 17502538, 0, 0, 5, 8, 0, 8142, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
-  (15, 17502538, 0, 0, 6, 8, 0, 8143, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
-  (15, 17502538, 1, 0, 0, 8, 0, 8066, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Belt is rewarded'),
-  (15, 17502538, 1, 0, 1, 8, 0, 8062, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Bracers is rewarded'),
-  (15, 17502538, 1, 0, 2, 8, 0, 8067, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Mantle is rewarded'),
-  (15, 17502538, 1, 0, 3, 8, 0, 8148, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Maelstrom''s Wrath is rewarded'),
-  (15, 17502538, 1, 0, 4, 8, 0, 8145, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
-  (15, 17502538, 1, 0, 5, 8, 0, 8146, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
-  (15, 17502538, 1, 0, 6, 8, 0, 8147, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
+  (15, 17502542, 0, 0, 0, 8, 0, 8063, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Bracers is rewarded'),
+  (15, 17502542, 0, 0, 1, 8, 0, 8072, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Mantle is rewarded'),
+  (15, 17502542, 0, 0, 2, 8, 0, 8073, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Madcap''s Tunic is rewarded'),
+  (15, 17502542, 0, 0, 3, 8, 0, 8144, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Mastery Talisman is rewarded'),
+  (15, 17502542, 0, 0, 4, 8, 0, 8141, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
+  (15, 17502542, 0, 0, 5, 8, 0, 8142, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
+  (15, 17502542, 0, 0, 6, 8, 0, 8143, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Zandalarian Shadow Talisman is rewarded'),
+  (15, 17502542, 1, 0, 0, 8, 0, 8066, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Belt is rewarded'),
+  (15, 17502542, 1, 0, 1, 8, 0, 8062, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Bracers is rewarded'),
+  (15, 17502542, 1, 0, 2, 8, 0, 8067, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Paragons of Power: The Predator''s Mantle is rewarded'),
+  (15, 17502542, 1, 0, 3, 8, 0, 8148, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest Maelstrom''s Wrath is rewarded'),
+  (15, 17502542, 1, 0, 4, 8, 0, 8145, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
+  (15, 17502542, 1, 0, 5, 8, 0, 8146, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
+  (15, 17502542, 1, 0, 6, 8, 0, 8147, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if quest The Maelstrom''s Tendril is rewarded'),
   (13, 1, 55288, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'It''s All Fun and Games: The Ocular On Death'),
   (13, 2, 70346, 0, 0, 31, 0, 3, 37672, 0, 0, 0, 0, '', 'Slime Puddle - target Mutated Abomination'),
   (13, 2, 72456, 0, 0, 31, 0, 3, 38285, 0, 0, 0, 0, '', 'Slime Puddle - target Mutated Abomination'),
@@ -9658,18 +9658,18 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 2, 67307, 0, 0, 31, 0, 3, 34496, 0, 0, 0, 0, '', 'Twins Pact - Light'),
   (13, 2, 67308, 0, 0, 31, 0, 3, 34496, 0, 0, 0, 0, '', 'Twins Pact - Light'),
   (15, 17500260, 0, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip option - requires item Lieutenant''s Insignia'),
-  (14, 17502548, 4533, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 1 - requires item Lieutenant''s Insignia'),
-  (14, 17502549, 4534, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 2 - requires item Lieutenant''s Insignia'),
-  (14, 17502550, 4535, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 3 - requires item Lieutenant''s Insignia'),
-  (14, 17502551, 4536, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 4 - requires item Lieutenant''s Insignia'),
+  (14, 17502552, 17500325, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 1 - requires item Lieutenant''s Insignia'),
+  (14, 17502553, 17500326, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 2 - requires item Lieutenant''s Insignia'),
+  (14, 17502554, 17500327, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 3 - requires item Lieutenant''s Insignia'),
+  (14, 17502555, 17500328, 0, 0, 2, 0, 14544, 1, 0, 0, 0, 0, '', 'Neeru Fireblade: Quest Hidden Enemies gossip 4 - requires item Lieutenant''s Insignia'),
   (13, 1, 66512, 0, 0, 31, 0, 5, 195308, 0, 0, 0, 0, '', 'Pound Drum: Target Mysterious Snow Mound'),
   (13, 1, 66512, 0, 1, 31, 0, 5, 195309, 0, 0, 0, 0, '', 'Pound Drum: Target Mysterious Snow Mound'),
-  (14, 17502552, 7901, 0, 0, 2, 0, 20949, 1, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7901 if player has item Magical Ledger'),
-  (14, 17502552, 7885, 0, 0, 14, 0, 8575, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7885 if player does not have quest Azuregos''s Magical Ledger'),
-  (14, 17502552, 7885, 0, 0, 8, 0, 8555, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7885 if player has quest The Charge of the Dragonflights rewarded'),
-  (14, 17502552, 7881, 0, 0, 14, 0, 8555, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7881 if player does not have quest The Charge of the Dragonflights'),
-  (15, 17502552, 0, 0, 0, 14, 0, 8575, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip option if player does not have quest Azuregos''s Magical Ledger'),
-  (15, 17502552, 0, 0, 0, 8, 0, 8555, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip option if player has quest The Charge of the Dragonflights rewarded'),
+  (14, 17502556, 17500598, 0, 0, 2, 0, 20949, 1, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7901 if player has item Magical Ledger'),
+  (14, 17502556, 17500585, 0, 0, 14, 0, 8575, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7885 if player does not have quest Azuregos''s Magical Ledger'),
+  (14, 17502556, 17500585, 0, 0, 8, 0, 8555, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7885 if player has quest The Charge of the Dragonflights rewarded'),
+  (14, 17502556, 17500583, 0, 0, 14, 0, 8555, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip 7881 if player does not have quest The Charge of the Dragonflights'),
+  (15, 17502556, 0, 0, 0, 14, 0, 8575, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip option if player does not have quest Azuregos''s Magical Ledger'),
+  (15, 17502556, 0, 0, 0, 8, 0, 8555, 0, 0, 0, 0, 0, '', 'Spirit of Azuregos - show gossip option if player has quest The Charge of the Dragonflights rewarded'),
   (13, 1, 62343, 0, 0, 31, 0, 3, 33121, 0, 0, 0, 0, '', 'Heat to Iron Construct'),
   (13, 1, 62488, 0, 0, 31, 0, 3, 33121, 0, 0, 0, 0, '', 'Activate Construct to iron Construct'),
   (13, 3, 65044, 0, 10, 31, 0, 3, 33060, 0, 0, 0, 0, '', 'Flames to Salvaged Salvaged Siege Engine'),
@@ -9704,7 +9704,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 3, 65045, 0, 8, 31, 0, 3, 34045, 0, 0, 0, 0, '', 'Flames to Salvaged Chopper'),
   (13, 3, 65045, 0, 9, 31, 0, 3, 33109, 0, 0, 0, 0, '', 'Flames to Salvaged Demolisher'),
   (13, 3, 65045, 0, 10, 31, 0, 3, 33060, 0, 0, 0, 0, '', 'Flames to Salvaged Salvaged Siege Engine'),
-  (14, 17502565, 15038, 0, 0, 1, 0, 58493, 0, 0, 0, 0, 0, '', 'Mohawk Grenade - aura'),
+  (14, 17502569, 17501848, 0, 0, 1, 0, 58493, 0, 0, 0, 0, 0, '', 'Mohawk Grenade - aura'),
   (13, 1, 66152, 0, 0, 31, 0, 3, 34720, 0, 0, 0, 0, '', 'Light Bullets Stalker - Light Orb Spawn'),
   (13, 1, 66153, 0, 0, 31, 0, 3, 34704, 0, 0, 0, 0, '', 'Dark Bullets Stalker - Dark Orb Spawn'),
   (17, 0, 43209, 0, 0, 23, 0, 4534, 0, 0, 0, 39, 0, '', 'Place Ram Meat can only be used in Wildervar Mine'),
@@ -9759,9 +9759,9 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 71809, 0, 0, 31, 0, 3, 36597, 0, 0, 0, 0, '', 'Jump - target The Lich King'),
   (13, 1, 71811, 0, 0, 31, 0, 3, 36597, 0, 0, 0, 0, '', 'Jump - target The Lich King'),
   (13, 2, 72405, 0, 0, 31, 0, 3, 38995, 0, 0, 0, 0, '', 'Broken Frostmourne - target Highlord Tirion Fordring'),
-  (15, 17502607, 0, 0, 0, 9, 0, 4022, 0, 0, 0, 0, 0, '', 'Show gossip if on quest A Taste of Flame (1) OR'),
-  (15, 17502607, 0, 0, 1, 9, 0, 4023, 0, 0, 0, 0, 0, '', 'Show gossip if on quest A Taste of Flame (2) OR'),
-  (15, 17502607, 0, 0, 2, 9, 0, 4024, 0, 0, 0, 0, 0, '', 'Show gossip if on quest A Taste of Flame (3) OR'),
+  (15, 17502611, 0, 0, 0, 9, 0, 4022, 0, 0, 0, 0, 0, '', 'Show gossip if on quest A Taste of Flame (1) OR'),
+  (15, 17502611, 0, 0, 1, 9, 0, 4023, 0, 0, 0, 0, 0, '', 'Show gossip if on quest A Taste of Flame (2) OR'),
+  (15, 17502611, 0, 0, 2, 9, 0, 4024, 0, 0, 0, 0, 0, '', 'Show gossip if on quest A Taste of Flame (3) OR'),
   (15, 17501025, 0, 0, 0, 9, 0, 11460, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 51931, 0, 0, 31, 0, 3, 28535, 0, 0, 0, 0, '', ''),
   (13, 1, 51931, 0, 1, 31, 0, 3, 28536, 0, 0, 0, 0, '', ''),
@@ -9778,12 +9778,12 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (19, 0, 27577, 0, 0, 8, 0, 27548, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 27577, 0, 0, 8, 0, 27547, 0, 0, 0, 0, 0, '', ''),
   (13, 3, 44213, 0, 1, 31, 0, 3, 24646, 0, 0, 0, 0, '', ''),
-  (15, 17502566, 0, 0, 0, 9, 0, 9918, 0, 0, 0, 0, 0, '', 'Only show first gossip if player is on quest Not On My Watch!'),
-  (14, 17500732, 9283, 0, 0, 8, 0, 9854, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9854'),
-  (14, 17500729, 9221, 0, 0, 8, 0, 208, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 208'),
-  (14, 17500729, 9256, 0, 0, 8, 0, 9851, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9851'),
-  (14, 17500729, 9257, 0, 0, 8, 0, 9852, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9852'),
-  (15, 17502580, 0, 0, 0, 9, 0, 8483, 0, 0, 0, 0, 0, '', 'Only show first gossip if player is on quest The Dwarven Spy'),
+  (15, 17502570, 0, 0, 0, 9, 0, 9918, 0, 0, 0, 0, 0, '', 'Only show first gossip if player is on quest Not On My Watch!'),
+  (14, 17500732, 17500834, 0, 0, 8, 0, 9854, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9854'),
+  (14, 17500729, 17500826, 0, 0, 8, 0, 208, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 208'),
+  (14, 17500729, 17500831, 0, 0, 8, 0, 9851, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9851'),
+  (14, 17500729, 17500832, 0, 0, 8, 0, 9852, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9852'),
+  (15, 17502584, 0, 0, 0, 9, 0, 8483, 0, 0, 0, 0, 0, '', 'Only show first gossip if player is on quest The Dwarven Spy'),
   (13, 1, 43371, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Bjorn Kill Credit - Players'),
   (13, 1, 43385, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Plagued Vrykul Dummy - Players'),
   (13, 1, 69922, 0, 0, 31, 0, 3, 37094, 0, 0, 0, 0, '', 'Temper Quel''Delar - Crucible of Souls'),
@@ -9791,9 +9791,9 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 39206, 0, 0, 31, 0, 3, 22444, 0, 0, 0, 0, '', 'Spell Summon Fel Spirit targets Anchorite Relic Bunny'),
   (17, 0, 47305, 0, 0, 38, 1, 80, 4, 0, 0, 0, 0, '', 'Potent Explosive Charge requires target to be below 80% HP'),
   (15, 17501236, 2, 0, 3, 9, 0, 12534, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has Taken Quest The Underground Menace'),
-  (15, 17502582, 0, 0, 0, 9, 0, 4941, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500227, 3794, 0, 0, 14, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show text 3794 if player does not have quest Zalazane'),
-  (14, 17500227, 3795, 0, 0, 8, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show text 3795 if player has quest Zalazane rewarded'),
+  (15, 17502586, 0, 0, 0, 9, 0, 4941, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500227, 17500270, 0, 0, 14, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show text 3794 if player does not have quest Zalazane'),
+  (14, 17500227, 17500271, 0, 0, 8, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show text 3795 if player has quest Zalazane rewarded'),
   (15, 17500227, 0, 0, 0, 8, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show gossip option 0 if player has quest Zalazane rewarded'),
   (15, 17500227, 1, 0, 0, 8, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show gossip option 1 if player has quest Zalazane rewarded'),
   (15, 17500227, 2, 0, 0, 8, 0, 826, 0, 0, 0, 0, 0, '', 'Bom''bay - show gossip option 2 if player has quest Zalazane rewarded'),
@@ -9804,13 +9804,13 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 68663, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'The Black Knight - Kill Credit'),
   (15, 17501236, 2, 0, 2, 14, 0, 12536, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest A Rough Ride'),
   (15, 17501236, 2, 0, 3, 2, 0, 38621, 1, 1, 1, 0, 0, '', 'Elder Harkek - Show Gossip if player doesn''t already have Dajiks Worn Chalk'),
-  (14, 17500322, 539, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500322, 538, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500322, 17500004, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500322, 17500003, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
   (15, 17501031, 0, 0, 0, 9, 0, 11485, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest Iron Rune Constructs and You: Rocket Jumping'),
   (15, 17501031, 1, 0, 0, 9, 0, 11489, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest Iron Rune Constructs and You: Collecting Data'),
   (15, 17501031, 2, 0, 0, 9, 0, 11491, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest Iron Rune Constructs and You: The Bluff'),
   (15, 17501031, 3, 0, 0, 9, 0, 11494, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest Lightning Infused Relics'),
-  (14, 17501204, 13034, 0, 0, 14, 0, 12436, 0, 0, 0, 0, 0, '', 'Provisioner Lorkran has gossip only if player has not taken quest 12436'),
+  (14, 17501204, 17501404, 0, 0, 14, 0, 12436, 0, 0, 0, 0, 0, '', 'Provisioner Lorkran has gossip only if player has not taken quest 12436'),
   (15, 17500973, 0, 0, 0, 8, 0, 11025, 0, 0, 0, 0, 0, '', 'Apexis Relic Gossip Condition - Must have completed quest The Crystals'),
   (15, 17500973, 0, 0, 0, 2, 0, 32569, 1, 0, 0, 0, 0, '', 'Apexis Relic Gossip Condition - Must have an Apexis Shard'),
   (15, 17500974, 0, 0, 0, 9, 0, 11059, 0, 0, 0, 0, 0, '', 'Apexis Monument Gossip Condition - Must be on quest Guardian of the Monument'),
@@ -9957,7 +9957,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 3, 40247, 0, 34, 31, 0, 5, 185852, 0, 0, 0, 0, '', 'Simon Game - Yellow visual target Yellow Cluster'),
   (15, 17500039, 0, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
   (15, 17500712, 0, 0, 0, 9, 0, 9692, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 9692 but not complete'),
-  (14, 17501200, 13024, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', 'Emily has different gossip when player is Horde'),
+  (14, 17501200, 17501400, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', 'Emily has different gossip when player is Horde'),
   (15, 17501236, 2, 0, 2, 2, 0, 38621, 1, 1, 1, 0, 0, '', 'Elder Harkek - Show Gossip if player doesn''t already have Dajiks Worn Chalk'),
   (15, 17501236, 0, 0, 4, 8, 0, 12530, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has Rewarded Quest Tormenting the Softknuckles'),
   (15, 17501236, 0, 0, 2, 8, 0, 12529, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has Rewarded Quest The Ape Hunters Slave'),
@@ -10041,218 +10041,218 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 26356, 0, 1, 31, 0, 5, 180850, 0, 0, 0, 0, '', 'Rocket, YELLOW BIG target Firework Launcher'),
   (13, 1, 26356, 0, 2, 31, 0, 5, 180868, 0, 0, 0, 0, '', 'Rocket, YELLOW BIG target Firework Launcher'),
   (13, 1, 72618, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Mutated Plague Clear - target players'),
-  (14, 17500001, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500002, 564, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500002, 565, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500320, 538, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500320, 539, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500321, 538, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500321, 539, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500337, 564, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500337, 565, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500338, 564, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500338, 565, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500339, 564, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500339, 565, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500340, 564, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500340, 565, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500357, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500357, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500358, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500358, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500359, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500359, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500372, 560, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500372, 561, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500418, 564, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500418, 565, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500421, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500421, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500427, 538, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500427, 539, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500428, 538, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500428, 539, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500446, 558, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500446, 559, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500447, 560, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500447, 561, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500551, 9192, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500551, 9191, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500664, 8589, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500664, 8590, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17501021, 11962, 0, 0, 31, 1, 3, 19173, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11962, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501192, 12929, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17501192, 12930, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500674, 8799, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500674, 8800, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500355, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500355, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17500123, 2175, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500123, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500124, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500124, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500206, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500206, 5723, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500207, 5714, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500207, 5715, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500208, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500208, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500324, 5693, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500324, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500325, 5693, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500325, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500326, 5693, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500326, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500383, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500383, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500384, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500384, 5723, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500399, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500399, 5723, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500400, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500400, 5723, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500405, 5719, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500405, 5720, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500406, 5719, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500406, 5720, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500408, 5714, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500408, 5715, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500410, 5714, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500410, 5715, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500422, 5719, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500422, 5720, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500423, 5719, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500423, 5720, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500434, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500434, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500442, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500442, 5723, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500443, 2193, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500443, 5722, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500548, 7882, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500548, 7903, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500699, 9006, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500699, 7903, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500726, 9184, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500726, 9185, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500409, 5714, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
-  (14, 17500409, 5715, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
-  (14, 17500204, 2999, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500204, 3975, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500376, 3974, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500376, 3975, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500377, 3974, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500377, 3975, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500311, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500311, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500312, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500312, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500313, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500313, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500429, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500429, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500306, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500306, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500307, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500307, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500254, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500253, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500253, 4436, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500661, 8582, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500661, 8584, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500849, 10040, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500849, 10041, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500042, 1040, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500042, 4985, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500065, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500065, 4973, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500066, 1219, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500066, 4984, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500289, 4992, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500289, 4993, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500317, 1216, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500317, 5721, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500318, 1216, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500318, 5721, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500319, 1216, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500319, 5721, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500330, 1040, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500330, 4985, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500332, 1040, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500332, 4985, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500345, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500345, 4973, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500346, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500346, 4973, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500347, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500347, 4973, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500366, 1219, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500366, 4984, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500367, 1219, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500367, 4984, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500368, 1219, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500368, 4984, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500385, 4989, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500385, 4988, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500386, 1215, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500386, 5724, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500387, 1215, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500387, 5724, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500395, 1217, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500395, 5725, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500396, 1217, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500396, 5725, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500397, 1217, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500397, 5725, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500412, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500412, 4973, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500416, 1216, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500416, 5721, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500417, 1216, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500417, 5721, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500420, 1219, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500420, 4984, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500444, 1215, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500444, 5724, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500445, 1215, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500445, 5724, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500456, 1217, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500456, 5725, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500457, 1217, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500457, 5725, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500663, 8587, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
-  (14, 17500663, 8588, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
-  (14, 17500120, 4786, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500120, 2037, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500265, 4774, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500265, 4775, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500267, 4782, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500267, 4781, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500268, 4784, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500268, 4783, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500269, 4786, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500269, 4785, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500328, 4784, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500328, 4783, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500329, 4784, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500329, 4783, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500388, 4782, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500388, 4781, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500401, 5716, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500401, 5717, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500402, 5716, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500402, 5717, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500403, 5716, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500403, 5717, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500448, 4784, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500448, 4783, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500449, 4784, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500449, 4783, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500727, 9195, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500727, 9194, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
-  (14, 17500413, 5716, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
-  (14, 17500413, 5717, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500001, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500002, 17500011, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500002, 17500012, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500320, 17500003, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500320, 17500004, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500321, 17500003, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500321, 17500004, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500337, 17500011, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500337, 17500012, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500338, 17500011, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500338, 17500012, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500339, 17500011, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500339, 17500012, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500340, 17500011, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500340, 17500012, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500357, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500357, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500358, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500358, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500359, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500359, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500372, 17500007, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500372, 17500008, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500418, 17500011, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500418, 17500012, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500421, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500421, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500427, 17500003, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500427, 17500004, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500428, 17500003, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500428, 17500004, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500446, 17500005, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500446, 17500006, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500447, 17500007, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500447, 17500008, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500551, 17500820, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500551, 17500819, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500664, 17500725, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500664, 17500726, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17501021, 17501254, 0, 0, 31, 1, 3, 19173, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501254, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501192, 17501388, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17501192, 17501389, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500674, 17500741, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500674, 17500742, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500355, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500355, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17500123, 17500141, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500123, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500124, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500124, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500206, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500206, 17500423, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500207, 17500415, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500207, 17500416, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500208, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500208, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500324, 17500413, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500324, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500325, 17500413, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500325, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500326, 17500413, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500326, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500383, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500383, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500384, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500384, 17500423, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500399, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500399, 17500423, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500400, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500400, 17500423, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500405, 17500419, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500405, 17500420, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500406, 17500419, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500406, 17500420, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500408, 17500415, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500408, 17500416, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500410, 17500415, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500410, 17500416, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500422, 17500419, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500422, 17500420, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500423, 17500419, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500423, 17500420, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500434, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500434, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500442, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500442, 17500423, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500443, 17500142, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500443, 17500422, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500548, 17500584, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500548, 17500600, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500699, 17500781, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500699, 17500600, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500726, 17500812, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500726, 17500813, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500409, 17500415, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warlock'),
+  (14, 17500409, 17500416, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500204, 17500231, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500204, 17500285, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500376, 17500284, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500376, 17500285, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500377, 17500284, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500377, 17500285, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500311, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500311, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500312, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500312, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500313, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500313, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500429, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500429, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500306, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500306, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500307, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500307, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500254, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500253, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500253, 17500313, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500661, 17500719, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500661, 17500720, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500849, 17500974, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500849, 17500975, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500042, 17500051, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500042, 17500378, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500065, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500065, 17500376, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500066, 17500083, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500066, 17500377, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500289, 17500384, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500289, 17500385, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500317, 17500080, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500317, 17500421, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500318, 17500080, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500318, 17500421, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500319, 17500080, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500319, 17500421, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500330, 17500051, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500330, 17500378, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500332, 17500051, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500332, 17500378, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500345, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500345, 17500376, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500346, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500346, 17500376, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500347, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500347, 17500376, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500366, 17500083, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500366, 17500377, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500367, 17500083, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500367, 17500377, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500368, 17500083, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500368, 17500377, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500385, 17500382, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500385, 17500381, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500386, 17500079, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500386, 17500424, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500387, 17500079, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500387, 17500424, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500395, 17500081, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500395, 17500425, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500396, 17500081, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500396, 17500425, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500397, 17500081, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500397, 17500425, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500412, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500412, 17500376, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500416, 17500080, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500416, 17500421, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500417, 17500080, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500417, 17500421, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500420, 17500083, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500420, 17500377, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500444, 17500079, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500444, 17500424, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500445, 17500079, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500445, 17500424, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500456, 17500081, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500456, 17500425, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500457, 17500081, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500457, 17500425, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500663, 17500723, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Warrior'),
+  (14, 17500663, 17500724, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Warrior'),
+  (14, 17500120, 17500342, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500120, 17500138, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500265, 17500333, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500265, 17500334, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500267, 17500338, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500267, 17500337, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500268, 17500340, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500268, 17500339, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500269, 17500342, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500269, 17500341, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500328, 17500340, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500328, 17500339, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500329, 17500340, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500329, 17500339, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500388, 17500338, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500388, 17500337, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500401, 17500417, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500401, 17500418, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500402, 17500417, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500402, 17500418, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500403, 17500417, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500403, 17500418, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500448, 17500340, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500448, 17500339, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500449, 17500340, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500449, 17500339, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500727, 17500823, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500727, 17500822, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
+  (14, 17500413, 17500417, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Druid'),
+  (14, 17500413, 17500418, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Druid'),
   (15, 17501159, 0, 0, 0, 1, 0, 48761, 0, 0, 1, 0, 0, '', 'Agent Skully - Show gossip option only if player has no aura Scarlet Raven Priest Image'),
   (15, 17501155, 0, 0, 1, 9, 0, 12249, 0, 0, 0, 0, 0, '', 'Tur Ragepaw - Show gossip option only if player has taken quest Ursoc, the Bear God'),
   (15, 17501153, 0, 0, 0, 9, 0, 12204, 0, 0, 0, 0, 0, '', ''),
@@ -10269,147 +10269,147 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501075, 0, 0, 0, 9, 0, 11984, 0, 0, 0, 0, 0, '', 'Budd - Show gossip option if player has taken quest 11984'),
   (13, 3, 62709, 0, 1, 31, 0, 3, 33845, 0, 0, 0, 0, '', 'Counterattack! (Argent Tournament) - Target near aspirant mounts'),
   (13, 3, 62709, 0, 0, 31, 0, 3, 33323, 0, 0, 0, 0, '', 'Counterattack! (Argent Tournament) - Target near aspirant mounts'),
-  (14, 17500438, 3975, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500439, 3974, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
-  (14, 17500439, 3975, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
-  (14, 17500254, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500255, 4441, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500255, 4440, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500256, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500256, 4439, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500308, 4433, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500308, 4434, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500309, 4433, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500309, 4434, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500310, 4433, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500310, 4434, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500341, 4441, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500341, 4440, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500342, 4441, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500342, 4440, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500343, 4441, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500343, 4440, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500351, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500351, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500352, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500352, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500353, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500353, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500363, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500363, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500364, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500364, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500365, 4442, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500365, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500378, 4436, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500378, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500379, 4436, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500379, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500389, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500389, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500390, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500390, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500391, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500391, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500432, 4433, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500432, 4434, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500433, 4433, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500433, 4434, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500440, 4436, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500440, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500441, 4436, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500441, 4435, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500451, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500451, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500452, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500452, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500464, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500464, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500552, 9007, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500552, 9186, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500665, 8591, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500665, 8592, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500671, 8591, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500671, 8768, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
-  (14, 17500700, 9007, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
-  (14, 17500700, 9186, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500438, 17500285, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500439, 17500284, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Paladin'),
+  (14, 17500439, 17500285, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Paladin'),
+  (14, 17500254, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500255, 17500318, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500255, 17500317, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500256, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500256, 17500316, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500308, 17500310, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500308, 17500311, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500309, 17500310, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500309, 17500311, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500310, 17500310, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500310, 17500311, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500341, 17500318, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500341, 17500317, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500342, 17500318, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500342, 17500317, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500343, 17500318, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500343, 17500317, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500351, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500351, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500352, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500352, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500353, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500353, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500363, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500363, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500364, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500364, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500365, 17500319, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500365, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500378, 17500313, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500378, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500379, 17500313, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500379, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500389, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500389, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500390, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500390, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500391, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500391, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500432, 17500310, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500432, 17500311, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500433, 17500310, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500433, 17500311, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500440, 17500313, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500440, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500441, 17500313, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500441, 17500312, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500451, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500451, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500452, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500452, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500464, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500464, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500552, 17500782, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500552, 17500814, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500665, 17500727, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500665, 17500728, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500671, 17500727, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500671, 17500735, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
+  (14, 17500700, 17500782, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Priest'),
+  (14, 17500700, 17500814, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Priest'),
   (13, 1, 46066, 0, 0, 31, 0, 3, 25792, 0, 0, 0, 0, '', ''),
   (13, 1, 45119, 0, 0, 31, 0, 5, 187267, 0, 0, 0, 0, '', 'Holiday - Valentine - Romantic Picnic Near Basket Check - Target Romantic Basket'),
   (13, 1, 45103, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Holiday - Valentine - Romantic Picnic Meal Periodic - Target Players'),
   (13, 1, 45114, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Holiday - Valentine - Romantic Picnic Meal Particle - Target Players'),
-  (14, 17501214, 13137, 0, 0, 5, 0, 1104, 7, 0, 0, 0, 0, '', 'Shaman Vekjik - Show different gossip if player is hated, hostile or unfriendly with Frenzyheart Tribe'),
-  (14, 17501211, 13119, 0, 0, 9, 0, 12541, 0, 0, 0, 0, 0, '', 'Alchemist Finklestein - Show different gossip if player has taken quest Troll Patrol: The Alchemist''s Apprentice'),
-  (14, 17501185, 12899, 0, 0, 9, 0, 12372, 0, 0, 0, 0, 0, '', 'Wyrmrest Defender - Show different gossip if player has taken quest Defending Wyrmrest Temple'),
+  (14, 17501214, 17501422, 0, 0, 5, 0, 1104, 7, 0, 0, 0, 0, '', 'Shaman Vekjik - Show different gossip if player is hated, hostile or unfriendly with Frenzyheart Tribe'),
+  (14, 17501211, 17501416, 0, 0, 9, 0, 12541, 0, 0, 0, 0, 0, '', 'Alchemist Finklestein - Show different gossip if player has taken quest Troll Patrol: The Alchemist''s Apprentice'),
+  (14, 17501185, 17501380, 0, 0, 9, 0, 12372, 0, 0, 0, 0, 0, '', 'Wyrmrest Defender - Show different gossip if player has taken quest Defending Wyrmrest Temple'),
   (17, 0, 6509, 0, 0, 31, 1, 3, 29392, 0, 0, 0, 0, '', ''),
-  (14, 17501207, 13059, 0, 0, 1, 0, 50517, 0, 0, 1, 0, 0, '', 'Pirates Day: DeMeza gossip'),
+  (14, 17501207, 17501408, 0, 0, 1, 0, 50517, 0, 0, 1, 0, 0, '', 'Pirates Day: DeMeza gossip'),
   (15, 17501207, 0, 0, 0, 1, 0, 50517, 0, 0, 1, 0, 0, '', 'Pirates Day: DeMeza gossip'),
   (17, 0, 56453, 0, 0, 1, 0, 67544, 0, 0, 1, 0, 0, '', 'Lock and Load - Lock and Load Marker'),
   (15, 17501236, 2, 0, 4, 14, 0, 12536, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest A Rough Ride'),
-  (14, 17502565, 15037, 0, 0, 1, 0, 58493, 0, 0, 1, 0, 0, '', 'Mohawk Grenade - no aura'),
+  (14, 17502569, 17501847, 0, 0, 1, 0, 58493, 0, 0, 1, 0, 0, '', 'Mohawk Grenade - no aura'),
   (15, 17501026, 0, 0, 0, 9, 0, 11464, 0, 0, 0, 0, 0, '', 'Only show first gossip (option 0) if player is on quest Gambling Debt'),
-  (15, 17502539, 0, 0, 0, 2, 0, 19827, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Freethinker''s Armguards'),
-  (15, 17502539, 1, 0, 0, 2, 0, 19826, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Freethinker''s Belt'),
-  (15, 17502539, 2, 0, 0, 2, 0, 19825, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Freethinker''s Breastplate'),
-  (15, 17502539, 3, 0, 0, 2, 0, 19588, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Hero''s Brand'),
-  (15, 17502539, 4, 0, 0, 2, 0, 19579, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Heathen''s Brand'),
-  (15, 17502539, 5, 0, 0, 2, 0, 19585, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Heathen''s Brand'),
-  (15, 17502539, 6, 0, 0, 2, 0, 19586, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Heathen''s Brand'),
-  (15, 17502540, 0, 0, 0, 2, 0, 19824, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Vindicator''s Armguards'),
-  (15, 17502540, 1, 0, 0, 2, 0, 19823, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Vindicator''s Belt'),
-  (15, 17502540, 2, 0, 0, 2, 0, 19822, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Vindicator''s Breastplate'),
-  (15, 17502540, 3, 0, 0, 2, 0, 19577, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Rage of Mugamba'),
-  (15, 17502540, 4, 0, 0, 2, 0, 19574, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Strength of Mugamba'),
-  (15, 17502540, 5, 0, 0, 2, 0, 19575, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Strength of Mugamba'),
-  (15, 17502540, 6, 0, 0, 2, 0, 19576, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Strength of Mugamba'),
-  (15, 17502541, 0, 0, 0, 2, 0, 19842, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item  Zandalar Confessor''s Bindings'),
-  (15, 17502541, 1, 0, 0, 2, 0, 19841, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Confessor''s Mantle'),
-  (15, 17502541, 2, 0, 0, 2, 0, 19843, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Confessor''s Wraps'),
-  (15, 17502541, 3, 0, 0, 2, 0, 19594, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The All-Seeing Eye of Zuldazar'),
-  (15, 17502541, 4, 0, 0, 2, 0, 19591, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The Eye of Zuldazar'),
-  (15, 17502541, 5, 0, 0, 2, 0, 19592, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The Eye of Zuldazar'),
-  (15, 17502541, 6, 0, 0, 2, 0, 19593, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The Eye of Zuldazar'),
-  (15, 17502542, 0, 0, 0, 2, 0, 19849, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Demoniac''s Mantle'),
-  (15, 17502542, 1, 0, 0, 2, 0, 20033, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Demoniac''s Robe'),
-  (15, 17502542, 2, 0, 0, 2, 0, 19848, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Demoniac''s Wraps'),
-  (15, 17502542, 3, 0, 0, 2, 0, 19605, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Unstoppable Taint'),
-  (15, 17502542, 4, 0, 0, 2, 0, 19602, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Taint'),
-  (15, 17502542, 5, 0, 0, 2, 0, 19603, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Taint'),
-  (15, 17502542, 6, 0, 0, 2, 0, 19604, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Taint'),
-  (15, 17502543, 0, 0, 0, 2, 0, 19845, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Illusionist''s Mantle'),
-  (15, 17502543, 1, 0, 0, 2, 0, 20034, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Illusionist''s Robe'),
-  (15, 17502543, 2, 0, 0, 2, 0, 19846, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Illusionist''s Wraps'),
-  (15, 17502543, 3, 0, 0, 2, 0, 19601, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Jewel of Kajaro'),
-  (15, 17502543, 4, 0, 0, 2, 0, 19598, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pebble of Kajaro'),
-  (15, 17502543, 5, 0, 0, 2, 0, 19599, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pebble of Kajaro'),
-  (15, 17502543, 6, 0, 0, 2, 0, 19600, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pebble of Kajaro'),
-  (15, 17502544, 0, 0, 0, 2, 0, 19829, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Augur''s Belt'),
-  (15, 17502544, 1, 0, 0, 2, 0, 19830, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Augur''s Bracers'),
-  (15, 17502544, 2, 0, 0, 2, 0, 19828, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Augur''s Hauberk'),
-  (15, 17502544, 3, 0, 0, 2, 0, 19609, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Unmarred Vision of Voodress'),
-  (15, 17502544, 4, 0, 0, 2, 0, 19606, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Vision of Voodress'),
-  (15, 17502544, 5, 0, 0, 2, 0, 19607, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Vision of Voodress'),
-  (15, 17502544, 6, 0, 0, 2, 0, 19608, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Vision of Voodress'),
-  (15, 17502545, 0, 0, 0, 2, 0, 19839, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Haruspex''s Belt'),
-  (15, 17502545, 1, 0, 0, 2, 0, 19840, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Haruspex''s Bracers'),
-  (15, 17502545, 2, 0, 0, 2, 0, 19838, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Haruspex''s Tunic'),
-  (15, 17502545, 3, 0, 0, 2, 0, 19613, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pristine Enchanted South Seas Kelp'),
-  (15, 17502545, 4, 0, 0, 2, 0, 19610, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
-  (15, 17502545, 5, 0, 0, 2, 0, 19611, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
-  (15, 17502545, 6, 0, 0, 2, 0, 19612, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
-  (15, 17502546, 0, 0, 0, 2, 0, 19836, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Bracers'),
-  (15, 17502546, 1, 0, 0, 2, 0, 19835, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Mantle'),
-  (15, 17502546, 2, 0, 0, 2, 0, 19834, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Tunic'),
-  (15, 17502546, 3, 0, 0, 2, 0, 19617, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Mastery Talisman'),
-  (15, 17502546, 4, 0, 0, 2, 0, 19614, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502546, 5, 0, 0, 2, 0, 19615, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502546, 6, 0, 0, 2, 0, 19616, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502547, 0, 0, 0, 2, 0, 19832, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Belt'),
-  (15, 17502547, 1, 0, 0, 2, 0, 19833, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Bracers'),
-  (15, 17502547, 2, 0, 0, 2, 0, 19831, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Mantle'),
-  (15, 17502547, 3, 0, 0, 2, 0, 19621, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Wrath'),
-  (15, 17502547, 4, 0, 0, 2, 0, 19618, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502547, 5, 0, 0, 2, 0, 19619, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502547, 6, 0, 0, 2, 0, 19620, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502543, 0, 0, 0, 2, 0, 19827, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Freethinker''s Armguards'),
+  (15, 17502543, 1, 0, 0, 2, 0, 19826, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Freethinker''s Belt'),
+  (15, 17502543, 2, 0, 0, 2, 0, 19825, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Freethinker''s Breastplate'),
+  (15, 17502543, 3, 0, 0, 2, 0, 19588, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Hero''s Brand'),
+  (15, 17502543, 4, 0, 0, 2, 0, 19579, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Heathen''s Brand'),
+  (15, 17502543, 5, 0, 0, 2, 0, 19585, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Heathen''s Brand'),
+  (15, 17502543, 6, 0, 0, 2, 0, 19586, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Heathen''s Brand'),
+  (15, 17502544, 0, 0, 0, 2, 0, 19824, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Vindicator''s Armguards'),
+  (15, 17502544, 1, 0, 0, 2, 0, 19823, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Vindicator''s Belt'),
+  (15, 17502544, 2, 0, 0, 2, 0, 19822, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Vindicator''s Breastplate'),
+  (15, 17502544, 3, 0, 0, 2, 0, 19577, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Rage of Mugamba'),
+  (15, 17502544, 4, 0, 0, 2, 0, 19574, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Strength of Mugamba'),
+  (15, 17502544, 5, 0, 0, 2, 0, 19575, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Strength of Mugamba'),
+  (15, 17502544, 6, 0, 0, 2, 0, 19576, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Strength of Mugamba'),
+  (15, 17502545, 0, 0, 0, 2, 0, 19842, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item  Zandalar Confessor''s Bindings'),
+  (15, 17502545, 1, 0, 0, 2, 0, 19841, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Confessor''s Mantle'),
+  (15, 17502545, 2, 0, 0, 2, 0, 19843, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Confessor''s Wraps'),
+  (15, 17502545, 3, 0, 0, 2, 0, 19594, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The All-Seeing Eye of Zuldazar'),
+  (15, 17502545, 4, 0, 0, 2, 0, 19591, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The Eye of Zuldazar'),
+  (15, 17502545, 5, 0, 0, 2, 0, 19592, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The Eye of Zuldazar'),
+  (15, 17502545, 6, 0, 0, 2, 0, 19593, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item The Eye of Zuldazar'),
+  (15, 17502546, 0, 0, 0, 2, 0, 19849, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Demoniac''s Mantle'),
+  (15, 17502546, 1, 0, 0, 2, 0, 20033, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Demoniac''s Robe'),
+  (15, 17502546, 2, 0, 0, 2, 0, 19848, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Demoniac''s Wraps'),
+  (15, 17502546, 3, 0, 0, 2, 0, 19605, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Unstoppable Taint'),
+  (15, 17502546, 4, 0, 0, 2, 0, 19602, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Taint'),
+  (15, 17502546, 5, 0, 0, 2, 0, 19603, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Taint'),
+  (15, 17502546, 6, 0, 0, 2, 0, 19604, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Kezan''s Taint'),
+  (15, 17502547, 0, 0, 0, 2, 0, 19845, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Illusionist''s Mantle'),
+  (15, 17502547, 1, 0, 0, 2, 0, 20034, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Illusionist''s Robe'),
+  (15, 17502547, 2, 0, 0, 2, 0, 19846, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Illusionist''s Wraps'),
+  (15, 17502547, 3, 0, 0, 2, 0, 19601, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Jewel of Kajaro'),
+  (15, 17502547, 4, 0, 0, 2, 0, 19598, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pebble of Kajaro'),
+  (15, 17502547, 5, 0, 0, 2, 0, 19599, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pebble of Kajaro'),
+  (15, 17502547, 6, 0, 0, 2, 0, 19600, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pebble of Kajaro'),
+  (15, 17502548, 0, 0, 0, 2, 0, 19829, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Augur''s Belt'),
+  (15, 17502548, 1, 0, 0, 2, 0, 19830, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Augur''s Bracers'),
+  (15, 17502548, 2, 0, 0, 2, 0, 19828, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Augur''s Hauberk'),
+  (15, 17502548, 3, 0, 0, 2, 0, 19609, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Unmarred Vision of Voodress'),
+  (15, 17502548, 4, 0, 0, 2, 0, 19606, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Vision of Voodress'),
+  (15, 17502548, 5, 0, 0, 2, 0, 19607, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Vision of Voodress'),
+  (15, 17502548, 6, 0, 0, 2, 0, 19608, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Vision of Voodress'),
+  (15, 17502549, 0, 0, 0, 2, 0, 19839, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Haruspex''s Belt'),
+  (15, 17502549, 1, 0, 0, 2, 0, 19840, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Haruspex''s Bracers'),
+  (15, 17502549, 2, 0, 0, 2, 0, 19838, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Haruspex''s Tunic'),
+  (15, 17502549, 3, 0, 0, 2, 0, 19613, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pristine Enchanted South Seas Kelp'),
+  (15, 17502549, 4, 0, 0, 2, 0, 19610, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
+  (15, 17502549, 5, 0, 0, 2, 0, 19611, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
+  (15, 17502549, 6, 0, 0, 2, 0, 19612, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
+  (15, 17502550, 0, 0, 0, 2, 0, 19836, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Bracers'),
+  (15, 17502550, 1, 0, 0, 2, 0, 19835, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Mantle'),
+  (15, 17502550, 2, 0, 0, 2, 0, 19834, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Tunic'),
+  (15, 17502550, 3, 0, 0, 2, 0, 19617, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Mastery Talisman'),
+  (15, 17502550, 4, 0, 0, 2, 0, 19614, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502550, 5, 0, 0, 2, 0, 19615, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502550, 6, 0, 0, 2, 0, 19616, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502551, 0, 0, 0, 2, 0, 19832, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Belt'),
+  (15, 17502551, 1, 0, 0, 2, 0, 19833, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Bracers'),
+  (15, 17502551, 2, 0, 0, 2, 0, 19831, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Mantle'),
+  (15, 17502551, 3, 0, 0, 2, 0, 19621, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Wrath'),
+  (15, 17502551, 4, 0, 0, 2, 0, 19618, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502551, 5, 0, 0, 2, 0, 19619, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502551, 6, 0, 0, 2, 0, 19620, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
   (15, 17500504, 0, 0, 0, 2, 0, 19827, 1, 1, 1, 0, 0, '', 'Only allow main gossip to be visible if player does not have item Zandalar Freethinker''s Armguards'),
   (15, 17500504, 0, 0, 1, 2, 0, 19826, 1, 1, 1, 0, 0, '', 'Only allow main gossip to be visible if player does not have item Zandalar Freethinker''s Belt'),
   (15, 17500504, 0, 0, 2, 2, 0, 19825, 1, 1, 1, 0, 0, '', 'Only allow main gossip to be visible if player does not have item Zandalar Freethinker''s Breastplate'),
@@ -10458,22 +10458,22 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500506, 1, 0, 3, 2, 0, 19613, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Pristine Enchanted South Seas Kelp'),
   (15, 17500506, 1, 0, 4, 2, 0, 19610, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
   (15, 17500506, 1, 0, 5, 2, 0, 19611, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Enchanted South Seas Kelp'),
-  (15, 17502538, 0, 0, 0, 2, 0, 19836, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Bracers'),
-  (15, 17502538, 0, 0, 1, 2, 0, 19835, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Mantle'),
-  (15, 17502538, 0, 0, 2, 2, 0, 19834, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Tunic'),
-  (15, 17502538, 0, 0, 3, 2, 0, 19617, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Mastery Talisman'),
-  (15, 17502538, 0, 0, 4, 2, 0, 19614, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502538, 0, 0, 5, 2, 0, 19615, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502538, 0, 0, 6, 2, 0, 19616, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502538, 1, 0, 0, 2, 0, 19832, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Belt'),
-  (15, 17502538, 1, 0, 1, 2, 0, 19833, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Bracers'),
-  (15, 17502538, 1, 0, 2, 2, 0, 19831, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Mantle'),
-  (15, 17502538, 1, 0, 3, 2, 0, 19621, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Wrath'),
-  (15, 17502538, 1, 0, 4, 2, 0, 19618, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502538, 1, 0, 5, 2, 0, 19619, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502538, 1, 0, 6, 2, 0, 19620, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502552, 0, 0, 0, 2, 0, 20949, 1, 1, 1, 0, 0, '', 'Spirit of Azuregos - show gossip option if player does not have item Magical Ledger'),
-  (15, 17502565, 0, 0, 0, 2, 0, 43489, 1, 1, 1, 0, 0, '', 'Mohawk Grenade - no item'),
+  (15, 17502542, 0, 0, 0, 2, 0, 19836, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Bracers'),
+  (15, 17502542, 0, 0, 1, 2, 0, 19835, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Mantle'),
+  (15, 17502542, 0, 0, 2, 2, 0, 19834, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Tunic'),
+  (15, 17502542, 0, 0, 3, 2, 0, 19617, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Mastery Talisman'),
+  (15, 17502542, 0, 0, 4, 2, 0, 19614, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502542, 0, 0, 5, 2, 0, 19615, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502542, 0, 0, 6, 2, 0, 19616, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502542, 1, 0, 0, 2, 0, 19832, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Belt'),
+  (15, 17502542, 1, 0, 1, 2, 0, 19833, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Bracers'),
+  (15, 17502542, 1, 0, 2, 2, 0, 19831, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Mantle'),
+  (15, 17502542, 1, 0, 3, 2, 0, 19621, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Wrath'),
+  (15, 17502542, 1, 0, 4, 2, 0, 19618, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502542, 1, 0, 5, 2, 0, 19619, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502542, 1, 0, 6, 2, 0, 19620, 1, 1, 1, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502556, 0, 0, 0, 2, 0, 20949, 1, 1, 1, 0, 0, '', 'Spirit of Azuregos - show gossip option if player does not have item Magical Ledger'),
+  (15, 17502569, 0, 0, 0, 2, 0, 43489, 1, 1, 1, 0, 0, '', 'Mohawk Grenade - no item'),
   (15, 17500712, 0, 0, 0, 2, 0, 24226, 1, 1, 1, 0, 0, '', 'Show gossip option if player does not have item 24226'),
   (13, 1, 45853, 0, 2, 31, 0, 3, 25666, 0, 0, 0, 0, '', ''),
   (13, 1, 51910, 0, 0, 31, 0, 3, 28521, 0, 0, 0, 0, '', 'Spell Kickin'' Nass: Quest Completion only targets Nass'),
@@ -10483,16 +10483,16 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501160, 0, 0, 1, 9, 0, 12247, 0, 0, 0, 0, 0, '', 'Orsonn - Show gossip option only if player has taken quest 12247'),
   (15, 17501161, 0, 0, 0, 9, 0, 12231, 0, 0, 0, 0, 0, '', 'Orsonn - Show gossip option only if player has taken quest 12231'),
   (15, 17501161, 0, 0, 1, 9, 0, 12247, 0, 0, 0, 0, 0, '', 'Orsonn - Show gossip option only if player has taken quest 12247'),
-  (14, 17501068, 13481, 0, 0, 8, 0, 11599, 0, 0, 0, 0, 0, '', 'Only show gossip text if player has completed quest 11599'),
-  (14, 17501184, 12882, 0, 0, 8, 0, 12311, 0, 0, 0, 0, 0, '', 'Show gossip text if player completed quest The Noble''s Crypt'),
-  (14, 17501043, 12363, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Winterfin Gatherer - Show different gossip if player has rewarded quest 11571'),
-  (14, 17501042, 12361, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Lurgglbr - Show different gossip if player has rewarded quest 11571'),
-  (14, 17501041, 12354, 0, 0, 14, 0, 11571, 0, 0, 0, 0, 0, '', 'Mrmrglmr - Show different gossip if player has not rewarded quest 11571'),
-  (14, 17501040, 12350, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Brglmurgl - Show different gossip if player has rewarded quest 11571'),
-  (14, 17501025, 12168, 0, 0, 9, 0, 11460, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501039, 12344, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Ahlurglgr - Show different gossip if player has rewarded quest 11571'),
-  (14, 17501021, 11966, 0, 0, 31, 1, 3, 19178, 0, 0, 0, 0, '', ''),
-  (14, 17501024, 12185, 0, 0, 8, 0, 11460, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501068, 17501475, 0, 0, 8, 0, 11599, 0, 0, 0, 0, 0, '', 'Only show gossip text if player has completed quest 11599'),
+  (14, 17501184, 17501378, 0, 0, 8, 0, 12311, 0, 0, 0, 0, 0, '', 'Show gossip text if player completed quest The Noble''s Crypt'),
+  (14, 17501043, 17501289, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Winterfin Gatherer - Show different gossip if player has rewarded quest 11571'),
+  (14, 17501042, 17501287, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Lurgglbr - Show different gossip if player has rewarded quest 11571'),
+  (14, 17501041, 17501285, 0, 0, 14, 0, 11571, 0, 0, 0, 0, 0, '', 'Mrmrglmr - Show different gossip if player has not rewarded quest 11571'),
+  (14, 17501040, 17501283, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Brglmurgl - Show different gossip if player has rewarded quest 11571'),
+  (14, 17501025, 17501267, 0, 0, 9, 0, 11460, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501039, 17501281, 0, 0, 8, 0, 11571, 0, 0, 0, 0, 0, '', 'Ahlurglgr - Show different gossip if player has rewarded quest 11571'),
+  (14, 17501021, 17501258, 0, 0, 31, 1, 3, 19178, 0, 0, 0, 0, '', ''),
+  (14, 17501024, 17501272, 0, 0, 8, 0, 11460, 0, 0, 0, 0, 0, '', ''),
   (15, 17501236, 0, 0, 0, 14, 0, 12533, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest The Wasp Hunters Apprentice'),
   (15, 17501236, 0, 0, 0, 14, 0, 12534, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest The Underground Menace '),
   (15, 17501236, 0, 0, 0, 9, 0, 12529, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has Taken Quest The Ape Hunters Slave'),
@@ -10699,124 +10699,124 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 23301, 0, 3, 36, 1, 0, 0, 0, 1, 0, 0, '', ''),
   (17, 0, 57908, 0, 0, 36, 1, 0, 0, 0, 1, 0, 0, '', ''),
   (15, 17500045, 0, 0, 0, 9, 0, 2278, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 2278 but not complete'),
-  (14, 17500003, 581, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500003, 4796, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500008, 638, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500008, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500016, 878, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500016, 4799, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500028, 4795, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500028, 4797, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500029, 908, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500029, 4798, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500038, 934, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500038, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500270, 4838, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500270, 4839, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500323, 4835, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500323, 4837, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500333, 638, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500333, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500334, 638, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500334, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500360, 581, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500360, 4796, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500361, 581, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500361, 4796, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500362, 581, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500362, 4796, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500381, 5695, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500381, 4833, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500382, 4834, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500382, 4833, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500392, 4795, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500392, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500393, 4795, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500393, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500394, 4795, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500394, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500425, 6165, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500425, 6164, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500426, 4835, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500426, 4837, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500437, 4835, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500437, 4833, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500450, 4795, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500450, 4793, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500477, 4835, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500477, 4837, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500553, 9188, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
-  (14, 17500553, 9187, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
-  (14, 17500276, 4863, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500276, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500277, 4316, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500277, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500278, 4866, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500278, 5003, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500279, 4867, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500279, 4998, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500280, 4868, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500280, 4998, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500281, 4888, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500281, 4888, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500282, 4889, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500282, 4996, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500291, 5001, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500291, 5002, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500314, 4893, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500314, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500315, 4893, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500315, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500316, 4893, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500316, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500327, 4987, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500327, 5004, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500344, 4997, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500344, 4998, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500369, 4999, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500369, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500370, 4890, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500370, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500371, 4999, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500371, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500414, 4997, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500414, 4998, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500415, 4987, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500415, 5004, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500424, 5001, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500424, 5002, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500436, 4999, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500436, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500453, 6160, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500453, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500455, 4863, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500455, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500554, 9190, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500554, 9189, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500662, 8585, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500662, 8586, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500675, 8804, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
-  (14, 17500675, 8823, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
-  (14, 17500732, 9284, 0, 0, 8, 0, 9856, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9856'),
-  (14, 17500734, 9286, 0, 0, 8, 0, 9859, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9859'),
-  (14, 17500736, 9369, 0, 0, 8, 0, 10107, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10107'),
-  (14, 17500736, 9369, 0, 1, 8, 0, 10108, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10108'),
-  (14, 17500918, 10655, 0, 0, 8, 0, 10870, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10870'),
-  (14, 17500918, 10854, 0, 0, 8, 0, 11012, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 11012'),
+  (14, 17500003, 17500013, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500003, 17500347, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500008, 17500016, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500008, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500016, 17500025, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500016, 17500350, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500028, 17500346, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500028, 17500348, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500029, 17500037, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500029, 17500349, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500038, 17500046, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500038, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500270, 17500355, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500270, 17500356, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500323, 17500353, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500323, 17500354, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500333, 17500016, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500333, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500334, 17500016, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500334, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500360, 17500013, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500360, 17500347, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500361, 17500013, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500361, 17500347, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500362, 17500013, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500362, 17500347, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500381, 17500414, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500381, 17500351, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500382, 17500352, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500382, 17500351, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500392, 17500346, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500392, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500393, 17500346, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500393, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500394, 17500346, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500394, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500425, 17500469, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500425, 17500468, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500426, 17500353, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500426, 17500354, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500437, 17500353, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500437, 17500351, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500450, 17500346, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500450, 17500344, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500477, 17500353, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500477, 17500354, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500553, 17500816, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Rogue'),
+  (14, 17500553, 17500815, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Rogue'),
+  (14, 17500276, 17500360, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500276, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500277, 17500309, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500277, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500278, 17500361, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500278, 17500394, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500279, 17500362, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500279, 17500389, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500280, 17500363, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500280, 17500389, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500281, 17500365, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500281, 17500365, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500282, 17500366, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500282, 17500387, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500291, 17500392, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500291, 17500393, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500314, 17500368, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500314, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500315, 17500368, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500315, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500316, 17500368, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500316, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500327, 17500380, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500327, 17500395, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500344, 17500388, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500344, 17500389, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500369, 17500390, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500369, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500370, 17500367, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500370, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500371, 17500390, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500371, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500414, 17500388, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500414, 17500389, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500415, 17500380, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500415, 17500395, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500424, 17500392, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500424, 17500393, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500436, 17500390, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500436, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500453, 17500467, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500453, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500455, 17500360, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500455, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500554, 17500818, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500554, 17500817, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500662, 17500721, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500662, 17500722, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500675, 17500743, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a Hunter'),
+  (14, 17500675, 17500745, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a Hunter'),
+  (14, 17500732, 17500835, 0, 0, 8, 0, 9856, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9856'),
+  (14, 17500734, 17500836, 0, 0, 8, 0, 9859, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9859'),
+  (14, 17500736, 17500850, 0, 0, 8, 0, 10107, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10107'),
+  (14, 17500736, 17500850, 0, 1, 8, 0, 10108, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10108'),
+  (14, 17500918, 17501072, 0, 0, 8, 0, 10870, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10870'),
+  (14, 17500918, 17501096, 0, 0, 8, 0, 11012, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 11012'),
   (15, 17500736, 0, 0, 0, 9, 0, 10107, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 10107 but not complete'),
   (15, 17500736, 0, 0, 1, 9, 0, 10108, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 10108 but not complete'),
-  (14, 17500747, 9444, 0, 0, 8, 0, 10005, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10005'),
-  (14, 17500755, 9427, 0, 0, 8, 0, 9991, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500747, 17500872, 0, 0, 8, 0, 10005, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10005'),
+  (14, 17500755, 17500865, 0, 0, 8, 0, 9991, 0, 0, 0, 0, 0, '', ''),
   (15, 17500755, 2, 0, 0, 9, 0, 9991, 0, 0, 0, 0, 0, '', ''),
   (15, 17500755, 1, 0, 0, 9, 0, 10646, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500086, 1391, 0, 0, 8, 0, 2784, 0, 0, 0, 0, 0, '', 'Show gossip text if player has quest 2801 or 2784 completed'),
-  (14, 17500086, 1391, 0, 1, 8, 0, 2801, 0, 0, 0, 0, 0, '', 'Show gossip text if player has quest 2801 or 2784 completed'),
+  (14, 17500086, 17500105, 0, 0, 8, 0, 2784, 0, 0, 0, 0, 0, '', 'Show gossip text if player has quest 2801 or 2784 completed'),
+  (14, 17500086, 17500105, 0, 1, 8, 0, 2801, 0, 0, 0, 0, 0, '', 'Show gossip text if player has quest 2801 or 2784 completed'),
   (15, 17500086, 0, 0, 0, 9, 0, 2784, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 2784 but not complete'),
   (15, 17500086, 1, 0, 0, 9, 0, 2801, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 2801 but not complete'),
   (15, 17500086, 2, 0, 0, 9, 0, 2702, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 2702 but not complete'),
-  (14, 17500907, 10291, 0, 0, 15, 0, 128, 0, 0, 1, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17500907, 10292, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17502258, 12549, 0, 0, 15, 0, 256, 0, 0, 1, 0, 0, '', 'Show gossip text if player is not a Warlock'),
+  (14, 17500907, 17501015, 0, 0, 15, 0, 128, 0, 0, 1, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17500907, 17501016, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17502262, 17501319, 0, 0, 15, 0, 256, 0, 0, 1, 0, 0, '', 'Show gossip text if player is not a Warlock'),
   (13, 1, 71618, 0, 0, 31, 0, 3, 37562, 0, 0, 0, 0, '', 'Putricide - Tear Gas on Gas Cloud'),
   (13, 4, 71615, 0, 0, 31, 0, 3, 37690, 0, 0, 0, 0, '', 'Putricide - Tear Gas on Slime Puddle'),
   (13, 1, 50515, 0, 0, 33, 0, 1, 3, 0, 0, 0, 0, '', ''),
@@ -10862,8 +10862,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 4, 39246, 0, 0, 36, 0, 0, 0, 0, 1, 0, 0, '', ''),
   (15, 17500485, 0, 0, 0, 8, 0, 7848, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 7848 completed'),
   (15, 17500103, 0, 0, 0, 9, 0, 3377, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 3377 but not complete'),
-  (14, 17500747, 9444, 0, 1, 8, 0, 10006, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10006'),
-  (14, 17500749, 9425, 0, 0, 8, 0, 9978, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9978'),
+  (14, 17500747, 17500872, 0, 1, 8, 0, 10006, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 10006'),
+  (14, 17500749, 17500864, 0, 0, 8, 0, 9978, 0, 0, 0, 0, 0, '', 'Show different gossip if player has rewarded quest 9978'),
   (15, 17500749, 0, 0, 0, 9, 0, 9978, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 9978 but not complete'),
   (15, 17500746, 0, 0, 0, 8, 0, 10006, 0, 0, 0, 0, 0, '', 'Show gossip option if player has rewarded quest 10006'),
   (15, 17500746, 0, 0, 1, 8, 0, 10005, 0, 0, 0, 0, 0, '', 'Show gossip option if player has rewarded quest 10005'),
@@ -10937,88 +10937,88 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 70130, 0, 2, 31, 0, 3, 37498, 0, 0, 0, 0, '', 'Spell 70130 targets entry 37498'),
   (17, 0, 74763, 0, 0, 31, 1, 39974, 0, 0, 0, 0, 0, '', ''),
   (15, 17501982, 0, 0, 0, 9, 0, 26827, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500882, 10569, 0, 0, 8, 0, 10557, 0, 0, 0, 0, 0, '', 'Tally Zapnabber - Show different gossip if player has completed quest 10557'),
-  (14, 17500883, 10537, 0, 0, 1, 0, 37108, 0, 0, 0, 0, 0, '', 'Rally Zapnabber - Show different gossip if player is affected by aura 37108'),
-  (14, 17500938, 10860, 0, 0, 8, 0, 11000, 0, 0, 0, 0, 0, '', 'Mog''dorg the Wizened - Show different gossip if player has rewarded quest 11000'),
-  (14, 17500939, 10992, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Sky Sergeant Vanderlip - Show different gossip if player is honored with Sha''tari Skyguards'),
-  (14, 17500939, 10994, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Sky Sergeant Vanderlip - Show different gossip if player is revered with Sha''tari Skyguards'),
-  (14, 17500939, 10995, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Sky Sergeant Vanderlip - Show different gossip if player is exalted with Sha''tari Skyguards'),
-  (14, 17500943, 10878, 0, 0, 8, 0, 11000, 0, 0, 0, 0, 0, '', 'Chort - Show different gossip if player has rewarded quest 11000'),
-  (14, 17500944, 11057, 0, 0, 2, 0, 32620, 1, 0, 0, 0, 0, '', 'Skull Pile - Show different gossip if player has item 32620'),
-  (14, 17500946, 10938, 0, 0, 8, 0, 11065, 0, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player has rewarded quest 11065'),
-  (14, 17500946, 10938, 0, 0, 8, 0, 11010, 0, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player has rewarded quest 11010'),
-  (14, 17500946, 10988, 0, 0, 8, 0, 11062, 0, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player has rewarded quest 11062'),
-  (14, 17500946, 10989, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player is honored with Sha''tari Skyguards'),
-  (14, 17500946, 10990, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player is revered with Sha''tari Skyguards'),
-  (14, 17500946, 10991, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player is exalted with Sha''tari Skyguards'),
-  (14, 17500947, 10997, 0, 0, 8, 0, 11065, 0, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player has rewarded quest 11065'),
-  (14, 17500947, 11001, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player is honored with Sha''tari Skyguards'),
-  (14, 17500947, 11002, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player is revered with Sha''tari Skyguards'),
-  (14, 17500947, 11004, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player is exalted with Sha''tari Skyguards'),
-  (14, 17500948, 10951, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Fel Crystal Prism - Show different gossip if player does not have 35 of item 32569'),
-  (14, 17500949, 10922, 0, 0, 2, 0, 32569, 10, 0, 1, 0, 0, '', 'Fel Crystalforge - Show different gossip if player has 10 of item 32569'),
-  (14, 17500954, 10913, 0, 0, 2, 0, 32569, 10, 0, 0, 0, 0, '', 'Bash''ir Crystalforge - Show different gossip if player has 10 of item 32569'),
-  (14, 17500955, 10917, 0, 0, 8, 0, 11030, 0, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player has rewarded quest 11030'),
-  (14, 17500955, 10918, 0, 0, 8, 0, 11061, 0, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player has rewarded quest 11061'),
-  (14, 17500955, 11013, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500955, 11015, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500955, 11018, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500956, 10920, 0, 0, 8, 0, 11026, 0, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player has rewarded quest 11026'),
-  (14, 17500956, 11027, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500956, 11028, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500957, 10923, 0, 0, 5, 0, 1038, 56, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player is neutral, friendly or honored with Ogri''la'),
-  (14, 17500957, 10924, 0, 0, 8, 0, 11026, 0, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player has rewarded quest 11026'),
-  (14, 17500957, 10925, 0, 0, 8, 0, 11060, 0, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player has rewarded quest 11060'),
-  (14, 17500957, 11019, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500957, 11020, 0, 0, 8, 0, 11079, 0, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player has rewarded quest 11079'),
-  (14, 17500957, 11021, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500958, 10926, 0, 0, 5, 0, 1038, 24, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is neutral or friendly with Ogri''la'),
-  (14, 17500958, 10927, 0, 0, 8, 0, 11025, 0, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player has rewarded quest 11025'),
-  (14, 17500958, 11007, 0, 0, 8, 0, 11058, 0, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player has rewarded quest 11058'),
-  (14, 17500958, 11009, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500958, 11010, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500958, 11011, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500960, 10932, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
-  (14, 17500962, 10932, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
-  (14, 17500963, 10932, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
-  (14, 17500964, 10932, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
-  (14, 17500979, 10965, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Merchant - Show different gossip if player is friendly with Ogri''la'),
-  (14, 17500979, 10968, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Merchant - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500979, 10969, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Merchant - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500980, 10972, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500980, 10973, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500980, 10974, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500980, 10975, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is friendly with Ogri''la'),
-  (14, 17500980, 10976, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is neutral with Ogri''la'),
-  (14, 17500981, 10978, 0, 0, 5, 0, 1031, 224, 0, 0, 0, 0, '', 'Skyguard Handler Irena - Show different gossip if player is honored, revered or exalted with Sha''tari Skyguards'),
-  (14, 17500982, 10979, 0, 0, 5, 0, 1031, 224, 0, 0, 0, 0, '', 'Skyguard Handler Deesak - Show different gossip if player is honored, revered or exalted with Sha''tari Skyguards'),
-  (14, 17500983, 10983, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500983, 10984, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500983, 10985, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500983, 10986, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is friendly with Ogri''la'),
-  (14, 17500983, 10987, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is neutral with Ogri''la'),
-  (14, 17500984, 10993, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500984, 10996, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500984, 10998, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500984, 10999, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is friendly with Ogri''la'),
-  (14, 17500984, 11000, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is neutral with Ogri''la'),
-  (14, 17500985, 11008, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500985, 11012, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500985, 11014, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500985, 11016, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is friendly with Ogri''la'),
-  (14, 17500985, 11017, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is neutral with Ogri''la'),
-  (14, 17500986, 11022, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500986, 11023, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500986, 11024, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500986, 11025, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is friendly with Ogri''la'),
-  (14, 17500986, 11026, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is neutral with Ogri''la'),
-  (14, 17500987, 11036, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Jho''nass - Show different gossip if player is honored with Ogri''la'),
-  (14, 17500987, 11037, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Jho''nass - Show different gossip if player is revered with Ogri''la'),
-  (14, 17500987, 11038, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Jho''nass - Show different gossip if player is exalted with Ogri''la'),
-  (14, 17500988, 11063, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Skyguard Pyrotechnician - Show different gossip if player is honored with Sha''tari Skyguards'),
-  (14, 17500988, 11061, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Skyguard Pyrotechnician - Show different gossip if player is revered with Sha''tari Skyguards'),
-  (14, 17500988, 11060, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Skyguard Pyrotechnician - Show different gossip if player is exalted with Sha''tari Skyguards'),
-  (14, 17500992, 11095, 0, 0, 5, 0, 1038, 224, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player is honored, revered or exalted with Ogri''la'),
+  (14, 17500882, 17501059, 0, 0, 8, 0, 10557, 0, 0, 0, 0, 0, '', 'Tally Zapnabber - Show different gossip if player has completed quest 10557'),
+  (14, 17500883, 17501045, 0, 0, 1, 0, 37108, 0, 0, 0, 0, 0, '', 'Rally Zapnabber - Show different gossip if player is affected by aura 37108'),
+  (14, 17500938, 17501097, 0, 0, 8, 0, 11000, 0, 0, 0, 0, 0, '', 'Mog''dorg the Wizened - Show different gossip if player has rewarded quest 11000'),
+  (14, 17500939, 17501163, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Sky Sergeant Vanderlip - Show different gossip if player is honored with Sha''tari Skyguards'),
+  (14, 17500939, 17501165, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Sky Sergeant Vanderlip - Show different gossip if player is revered with Sha''tari Skyguards'),
+  (14, 17500939, 17501166, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Sky Sergeant Vanderlip - Show different gossip if player is exalted with Sha''tari Skyguards'),
+  (14, 17500943, 17501099, 0, 0, 8, 0, 11000, 0, 0, 0, 0, 0, '', 'Chort - Show different gossip if player has rewarded quest 11000'),
+  (14, 17500944, 17501202, 0, 0, 2, 0, 32620, 1, 0, 0, 0, 0, '', 'Skull Pile - Show different gossip if player has item 32620'),
+  (14, 17500946, 17501127, 0, 0, 8, 0, 11065, 0, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player has rewarded quest 11065'),
+  (14, 17500946, 17501127, 0, 0, 8, 0, 11010, 0, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player has rewarded quest 11010'),
+  (14, 17500946, 17501159, 0, 0, 8, 0, 11062, 0, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player has rewarded quest 11062'),
+  (14, 17500946, 17501160, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player is honored with Sha''tari Skyguards'),
+  (14, 17500946, 17501161, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player is revered with Sha''tari Skyguards'),
+  (14, 17500946, 17501162, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Sky Commander Keller - Show different gossip if player is exalted with Sha''tari Skyguards'),
+  (14, 17500947, 17501168, 0, 0, 8, 0, 11065, 0, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player has rewarded quest 11065'),
+  (14, 17500947, 17501172, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player is honored with Sha''tari Skyguards'),
+  (14, 17500947, 17501173, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player is revered with Sha''tari Skyguards'),
+  (14, 17500947, 17501174, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Skyguard Khatie - Show different gossip if player is exalted with Sha''tari Skyguards'),
+  (14, 17500948, 17501137, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Fel Crystal Prism - Show different gossip if player does not have 35 of item 32569'),
+  (14, 17500949, 17501117, 0, 0, 2, 0, 32569, 10, 0, 1, 0, 0, '', 'Fel Crystalforge - Show different gossip if player has 10 of item 32569'),
+  (14, 17500954, 17501108, 0, 0, 2, 0, 32569, 10, 0, 0, 0, 0, '', 'Bash''ir Crystalforge - Show different gossip if player has 10 of item 32569'),
+  (14, 17500955, 17501112, 0, 0, 8, 0, 11030, 0, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player has rewarded quest 11030'),
+  (14, 17500955, 17501113, 0, 0, 8, 0, 11061, 0, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player has rewarded quest 11061'),
+  (14, 17500955, 17501181, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500955, 17501183, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500955, 17501186, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Torkus - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500956, 17501115, 0, 0, 8, 0, 11026, 0, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player has rewarded quest 11026'),
+  (14, 17500956, 17501195, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500956, 17501196, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500957, 17501118, 0, 0, 5, 0, 1038, 56, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player is neutral, friendly or honored with Ogri''la'),
+  (14, 17500957, 17501119, 0, 0, 8, 0, 11026, 0, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player has rewarded quest 11026'),
+  (14, 17500957, 17501120, 0, 0, 8, 0, 11060, 0, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player has rewarded quest 11060'),
+  (14, 17500957, 17501187, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500957, 17501188, 0, 0, 8, 0, 11079, 0, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player has rewarded quest 11079'),
+  (14, 17500957, 17501189, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Gahk - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500958, 17501121, 0, 0, 5, 0, 1038, 24, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is neutral or friendly with Ogri''la'),
+  (14, 17500958, 17501122, 0, 0, 8, 0, 11025, 0, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player has rewarded quest 11025'),
+  (14, 17500958, 17501175, 0, 0, 8, 0, 11058, 0, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player has rewarded quest 11058'),
+  (14, 17500958, 17501177, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500958, 17501178, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500958, 17501179, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Chu''a''lor - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500960, 17501125, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
+  (14, 17500962, 17501125, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
+  (14, 17500963, 17501125, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
+  (14, 17500964, 17501125, 0, 0, 2, 0, 32569, 35, 0, 1, 0, 0, '', 'Show different gossip if player has 35 of item 32569'),
+  (14, 17500979, 17501140, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Merchant - Show different gossip if player is friendly with Ogri''la'),
+  (14, 17500979, 17501143, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Merchant - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500979, 17501144, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Merchant - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500980, 17501145, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500980, 17501146, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500980, 17501147, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500980, 17501148, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is friendly with Ogri''la'),
+  (14, 17500980, 17501149, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Food Vendor - Show different gossip if player is neutral with Ogri''la'),
+  (14, 17500981, 17501151, 0, 0, 5, 0, 1031, 224, 0, 0, 0, 0, '', 'Skyguard Handler Irena - Show different gossip if player is honored, revered or exalted with Sha''tari Skyguards'),
+  (14, 17500982, 17501152, 0, 0, 5, 0, 1031, 224, 0, 0, 0, 0, '', 'Skyguard Handler Deesak - Show different gossip if player is honored, revered or exalted with Sha''tari Skyguards'),
+  (14, 17500983, 17501154, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500983, 17501155, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500983, 17501156, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500983, 17501157, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is friendly with Ogri''la'),
+  (14, 17500983, 17501158, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Ogri''la Keg King - Show different gossip if player is neutral with Ogri''la'),
+  (14, 17500984, 17501164, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500984, 17501167, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500984, 17501169, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500984, 17501170, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is friendly with Ogri''la'),
+  (14, 17500984, 17501171, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Ogri''la Trader - Show different gossip if player is neutral with Ogri''la'),
+  (14, 17500985, 17501176, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500985, 17501180, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500985, 17501182, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500985, 17501184, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is friendly with Ogri''la'),
+  (14, 17500985, 17501185, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Ogri''la Steelshaper - Show different gossip if player is neutral with Ogri''la'),
+  (14, 17500986, 17501190, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500986, 17501191, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500986, 17501192, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500986, 17501193, 0, 0, 5, 0, 1038, 16, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is friendly with Ogri''la'),
+  (14, 17500986, 17501194, 0, 0, 5, 0, 1038, 8, 0, 0, 0, 0, '', 'Mingo - Show different gossip if player is neutral with Ogri''la'),
+  (14, 17500987, 17501199, 0, 0, 5, 0, 1038, 32, 0, 0, 0, 0, '', 'Jho''nass - Show different gossip if player is honored with Ogri''la'),
+  (14, 17500987, 17501200, 0, 0, 5, 0, 1038, 64, 0, 0, 0, 0, '', 'Jho''nass - Show different gossip if player is revered with Ogri''la'),
+  (14, 17500987, 17501201, 0, 0, 5, 0, 1038, 128, 0, 0, 0, 0, '', 'Jho''nass - Show different gossip if player is exalted with Ogri''la'),
+  (14, 17500988, 17501207, 0, 0, 5, 0, 1031, 32, 0, 0, 0, 0, '', 'Skyguard Pyrotechnician - Show different gossip if player is honored with Sha''tari Skyguards'),
+  (14, 17500988, 17501206, 0, 0, 5, 0, 1031, 64, 0, 0, 0, 0, '', 'Skyguard Pyrotechnician - Show different gossip if player is revered with Sha''tari Skyguards'),
+  (14, 17500988, 17501205, 0, 0, 5, 0, 1031, 128, 0, 0, 0, 0, '', 'Skyguard Pyrotechnician - Show different gossip if player is exalted with Sha''tari Skyguards'),
+  (14, 17500992, 17501214, 0, 0, 5, 0, 1038, 224, 0, 0, 0, 0, '', 'Kronk - Show different gossip if player is honored, revered or exalted with Ogri''la'),
   (15, 17500883, 0, 0, 0, 9, 0, 10557, 0, 0, 0, 0, 0, '', 'Rally Zapnabber - Show gossip option only if player has taken quest 10557'),
   (15, 17500883, 1, 0, 0, 9, 0, 10710, 0, 0, 0, 0, 0, '', 'Rally Zapnabber - Show gossip option only if player has taken quest 10710'),
   (15, 17500883, 2, 0, 0, 9, 0, 10711, 0, 0, 0, 0, 0, '', 'Rally Zapnabber - Show gossip option only if player has taken quest 10711'),
@@ -11058,13 +11058,13 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 42339, 0, 0, 31, 0, 3, 23537, 0, 0, 0, 0, '', 'Water bucket can only target horseman fire'),
   (15, 17501236, 2, 0, 2, 8, 0, 12533, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has Rewarded Quest The Wasp Hunters Apprentice'),
   (13, 1, 45602, 0, 0, 31, 0, 3, 25460, 0, 0, 0, 0, '', 'Ride Carpet - Target Amazing Flying Carpet'),
-  (14, 17500213, 3377, 0, 0, 8, 0, 1750098, 0, 0, 0, 0, 0, '', 'Only show gossip text 3377 if player has completed quest 975'),
+  (14, 17500213, 17500238, 0, 0, 8, 0, 1750098, 0, 0, 0, 0, 0, '', 'Only show gossip text 3377 if player has completed quest 975'),
   (15, 17500213, 2, 0, 0, 8, 0, 1750098, 0, 0, 0, 0, 0, '', 'Only show gossip option if player has completed quest 975'),
   (15, 17500213, 2, 0, 0, 2, 0, 12384, 1, 1, 1, 0, 0, '', 'Only show gossip option if player Does not have item 12384'),
   (15, 17500226, 0, 0, 0, 9, 0, 5126, 0, 0, 0, 0, 0, '', 'Only show gossip option if player has quest 5126'),
   (15, 17501165, 1, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Engineer Burke: Show Gossip only if on quest "No Mercy for the Captured" '),
-  (14, 17501021, 11957, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11957, 0, 0, 31, 1, 3, 19171, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501249, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501249, 0, 0, 31, 1, 3, 19171, 0, 0, 0, 0, '', ''),
   (13, 1, 50383, 0, 0, 31, 0, 3, 28008, 0, 0, 0, 0, '0', 'Awaken Ancients - Galakrond Spell Dummy'),
   (15, 17501165, 0, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Engineer Burke: Show Gossip only if on quest "No Mercy for the Captured" '),
   (15, 17501164, 3, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Senior Scivener Barriga: Show Gossip only if on quest "No Mercy for the Captured" '),
@@ -11074,25 +11074,25 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501163, 3, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Deathguard Schneider: Show Gossip only if on quest "No Mercy for the Captured" '),
   (15, 17501163, 2, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Deathguard Schneider: Show Gossip only if on quest "No Mercy for the Captured" '),
   (15, 17501163, 1, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Deathguard Schneider: Show Gossip only if on quest "No Mercy for the Captured" '),
-  (14, 17501211, 13098, 0, 0, 9, 0, 12587, 0, 0, 0, 0, 0, '', 'Alchemist Finklestein - Show different gossip if player has taken quest Troll Patrol'),
+  (14, 17501211, 17501415, 0, 0, 9, 0, 12587, 0, 0, 0, 0, 0, '', 'Alchemist Finklestein - Show different gossip if player has taken quest Troll Patrol'),
   (15, 17500675, 3, 0, 0, 9, 0, 9454, 0, 0, 0, 0, 0, '', 'Acteon - Show gossip option if player has quest 9454'),
   (15, 17500675, 4, 0, 0, 9, 0, 10324, 0, 0, 0, 0, 0, '', 'Acteon - Show gossip option if player has quest 10324'),
-  (14, 17501021, 11966, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11965, 0, 0, 31, 1, 3, 19177, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501258, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501257, 0, 0, 31, 1, 3, 19177, 0, 0, 0, 0, '', ''),
   (15, 17500120, 3, 0, 0, 8, 0, 3781, 0, 0, 0, 0, 0, '', 'Mathrengyl Bearwalker - Show gossip option if player has rewarded quest 3781'),
   (17, 0, 19938, 0, 0, 1, 1, 17743, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 30877, 0, 0, 31, 1, 3, 17326, 0, 0, 0, 0, '', 'Tag Murloc'),
-  (14, 17501021, 11959, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11959, 0, 0, 31, 1, 3, 19172, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11961, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11961, 0, 0, 31, 1, 3, 18927, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11958, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11958, 0, 0, 31, 1, 3, 19148, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501251, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501251, 0, 0, 31, 1, 3, 19172, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501253, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501253, 0, 0, 31, 1, 3, 18927, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501250, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501250, 0, 0, 31, 1, 3, 19148, 0, 0, 0, 0, '', ''),
   (15, 17501165, 3, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Engineer Burke: Show Gossip only if on quest "No Mercy for the Captured" '),
   (15, 17501165, 2, 0, 0, 9, 0, 12245, 0, 0, 0, 0, 0, '', 'Engineer Burke: Show Gossip only if on quest "No Mercy for the Captured" '),
   (13, 1, 42219, 0, 0, 31, 0, 3, 23602, 0, 0, 0, 0, '', 'Spell Discovered (Sub) only targets Deserter Agitator'),
   (15, 17500994, 0, 0, 0, 9, 0, 27210, 0, 0, 0, 0, 0, '', 'Show gossip option only if player has taken quest 11126'),
-  (14, 17500815, 9828, 0, 0, 9, 0, 10173, 0, 0, 0, 0, 0, '', 'Ravandwyr - Show different gossip if player has taken quest 10173'),
+  (14, 17500815, 17500933, 0, 0, 9, 0, 10173, 0, 0, 0, 0, 0, '', 'Ravandwyr - Show different gossip if player has taken quest 10173'),
   (13, 1, 45437, 0, 0, 31, 0, 5, 187564, 0, 0, 0, 0, '', 'Spell can hit go target'),
   (13, 1, 45437, 0, 1, 31, 0, 5, 187914, 0, 0, 0, 0, '', 'Spell can hit go target'),
   (13, 1, 45437, 0, 2, 31, 0, 5, 187916, 0, 0, 0, 0, '', 'Spell can hit go target'),
@@ -11256,15 +11256,15 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501236, 0, 0, 1, 2, 0, 38619, 1, 1, 1, 0, 0, '', 'Elder Harkek - Show Gossip if player doesn''t already have Gorekeks Shackles'),
   (13, 2, 47978, 0, 1, 31, 0, 3, 27114, 0, 0, 0, 0, '', ''),
   (15, 17500909, 0, 0, 0, 9, 0, 10722, 0, 0, 0, 0, 0, '', 'Kolphis Darkscale - Show Gossip Option 0 - If on Quest Meeting at the Blackwing Coven'),
-  (14, 17500909, 10540, 0, 0, 28, 0, 10722, 0, 0, 0, 0, 0, '', 'Kolphis Darkscale - Show Gossip Menu - If Quest Meeting at the Blackwing Coven is Completed'),
+  (14, 17500909, 17501047, 0, 0, 28, 0, 10722, 0, 0, 0, 0, 0, '', 'Kolphis Darkscale - Show Gossip Menu - If Quest Meeting at the Blackwing Coven is Completed'),
   (13, 1, 35113, 0, 2, 31, 0, 3, 20337, 0, 0, 0, 0, '', 'Spell Search NPC 20337'),
   (13, 1, 35113, 0, 3, 31, 0, 3, 20338, 0, 0, 0, 0, '', 'Spell Search NPC 20338'),
   (13, 1, 58124, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', 'Mal''Ganis Kill Credit - Player target'),
-  (14, 17501021, 11963, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11963, 0, 0, 31, 1, 3, 19175, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11964, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11964, 0, 0, 31, 1, 3, 19176, 0, 0, 0, 0, '', ''),
-  (14, 17501021, 11965, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501255, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501255, 0, 0, 31, 1, 3, 19175, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501256, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501256, 0, 0, 31, 1, 3, 19176, 0, 0, 0, 0, '', ''),
+  (14, 17501021, 17501257, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
   (15, 17501178, 0, 0, 0, 9, 0, 12291, 0, 0, 0, 0, 0, '', 'Show gossip option 0 if player has Quest 12291 "The Forgotten Tale"'),
   (13, 7, 61632, 0, 0, 31, 0, 3, 30449, 0, 0, 0, 0, '', 'Sartharion Berserk - Only hit Tenebron, Shadron & Vesperon'),
   (13, 7, 61632, 0, 1, 31, 0, 3, 30451, 0, 0, 0, 0, '', 'Sartharion Berserk - Only hit Tenebron, Shadron & Vesperon'),
@@ -11304,13 +11304,13 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500302, 1, 0, 3, 8, 0, 5904, 0, 0, 0, 0, 0, '', 'Only Show Gossip if A Plauge Upon Thee 2 is rewarded (Ally)'),
   (15, 17500302, 1, 0, 3, 28, 0, 6389, 0, 0, 1, 0, 0, '', 'Only Show Gossip if A Plauge Upon Thee 3 is not taken (Ally)'),
   (17, 0, 64184, 0, 0, 31, 1, 3, 33288, 0, 0, 0, 0, '', 'In the Maws of the Old God can target only Yogg-Saron'),
-  (14, 17500677, 8827, 0, 0, 8, 0, 9450, 0, 0, 1, 0, 0, '', 'Show different gossip if player has not completed quest 9450'),
-  (14, 17500529, 7699, 0, 0, 27, 0, 20, 2, 0, 0, 0, 0, '', 'League of Arathor Emissary - Show different gossip if player level is below 20'),
+  (14, 17500677, 17500748, 0, 0, 8, 0, 9450, 0, 0, 1, 0, 0, '', 'Show different gossip if player has not completed quest 9450'),
+  (14, 17500529, 17500553, 0, 0, 27, 0, 20, 2, 0, 0, 0, 0, '', 'League of Arathor Emissary - Show different gossip if player level is below 20'),
   (15, 17500521, 0, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', 'Donal Osgood <Arathi Basin Battlemaster> - Show gossip option only if player level is at least 20'),
-  (14, 17500482, 6960, 0, 0, 7, 0, 356, 225, 0, 0, 0, 0, '', 'Show different gossip if player has fishing skill 225'),
-  (14, 17500482, 6961, 0, 0, 7, 0, 356, 225, 0, 1, 0, 0, '', 'Show gossip if player has not fishing skill 225'),
-  (14, 17500490, 7021, 0, 0, 7, 0, 185, 1, 0, 0, 0, 0, '', 'Show different gossip if player has cooking profession'),
-  (14, 17500233, 4788, 0, 0, 8, 0, 979, 0, 0, 0, 0, 0, '', 'Show different gossip if player has completed quest 979'),
+  (14, 17500482, 17500484, 0, 0, 7, 0, 356, 225, 0, 0, 0, 0, '', 'Show different gossip if player has fishing skill 225'),
+  (14, 17500482, 17500485, 0, 0, 7, 0, 356, 225, 0, 1, 0, 0, '', 'Show gossip if player has not fishing skill 225'),
+  (14, 17500490, 17500494, 0, 0, 7, 0, 185, 1, 0, 0, 0, 0, '', 'Show different gossip if player has cooking profession'),
+  (14, 17500233, 17500343, 0, 0, 8, 0, 979, 0, 0, 0, 0, 0, '', 'Show different gossip if player has completed quest 979'),
   (15, 17500800, 1, 0, 0, 28, 0, 10140, 0, 0, 0, 0, 0, '', 'Show gossip option 1 if player has complete quest 10140 "Journey to Honor Hold"'),
   (15, 17500799, 1, 0, 0, 28, 0, 10289, 0, 0, 0, 0, 0, '', 'Show gossip option 1 if player has complete quest 10289 "Journey to Thrallmar"'),
   (17, 0, 54732, 0, 0, 25, 0, 51306, 0, 0, 0, 172, 77, '', 'Only Grand-Masters in Engineering can use the Gnomish Army Knife to resurrect players.'),
@@ -11344,7 +11344,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (23, 51495, 69209, 0, 0, 5, 0, 1168, 240, 0, 0, 0, 0, '', 'Guild Vendor: Rare Tabard'),
   (17, 0, 61178, 0, 1, 31, 1, 3, 34954, 0, 0, 0, 0, '', ''),
   (15, 17500558, 0, 0, 0, 2, 0, 21106, 1, 1, 1, 0, 0, '', 'Show gossip only if player doesn''t have the item'),
-  (14, 17500458, 5816, 0, 0, 28, 0, 1750207, 0, 0, 0, 0, 0, '', 'Show different gossip if player has quest 5245 objectives complete'),
+  (14, 17500458, 17500430, 0, 0, 28, 0, 1750207, 0, 0, 0, 0, 0, '', 'Show different gossip if player has quest 5245 objectives complete'),
   (17, 0, 50232, 0, 1, 31, 1, 3, 28236, 0, 0, 0, 0, '', 'Searing Wrath target can be Azure Ring Captain'),
   (17, 0, 50328, 0, 4, 31, 1, 3, 27656, 0, 0, 0, 0, '', 'Leeching Poison target can be Eregos'),
   (17, 0, 50328, 0, 3, 31, 1, 3, 28276, 0, 0, 0, 0, '', 'Leeching Poison target can be Greater Lay Whelp'),
@@ -11358,7 +11358,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500562, 0, 0, 0, 9, 0, 8739, 0, 0, 0, 0, 0, '', 'Show gossip only if Hive''Ashi Scout Report quest has been taken'),
   (15, 17500927, 0, 0, 0, 9, 0, 10819, 0, 0, 0, 0, 0, '', 'Show gossip if Felsworn Gas Mask quest taken'),
   (15, 17500302, 0, 0, 0, 28, 0, 5902, 0, 0, 0, 0, 0, '', 'Only Show Gossip if A Plauge Upon Thee 2 is done (Horde)'),
-  (14, 17500521, 7642, 0, 0, 27, 0, 20, 2, 0, 0, 0, 0, '', 'Donal Osgood <Arathi Basin Battlemaster> - Show different gossip if player level is below 20'),
+  (14, 17500521, 17500529, 0, 0, 27, 0, 20, 2, 0, 0, 0, 0, '', 'Donal Osgood <Arathi Basin Battlemaster> - Show different gossip if player level is below 20'),
   (13, 5, 49460, 0, 0, 33, 0, 1, 5, 0, 0, 0, 0, '', 'Amber Drake Saddle control vehicle aura can hit only created unit'),
   (13, 7, 66667, 0, 0, 33, 1, 0, 0, 0, 0, 0, 0, '', 'Gear scaling for Oculus drakes can only be casted on self'),
   (17, 0, 49840, 0, 1, 31, 1, 3, 28236, 0, 0, 0, 0, '', 'Shock Lance target can be Azure Ring Captain'),
@@ -11392,13 +11392,13 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 45742, 0, 1, 31, 1, 3, 25430, 0, 0, 0, 0, '', 'Spell Plant Warsong Banner can be casted only on Magmothregar'),
   (13, 3, 43233, 0, 3, 31, 0, 3, 24185, 0, 0, 0, 0, '', ''),
   (13, 3, 43233, 0, 2, 31, 0, 3, 24184, 0, 0, 0, 0, '', ''),
-  (15, 17502696, 1, 0, 0, 29, 1, 9996, 5, 0, 0, 0, 0, '', 'Only show second gossip Corrupted Saber is near Wina in 5 yards'),
+  (15, 17502700, 1, 0, 0, 29, 1, 9996, 5, 0, 0, 0, 0, '', 'Only show second gossip Corrupted Saber is near Wina in 5 yards'),
   (17, 0, 47627, 0, 0, 23, 0, 65, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 47627, 0, 0, 9, 0, 12111, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 43036, 0, 7, 31, 1, 3, 23668, 0, 0, 0, 0, '', ''),
   (15, 17501144, 0, 0, 0, 2, 0, 35806, 1, 1, 1, 0, 0, '', 'Seer of Zeb''Halak - Show gossip option if player has not item Eye of the Propehts'),
   (13, 1, 51825, 0, 0, 31, 0, 3, 28016, 0, 0, 0, 0, '', 'Spell Arthas Scourge Drakuru targets Drakuru'),
-  (15, 17502525, 0, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502529, 0, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 37851, 0, 0, 31, 1, 3, 21462, 0, 0, 0, 0, '', 'Tag can only target Greater Felfire Diametrons'),
   (17, 0, 37851, 0, 0, 1, 1, 37851, 0, 0, 1, 0, 0, '', 'Tag cannot be casted on tagged Diametrons'),
   (13, 1, 37919, 0, 0, 31, 0, 3, 21909, 0, 0, 0, 0, '', 'Arcano-Dismantle effect 0 can hit only Arcano-Scorp'),
@@ -11431,7 +11431,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500102, 0, 0, 0, 9, 0, 3566, 0, 0, 0, 0, 0, '', 'Alter of Suntara - Show gossip option only if player has taken quest "Rise, Obsidion"'),
   (17, 0, 60428, 0, 0, 36, 1, 0, 0, 0, 1, 0, 0, '', 'Dissolve can be casted only on creatures that are not alive'),
   (17, 0, 43036, 0, 5, 31, 1, 3, 23666, 0, 0, 0, 0, '', ''),
-  (14, 17500534, 7737, 0, 0, 1, 0, 24705, 0, 0, 1, 0, 0, '', 'Wickerman Ember - Show different gossip if player is affected by aura 24705'),
+  (14, 17500534, 17500559, 0, 0, 1, 0, 24705, 0, 0, 1, 0, 0, '', 'Wickerman Ember - Show different gossip if player is affected by aura 24705'),
   (15, 17500534, 0, 0, 0, 1, 0, 24705, 0, 0, 1, 0, 0, '', 'Wickerman Ember - Show different gossip option if player is affected by aura 24705'),
   (13, 1, 75194, 0, 0, 31, 0, 3, 40283, 0, 0, 0, 0, '', 'Burning Light - Searing Light'),
   (17, 0, 74222, 0, 3, 31, 1, 3, 6119, 0, 0, 173, 0, '', 'Gnomish Playback Device can target only Tog Rustsprocket'),
@@ -11452,42 +11452,42 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 16053, 0, 0, 31, 0, 3, 10321, 0, 0, 0, 0, '', 'Dominion Of Soul can only target Emberstrife'),
   (17, 0, 47911, 0, 0, 29, 0, 26406, 10, 0, 0, 0, 0, '', 'EMP can cast, if in 10 yards of Anvil'),
   (17, 0, 70586, 0, 0, 18, 0, 1, 37852, 0, 0, 0, 0, '', 'Throw Quel''delar on Quel''delar skull'),
-  (14, 17501699, 15678, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502241, 15543, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501698, 15313, 0, 0, 8, 0, 24856, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501671, 15419, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501671, 15428, 0, 0, 8, 0, 24958, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501671, 15595, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501671, 15675, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502236, 17682, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502236, 15690, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502236, 17685, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501745, 15667, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502238, 15692, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501766, 15699, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501699, 15673, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501756, 15698, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501752, 15697, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501715, 17698, 0, 0, 8, 0, 25066, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501715, 15363, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501715, 15550, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501715, 15693, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501719, 15387, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501719, 15671, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501670, 15687, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501670, 15631, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501670, 15431, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501714, 16144, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501714, 16143, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502238, 15549, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501705, 15598, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501705, 15670, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502241, 15694, 0, 0, 8, 0, 25066, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502241, 17702, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502606, 139001, 0, 0, 9, 0, 14115, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502606, 139002, 0, 0, 8, 0, 14115, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502606, 139003, 0, 0, 9, 0, 14120, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502606, 139004, 0, 0, 8, 0, 14125, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501699, 17502034, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502245, 17501999, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501698, 17501919, 0, 0, 8, 0, 24856, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501671, 17501955, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501671, 17501959, 0, 0, 8, 0, 24958, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501671, 17502010, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501671, 17502032, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502240, 17502489, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502240, 17502039, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502240, 17502490, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501745, 17502027, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502242, 17502040, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501766, 17502045, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501699, 17502031, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501756, 17502044, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501752, 17502043, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501715, 17502496, 0, 0, 8, 0, 25066, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501715, 17501940, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501715, 17502003, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501715, 17502041, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501719, 17501945, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501719, 17502030, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501670, 17502038, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501670, 17502017, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501670, 17501960, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501714, 17502137, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501714, 17502136, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502242, 17502002, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501705, 17502011, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501705, 17502029, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502245, 17502042, 0, 0, 8, 0, 25066, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502245, 17502498, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502610, 17502655, 0, 0, 9, 0, 14115, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502610, 17502656, 0, 0, 8, 0, 14115, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502610, 17502657, 0, 0, 9, 0, 14120, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502610, 17502658, 0, 0, 8, 0, 14125, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 76608, 0, 0, 31, 0, 3, 40183, 0, 0, 0, 0, '', 'Disable Beacon Beams R - Cave In Stalker'),
   (15, 17500485, 0, 0, 1, 8, 0, 7487, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 7487 completed'),
   (15, 17501236, 2, 0, 3, 14, 0, 12536, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest A Rough Ride'),
@@ -11525,8 +11525,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500927, 0, 0, 0, 2, 0, 31366, 1, 0, 1, 0, 0, '', 'Show gossip only if player doesnt have Felsworn Gas Mask'),
   (15, 17500302, 1, 0, 1, 28, 0, 5904, 0, 0, 0, 0, 0, '', 'Only Show Gossip if A Plauge Upon Thee 2 is done (Ally)'),
   (17, 0, 64184, 0, 0, 1, 0, 64189, 1, 0, 0, 0, 0, '', 'In the Maws of the Old God can be casted only under the effect of Deafening Roar'),
-  (14, 17500458, 5795, 0, 0, 8, 0, 5247, 0, 0, 0, 0, 0, '', 'Show different gossip if player has completed quest 5247'),
-  (14, 17500458, 5817, 0, 0, 8, 0, 1750207, 0, 0, 0, 0, 0, '', 'Show different gossip if player has completed quest 5245'),
+  (14, 17500458, 17500426, 0, 0, 8, 0, 5247, 0, 0, 0, 0, 0, '', 'Show different gossip if player has completed quest 5247'),
+  (14, 17500458, 17500431, 0, 0, 8, 0, 1750207, 0, 0, 0, 0, 0, '', 'Show different gossip if player has completed quest 5245'),
   (13, 5, 49464, 0, 0, 33, 0, 1, 5, 0, 0, 0, 0, '', 'Ruby Drake Saddle control vehicle aura can hit only created unit'),
   (13, 5, 49346, 0, 0, 33, 0, 1, 5, 0, 0, 0, 0, '', 'Emerald Drake Saddle control vehicle aura can hit only created unit'),
   (17, 0, 50328, 0, 2, 31, 1, 3, 27638, 0, 0, 0, 0, '', 'Leeching Poison target can be Azure Ring Guardian'),
@@ -11538,11 +11538,11 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 23012, 0, 0, 12, 0, 10, 0, 0, 0, 0, 0, '', 'Orphan Whistle only while children''s week'),
   (15, 17501236, 0, 0, 2, 14, 0, 12534, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest The Underground Menace '),
   (15, 17501144, 0, 0, 0, 9, 0, 12007, 0, 0, 0, 0, 0, '', 'Seer of Zeb''Halak - Show gossip option if player has taken quest 12007'),
-  (14, 17501144, 12670, 0, 0, 2, 0, 35806, 1, 1, 0, 0, 0, '', 'Seer of Zeb''Halak - Show different gossip if player has item Eye of the Propehts'),
+  (14, 17501144, 17501334, 0, 0, 2, 0, 35806, 1, 1, 0, 0, 0, '', 'Seer of Zeb''Halak - Show different gossip if player has item Eye of the Propehts'),
   (15, 17501236, 0, 0, 2, 2, 0, 38619, 1, 1, 1, 0, 0, '', 'Elder Harkek - Show Gossip if player doesn''t already have Gorekeks Shackles'),
   (15, 17501236, 0, 0, 1, 28, 0, 12529, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has completed Quest The Ape Hunters Slave'),
   (13, 1, 39189, 0, 1, 31, 0, 3, 21859, 0, 0, 0, 0, '', 'set Sha''tari Torch implicit target to Slain Sha''tar Vindicator'),
-  (14, 17500534, 7738, 0, 0, 1, 0, 24705, 0, 0, 0, 0, 0, '', 'Wickerman Ember - Show different gossip if player is affected by aura 24705'),
+  (14, 17500534, 17500560, 0, 0, 1, 0, 24705, 0, 0, 0, 0, 0, '', 'Wickerman Ember - Show different gossip if player is affected by aura 24705'),
   (13, 1, 45780, 0, 0, 31, 0, 3, 25594, 0, 0, 0, 0, '', 'Throw Beryl Shield Detonator target npc'),
   (13, 2, 76573, 0, 0, 31, 0, 3, 40183, 0, 0, 0, 0, '', 'Shield of Light - Cave In Stalker'),
   (13, 1, 76606, 0, 0, 31, 0, 3, 40183, 0, 0, 0, 0, '', 'Disable Beacon Beams L - Cave In Stalker'),
@@ -11587,9 +11587,9 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (23, 12944, 17018, 0, 0, 5, 0, 59, 240, 0, 0, 0, 0, '', 'Lokhtos Darkbargainer - Only sell item if Friendly with Thorium Brotherhood'),
   (23, 12944, 17023, 0, 0, 5, 0, 59, 240, 0, 0, 0, 0, '', 'Lokhtos Darkbargainer - Only sell item if Friendly with Thorium Brotherhood'),
   (23, 12944, 19444, 0, 0, 5, 0, 59, 240, 0, 0, 0, 0, '', 'Lokhtos Darkbargainer - Only sell item if Friendly with Thorium Brotherhood'),
-  (14, 17501792, 15794, 0, 0, 13, 1, 2, 3, 2, 1, 0, 0, '', 'Brann Bronzebeard gossip menu - Show only if DATA_VAULT_OF_LIGHTS is not done'),
-  (14, 17501795, 15815, 0, 0, 13, 1, 18, 4, 0, 1, 0, 0, '', 'Brann Bronzebeard gossip menu - Show only if DATA_DEAD_ELEMENTALS is less than 4'),
-  (14, 17502205, 17600, 0, 0, 13, 1, 18, 4, 0, 0, 0, 0, '', 'Brann Bronzebeard gossip menu - Show only if DATA_DEAD_ELEMENTALS is 4'),
+  (14, 17501792, 17502060, 0, 0, 13, 1, 2, 3, 2, 1, 0, 0, '', 'Brann Bronzebeard gossip menu - Show only if DATA_VAULT_OF_LIGHTS is not done'),
+  (14, 17501795, 17502062, 0, 0, 13, 1, 18, 4, 0, 1, 0, 0, '', 'Brann Bronzebeard gossip menu - Show only if DATA_DEAD_ELEMENTALS is less than 4'),
+  (14, 17502209, 17502477, 0, 0, 13, 1, 18, 4, 0, 0, 0, 0, '', 'Brann Bronzebeard gossip menu - Show only if DATA_DEAD_ELEMENTALS is 4'),
   (15, 17501792, 0, 0, 0, 13, 1, 2, 3, 2, 1, 0, 0, '', 'Brann Bronzebeard gossip menu option - Show only if DATA_VAULT_OF_LIGHTS is not done'),
   (13, 6, 77437, 0, 2, 31, 0, 3, 40251, 0, 0, 0, 0, '', 'Destruction Protocol - Stone Trogg Brute'),
   (13, 6, 77437, 0, 1, 31, 0, 3, 40252, 0, 0, 0, 0, '', 'Destruction Protocol - Stone Trogg Rock Flinger'),
@@ -11613,27 +11613,27 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501278, 0, 0, 0, 9, 0, 12920, 0, 0, 0, 0, 0, '', 'Show gossip menu option if player has quest 12920'),
   (15, 17501278, 1, 0, 0, 9, 0, 12926, 0, 0, 0, 0, 0, '', 'Show gossip menu option if player has quest 12926'),
   (13, 7, 35475, 0, 0, 27, 0, 80, 2, 0, 0, 0, 0, '', 'Drums of War - level restriction'),
-  (14, 17501699, 15316, 0, 0, 8, 0, 24817, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501623, 15680, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501718, 15679, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501718, 15418, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501718, 15404, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501718, 15403, 0, 0, 8, 0, 14326, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501778, 15680, 0, 0, 28, 0, 24958, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501699, 15316, 0, 0, 28, 0, 24817, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501721, 15422, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502238, 17689, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502238, 15361, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502239, 15616, 0, 0, 8, 0, 25066, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502239, 15701, 0, 0, 8, 0, 25058, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502239, 15516, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502239, 17692, 0, 0, 8, 0, 24958, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502239, 17693, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502235, 17680, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502235, 15544, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502235, 15354, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501721, 15683, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501721, 15421, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501699, 17501921, 0, 0, 8, 0, 24817, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501623, 17502036, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501718, 17502035, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501718, 17501954, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501718, 17501951, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501718, 17501950, 0, 0, 8, 0, 14326, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501778, 17502036, 0, 0, 28, 0, 24958, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501699, 17501921, 0, 0, 28, 0, 24817, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501721, 17501958, 0, 0, 8, 0, 24924, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502242, 17502492, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502242, 17501939, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502243, 17502014, 0, 0, 8, 0, 25066, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502243, 17502046, 0, 0, 8, 0, 25058, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502243, 17501989, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502243, 17502493, 0, 0, 8, 0, 24958, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502243, 17502494, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502239, 17502488, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502239, 17502000, 0, 0, 8, 0, 24897, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502239, 17501936, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501721, 17502037, 0, 0, 8, 0, 25265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501721, 17501957, 0, 0, 8, 0, 14245, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 73603, 0, 0, 8, 0, 25125, 0, 0, 1, 191, 0, '', ''),
   (15, 17501776, 0, 0, 0, 28, 0, 25266, 0, 0, 0, 0, 0, '', ''),
   (13, 7, 67063, 0, 0, 31, 0, 3, 35229, 0, 0, 0, 0, '', ''),
@@ -11698,8 +11698,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (23, 12944, 19207, 0, 0, 5, 0, 59, 192, 0, 0, 0, 0, '', 'Lokhtos Darkbargainer - Only sell item if Revered with Thorium Brotherhood'),
   (23, 12944, 17053, 0, 0, 5, 0, 59, 192, 0, 0, 0, 0, '', 'Lokhtos Darkbargainer - Only sell item if Revered with Thorium Brotherhood'),
   (23, 12944, 17052, 0, 0, 5, 0, 59, 192, 0, 0, 0, 0, '', 'Lokhtos Darkbargainer - Only sell item if Revered with Thorium Brotherhood'),
-  (14, 17501203, 13033, 0, 0, 14, 0, 12178, 0, 0, 0, 0, 0, '', 'Hidetrader Jun''ik has gossip only if player has not taken quest 12178'),
-  (14, 17501194, 13471, 0, 0, 2, 0, 37888, 1, 0, 0, 0, 0, '', 'Chromie - Show different gossip if player has item Arcane Disruptor'),
+  (14, 17501203, 17501403, 0, 0, 14, 0, 12178, 0, 0, 0, 0, 0, '', 'Hidetrader Jun''ik has gossip only if player has not taken quest 12178'),
+  (14, 17501194, 17501473, 0, 0, 2, 0, 37888, 1, 0, 0, 0, 0, '', 'Chromie - Show different gossip if player has item Arcane Disruptor'),
   (15, 17501236, 2, 0, 1, 28, 0, 12533, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has completed Quest The Wasp Hunters Apprentice'),
   (15, 17501236, 2, 0, 1, 14, 0, 12536, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest A Rough Ride'),
   (15, 17501236, 2, 0, 0, 14, 0, 12536, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest A Rough Ride'),
@@ -11715,8 +11715,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 74670, 0, 0, 31, 0, 3, 40040, 0, 0, 0, 0, '', ''),
   (13, 1, 90250, 0, 0, 31, 0, 3, 40040, 0, 0, 0, 0, '', ''),
   (13, 1, 88434, 0, 0, 31, 0, 3, 47402, 0, 0, 0, 0, '', ''),
-  (15, 17502612, 1, 0, 0, 9, 0, 28721, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502611, 1, 0, 0, 9, 0, 28065, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502616, 1, 0, 0, 9, 0, 28721, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502615, 1, 0, 0, 9, 0, 28065, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 74634, 0, 0, 31, 0, 3, 40030, 0, 0, 0, 0, '', ''),
   (13, 1, 75664, 0, 0, 31, 0, 3, 40567, 0, 0, 0, 0, '', ''),
   (13, 1, 91086, 0, 0, 31, 0, 3, 40567, 0, 0, 0, 0, '', ''),
@@ -12001,7 +12001,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (19, 0, 26443, 0, 0, 8, 0, 26446, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 13766, 0, 0, 8, 0, 26443, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 13792, 0, 0, 8, 0, 26445, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502347, 1, 0, 0, 9, 0, 29398, 0, 0, 0, 0, 0, '', 'Show gossip text if player has Fencing the Goods quest'),
+  (15, 17502351, 1, 0, 0, 9, 0, 29398, 0, 0, 0, 0, 0, '', 'Show gossip text if player has Fencing the Goods quest'),
   (19, 0, 13880, 0, 1, 8, 0, 13947, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 13880, 0, 2, 8, 0, 13877, 0, 0, 0, 0, 0, '', ''),
   (15, 17501624, 2, 0, 0, 1, 0, 69054, 0, 0, 0, 0, 0, '', 'Only show gossip, if player is transformed into a nightelf'),
@@ -12064,7 +12064,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (19, 0, 27014, 0, 0, 8, 0, 14455, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 28651, 0, 0, 8, 0, 24964, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 76253, 0, 0, 31, 0, 3, 40793, 0, 0, 0, 0, '', ''),
-  (15, 17502195, 0, 0, 0, 9, 0, 24960, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502199, 0, 0, 0, 9, 0, 24960, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 13949, 0, 0, 8, 0, 1750084, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 13949, 0, 0, 8, 0, 5041, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 13949, 0, 0, 8, 0, 1750083, 0, 0, 0, 0, 0, '', ''),
@@ -12072,8 +12072,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501549, 0, 0, 0, 29, 1, 34430, 40, 0, 1, 0, 0, '', ''),
   (17, 0, 70885, 0, 0, 9, 0, 24631, 0, 0, 0, 0, 0, '', ''),
   (15, 17501665, 0, 0, 0, 8, 0, 24621, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501665, 15223, 0, 0, 8, 0, 24621, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501665, 15227, 0, 0, 8, 0, 24621, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501665, 17501886, 0, 0, 8, 0, 24621, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501665, 17501887, 0, 0, 8, 0, 24621, 0, 0, 0, 0, 0, '', ''),
   (22, 8, 37922, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 70813, 0, 1, 36, 1, 0, 0, 0, 1, 0, 0, '', ''),
   (17, 0, 70813, 0, 0, 31, 1, 3, 37923, 0, 0, 0, 0, '', ''),
@@ -12244,19 +12244,19 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 71078, 0, 0, 31, 0, 3, 22515, 0, 0, 0, 0, '', 'The Lich King - Summon Risen Archmage'),
   (13, 1, 71599, 0, 0, 31, 0, 3, 38035, 0, 0, 0, 0, '', 'Chemical Wagon - Cosmetic - Explosion (Chemical Wagon)'),
   (13, 1, 72262, 0, 0, 31, 0, 3, 22515, 0, 0, 0, 0, '', 'Quake - target World Trigger'),
-  (14, 17501238, 13391, 0, 0, 1, 0, 51966, 0, 0, 0, 0, 0, '', 'Captured Drakkari Chieftain - Show different gossip if player is affected by aura 51966'),
-  (14, 17501248, 13455, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17501248, 13456, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17501299, 13798, 0, 0, 1, 0, 33280, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501299, 13798, 0, 1, 1, 0, 55629, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501299, 14172, 0, 0, 1, 0, 33280, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501299, 14172, 0, 0, 1, 0, 55629, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501332, 13845, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
-  (14, 17501332, 13846, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
-  (14, 17501347, 13948, 0, 0, 14, 0, 13232, 0, 0, 0, 0, 0, '', 'Only show gossip text 13948 if player has quest 13232 Not Taken'),
-  (14, 17501347, 13948, 0, 0, 28, 0, 13231, 0, 0, 0, 0, 0, '', 'Only show gossip text 13948 if player has quest 13231 Complete'),
-  (14, 17501347, 14035, 0, 0, 9, 0, 13232, 0, 0, 0, 0, 0, '', 'Only show gossip text 14035 if player has quest 13232 active'),
-  (14, 17502531, 14192, 0, 0, 4, 0, 4395, 0, 0, 0, 0, 0, '', 'Archmage Vargoth - Gossip: zone restriction to Dalaran'),
+  (14, 17501238, 17501454, 0, 0, 1, 0, 51966, 0, 0, 0, 0, 0, '', 'Captured Drakkari Chieftain - Show different gossip if player is affected by aura 51966'),
+  (14, 17501248, 17501465, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17501248, 17501466, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17501299, 17501524, 0, 0, 1, 0, 33280, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501299, 17501524, 0, 1, 1, 0, 55629, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501299, 17501661, 0, 0, 1, 0, 33280, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501299, 17501661, 0, 0, 1, 0, 55629, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501332, 17501558, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', 'Show gossip text if player is a mage'),
+  (14, 17501332, 17501559, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', 'Show gossip text if player is not a mage'),
+  (14, 17501347, 17501578, 0, 0, 14, 0, 13232, 0, 0, 0, 0, 0, '', 'Only show gossip text 13948 if player has quest 13232 Not Taken'),
+  (14, 17501347, 17501578, 0, 0, 28, 0, 13231, 0, 0, 0, 0, 0, '', 'Only show gossip text 13948 if player has quest 13231 Complete'),
+  (14, 17501347, 17501628, 0, 0, 9, 0, 13232, 0, 0, 0, 0, 0, '', 'Only show gossip text 14035 if player has quest 13232 active'),
+  (14, 17502535, 17501665, 0, 0, 4, 0, 4395, 0, 0, 0, 0, 0, '', 'Archmage Vargoth - Gossip: zone restriction to Dalaran'),
   (15, 17501236, 2, 0, 5, 2, 0, 38621, 1, 1, 1, 0, 0, '', 'Elder Harkek - Show Gossip if player doesn''t already have Dajiks Worn Chalk'),
   (15, 17501236, 2, 0, 5, 14, 0, 12536, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has not completed Quest A Rough Ride'),
   (15, 17501236, 2, 0, 5, 28, 0, 12534, 0, 0, 0, 0, 0, '', 'Elder Harkek - Show Gossip if player Has completed Quest The Underground Menace'),
@@ -12422,28 +12422,28 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501569, 0, 0, 1, 17, 0, 2817, 0, 0, 0, 0, 0, '', 'Evniki Kapsalis should only sell to Crusaders'),
   (15, 17501574, 0, 0, 0, 9, 0, 14108, 0, 0, 0, 0, 0, '', ''),
   (15, 17501584, 0, 0, 0, 7, 0, 202, 350, 0, 0, 0, 0, '', 'Steam-Powered Auctioneer - Engineering 350'),
-  (15, 17502420, 1, 0, 0, 14, 0, 13035, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502420, 2, 0, 0, 14, 0, 13020, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502420, 3, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502420, 4, 0, 0, 14, 0, 13023, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502420, 5, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502420, 6, 0, 0, 14, 0, 13066, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502423, 1, 0, 0, 14, 0, 13033, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502423, 2, 0, 0, 14, 0, 13012, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502423, 3, 0, 0, 14, 0, 13026, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502439, 1, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502439, 2, 0, 0, 14, 0, 13066, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502439, 3, 0, 0, 14, 0, 13032, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502439, 4, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502439, 5, 0, 0, 14, 0, 13027, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502439, 6, 0, 0, 14, 0, 13035, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502526, 0, 0, 0, 9, 0, 11887, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502526, 1, 0, 0, 9, 0, 11795, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502528, 0, 0, 0, 2, 0, 21211, 1, 0, 0, 0, 0, '', 'Metzen the Reindeer: Gossip option - player should have item Pouch of Reindeer Dust in inventory'),
-  (15, 17502531, 0, 0, 0, 2, 0, 44738, 1, 1, 1, 0, 0, '', 'Archmage Vargoth - Gossip option: player should not have item 44738'),
-  (15, 17502531, 0, 0, 0, 4, 0, 4395, 0, 0, 0, 0, 0, '', 'Archmage Vargoth - Gossip option: zone restriction to Dalaran'),
-  (15, 17502531, 0, 0, 0, 17, 0, 1956, 0, 0, 0, 0, 0, '', 'Archmage Vargoth - Gossip option: player should have achiev 1956'),
-  (15, 17502695, 0, 0, 0, 9, 0, 13549, 0, 0, 0, 0, 0, '', 'Only show gossip if player is on quest Tails Up'),
+  (15, 17502424, 1, 0, 0, 14, 0, 13035, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502424, 2, 0, 0, 14, 0, 13020, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502424, 3, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502424, 4, 0, 0, 14, 0, 13023, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502424, 5, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502424, 6, 0, 0, 14, 0, 13066, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502427, 1, 0, 0, 14, 0, 13033, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502427, 2, 0, 0, 14, 0, 13012, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502427, 3, 0, 0, 14, 0, 13026, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502443, 1, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502443, 2, 0, 0, 14, 0, 13066, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502443, 3, 0, 0, 14, 0, 13032, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502443, 4, 0, 0, 14, 0, 13028, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502443, 5, 0, 0, 14, 0, 13027, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502443, 6, 0, 0, 14, 0, 13035, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502530, 0, 0, 0, 9, 0, 11887, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502530, 1, 0, 0, 9, 0, 11795, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502532, 0, 0, 0, 2, 0, 21211, 1, 0, 0, 0, 0, '', 'Metzen the Reindeer: Gossip option - player should have item Pouch of Reindeer Dust in inventory'),
+  (15, 17502535, 0, 0, 0, 2, 0, 44738, 1, 1, 1, 0, 0, '', 'Archmage Vargoth - Gossip option: player should not have item 44738'),
+  (15, 17502535, 0, 0, 0, 4, 0, 4395, 0, 0, 0, 0, 0, '', 'Archmage Vargoth - Gossip option: zone restriction to Dalaran'),
+  (15, 17502535, 0, 0, 0, 17, 0, 1956, 0, 0, 0, 0, 0, '', 'Archmage Vargoth - Gossip option: player should have achiev 1956'),
+  (15, 17502699, 0, 0, 0, 9, 0, 13549, 0, 0, 0, 0, 0, '', 'Only show gossip if player is on quest Tails Up'),
   (13, 2, 26560, 0, 0, 31, 0, 3, 29542, 0, 0, 0, 0, '', 'Spell Summon Arete''s Gate effect1 targets Archbishop Landgren'),
   (13, 1, 25727, 0, 0, 31, 0, 3, 30959, 0, 0, 0, 0, '', 'Summon Nightswood only hits Target Bunny'),
   (13, 1, 25715, 0, 0, 31, 0, 3, 30924, 0, 0, 0, 0, '', 'Move Target Bunny only hits Target Bunny'),
@@ -14395,10 +14395,10 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17500895, 2, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
   (15, 17500897, 0, 0, 0, 2, 0, 30719, 1, 1, 1, 0, 0, '', ''),
   (15, 17500897, 0, 0, 0, 8, 0, 10625, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500863, 10229, 0, 0, 23, 1, 3854, 0, 0, 0, 0, 0, '', 'Gossip only in 3854 area'),
+  (14, 17500863, 17500994, 0, 0, 23, 1, 3854, 0, 0, 0, 0, 0, '', 'Gossip only in 3854 area'),
   (15, 17500898, 0, 0, 0, 2, 0, 30719, 1, 1, 1, 0, 0, '', ''),
   (15, 17500898, 0, 0, 0, 8, 0, 10643, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500863, 10232, 0, 0, 23, 1, 3736, 0, 0, 0, 0, 0, '', 'Gossip only in 3736 area'),
+  (14, 17500863, 17500995, 0, 0, 23, 1, 3736, 0, 0, 0, 0, 0, '', 'Gossip only in 3736 area'),
   (15, 17500907, 0, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
   (15, 17500909, 0, 0, 0, 1, 0, 38157, 0, 0, 0, 0, 0, '', ''),
   (15, 17500914, 0, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
@@ -14736,600 +14736,600 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501798, 0, 0, 0, 8, 0, 25465, 0, 0, 0, 0, 0, '', ''),
   (15, 17502057, 0, 0, 0, 9, 0, 27721, 0, 0, 0, 0, 0, '', ''),
   (15, 17502059, 0, 0, 0, 9, 0, 27726, 0, 0, 0, 0, 0, '', 'Show gossip if quest 27726 taken'),
-  (15, 17502226, 0, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502226, 1, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502226, 1, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (15, 17502226, 2, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502226, 2, 0, 0, 25, 0, 63680, 0, 0, 1, 0, 0, '', ''),
-  (15, 17502538, 0, 0, 0, 26, 0, 19836, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Bracers'),
-  (15, 17502538, 0, 0, 1, 26, 0, 19835, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Mantle'),
-  (15, 17502538, 0, 0, 2, 26, 0, 19834, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Tunic'),
-  (15, 17502538, 0, 0, 3, 26, 0, 19617, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Mastery Talisman'),
-  (15, 17502538, 0, 0, 4, 26, 0, 19614, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502538, 0, 0, 5, 26, 0, 19615, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502538, 0, 0, 6, 26, 0, 19616, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
-  (15, 17502538, 1, 0, 0, 26, 0, 19832, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Belt'),
-  (15, 17502538, 1, 0, 1, 26, 0, 19833, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Bracers'),
-  (15, 17502538, 1, 0, 2, 26, 0, 19831, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Mantle'),
-  (15, 17502538, 1, 0, 3, 26, 0, 19621, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Wrath'),
-  (15, 17502538, 1, 0, 4, 26, 0, 19618, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502538, 1, 0, 5, 26, 0, 19619, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502538, 1, 0, 6, 26, 0, 19620, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
-  (15, 17502603, 0, 0, 0, 9, 0, 24595, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502603, 1, 0, 0, 9, 0, 24553, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502603, 2, 0, 0, 9, 0, 24598, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502603, 3, 0, 0, 9, 0, 24596, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502603, 4, 0, 0, 9, 0, 24594, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502603, 5, 0, 0, 9, 0, 24564, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502604, 0, 0, 0, 9, 0, 24535, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502604, 1, 0, 0, 9, 0, 24563, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502620, 0, 0, 0, 1, 0, 72144, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502620, 0, 0, 0, 1, 0, 72145, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502620, 0, 0, 0, 9, 0, 24873, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502620, 1, 0, 0, 1, 0, 72144, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502620, 1, 0, 0, 1, 0, 72145, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502620, 1, 0, 0, 9, 0, 24878, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502675, 0, 0, 0, 2, 0, 12563, 1, 1, 1, 0, 0, '', ''),
-  (15, 17502675, 0, 0, 0, 27, 0, 55, 3, 0, 0, 0, 0, '', ''),
-  (15, 17502687, 0, 0, 0, 2, 0, 11511, 1, 1, 1, 0, 0, '', ''),
-  (15, 17502687, 0, 0, 0, 8, 0, 1750175, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500537, 68, 0, 0, 1, 0, 24782, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500374, 560, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500373, 560, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500375, 560, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500374, 561, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500375, 561, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500373, 561, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500354, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500356, 562, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500354, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500356, 563, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500092, 1123, 0, 0, 25, 0, 9787, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502674, 1124, 0, 0, 8, 0, 2458, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500092, 1133, 0, 0, 25, 0, 9788, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500060, 1203, 0, 0, 7, 0, 182, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500061, 1205, 0, 0, 7, 0, 356, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500063, 1210, 0, 0, 7, 0, 165, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500387, 1217, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500395, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500396, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500397, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500457, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500456, 1218, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500068, 1225, 0, 0, 7, 0, 186, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500093, 1643, 0, 0, 2, 0, 9279, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500094, 1649, 0, 0, 2, 0, 9282, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500095, 1651, 0, 0, 2, 0, 9281, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500096, 1654, 0, 0, 9, 0, 2936, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500093, 1753, 0, 0, 2, 0, 9279, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500094, 1755, 0, 0, 2, 0, 9282, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500095, 1756, 0, 0, 2, 0, 9281, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500135, 2289, 0, 0, 14, 0, 256, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500136, 2434, 0, 0, 9, 0, 3909, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500137, 2474, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500163, 2568, 0, 0, 8, 0, 3909, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500198, 2810, 0, 0, 14, 0, 4321, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500197, 2810, 0, 0, 14, 0, 4321, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500196, 2810, 0, 0, 14, 0, 4321, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500196, 2933, 0, 0, 8, 0, 4321, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500197, 2933, 0, 0, 8, 0, 4321, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500198, 2933, 0, 0, 8, 0, 4321, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500211, 3158, 0, 0, 8, 0, 1324, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500214, 3495, 0, 0, 8, 0, 385, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500224, 3585, 0, 0, 8, 0, 4972, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500225, 3755, 0, 0, 14, 0, 5122, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500225, 3757, 0, 0, 8, 0, 5122, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500235, 3893, 0, 0, 16, 0, 688, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500235, 3893, 0, 0, 5, 0, 76, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500236, 3896, 0, 0, 16, 0, 562, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500236, 3896, 0, 0, 5, 0, 530, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500238, 3942, 0, 0, 16, 0, 1093, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500238, 3942, 0, 0, 5, 0, 69, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500239, 3945, 0, 0, 16, 0, 1037, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500239, 3945, 0, 0, 5, 0, 54, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500430, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500431, 3976, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500431, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500430, 3977, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500240, 3979, 0, 0, 8, 0, 5237, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500245, 3985, 0, 0, 8, 0, 5238, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500237, 4040, 0, 0, 8, 0, 5237, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500380, 4436, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500380, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502226, 4437, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502226, 4438, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500252, 4673, 0, 0, 9, 0, 5742, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500266, 4780, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500266, 4781, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500038, 4794, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500008, 4794, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500393, 4794, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500016, 4795, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500450, 4796, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500271, 4855, 0, 0, 16, 0, 1097, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500271, 4855, 0, 0, 5, 0, 47, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500272, 4859, 0, 0, 16, 0, 1100, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500272, 4859, 0, 0, 5, 0, 72, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500274, 4862, 0, 0, 16, 0, 658, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500274, 4862, 0, 0, 5, 0, 81, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500290, 4867, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500273, 4869, 0, 0, 16, 0, 674, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500273, 4869, 0, 0, 5, 0, 68, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500251, 4953, 0, 0, 8, 0, 5536, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500251, 4953, 0, 0, 8, 0, 5535, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500331, 4986, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500331, 4987, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500289, 4991, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500407, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500290, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500454, 4993, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500407, 4994, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500282, 4997, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500279, 4997, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500281, 4998, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500435, 4999, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500275, 4999, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500370, 4999, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500275, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500435, 5000, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500293, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500292, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500336, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500419, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500348, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500350, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500349, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500478, 5005, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500293, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500478, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500349, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500292, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500419, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500348, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500336, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500350, 5006, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500335, 5007, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500335, 5008, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500296, 5285, 0, 0, 7, 0, 165, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500411, 5716, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500411, 5717, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500462, 5822, 0, 0, 9, 0, 6628, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500462, 5822, 0, 0, 1, 0, 6767, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500463, 5838, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500463, 5839, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500465, 5874, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500466, 5876, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500467, 5878, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500468, 5880, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500469, 5881, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500470, 5884, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500471, 5886, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500472, 5933, 0, 0, 5, 0, 349, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500472, 5934, 0, 0, 5, 0, 349, 4, 0, 0, 0, 0, '', ''),
-  (14, 17500473, 5938, 0, 0, 5, 0, 349, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500473, 5939, 0, 0, 5, 0, 349, 4, 0, 0, 0, 0, '', ''),
-  (14, 17500454, 6160, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500480, 6414, 0, 0, 8, 0, 6624, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500479, 6573, 0, 0, 8, 0, 6622, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500484, 6929, 0, 0, 7, 0, 202, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500484, 6930, 0, 0, 7, 0, 202, 300, 0, 0, 0, 0, '', ''),
-  (14, 17500484, 6930, 0, 0, 25, 0, 22704, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500484, 6931, 0, 0, 7, 0, 202, 300, 0, 1, 0, 0, '', ''),
-  (14, 17500484, 6932, 0, 0, 25, 0, 22704, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500061, 6959, 0, 0, 7, 0, 356, 200, 0, 0, 0, 0, '', ''),
-  (14, 17500482, 6960, 0, 0, 7, 0, 356, 200, 0, 0, 0, 0, '', ''),
-  (14, 17500482, 6960, 0, 0, 7, 0, 356, 201, 0, 0, 0, 0, '', ''),
-  (14, 17500491, 7015, 0, 0, 7, 0, 185, 201, 0, 0, 0, 0, '', ''),
-  (14, 17500062, 7017, 0, 0, 7, 0, 185, 200, 0, 0, 0, 0, '', ''),
-  (14, 17500490, 7017, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
-  (14, 17500460, 7017, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
-  (14, 17500493, 7024, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
-  (14, 17500492, 7026, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
-  (14, 17500926, 7026, 0, 0, 7, 0, 129, 300, 0, 0, 0, 0, '', ''),
-  (14, 17501798, 7114, 0, 0, 8, 0, 25466, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501798, 7114, 0, 0, 8, 0, 25465, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500496, 7121, 0, 0, 5, 0, 59, 5, 0, 0, 0, 0, '', ''),
-  (14, 17500497, 7155, 0, 0, 8, 0, 7761, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500502, 7336, 0, 0, 4, 0, 215, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500503, 7481, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500507, 7636, 0, 0, 7, 0, 171, 300, 0, 0, 0, 0, '', ''),
-  (14, 17500508, 7640, 0, 0, 8, 0, 8227, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500509, 7652, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500510, 7653, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500511, 7654, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500512, 7655, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500513, 7656, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500514, 7657, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500516, 7659, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500517, 7660, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500518, 7661, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500519, 7662, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500520, 7663, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500522, 7665, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500523, 7666, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500524, 7667, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500525, 7668, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500526, 7679, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500515, 7683, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500527, 7684, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500527, 7684, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500528, 7689, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500528, 7689, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500915, 7694, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500915, 7694, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500530, 7700, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500521, 7700, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500531, 7705, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500531, 7705, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500833, 7705, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500535, 7744, 0, 0, 1, 0, 24746, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500536, 7749, 0, 0, 1, 0, 24746, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500537, 7754, 0, 0, 1, 0, 24746, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500535, 7771, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500536, 7772, 0, 0, 1, 0, 24748, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500536, 7772, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500536, 7773, 0, 0, 1, 0, 24748, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500536, 7773, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500537, 7775, 0, 0, 1, 0, 24748, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500537, 7776, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500934, 7778, 0, 0, 5, 0, 934, 6, 0, 0, 0, 0, '', ''),
-  (14, 17500933, 7778, 0, 0, 5, 0, 932, 6, 0, 0, 0, 0, '', ''),
-  (14, 17500546, 7796, 0, 0, 4, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500542, 7821, 0, 0, 8, 0, 9704, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500542, 7821, 0, 0, 8, 0, 8350, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500541, 7869, 0, 0, 8, 0, 8335, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500550, 7904, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500555, 7917, 0, 0, 8, 0, 8599, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500565, 8121, 0, 0, 25, 0, 26086, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500565, 8121, 0, 0, 7, 0, 197, 280, 0, 0, 0, 0, '', ''),
-  (14, 17500565, 8122, 0, 0, 25, 0, 26086, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500565, 8122, 0, 0, 7, 0, 197, 280, 0, 0, 0, 0, '', ''),
-  (14, 17500636, 8348, 0, 0, 4, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500636, 8349, 0, 0, 4, 0, 215, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500640, 8426, 0, 0, 8, 0, 9140, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500641, 8428, 0, 0, 9, 0, 9145, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500643, 8431, 0, 0, 8, 0, 9152, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500644, 8440, 0, 0, 8, 0, 9163, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500653, 8466, 0, 0, 8, 0, 9193, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500654, 8475, 0, 0, 8, 0, 9207, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500655, 8490, 0, 0, 8, 0, 9199, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500655, 8490, 0, 0, 8, 0, 9192, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500642, 8494, 0, 0, 8, 0, 9212, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500657, 8550, 0, 0, 9, 0, 9067, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500658, 8553, 0, 0, 9, 0, 9067, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500659, 8557, 0, 0, 9, 0, 9067, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500660, 8571, 0, 0, 8, 0, 9277, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500670, 8760, 0, 0, 2, 0, 23500, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500672, 8776, 0, 0, 8, 0, 9312, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500672, 8776, 0, 0, 8, 0, 9305, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500672, 8777, 0, 0, 8, 0, 9305, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500673, 8785, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500708, 8785, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500716, 8785, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500673, 8786, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500677, 8826, 0, 0, 8, 0, 9451, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500678, 8828, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500678, 8829, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500679, 8830, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500680, 8862, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500681, 8865, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500682, 8868, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500685, 8869, 0, 0, 8, 0, 9527, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500685, 8880, 0, 0, 8, 0, 9528, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500685, 8880, 0, 0, 8, 0, 9527, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500682, 8892, 0, 0, 8, 0, 9537, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500682, 8892, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500681, 8892, 0, 0, 8, 0, 9537, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500681, 8892, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500680, 8893, 0, 0, 8, 0, 9537, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500680, 8893, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500691, 8990, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500692, 8991, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500693, 8992, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500694, 8993, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500695, 8994, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500696, 8996, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500697, 8997, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500698, 9003, 0, 0, 8, 0, 9843, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500697, 9039, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500708, 9050, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500707, 9076, 0, 0, 8, 0, 9700, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500716, 9122, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500718, 9134, 0, 0, 1, 0, 31609, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500718, 9136, 0, 0, 9, 0, 9756, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500718, 9136, 0, 0, 1, 0, 31609, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500550, 9193, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500779, 9584, 0, 0, 8, 0, 9667, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 9626, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500788, 9659, 0, 0, 8, 0, 10111, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 9662, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 9686, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 9688, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 9690, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 9692, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 9694, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 9696, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 9702, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 9704, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 9706, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 9708, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 9710, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 9712, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 9715, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 9716, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 9717, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 9718, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500806, 9774, 0, 0, 4, 0, 490, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501434, 9902, 0, 0, 4, 0, 3523, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500826, 9960, 0, 0, 8, 0, 10265, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 9962, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 9964, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500829, 9978, 0, 0, 8, 0, 10279, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500831, 9981, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500832, 9982, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500834, 9984, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500835, 9985, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500837, 9990, 0, 0, 9, 0, 10652, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502230, 0, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502230, 1, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502230, 1, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (15, 17502230, 2, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502230, 2, 0, 0, 25, 0, 63680, 0, 0, 1, 0, 0, '', ''),
+  (15, 17502542, 0, 0, 0, 26, 0, 19836, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Bracers'),
+  (15, 17502542, 0, 0, 1, 26, 0, 19835, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Mantle'),
+  (15, 17502542, 0, 0, 2, 26, 0, 19834, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Madcap''s Tunic'),
+  (15, 17502542, 0, 0, 3, 26, 0, 19617, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Mastery Talisman'),
+  (15, 17502542, 0, 0, 4, 26, 0, 19614, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502542, 0, 0, 5, 26, 0, 19615, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502542, 0, 0, 6, 26, 0, 19616, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalarian Shadow Talisman'),
+  (15, 17502542, 1, 0, 0, 26, 0, 19832, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Belt'),
+  (15, 17502542, 1, 0, 1, 26, 0, 19833, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Bracers'),
+  (15, 17502542, 1, 0, 2, 26, 0, 19831, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Zandalar Predator''s Mantle'),
+  (15, 17502542, 1, 0, 3, 26, 0, 19621, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Wrath'),
+  (15, 17502542, 1, 0, 4, 26, 0, 19618, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502542, 1, 0, 5, 26, 0, 19619, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502542, 1, 0, 6, 26, 0, 19620, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player does not have item Maelstrom''s Tendril'),
+  (15, 17502607, 0, 0, 0, 9, 0, 24595, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502607, 1, 0, 0, 9, 0, 24553, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502607, 2, 0, 0, 9, 0, 24598, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502607, 3, 0, 0, 9, 0, 24596, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502607, 4, 0, 0, 9, 0, 24594, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502607, 5, 0, 0, 9, 0, 24564, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502608, 0, 0, 0, 9, 0, 24535, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502608, 1, 0, 0, 9, 0, 24563, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502624, 0, 0, 0, 1, 0, 72144, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502624, 0, 0, 0, 1, 0, 72145, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502624, 0, 0, 0, 9, 0, 24873, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502624, 1, 0, 0, 1, 0, 72144, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502624, 1, 0, 0, 1, 0, 72145, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502624, 1, 0, 0, 9, 0, 24878, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502679, 0, 0, 0, 2, 0, 12563, 1, 1, 1, 0, 0, '', ''),
+  (15, 17502679, 0, 0, 0, 27, 0, 55, 3, 0, 0, 0, 0, '', ''),
+  (15, 17502691, 0, 0, 0, 2, 0, 11511, 1, 1, 1, 0, 0, '', ''),
+  (15, 17502691, 0, 0, 0, 8, 0, 1750175, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500537, 17500000, 0, 0, 1, 0, 24782, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500374, 17500007, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500373, 17500007, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500375, 17500007, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500374, 17500008, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500375, 17500008, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500373, 17500008, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500354, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500356, 17500009, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500354, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500356, 17500010, 0, 0, 15, 0, 1407, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500092, 17500069, 0, 0, 25, 0, 9787, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502678, 17500070, 0, 0, 8, 0, 2458, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500092, 17500071, 0, 0, 25, 0, 9788, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500060, 17500073, 0, 0, 7, 0, 182, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500061, 17500074, 0, 0, 7, 0, 356, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500063, 17500078, 0, 0, 7, 0, 165, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500387, 17500081, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500395, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500396, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500397, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500457, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500456, 17500082, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500068, 17500086, 0, 0, 7, 0, 186, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500093, 17500112, 0, 0, 2, 0, 9279, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500094, 17500113, 0, 0, 2, 0, 9282, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500095, 17500114, 0, 0, 2, 0, 9281, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500096, 17500116, 0, 0, 9, 0, 2936, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500093, 17500118, 0, 0, 2, 0, 9279, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500094, 17500119, 0, 0, 2, 0, 9282, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500095, 17500120, 0, 0, 2, 0, 9281, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500135, 17500154, 0, 0, 14, 0, 256, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500136, 17500156, 0, 0, 9, 0, 3909, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500137, 17500158, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500163, 17500186, 0, 0, 8, 0, 3909, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500198, 17500219, 0, 0, 14, 0, 4321, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500197, 17500219, 0, 0, 14, 0, 4321, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500196, 17500219, 0, 0, 14, 0, 4321, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500196, 17500230, 0, 0, 8, 0, 4321, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500197, 17500230, 0, 0, 8, 0, 4321, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500198, 17500230, 0, 0, 8, 0, 4321, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500211, 17500235, 0, 0, 8, 0, 1324, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500214, 17500242, 0, 0, 8, 0, 385, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500224, 17500260, 0, 0, 8, 0, 4972, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500225, 17500261, 0, 0, 14, 0, 5122, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500225, 17500263, 0, 0, 8, 0, 5122, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500235, 17500279, 0, 0, 16, 0, 688, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500235, 17500279, 0, 0, 5, 0, 76, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500236, 17500280, 0, 0, 16, 0, 562, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500236, 17500280, 0, 0, 5, 0, 530, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500238, 17500282, 0, 0, 16, 0, 1093, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500238, 17500282, 0, 0, 5, 0, 69, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500239, 17500283, 0, 0, 16, 0, 1037, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500239, 17500283, 0, 0, 5, 0, 54, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500430, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500431, 17500286, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500431, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500430, 17500287, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500240, 17500289, 0, 0, 8, 0, 5237, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500245, 17500295, 0, 0, 8, 0, 5238, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500237, 17500300, 0, 0, 8, 0, 5237, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500380, 17500313, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500380, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502230, 17500314, 0, 0, 15, 0, 1519, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502230, 17500315, 0, 0, 15, 0, 16, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500252, 17500329, 0, 0, 9, 0, 5742, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500266, 17500336, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500266, 17500337, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500038, 17500345, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500008, 17500345, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500393, 17500345, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500016, 17500346, 0, 0, 15, 0, 8, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500450, 17500347, 0, 0, 15, 0, 1527, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500271, 17500357, 0, 0, 16, 0, 1097, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500271, 17500357, 0, 0, 5, 0, 47, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500272, 17500358, 0, 0, 16, 0, 1100, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500272, 17500358, 0, 0, 5, 0, 72, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500274, 17500359, 0, 0, 16, 0, 658, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500274, 17500359, 0, 0, 5, 0, 81, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500290, 17500362, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500273, 17500364, 0, 0, 16, 0, 674, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500273, 17500364, 0, 0, 5, 0, 68, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500251, 17500370, 0, 0, 8, 0, 5536, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500251, 17500370, 0, 0, 8, 0, 5535, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500331, 17500379, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500331, 17500380, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500289, 17500383, 0, 0, 15, 0, 1534, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500407, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500290, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500454, 17500385, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500407, 17500386, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500282, 17500388, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500279, 17500388, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500281, 17500389, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500435, 17500390, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500275, 17500390, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500370, 17500390, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500275, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500435, 17500391, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500293, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500292, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500336, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500419, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500348, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500350, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500349, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500478, 17500396, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500293, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500478, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500349, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500292, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500419, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500348, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500336, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500350, 17500397, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500335, 17500398, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500335, 17500399, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500296, 17500401, 0, 0, 7, 0, 165, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500411, 17500417, 0, 0, 15, 0, 1024, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500411, 17500418, 0, 0, 15, 0, 511, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500462, 17500433, 0, 0, 9, 0, 6628, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500462, 17500433, 0, 0, 1, 0, 6767, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500463, 17500434, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500463, 17500435, 0, 0, 15, 0, 1531, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500465, 17500445, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500466, 17500447, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500467, 17500449, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500468, 17500451, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500469, 17500452, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500470, 17500455, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500471, 17500457, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500472, 17500458, 0, 0, 5, 0, 349, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500472, 17500459, 0, 0, 5, 0, 349, 4, 0, 0, 0, 0, '', ''),
+  (14, 17500473, 17500461, 0, 0, 5, 0, 349, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500473, 17500462, 0, 0, 5, 0, 349, 4, 0, 0, 0, 0, '', ''),
+  (14, 17500454, 17500467, 0, 0, 15, 0, 4, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500480, 17500471, 0, 0, 8, 0, 6624, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500479, 17500475, 0, 0, 8, 0, 6622, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500484, 17500478, 0, 0, 7, 0, 202, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500484, 17500479, 0, 0, 7, 0, 202, 300, 0, 0, 0, 0, '', ''),
+  (14, 17500484, 17500479, 0, 0, 25, 0, 22704, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500484, 17500480, 0, 0, 7, 0, 202, 300, 0, 1, 0, 0, '', ''),
+  (14, 17500484, 17500481, 0, 0, 25, 0, 22704, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500061, 17500483, 0, 0, 7, 0, 356, 200, 0, 0, 0, 0, '', ''),
+  (14, 17500482, 17500484, 0, 0, 7, 0, 356, 200, 0, 0, 0, 0, '', ''),
+  (14, 17500482, 17500484, 0, 0, 7, 0, 356, 201, 0, 0, 0, 0, '', ''),
+  (14, 17500491, 17500491, 0, 0, 7, 0, 185, 201, 0, 0, 0, 0, '', ''),
+  (14, 17500062, 17500493, 0, 0, 7, 0, 185, 200, 0, 0, 0, 0, '', ''),
+  (14, 17500490, 17500493, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
+  (14, 17500460, 17500493, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
+  (14, 17500493, 17500495, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
+  (14, 17500492, 17500497, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
+  (14, 17500926, 17500497, 0, 0, 7, 0, 129, 300, 0, 0, 0, 0, '', ''),
+  (14, 17501798, 17500502, 0, 0, 8, 0, 25466, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501798, 17500502, 0, 0, 8, 0, 25465, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500496, 17500505, 0, 0, 5, 0, 59, 5, 0, 0, 0, 0, '', ''),
+  (14, 17500497, 17500507, 0, 0, 8, 0, 7761, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500502, 17500512, 0, 0, 4, 0, 215, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500503, 17500513, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500507, 17500526, 0, 0, 7, 0, 171, 300, 0, 0, 0, 0, '', ''),
+  (14, 17500508, 17500528, 0, 0, 8, 0, 8227, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500509, 17500530, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500510, 17500531, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500511, 17500532, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500512, 17500533, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500513, 17500534, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500514, 17500535, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500516, 17500537, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500517, 17500538, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500518, 17500539, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500519, 17500540, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500520, 17500541, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500522, 17500542, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500523, 17500543, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500524, 17500544, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500525, 17500545, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500526, 17500546, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500515, 17500547, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500527, 17500548, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500527, 17500548, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500528, 17500550, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500528, 17500550, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500915, 17500552, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500915, 17500552, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500530, 17500554, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500521, 17500554, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500531, 17500556, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500531, 17500556, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500833, 17500556, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500535, 17500561, 0, 0, 1, 0, 24746, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500536, 17500562, 0, 0, 1, 0, 24746, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500537, 17500563, 0, 0, 1, 0, 24746, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500535, 17500565, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500536, 17500566, 0, 0, 1, 0, 24748, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500536, 17500566, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500536, 17500567, 0, 0, 1, 0, 24748, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500536, 17500567, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500537, 17500568, 0, 0, 1, 0, 24748, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500537, 17500569, 0, 0, 1, 0, 24746, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500934, 17500570, 0, 0, 5, 0, 934, 6, 0, 0, 0, 0, '', ''),
+  (14, 17500933, 17500570, 0, 0, 5, 0, 932, 6, 0, 0, 0, 0, '', ''),
+  (14, 17500546, 17500576, 0, 0, 4, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500542, 17500579, 0, 0, 8, 0, 9704, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500542, 17500579, 0, 0, 8, 0, 8350, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500541, 17500581, 0, 0, 8, 0, 8335, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500550, 17500601, 0, 0, 15, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500555, 17500603, 0, 0, 8, 0, 8599, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500565, 17500615, 0, 0, 25, 0, 26086, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500565, 17500615, 0, 0, 7, 0, 197, 280, 0, 0, 0, 0, '', ''),
+  (14, 17500565, 17500616, 0, 0, 25, 0, 26086, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500565, 17500616, 0, 0, 7, 0, 197, 280, 0, 0, 0, 0, '', ''),
+  (14, 17500636, 17500674, 0, 0, 4, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500636, 17500675, 0, 0, 4, 0, 215, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500640, 17500682, 0, 0, 8, 0, 9140, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500641, 17500683, 0, 0, 9, 0, 9145, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500643, 17500685, 0, 0, 8, 0, 9152, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500644, 17500688, 0, 0, 8, 0, 9163, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500653, 17500697, 0, 0, 8, 0, 9193, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500654, 17500700, 0, 0, 8, 0, 9207, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500655, 17500702, 0, 0, 8, 0, 9199, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500655, 17500702, 0, 0, 8, 0, 9192, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500642, 17500703, 0, 0, 8, 0, 9212, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500657, 17500712, 0, 0, 9, 0, 9067, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500658, 17500714, 0, 0, 9, 0, 9067, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500659, 17500716, 0, 0, 9, 0, 9067, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500660, 17500718, 0, 0, 8, 0, 9277, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500670, 17500734, 0, 0, 2, 0, 23500, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500672, 17500737, 0, 0, 8, 0, 9312, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500672, 17500737, 0, 0, 8, 0, 9305, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500672, 17500738, 0, 0, 8, 0, 9305, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500673, 17500739, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500708, 17500739, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500716, 17500739, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500673, 17500740, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500677, 17500747, 0, 0, 8, 0, 9451, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500678, 17500749, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500678, 17500750, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500679, 17500751, 0, 0, 15, 0, 1471, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500680, 17500754, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500681, 17500756, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500682, 17500758, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500685, 17500759, 0, 0, 8, 0, 9527, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500685, 17500763, 0, 0, 8, 0, 9528, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500685, 17500763, 0, 0, 8, 0, 9527, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500682, 17500764, 0, 0, 8, 0, 9537, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500682, 17500764, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500681, 17500764, 0, 0, 8, 0, 9537, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500681, 17500764, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500680, 17500765, 0, 0, 8, 0, 9537, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500680, 17500765, 0, 0, 8, 0, 9506, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500691, 17500772, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500692, 17500773, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500693, 17500774, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500694, 17500775, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500695, 17500776, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500696, 17500777, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500697, 17500778, 0, 0, 8, 0, 9544, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500698, 17500779, 0, 0, 8, 0, 9843, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500697, 17500790, 0, 0, 9, 0, 9663, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500708, 17500793, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500707, 17500797, 0, 0, 8, 0, 9700, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500716, 17500801, 0, 0, 15, 0, 64, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500718, 17500803, 0, 0, 1, 0, 31609, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500718, 17500804, 0, 0, 9, 0, 9756, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500718, 17500804, 0, 0, 1, 0, 31609, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500550, 17500821, 0, 0, 15, 0, 1533, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500779, 17500890, 0, 0, 8, 0, 9667, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17500896, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500788, 17500901, 0, 0, 8, 0, 10111, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17500902, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17500903, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17500904, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17500905, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17500906, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17500907, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17500908, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17500909, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17500910, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17500911, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17500912, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17500913, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17500914, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17500915, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17500916, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17500917, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17500918, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500806, 17500922, 0, 0, 4, 0, 490, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501434, 17500943, 0, 0, 4, 0, 3523, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500826, 17500947, 0, 0, 8, 0, 10265, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17500948, 0, 0, 12, 0, 2, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17500949, 0, 0, 12, 0, 7, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500829, 17500951, 0, 0, 8, 0, 10279, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500831, 17500953, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500832, 17500954, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500834, 17500956, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500835, 17500957, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500837, 17500960, 0, 0, 9, 0, 10652, 0, 0, 0, 0, 0, '', ''),
   (15, 17500800, 0, 0, 0, 8, 0, 10140, 0, 0, 0, 0, 0, '', 'Show gossip option 0 if player has rewarded quest 10140 "Journey to Honor Hold"'),
-  (14, 17500839, 10001, 0, 0, 2, 0, 24289, 1, 1, 1, 0, 0, '', ''),
-  (14, 17500839, 10001, 0, 0, 9, 0, 10297, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500839, 10002, 0, 0, 8, 0, 10297, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500839, 10002, 0, 0, 2, 0, 24289, 1, 1, 1, 0, 0, '', ''),
-  (14, 17500843, 10011, 0, 0, 5, 0, 911, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500843, 10011, 0, 0, 16, 0, 178, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500847, 10025, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500914, 10025, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
-  (14, 17500914, 10025, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500846, 10026, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500808, 10027, 0, 0, 9, 0, 10129, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500825, 10045, 0, 0, 2, 0, 29366, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500851, 10045, 0, 0, 2, 0, 29411, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500850, 10045, 0, 0, 2, 0, 29396, 1, 0, 0, 0, 0, '', ''),
-  (14, 17500852, 10055, 0, 0, 8, 0, 10335, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500853, 10057, 0, 0, 8, 0, 10336, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500858, 10208, 0, 0, 16, 0, 77, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500858, 10208, 0, 0, 5, 0, 930, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500859, 10215, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500864, 10246, 0, 0, 8, 0, 9794, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500865, 10252, 0, 0, 8, 0, 9795, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500866, 10269, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500867, 10272, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500868, 10276, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500869, 10277, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500830, 10278, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500870, 10278, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500871, 10279, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500873, 10282, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500874, 10283, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500875, 10284, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500876, 10285, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500877, 10286, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500878, 10287, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500879, 10292, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500914, 10558, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500914, 10558, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500915, 10560, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500915, 10560, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500531, 10566, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500531, 10566, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500527, 10570, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500527, 10570, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500528, 10572, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500528, 10572, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17500922, 10640, 0, 0, 8, 0, 10771, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500931, 10706, 0, 0, 9, 0, 10935, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500935, 10742, 0, 0, 8, 0, 10966, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500935, 10743, 0, 0, 8, 0, 10967, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500929, 10801, 0, 0, 9, 0, 10935, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500954, 10921, 0, 0, 2, 0, 32569, 10, 0, 1, 0, 0, '', ''),
-  (14, 17500958, 10927, 0, 0, 8, 0, 11059, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500976, 10955, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500978, 10955, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500977, 10955, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500975, 10955, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
-  (14, 17500981, 10978, 0, 0, 5, 0, 1031, 5, 0, 0, 0, 0, '', ''),
-  (14, 17500939, 10995, 0, 0, 8, 0, 11062, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500957, 11021, 0, 0, 8, 0, 11079, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500956, 11028, 0, 0, 5, 0, 1038, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500990, 11085, 0, 0, 5, 0, 935, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500990, 11085, 0, 0, 5, 0, 942, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500989, 11085, 0, 0, 5, 0, 935, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500989, 11085, 0, 0, 5, 0, 942, 7, 0, 0, 0, 0, '', ''),
-  (14, 17500546, 11220, 0, 0, 4, 0, 3519, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500998, 11322, 0, 0, 9, 0, 11153, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500999, 11330, 0, 0, 9, 0, 11153, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500502, 11482, 0, 0, 4, 0, 3519, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 11957, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 11958, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 11959, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 11960, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 11961, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 11962, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 11963, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 11964, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 11965, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 11966, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501020, 12130, 0, 0, 8, 0, 11422, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 12134, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501022, 12138, 0, 0, 2, 0, 36876, 1, 0, 0, 0, 0, '', ''),
-  (14, 17501111, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501110, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501109, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501108, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501107, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501106, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501443, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501445, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501446, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501449, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501450, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501453, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501455, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501456, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501093, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501092, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501091, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501090, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501089, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501081, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501088, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501083, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501087, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501086, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501085, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501084, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501105, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501104, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501103, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501102, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501101, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501100, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501099, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501098, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501097, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501096, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501095, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501094, 12374, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 12376, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501125, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501124, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501123, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501122, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501121, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501141, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501120, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501119, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501118, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501117, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501116, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501115, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501140, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501135, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501134, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501136, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501137, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501138, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501133, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501132, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501131, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501130, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501139, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501129, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501128, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501127, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501126, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501114, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501452, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501451, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501082, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501448, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501447, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501454, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501080, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501444, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501442, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501457, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501112, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501113, 12377, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501061, 12485, 0, 0, 8, 0, 11864, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502258, 12549, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501154, 12775, 0, 0, 14, 0, 12227, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501154, 12779, 0, 0, 8, 0, 12226, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501183, 12869, 0, 0, 17, 0, 2796, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501191, 12926, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501193, 12933, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501202, 13032, 0, 0, 8, 0, 12249, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501205, 13042, 0, 0, 8, 0, 12523, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 13044, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500559, 13062, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501217, 13368, 0, 0, 8, 0, 12684, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501237, 13376, 0, 0, 8, 0, 12671, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501238, 13390, 0, 0, 1, 0, 51966, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501239, 13397, 0, 0, 8, 0, 12716, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501241, 13425, 0, 0, 9, 0, 12727, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501250, 13461, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501260, 13503, 0, 0, 8, 0, 12212, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501271, 13577, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501278, 13642, 0, 0, 8, 0, 12928, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501281, 13680, 0, 0, 8, 0, 12948, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501330, 13833, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501331, 13834, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501274, 13905, 0, 0, 9, 0, 13188, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501346, 13935, 0, 0, 8, 0, 13230, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501349, 14014, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501434, 14192, 0, 0, 4, 0, 4395, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 14228, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 14229, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 14230, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 14231, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 14232, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 14233, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 14234, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 14235, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 14236, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 14237, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501517, 14489, 0, 0, 1, 0, 64814, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501510, 14489, 0, 0, 1, 0, 64805, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501511, 14489, 0, 0, 1, 0, 64808, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501512, 14489, 0, 0, 1, 0, 64809, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501513, 14489, 0, 0, 1, 0, 64810, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501529, 14489, 0, 0, 1, 0, 64816, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501528, 14489, 0, 0, 1, 0, 64815, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501525, 14489, 0, 0, 1, 0, 64812, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501524, 14489, 0, 0, 1, 0, 64811, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 14544, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500792, 14636, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500793, 14637, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500797, 14638, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500828, 14639, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500791, 14640, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501458, 14641, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500794, 14642, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500795, 14643, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500798, 14644, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17500796, 14645, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501570, 14670, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501571, 14671, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501572, 14674, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501573, 14675, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501686, 15282, 0, 0, 1, 0, 71450, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502258, 17816, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500839, 17500963, 0, 0, 2, 0, 24289, 1, 1, 1, 0, 0, '', ''),
+  (14, 17500839, 17500963, 0, 0, 9, 0, 10297, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500839, 17500964, 0, 0, 8, 0, 10297, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500839, 17500964, 0, 0, 2, 0, 24289, 1, 1, 1, 0, 0, '', ''),
+  (14, 17500843, 17500968, 0, 0, 5, 0, 911, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500843, 17500968, 0, 0, 16, 0, 178, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500847, 17500971, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500914, 17500971, 0, 0, 4, 0, 3703, 0, 0, 1, 0, 0, '', ''),
+  (14, 17500914, 17500971, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500846, 17500972, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500808, 17500973, 0, 0, 9, 0, 10129, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500825, 17500976, 0, 0, 2, 0, 29366, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500851, 17500976, 0, 0, 2, 0, 29411, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500850, 17500976, 0, 0, 2, 0, 29396, 1, 0, 0, 0, 0, '', ''),
+  (14, 17500852, 17500980, 0, 0, 8, 0, 10335, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500853, 17500982, 0, 0, 8, 0, 10336, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500858, 17500988, 0, 0, 16, 0, 77, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500858, 17500988, 0, 0, 5, 0, 930, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500859, 17500990, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500864, 17500997, 0, 0, 8, 0, 9794, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500865, 17501000, 0, 0, 8, 0, 9795, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500866, 17501002, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500867, 17501003, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500868, 17501004, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500869, 17501005, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500830, 17501006, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500870, 17501006, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500871, 17501007, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500873, 17501009, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500874, 17501010, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500875, 17501011, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500876, 17501012, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500877, 17501013, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500878, 17501014, 0, 0, 27, 0, 20, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500879, 17501016, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500914, 17501053, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500914, 17501053, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500915, 17501054, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500915, 17501054, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500531, 17501058, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500531, 17501058, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500527, 17501060, 0, 0, 27, 0, 51, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500527, 17501060, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500528, 17501061, 0, 0, 4, 0, 3703, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500528, 17501061, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17500922, 17501067, 0, 0, 8, 0, 10771, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500931, 17501078, 0, 0, 9, 0, 10935, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500935, 17501084, 0, 0, 8, 0, 10966, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500935, 17501085, 0, 0, 8, 0, 10967, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500929, 17501091, 0, 0, 9, 0, 10935, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500954, 17501116, 0, 0, 2, 0, 32569, 10, 0, 1, 0, 0, '', ''),
+  (14, 17500958, 17501122, 0, 0, 8, 0, 11059, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500976, 17501139, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500978, 17501139, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500977, 17501139, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500975, 17501139, 0, 0, 2, 0, 32579, 1, 0, 1, 0, 0, '', ''),
+  (14, 17500981, 17501151, 0, 0, 5, 0, 1031, 5, 0, 0, 0, 0, '', ''),
+  (14, 17500939, 17501166, 0, 0, 8, 0, 11062, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500957, 17501189, 0, 0, 8, 0, 11079, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500956, 17501196, 0, 0, 5, 0, 1038, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500990, 17501210, 0, 0, 5, 0, 935, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500990, 17501210, 0, 0, 5, 0, 942, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500989, 17501210, 0, 0, 5, 0, 935, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500989, 17501210, 0, 0, 5, 0, 942, 7, 0, 0, 0, 0, '', ''),
+  (14, 17500546, 17501219, 0, 0, 4, 0, 3519, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500998, 17501224, 0, 0, 9, 0, 11153, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500999, 17501225, 0, 0, 9, 0, 11153, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500502, 17501232, 0, 0, 4, 0, 3519, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501249, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501250, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501251, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501252, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501253, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501254, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501255, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501256, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501257, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501258, 0, 0, 12, 0, 12, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501020, 17501260, 0, 0, 8, 0, 11422, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501261, 0, 0, 12, 0, 26, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501022, 17501263, 0, 0, 2, 0, 36876, 1, 0, 0, 0, 0, '', ''),
+  (14, 17501111, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501110, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501109, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501108, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501107, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501106, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501443, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501445, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501446, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501449, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501450, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501453, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501455, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501456, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501093, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501092, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501091, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501090, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501089, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501081, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501088, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501083, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501087, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501086, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501085, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501084, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501105, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501104, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501103, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501102, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501101, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501100, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501099, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501098, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501097, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501096, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501095, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501094, 17501291, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501292, 0, 0, 12, 0, 1, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501125, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501124, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501123, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501122, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501121, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501141, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501120, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501119, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501118, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501117, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501116, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501115, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501140, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501135, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501134, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501136, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501137, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501138, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501133, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501132, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501131, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501130, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501139, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501129, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501128, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501127, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501126, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501114, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501452, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501451, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501082, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501448, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501447, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501454, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501080, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501444, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501442, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501457, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501112, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501113, 17501293, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501061, 17501310, 0, 0, 8, 0, 11864, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502262, 17501319, 0, 0, 15, 0, 1279, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501154, 17501345, 0, 0, 14, 0, 12227, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501154, 17501346, 0, 0, 8, 0, 12226, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501183, 17501376, 0, 0, 17, 0, 2796, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501191, 17501386, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501193, 17501391, 0, 0, 15, 0, 128, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501202, 17501402, 0, 0, 8, 0, 12249, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501205, 17501405, 0, 0, 8, 0, 12523, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501406, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500559, 17501409, 0, 0, 12, 0, 32, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501217, 17501450, 0, 0, 8, 0, 12684, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501237, 17501452, 0, 0, 8, 0, 12671, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501238, 17501453, 0, 0, 1, 0, 51966, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501239, 17501456, 0, 0, 8, 0, 12716, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501241, 17501458, 0, 0, 9, 0, 12727, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501250, 17501469, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501260, 17501479, 0, 0, 8, 0, 12212, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501271, 17501489, 0, 0, 27, 0, 61, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501278, 17501499, 0, 0, 8, 0, 12928, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501281, 17501507, 0, 0, 8, 0, 12948, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501330, 17501555, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501331, 17501556, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501274, 17501571, 0, 0, 9, 0, 13188, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501346, 17501574, 0, 0, 8, 0, 13230, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501349, 17501625, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501434, 17501665, 0, 0, 4, 0, 4395, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501673, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501674, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501675, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501676, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501677, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501678, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501679, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501680, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501681, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501682, 0, 0, 12, 0, 9, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501517, 17501735, 0, 0, 1, 0, 64814, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501510, 17501735, 0, 0, 1, 0, 64805, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501511, 17501735, 0, 0, 1, 0, 64808, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501512, 17501735, 0, 0, 1, 0, 64809, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501513, 17501735, 0, 0, 1, 0, 64810, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501529, 17501735, 0, 0, 1, 0, 64816, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501528, 17501735, 0, 0, 1, 0, 64815, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501525, 17501735, 0, 0, 1, 0, 64812, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501524, 17501735, 0, 0, 1, 0, 64811, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501757, 0, 0, 12, 0, 40, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500792, 17501777, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500793, 17501778, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500797, 17501779, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500828, 17501780, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500791, 17501781, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501458, 17501782, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500794, 17501783, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500795, 17501784, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500798, 17501785, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500796, 17501786, 0, 0, 12, 0, 41, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501570, 17501790, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501571, 17501791, 0, 0, 27, 0, 71, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501572, 17501793, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501573, 17501794, 0, 0, 27, 0, 10, 3, 0, 0, 0, 0, '', ''),
+  (14, 17501686, 17501910, 0, 0, 1, 0, 71450, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502262, 17502512, 0, 0, 15, 0, 256, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 5249, 0, 0, 31, 0, 3, 28659, 0, 0, 0, 0, '', ''),
   (13, 1, 5432, 0, 0, 31, 0, 3, 31892, 0, 0, 0, 0, '', ''),
   (13, 1, 6967, 0, 0, 31, 0, 3, 28028, 0, 0, 0, 0, '', ''),
@@ -17012,7 +17012,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 65455, 0, 2, 31, 0, 3, 2002, 0, 0, 0, 0, '', ''),
   (13, 1, 65455, 0, 1, 31, 0, 3, 2005, 0, 0, 0, 0, '', ''),
   (13, 1, 65455, 0, 0, 31, 0, 3, 2004, 0, 0, 0, 0, '', ''),
-  (15, 17502710, 50001, 0, 0, 9, 0, 26534, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
+  (15, 17502714, 50001, 0, 0, 9, 0, 26534, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
   (13, 1, 76784, 0, 0, 31, 0, 7, 41055, 0, 0, 0, 0, '', 'Setesh Summon Chaos Portal Cast'),
   (13, 1, 88254, 0, 0, 31, 0, 3, 47308, 0, 0, 0, 0, '', ''),
   (13, 1, 62506, 0, 0, 31, 0, 3, 33183, 0, 0, 0, 0, '', ''),
@@ -17021,13 +17021,13 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 1, 47339, 0, 0, 38, 20, 2, 0, 0, 1, 0, 0, '', ''),
   (13, 1, 82301, 0, 0, 31, 0, 3, 40004, 0, 0, 0, 0, '', ''),
   (15, 17502148, 0, 0, 0, 9, 0, 28217, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502711, 50000, 0, 0, 9, 0, 26595, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
+  (15, 17502715, 50000, 0, 0, 9, 0, 26595, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
   (13, 2, 72520, 0, 3, 31, 0, 3, 38665, 0, 0, 0, 0, '', ''),
   (13, 2, 72520, 0, 2, 31, 0, 3, 38662, 0, 0, 0, 0, '', ''),
   (13, 2, 72520, 0, 1, 31, 0, 3, 38660, 0, 0, 0, 0, '', ''),
   (13, 1, 93392, 0, 0, 31, 0, 3, 50291, 0, 0, 0, 0, '', ''),
   (17, 0, 73108, 0, 0, 38, 1, 50, 4, 0, 0, 0, 0, '', ''),
-  (15, 17502162, 0, 0, 0, 9, 0, 28264, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502166, 0, 0, 0, 9, 0, 28264, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 73207, 0, 2, 31, 0, 3, 38994, 0, 0, 0, 0, '', ''),
   (13, 1, 73207, 0, 1, 31, 0, 3, 38993, 0, 0, 0, 0, '', ''),
   (13, 1, 73207, 0, 0, 31, 0, 3, 38992, 0, 0, 0, 0, '', ''),
@@ -17135,7 +17135,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 84515, 0, 0, 27, 1, 81, 3, 0, 0, 50, 0, '', 'deepholm portal- level 81'),
   (17, 0, 82621, 0, 0, 27, 0, 84, 3, 0, 0, 48, 0, '', ''),
   (17, 0, 76638, 0, 0, 27, 0, 80, 3, 0, 0, 48, 0, '', ''),
-  (14, 17501023, 12191, 0, 0, 8, 0, 11278, 0, 0, 0, 0, 0, '', 'McGoyver show different gossip if player has rewarded quest Return to Valgarde'),
+  (14, 17501023, 17501273, 0, 0, 8, 0, 11278, 0, 0, 0, 0, 0, '', 'McGoyver show different gossip if player has rewarded quest Return to Valgarde'),
   (15, 17501023, 0, 0, 0, 28, 0, 11448, 0, 0, 0, 0, 0, '', 'McGoyver show gossip option only if player has completed but not rewarded quest The Explorers'' League Outpost'),
   (15, 17501023, 1, 0, 0, 8, 0, 11448, 0, 0, 0, 0, 0, '', 'McGoyver show gossip option only if player has rewarded quest The Explorers'' League Outpost'),
   (15, 17501023, 2, 0, 0, 9, 0, 11483, 0, 0, 0, 0, 0, '', 'McGoyver show gossip option only if player has taken quest We Can Rebuild It'),
@@ -17150,7 +17150,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (18, 41111, 93455, 0, 6, 9, 0, 25672, 0, 0, 0, 0, 0, '', 'Required quest active for spellclick'),
   (18, 48147, 93455, 0, 7, 9, 0, 25672, 0, 0, 0, 0, 0, '', 'Required quest active for spellclick'),
   (18, 48148, 93455, 0, 8, 9, 0, 25672, 0, 0, 0, 0, 0, '', 'Required quest active for spellclick'),
-  (15, 17502701, 0, 0, 0, 9, 0, 25057, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502705, 0, 0, 0, 9, 0, 25057, 0, 0, 0, 0, 0, '', ''),
   (15, 5, 0, 0, 0, 9, 0, 25057, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 77571, 0, 0, 31, 0, 3, 41628, 0, 0, 0, 0, '', ''),
   (22, 8, 49141, 0, 0, 28, 0, 28608, 0, 0, 0, 0, 0, '', ''),
@@ -17161,8 +17161,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 72755, 0, 1, 31, 0, 3, 38661, 0, 0, 0, 0, '', ''),
   (13, 1, 72755, 0, 0, 31, 0, 3, 38747, 0, 0, 0, 0, '', ''),
   (13, 1, 74409, 0, 0, 31, 0, 3, 39834, 0, 0, 0, 0, '', ''),
-  (15, 17502193, 0, 0, 0, 9, 0, 24960, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502198, 0, 0, 0, 9, 0, 24960, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502197, 0, 0, 0, 9, 0, 24960, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502202, 0, 0, 0, 9, 0, 24960, 0, 0, 0, 0, 0, '', ''),
   (22, 14, 41131, 0, 0, 36, 1, 0, 0, 0, 1, 0, 0, '', ''),
   (18, 47822, 42789, 0, 0, 9, 0, 28172, 0, 0, 0, 0, 0, '', 'Required quest active for spellclick'),
   (18, 47820, 42789, 0, 1, 9, 0, 28172, 0, 0, 0, 0, 0, '', 'Required quest active for spellclick'),
@@ -17224,8 +17224,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 82799, 0, 0, 31, 0, 3, 44262, 0, 0, 0, 0, '', ''),
   (13, 1, 77314, 0, 0, 31, 0, 3, 41202, 0, 0, 0, 0, '', ''),
   (15, 17501762, 0, 0, 0, 28, 0, 25171, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502188, 0, 0, 0, 9, 0, 28864, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502188, 0, 0, 0, 29, 0, 48760, 100, 0, 1, 0, 0, '', ''),
+  (15, 17502192, 0, 0, 0, 9, 0, 28864, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502192, 0, 0, 0, 29, 0, 48760, 100, 0, 1, 0, 0, '', ''),
   (13, 2, 79021, 0, 0, 31, 0, 3, 42428, 0, 0, 0, 0, '', ''),
   (13, 2, 92665, 0, 0, 31, 0, 3, 42428, 0, 0, 0, 0, '', ''),
   (23, 51495, 63352, 0, 0, 17, 0, 4989, 1, 0, 0, 0, 0, '', 'Guild Vendor: Uncommon Teleport Cloak - Alliance'),
@@ -17656,12 +17656,12 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (23, 27819, 37498, 0, 0, 17, 0, 2796, 0, 0, 0, 0, 0, '', 'beer only for club members'),
   (23, 27820, 37499, 0, 0, 17, 0, 2796, 0, 0, 0, 0, 0, '', 'beer only for club members'),
   (17, 0, 88646, 0, 0, 30, 0, 206683, 5, 0, 1, 0, 0, '', ''),
-  (14, 17501564, 14616, 0, 0, 29, 0, 34707, 100, 0, 1, 0, 0, '0', 'Only show gossip when Theramore Deck Hand not near'),
+  (14, 17501564, 17501773, 0, 0, 29, 0, 34707, 100, 0, 1, 0, 0, '0', 'Only show gossip when Theramore Deck Hand not near'),
   (15, 17501564, 0, 0, 0, 29, 0, 34707, 100, 0, 1, 0, 0, '0', 'Only show gossip when Theramore Deck Hand not near'),
   (13, 1, 66282, 0, 2, 31, 0, 3, 44164, 0, 0, 0, 0, '', ''),
   (22, 1, 49141, 0, 0, 33, 0, 0, 3, 0, 0, 0, 0, '', ''),
-  (14, 17501930, 16437, 0, 0, 9, 0, 26630, 0, 0, 1, 0, 0, '', 'show gossip only if quest Looks Like a Tauren Pirate to Me not active'),
-  (14, 17501930, 16438, 0, 0, 9, 0, 26630, 0, 0, 0, 0, 0, '', 'show gossip only if quest Looks Like a Tauren Pirate to Me active'),
+  (14, 17501930, 17502199, 0, 0, 9, 0, 26630, 0, 0, 1, 0, 0, '', 'show gossip only if quest Looks Like a Tauren Pirate to Me not active'),
+  (14, 17501930, 17502200, 0, 0, 9, 0, 26630, 0, 0, 0, 0, 0, '', 'show gossip only if quest Looks Like a Tauren Pirate to Me active'),
   (18, 43562, 46598, 0, 0, 9, 0, 26647, 0, 0, 0, 0, 0, '', ''),
   (15, 17501930, 0, 0, 0, 9, 0, 26630, 0, 0, 0, 0, 0, '', ''),
   (15, 17501930, 0, 0, 0, 2, 0, 59147, 1, 1, 1, 0, 0, '', ''),
@@ -17678,8 +17678,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501933, 0, 0, 0, 9, 0, 26630, 0, 0, 0, 0, 0, '', ''),
   (15, 17501933, 1, 0, 0, 2, 0, 59146, 1, 0, 1, 0, 0, '', ''),
   (15, 17501933, 1, 0, 0, 8, 0, 26630, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502277, 0, 0, 0, 9, 0, 26633, 0, 0, 0, 0, 0, '', 'show gossip option only if quest Swabbing Duty active'),
-  (15, 17502277, 0, 0, 0, 28, 0, 26633, 0, 0, 1, 0, 0, '', 'show gossip option only if quest Swabbing Duty active'),
+  (15, 17502281, 0, 0, 0, 9, 0, 26633, 0, 0, 0, 0, 0, '', 'show gossip option only if quest Swabbing Duty active'),
+  (15, 17502281, 0, 0, 0, 28, 0, 26633, 0, 0, 1, 0, 0, '', 'show gossip option only if quest Swabbing Duty active'),
   (26, 5287, 5, 0, 0, 8, 0, 26703, 0, 0, 1, 0, 0, '', ''),
   (26, 5287, 5, 0, 0, 28, 0, 26703, 0, 0, 1, 0, 0, '', ''),
   (17, 0, 66913, 0, 0, 1, 1, 75050, 0, 0, 0, 0, 0, '', 'Life of the Party Spell Quest Conditions'),
@@ -17799,9 +17799,9 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 78369, 0, 0, 31, 0, 3, 42046, 0, 0, 0, 0, '', ''),
   (13, 1, 78628, 0, 0, 31, 0, 3, 42146, 0, 0, 0, 0, '', ''),
   (13, 1, 85327, 0, 0, 31, 0, 3, 45738, 0, 0, 0, 0, '', 'spell_implecit_target dummy creature'),
-  (15, 17502709, 0, 0, 0, 9, 0, 27612, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
-  (15, 17502708, 0, 0, 0, 9, 0, 27612, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
-  (15, 17502367, 0, 0, 0, 2, 0, 0, 1, 0, 1, 0, 0, '', 'if player has item gossip is not shown'),
+  (15, 17502713, 0, 0, 0, 9, 0, 27612, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
+  (15, 17502712, 0, 0, 0, 9, 0, 27612, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
+  (15, 17502371, 0, 0, 0, 2, 0, 0, 1, 0, 1, 0, 0, '', 'if player has item gossip is not shown'),
   (15, 17502013, 0, 0, 0, 9, 0, 27156, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
   (15, 17502107, 0, 0, 0, 9, 0, 28055, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
   (15, 17501801, 2, 0, 1, 9, 0, 25479, 0, 0, 0, 0, 0, '', ''),
@@ -17837,16 +17837,16 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 88928, 0, 0, 31, 1, 3, 47777, 0, 0, 0, 0, '', 'item#63104 only usable on Animus'),
   (22, 21, 48319, 0, 0, 9, 0, 28329, 0, 0, 1, 0, 0, '', 'If quest rewarded, event doesnt work'),
   (13, 1, 90679, 0, 0, 31, 0, 3, 48187, 0, 0, 0, 0, '', 'spell implecit target'),
-  (15, 17502176, 0, 0, 0, 9, 0, 28348, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
+  (15, 17502180, 0, 0, 0, 9, 0, 28348, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
   (13, 1, 75809, 0, 0, 31, 0, 3, 40600, 0, 0, 0, 0, '', ''),
   (13, 1, 75809, 0, 1, 31, 0, 3, 48828, 0, 0, 0, 0, '', ''),
   (13, 1, 75809, 0, 2, 31, 0, 3, 48844, 0, 0, 0, 0, '', ''),
   (13, 1, 75809, 0, 3, 31, 0, 3, 48845, 0, 0, 0, 0, '', ''),
   (13, 1, 75656, 0, 0, 31, 0, 3, 40566, 0, 0, 0, 0, '', ''),
   (15, 17501652, 0, 0, 0, 9, 0, 24568, 0, 0, 0, 0, 0, '', 'quest needed for gossip to be shown'),
-  (15, 17502610, 0, 0, 0, 9, 0, 28434, 0, 0, 0, 0, 0, '', 'Need quest for gossip to be shown'),
-  (15, 17502610, 1, 0, 0, 9, 0, 28246, 0, 0, 0, 0, 0, '', 'Need quest for gossip to be shown'),
-  (15, 17502161, 0, 0, 0, 29, 0, 48156, 50, 0, 1, 0, 0, '', 'If Creature Near gossip is not shown'),
+  (15, 17502614, 0, 0, 0, 9, 0, 28434, 0, 0, 0, 0, 0, '', 'Need quest for gossip to be shown'),
+  (15, 17502614, 1, 0, 0, 9, 0, 28246, 0, 0, 0, 0, 0, '', 'Need quest for gossip to be shown'),
+  (15, 17502165, 0, 0, 0, 29, 0, 48156, 50, 0, 1, 0, 0, '', 'If Creature Near gossip is not shown'),
   (13, 1, 83606, 0, 0, 31, 0, 3, 361710, 0, 0, 0, 0, '', ''),
   (15, 17500264, 1, 0, 0, 2, 0, 13202, 1, 0, 1, 0, 0, '', 'Gossip not shown if player has item'),
   (22, 21, 48319, 0, 0, 8, 0, 28329, 0, 0, 1, 0, 0, '', 'If quest rewarded, event doesnt work'),
@@ -17961,90 +17961,6 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501519, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17501519, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17501519, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
-  (15, 17502389, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
-  (15, 17502389, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
-  (15, 17502389, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
-  (15, 17502389, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
-  (15, 17502389, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
-  (15, 17502389, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
-  (15, 17502389, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
-  (15, 17502389, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
-  (15, 17502389, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
-  (15, 17502389, 0, 0, 0, 1, 0, 64808, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
-  (15, 17502389, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502389, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
-  (15, 17502390, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
-  (15, 17502390, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
-  (15, 17502390, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
-  (15, 17502390, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
-  (15, 17502390, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
-  (15, 17502390, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
-  (15, 17502390, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
-  (15, 17502390, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
-  (15, 17502390, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
-  (15, 17502390, 0, 0, 0, 1, 0, 64809, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
-  (15, 17502390, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502390, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
-  (15, 17502391, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
-  (15, 17502391, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
-  (15, 17502391, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
-  (15, 17502391, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
-  (15, 17502391, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
-  (15, 17502391, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
-  (15, 17502391, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
-  (15, 17502391, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
-  (15, 17502391, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
-  (15, 17502391, 0, 0, 0, 1, 0, 64810, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
-  (15, 17502391, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502391, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
-  (15, 17502392, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
-  (15, 17502392, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
-  (15, 17502392, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
-  (15, 17502392, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
-  (15, 17502392, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
-  (15, 17502392, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
-  (15, 17502392, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
-  (15, 17502392, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
-  (15, 17502392, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
-  (15, 17502392, 0, 0, 0, 1, 0, 64811, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
-  (15, 17502392, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502392, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17502393, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
   (15, 17502393, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
   (15, 17502393, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
@@ -18055,7 +17971,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17502393, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
   (15, 17502393, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
   (15, 17502393, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
-  (15, 17502393, 0, 0, 0, 1, 0, 64814, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
+  (15, 17502393, 0, 0, 0, 1, 0, 64808, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
   (15, 17502393, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17502393, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17502393, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
@@ -18066,7 +17982,91 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17502393, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17502393, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
   (15, 17502393, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
-  (15, 17502176, 1, 0, 0, 2, 0, 64307, 1, 0, 0, 0, 0, '', 'item needed for gossip to be shown'),
+  (15, 17502394, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
+  (15, 17502394, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
+  (15, 17502394, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
+  (15, 17502394, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
+  (15, 17502394, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
+  (15, 17502394, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
+  (15, 17502394, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
+  (15, 17502394, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
+  (15, 17502394, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
+  (15, 17502394, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
+  (15, 17502394, 0, 0, 0, 1, 0, 64809, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
+  (15, 17502394, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502394, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
+  (15, 17502395, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
+  (15, 17502395, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
+  (15, 17502395, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
+  (15, 17502395, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
+  (15, 17502395, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
+  (15, 17502395, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
+  (15, 17502395, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
+  (15, 17502395, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
+  (15, 17502395, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
+  (15, 17502395, 0, 0, 0, 1, 0, 64810, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
+  (15, 17502395, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502395, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
+  (15, 17502396, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
+  (15, 17502396, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
+  (15, 17502396, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
+  (15, 17502396, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
+  (15, 17502396, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
+  (15, 17502396, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
+  (15, 17502396, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
+  (15, 17502396, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
+  (15, 17502396, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
+  (15, 17502396, 0, 0, 0, 1, 0, 64811, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
+  (15, 17502396, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502396, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 0, 17, 0, 2783, 0, 0, 0, 0, 0, '', 'Need Achievement OG for gossip to be shown'),
+  (15, 17502397, 0, 0, 1, 17, 0, 2784, 0, 0, 0, 0, 0, '', 'Need Achievement SENJIN for gossip to be shown'),
+  (15, 17502397, 0, 0, 2, 17, 0, 2785, 0, 0, 0, 0, 0, '', 'Need Achievement SILVERMOON for gossip to be shown'),
+  (15, 17502397, 0, 0, 3, 17, 0, 2786, 0, 0, 0, 0, 0, '', 'Need Achievement TB for gossip to be shown'),
+  (15, 17502397, 0, 0, 4, 17, 0, 2787, 0, 0, 0, 0, 0, '', 'Need Achievement UC for gossip to be shown'),
+  (15, 17502397, 0, 0, 5, 17, 0, 2781, 0, 0, 0, 0, 0, '', 'Need Achievement SW for gossip to be shown'),
+  (15, 17502397, 0, 0, 6, 17, 0, 2780, 0, 0, 0, 0, 0, '', 'Need Achievement IF for gossip to be shown'),
+  (15, 17502397, 0, 0, 7, 17, 0, 2779, 0, 0, 0, 0, 0, '', 'Need Achievement GNOM for gossip to be shown'),
+  (15, 17502397, 0, 0, 8, 17, 0, 2778, 0, 0, 0, 0, 0, '', 'Need Achievement EXODAR for gossip to be shown'),
+  (15, 17502397, 0, 0, 9, 17, 0, 2777, 0, 0, 0, 0, 0, '', 'Need Achievement Darnassus for gossip to be shown'),
+  (15, 17502397, 0, 0, 0, 1, 0, 64814, 0, 0, 1, 0, 0, '', 'If player has aura gossip is not shown'),
+  (15, 17502397, 0, 0, 0, 29, 0, 33321, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 1, 29, 0, 33324, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 2, 29, 0, 33320, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 3, 29, 0, 33323, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 4, 29, 0, 33322, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 5, 29, 0, 33319, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 6, 29, 0, 33317, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 7, 29, 0, 33316, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 8, 29, 0, 33318, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502397, 0, 0, 9, 29, 0, 33315, 30, 0, 0, 0, 0, '', 'If npc is near gossip is shown'),
+  (15, 17502180, 1, 0, 0, 2, 0, 64307, 1, 0, 0, 0, 0, '', 'item needed for gossip to be shown'),
   (15, 17501674, 0, 0, 0, 2, 0, 50130, 1, 0, 1, 0, 0, '', 'only show if player has not item'),
   (15, 17501674, 0, 0, 0, 9, 0, 28935, 0, 0, 0, 0, 0, '', 'show if player is on quest'),
   (15, 17501674, 0, 0, 1, 9, 0, 28934, 0, 0, 0, 0, 0, '', 'show if player is on quest'),
@@ -18101,8 +18101,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 1, 54072, 0, 0, 9, 0, 29403, 0, 0, 0, 0, 0, '', 'Start smart if player has The Collector''s Agent quest'),
   (22, 1, 54072, 0, 0, 28, 0, 29403, 0, 0, 1, 0, 0, '', 'Start smart if player hasn''t completed The Collector''s Agent quest'),
   (19, 0, 29413, 0, 0, 8, 0, 29411, 0, 0, 0, 0, 0, '', 'Accept The Creepy Crate if player has rewarded What now quest'),
-  (14, 17501798, 7116, 0, 1, 8, 0, 25465, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501798, 7116, 0, 1, 8, 0, 25466, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501798, 17500504, 0, 1, 8, 0, 25465, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501798, 17500504, 0, 1, 8, 0, 25466, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 14460, 0, 0, 8, 0, 14461, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 14460, 0, 0, 8, 0, 14459, 0, 0, 0, 0, 0, '', ''),
   (15, 17501676, 0, 0, 0, 9, 0, 24703, 0, 0, 0, 0, 0, '', ''),
@@ -18158,14 +18158,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 28247, 0, 0, 9, 0, 8490, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 27907, 0, 0, 9, 0, 9066, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 28247, 0, 0, 29, 0, 16364, 40, 0, 1, 0, 0, '', ''),
-  (15, 17502704, 0, 0, 0, 9, 0, 8488, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502704, 0, 0, 0, 29, 0, 15958, 80, 0, 1, 0, 0, '', ''),
-  (14, 17502704, 57500, 0, 2, 8, 0, 8488, 0, 0, 1, 0, 0, '', ''),
-  (14, 17502704, 57501, 0, 0, 8, 0, 8487, 0, 0, 1, 0, 0, '', ''),
-  (14, 17502704, 57500, 0, 1, 28, 0, 8488, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502704, 57500, 0, 2, 8, 0, 8487, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502704, 57502, 0, 0, 8, 0, 8488, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502704, 57500, 0, 0, 9, 0, 8488, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502708, 0, 0, 0, 9, 0, 8488, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502708, 0, 0, 0, 29, 0, 15958, 80, 0, 1, 0, 0, '', ''),
+  (14, 17502708, 17502650, 0, 2, 8, 0, 8488, 0, 0, 1, 0, 0, '', ''),
+  (14, 17502708, 17502651, 0, 0, 8, 0, 8487, 0, 0, 1, 0, 0, '', ''),
+  (14, 17502708, 17502650, 0, 1, 28, 0, 8488, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502708, 17502650, 0, 2, 8, 0, 8487, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502708, 17502652, 0, 0, 8, 0, 8488, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502708, 17502650, 0, 0, 9, 0, 8488, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 42152, 0, 0, 9, 0, 26118, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 75096, 0, 0, 9, 0, 26118, 0, 0, 0, 0, 0, '', ''),
   (18, 42175, 56685, 0, 0, 9, 0, 26112, 0, 0, 0, 0, 0, '', ''),
@@ -18200,8 +18200,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 1, 49141, 0, 0, 9, 0, 28608, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 63578, 0, 0, 31, 0, 3, 33767, 0, 0, 0, 0, '0', 'explicit spell target quest Closure is Only Natural'),
   (13, 4, 62826, 0, 0, 31, 0, 3, 33337, 0, 0, 0, 0, '0', ''),
-  (14, 17502044, 16956, 0, 0, 17, 0, 5442, 0, 0, 1, 0, 0, '', 'Show gossip menu if player has not achievment'),
-  (14, 17502044, 16958, 0, 0, 17, 0, 5442, 0, 0, 0, 0, 0, '', 'Show gossip menu if player has achievment'),
+  (14, 17502044, 17502311, 0, 0, 17, 0, 5442, 0, 0, 1, 0, 0, '', 'Show gossip menu if player has not achievment'),
+  (14, 17502044, 17502312, 0, 0, 17, 0, 5442, 0, 0, 0, 0, 0, '', 'Show gossip menu if player has achievment'),
   (15, 17502044, 0, 0, 0, 17, 0, 5442, 0, 0, 1, 0, 0, '', 'Show gossip if player has not achievment'),
   (13, 1, 78499, 0, 1, 31, 0, 3, 41902, 0, 0, 0, 0, '', ''),
   (13, 1, 78499, 0, 2, 31, 0, 3, 42003, 0, 0, 0, 0, '', ''),
@@ -18229,8 +18229,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 38173, 0, 0, 29, 0, 22384, 15, 0, 0, 0, 0, '', 'Summon Spirit if Bloodmaul Soothsayer is around'),
   (15, 17501173, 0, 0, 0, 9, 0, 12274, 0, 0, 0, 0, 0, '', 'High Abbot Landgren - Show gossip option only if player has taken A Fall from Grace'),
   (15, 17501173, 0, 0, 0, 29, 0, 27247, 30, 0, 1, 0, 0, '', 'High Abbot Landgren - Show gossip option only if there is no Devout Bodyguard nearby'),
-  (15, 17502375, 0, 0, 0, 13, 1, 36, 1, 0, 1, 0, 0, '', 'Lord Afrasastrasz gossip menu - Show only if data36 is not set'),
-  (14, 17502375, 18951, 0, 0, 13, 1, 36, 1, 0, 1, 0, 0, '', 'Lord Afrasastrasz gossip menu - Show only if data36 is not set'),
+  (15, 17502379, 0, 0, 0, 13, 1, 36, 1, 0, 1, 0, 0, '', 'Lord Afrasastrasz gossip menu - Show only if data36 is not set'),
+  (14, 17502379, 17502607, 0, 0, 13, 1, 36, 1, 0, 1, 0, 0, '', 'Lord Afrasastrasz gossip menu - Show only if data36 is not set'),
   (23, 52268, 61942, 0, 0, 17, 0, 4946, 1, 0, 0, 0, 0, '', 'Guild Vendor: Preened Tribal War Feathers'),
   (23, 52268, 61958, 0, 0, 17, 0, 4946, 1, 0, 0, 0, 0, '', 'Guild Vendor: Tattered Dreadmist Mask'),
   (23, 52268, 61958, 0, 0, 5, 0, 1168, 224, 0, 0, 0, 0, '', 'Guild Vendor: Tattered Dreadmist Mask'),
@@ -18537,8 +18537,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 29279, 0, 0, 29, 0, 16994, 100, 0, 1, 0, 0, '', ''),
   (17, 0, 35413, 0, 0, 29, 0, 19305, 100, 0, 1, 0, 0, '', ''),
   (17, 0, 34622, 0, 0, 29, 0, 19862, 100, 0, 1, 0, 0, '', ''),
-  (15, 17502571, 0, 0, 1, 9, 0, 10108, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 10108 but not complete'),
-  (15, 17502571, 0, 0, 0, 9, 0, 10107, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 10107 but not complete'),
+  (15, 17502575, 0, 0, 1, 9, 0, 10108, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 10108 but not complete'),
+  (15, 17502575, 0, 0, 0, 9, 0, 10107, 0, 0, 0, 0, 0, '', 'Show gossip option if player has quest 10107 but not complete'),
   (19, 0, 27580, 0, 0, 8, 0, 27547, 0, 0, 0, 0, 0, '', ''),
   (15, 17500808, 0, 0, 0, 9, 0, 10162, 0, 0, 0, 0, 0, '', 'Show gossip option 0 if player has Quest 10162 "Mission: The Abyssal Shelf"'),
   (15, 17500808, 0, 0, 1, 9, 0, 1750293, 0, 0, 0, 0, 0, '', 'Show gossip option 0 if player has Quest 10162 "Mission: The Abyssal Shelf"'),
@@ -18875,12 +18875,12 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 27662, 0, 0, 1, 1, 93397, 0, 0, 1, 0, 0, '', 'Silver Shafted Arrow - can only hit targets without Heart Buff'),
   (23, 5188, 25549, 0, 1, 8, 0, 28473, 0, 0, 0, 0, 0, '', '''Blood Knight Tabard'' can only be bought if quest ''Weapons of Darkness'' is rewarded'),
   (23, 5188, 25549, 0, 0, 8, 0, 28466, 0, 0, 0, 0, 0, '', '''Blood Knight Tabard'' can only be bought if quest ''Weapons of Darkness'' is rewarded'),
-  (15, 17502368, 0, 0, 2, 12, 0, 5, 0, 0, 0, 0, 0, '', 'Show gossip if event 5 active'),
-  (15, 17502351, 0, 0, 2, 12, 0, 5, 0, 0, 0, 0, 0, '', 'Show gossip if event 5 active'),
-  (15, 17502368, 0, 0, 1, 12, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip if event 4 active'),
-  (15, 17502351, 0, 0, 1, 12, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip if event 4 active'),
-  (15, 17502368, 0, 0, 0, 12, 0, 3, 0, 0, 0, 0, 0, '', 'Show gossip if event 3 active'),
-  (15, 17502351, 0, 0, 0, 12, 0, 3, 0, 0, 0, 0, 0, '', 'Show gossip if event 3 active'),
+  (15, 17502372, 0, 0, 2, 12, 0, 5, 0, 0, 0, 0, 0, '', 'Show gossip if event 5 active'),
+  (15, 17502355, 0, 0, 2, 12, 0, 5, 0, 0, 0, 0, 0, '', 'Show gossip if event 5 active'),
+  (15, 17502372, 0, 0, 1, 12, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip if event 4 active'),
+  (15, 17502355, 0, 0, 1, 12, 0, 4, 0, 0, 0, 0, 0, '', 'Show gossip if event 4 active'),
+  (15, 17502372, 0, 0, 0, 12, 0, 3, 0, 0, 0, 0, 0, '', 'Show gossip if event 3 active'),
+  (15, 17502355, 0, 0, 0, 12, 0, 3, 0, 0, 0, 0, 0, '', 'Show gossip if event 3 active'),
   (22, 2, 45639, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (18, 45910, 56685, 0, 0, 9, 0, 27547, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 45790, 0, 0, 29, 1, 2120, 30, 0, 0, 0, 0, '', ''),
@@ -19120,15 +19120,15 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501047, 0, 0, 0, 2, 0, 35828, 1, 0, 1, 0, 0, '', 'Show gossip if player has not item'),
   (13, 0, 46320, 0, 0, 18, 0, 1, 0, 0, 0, 0, 0, '', ''),
   (13, 0, 46735, 0, 0, 18, 0, 1, 26190, 0, 0, 0, 0, '', ''),
-  (15, 17502293, 0, 0, 0, 9, 0, 29122, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (15, 17502350, 0, 0, 0, 28, 0, 29335, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
-  (15, 17502341, 0, 0, 0, 9, 0, 29327, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
-  (15, 17502344, 0, 0, 0, 28, 0, 29336, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
-  (15, 17502343, 0, 0, 0, 28, 0, 29337, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
-  (15, 17502346, 0, 0, 0, 9, 0, 29329, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
-  (15, 17502346, 0, 0, 0, 29, 0, 53739, 20, 0, 1, 0, 0, '', 'Show gossip if player is not near creature'),
-  (15, 17502348, 0, 0, 0, 9, 0, 29338, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
-  (14, 17502348, 18208, 0, 0, 9, 0, 29338, 0, 0, 0, 0, 0, '', 'Show gossip menu if player is on quest'),
+  (15, 17502297, 0, 0, 0, 9, 0, 29122, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (15, 17502354, 0, 0, 0, 28, 0, 29335, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
+  (15, 17502345, 0, 0, 0, 9, 0, 29327, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
+  (15, 17502348, 0, 0, 0, 28, 0, 29336, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
+  (15, 17502347, 0, 0, 0, 28, 0, 29337, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
+  (15, 17502350, 0, 0, 0, 9, 0, 29329, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
+  (15, 17502350, 0, 0, 0, 29, 0, 53739, 20, 0, 1, 0, 0, '', 'Show gossip if player is not near creature'),
+  (15, 17502352, 0, 0, 0, 9, 0, 29338, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
+  (14, 17502352, 17502584, 0, 0, 9, 0, 29338, 0, 0, 0, 0, 0, '', 'Show gossip menu if player is on quest'),
   (26, 17, 2, 0, 1, 28, 0, 13975, 0, 0, 0, 0, 0, '', ''),
   (26, 17, 2, 0, 0, 9, 0, 13975, 0, 0, 0, 0, 0, '', ''),
   (26, 17, 1, 0, 0, 9, 0, 13949, 0, 0, 0, 0, 0, '', ''),
@@ -19143,8 +19143,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 54426, 0, 1, 31, 0, 3, 16360, 0, 0, 0, 0, '0', 'Gluth 25 mode - decimate can only hit zombies'),
   (13, 1, 28374, 0, 1, 31, 0, 3, 16360, 0, 0, 0, 0, '0', 'Gluth 10 mode - decimate can only hit zombies'),
   (13, 1, 28374, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '0', 'Gluth 10 mode - decimate can only hit players'),
-  (14, 17501638, 15134, 0, 0, 2, 0, 49278, 1, 0, 1, 0, 0, '', 'Gossip Option - Show text 15134 if player does not have item 49278'),
-  (14, 17501638, 15123, 0, 0, 2, 0, 49278, 1, 0, 0, 0, 0, '', 'Gossip Option - Show text 15123 if player has item 49278'),
+  (14, 17501638, 17501863, 0, 0, 2, 0, 49278, 1, 0, 1, 0, 0, '', 'Gossip Option - Show text 15134 if player does not have item 49278'),
+  (14, 17501638, 17501859, 0, 0, 2, 0, 49278, 1, 0, 0, 0, 0, '', 'Gossip Option - Show text 15123 if player has item 49278'),
   (13, 1, 72347, 0, 0, 31, 0, 3, 38569, 0, 0, 0, 0, '', 'Lock Players and Tap Chest - target Martyr Stalker (IGB/Saurfang)'),
   (13, 1, 70104, 0, 0, 31, 0, 3, 37488, 0, 0, 0, 0, '', 'Teleport to Enemy Ship - target Teleport Exit'),
   (13, 2, 70173, 0, 0, 31, 0, 3, 37540, 0, 0, 0, 0, '', 'Cannon Blast - target The Skybreaker'),
@@ -19827,14 +19827,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 80340, 0, 5, 31, 0, 3, 40017, 0, 0, 0, 0, '', ''),
   (13, 1, 80340, 0, 4, 31, 0, 3, 39978, 0, 0, 0, 0, '', ''),
   (17, 0, 1098, 0, 0, 31, 1, 3, 22898, 0, 1, 0, 0, '', 'disable enslave demon for Supremus'),
-  (15, 17502354, 1, 0, 0, 28, 0, 29609, 0, 0, 0, 0, 0, '0', 'Only show Gossip if player has quest 29609 activ'),
-  (15, 17502354, 1, 0, 0, 29, 0, 27344, 10, 0, 0, 0, 0, '0', 'Only when Adeline Chambers use this gossip'),
-  (15, 17502355, 1, 0, 0, 28, 0, 29609, 0, 0, 0, 0, 0, '0', 'Only show Gossip if player has quest 29609 activ'),
-  (15, 17502355, 1, 0, 0, 29, 0, 25288, 10, 0, 0, 0, 0, '0', 'Only when Turida Coldwind use this gossip'),
+  (15, 17502358, 1, 0, 0, 28, 0, 29609, 0, 0, 0, 0, 0, '0', 'Only show Gossip if player has quest 29609 activ'),
+  (15, 17502358, 1, 0, 0, 29, 0, 27344, 10, 0, 0, 0, 0, '0', 'Only when Adeline Chambers use this gossip'),
+  (15, 17502359, 1, 0, 0, 28, 0, 29609, 0, 0, 0, 0, 0, '0', 'Only show Gossip if player has quest 29609 activ'),
+  (15, 17502359, 1, 0, 0, 29, 0, 25288, 10, 0, 0, 0, 0, '0', 'Only when Turida Coldwind use this gossip'),
   (13, 3, 42348, 0, 0, 31, 0, 3, 23537, 0, 0, 0, 0, '', 'Should only splash on fire npc'),
-  (15, 17502371, 1, 0, 0, 2, 0, 0, 1, 0, 0, 0, 0, '', 'Gossip Menu only with Cryptomancer''s Decoder Ring'),
-  (15, 17502690, 2, 0, 1, 9, 0, 29802, 0, 0, 0, 0, 0, '', 'Show gossip menu if player has quest A Hidden Message active'),
-  (15, 17502690, 2, 0, 1, 2, 0, 0, 1, 0, 1, 0, 0, '', 'Show gossip menu if player doesn''t have item 54003'),
+  (15, 17502375, 1, 0, 0, 2, 0, 0, 1, 0, 0, 0, 0, '', 'Gossip Menu only with Cryptomancer''s Decoder Ring'),
+  (15, 17502694, 2, 0, 1, 9, 0, 29802, 0, 0, 0, 0, 0, '', 'Show gossip menu if player has quest A Hidden Message active'),
+  (15, 17502694, 2, 0, 1, 2, 0, 0, 1, 0, 1, 0, 0, '', 'Show gossip menu if player doesn''t have item 54003'),
   (19, 0, 25064, 0, 0, 8, 0, 24643, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 25064, 0, 1, 8, 0, 24755, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 25064, 0, 2, 8, 0, 24763, 0, 0, 0, 0, 0, '', ''),
@@ -19951,8 +19951,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 76607, 0, 0, 29, 0, 40999, 60, 0, 1, 0, 0, '', ''),
   (13, 2, 76607, 0, 0, 31, 0, 3, 40998, 0, 0, 0, 0, '', ''),
   (15, 17501816, 1, 0, 0, 9, 0, 25551, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (14, 17501780, 15725, 0, 0, 8, 0, 25328, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501780, 15741, 0, 0, 8, 0, 25328, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501780, 17502048, 0, 0, 8, 0, 25328, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501780, 17502050, 0, 0, 8, 0, 25328, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 29145, 0, 0, 8, 0, 29387, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 29145, 0, 1, 8, 0, 29388, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 74061, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
@@ -19997,7 +19997,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 91372, 0, 0, 31, 0, 3, 75042, 0, 0, 0, 0, '', ''),
   (15, 17502056, 0, 0, 0, 9, 0, 27707, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
   (17, 0, 87298, 0, 0, 29, 0, 46886, 30, 0, 1, 0, 0, '', ''),
-  (15, 17502166, 0, 0, 0, 9, 0, 28277, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (15, 17502170, 0, 0, 0, 9, 0, 28277, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
   (13, 1, 92796, 0, 2, 31, 0, 3, 75062, 0, 0, 0, 0, '', ''),
   (13, 1, 89585, 0, 0, 31, 0, 3, 75042, 0, 0, 0, 0, '', ''),
   (13, 1, 85212, 0, 0, 31, 0, 3, 48169, 0, 0, 0, 0, '', ''),
@@ -20049,11 +20049,11 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 7, 88891, 0, 0, 31, 0, 3, 47385, 0, 0, 0, 0, '', ''),
   (13, 7, 88891, 0, 1, 31, 0, 3, 47546, 0, 0, 0, 0, '', ''),
   (15, 17502149, 0, 0, 0, 9, 0, 28187, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (15, 17502164, 0, 0, 0, 9, 0, 28267, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502168, 0, 0, 0, 9, 0, 28267, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 93753, 0, 0, 31, 1, 3, 51217, 0, 0, 0, 0, '', ''),
   (17, 0, 93753, 0, 0, 38, 1, 35, 4, 0, 0, 0, 0, '', ''),
   (17, 0, 94428, 0, 0, 38, 1, 40, 4, 0, 0, 0, 0, '', ''),
-  (15, 17502181, 0, 0, 0, 9, 0, 28403, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (15, 17502185, 0, 0, 0, 9, 0, 28403, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
   (15, 17502095, 0, 0, 0, 9, 0, 27748, 0, 0, 0, 0, 0, '', ''),
   (15, 17502095, 0, 0, 0, 29, 0, 47160, 140, 0, 0, 0, 0, '', ''),
   (15, 17502095, 1, 0, 0, 9, 0, 27748, 0, 0, 0, 0, 0, '', ''),
@@ -20068,8 +20068,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 87125, 0, 0, 31, 0, 3, 46617, 0, 0, 0, 0, '', ''),
   (13, 1, 87126, 0, 0, 31, 0, 3, 46617, 0, 0, 0, 0, '', ''),
   (15, 17502149, 0, 0, 0, 29, 0, 47957, 2, 0, 1, 0, 0, '', ''),
-  (15, 17502237, 0, 0, 0, 9, 0, 27779, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502237, 0, 0, 0, 1, 0, 46598, 0, 0, 1, 0, 0, '', ''),
+  (15, 17502241, 0, 0, 0, 9, 0, 27779, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502241, 0, 0, 0, 1, 0, 46598, 0, 0, 1, 0, 0, '', ''),
   (13, 3, 86419, 0, 0, 31, 0, 3, 46568, 0, 0, 0, 0, '', ''),
   (13, 3, 86419, 0, 1, 31, 0, 3, 46384, 0, 0, 0, 0, '', ''),
   (13, 1, 86422, 0, 0, 31, 0, 3, 46384, 0, 0, 0, 0, '', ''),
@@ -20235,7 +20235,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 92789, 0, 1, 31, 0, 3, 49866, 0, 0, 0, 0, '', ''),
   (13, 1, 92789, 0, 2, 31, 0, 3, 49865, 0, 0, 0, 0, '', ''),
   (13, 1, 92789, 0, 3, 31, 0, 3, 49867, 0, 0, 0, 0, '', ''),
-  (15, 17502229, 0, 0, 0, 9, 0, 26710, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502233, 0, 0, 0, 9, 0, 26710, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 92939, 0, 0, 31, 0, 3, 49956, 0, 0, 0, 0, '', ''),
   (13, 1, 82394, 0, 3, 31, 0, 3, 42731, 0, 0, 0, 0, '', ''),
   (13, 1, 83900, 0, 0, 32, 0, 144, 0, 0, 0, 0, 0, '', ''),
@@ -20270,14 +20270,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (18, 42644, 79936, 0, 0, 9, 0, 26361, 0, 0, 0, 0, 0, '', 'Only allow spellclick if player has quest taken'),
   (18, 42644, 79936, 0, 0, 1, 1, 79919, 0, 0, 0, 0, 0, '', 'Only allow spellclick if target has aura ''Carrying a Samophlange'''),
   (15, 17501892, 0, 0, 0, 9, 0, 26337, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (14, 17501889, 16284, 0, 0, 9, 0, 26311, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501889, 16284, 0, 0, 1, 1, 54173, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501889, 16285, 0, 0, 28, 0, 26311, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501889, 16285, 0, 0, 1, 1, 54173, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501889, 16285, 0, 1, 8, 0, 26311, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501889, 16285, 0, 1, 1, 1, 54173, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501889, 16285, 0, 2, 9, 0, 26311, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501889, 16285, 0, 2, 1, 1, 54173, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501889, 17502155, 0, 0, 9, 0, 26311, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501889, 17502155, 0, 0, 1, 1, 54173, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501889, 17502156, 0, 0, 28, 0, 26311, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501889, 17502156, 0, 0, 1, 1, 54173, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501889, 17502156, 0, 1, 8, 0, 26311, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501889, 17502156, 0, 1, 1, 1, 54173, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501889, 17502156, 0, 2, 9, 0, 26311, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501889, 17502156, 0, 2, 1, 1, 54173, 0, 0, 0, 0, 0, '', ''),
   (15, 17501889, 0, 0, 0, 9, 0, 26311, 0, 0, 0, 0, 0, '', 'Gossip should only be available if player has quest 26311'),
   (15, 17501889, 0, 0, 0, 1, 1, 54173, 0, 0, 1, 0, 0, '', 'Gossip should only be available if player has quest 26311'),
   (15, 17501889, 1, 0, 1, 9, 0, 26311, 0, 0, 0, 0, 0, '', 'Gossip should only be available if player has quest 26311'),
@@ -20298,7 +20298,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 66600, 0, 0, 31, 0, 3, 34890, 0, 0, 0, 0, '', ''),
   (13, 1, 66599, 0, 0, 31, 0, 3, 34954, 0, 0, 0, 0, '', ''),
   (13, 1, 66597, 0, 0, 31, 0, 3, 34892, 0, 0, 0, 0, '', ''),
-  (15, 17502200, 0, 0, 0, 28, 0, 14126, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502204, 0, 0, 0, 28, 0, 14126, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 69993, 0, 0, 31, 0, 3, 37114, 0, 0, 0, 0, '', ''),
   (13, 1, 70052, 0, 0, 31, 0, 3, 37203, 0, 0, 0, 0, '', ''),
   (13, 1, 66858, 0, 0, 31, 0, 3, 37203, 0, 0, 0, 0, '', ''),
@@ -20324,7 +20324,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501580, 0, 0, 1, 2, 0, 47047, 1, 1, 1, 0, 0, '', ''),
   (13, 1, 70330, 0, 0, 31, 0, 3, 35063, 0, 0, 0, 0, '', ''),
   (13, 1, 70252, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
-  (15, 17502601, 0, 0, 0, 9, 0, 14125, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502605, 0, 0, 0, 9, 0, 14125, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 67488, 0, 0, 9, 0, 14122, 0, 0, 0, 0, 0, '', ''),
   (26, 1519, 4, 0, 0, 8, 0, 25924, 0, 0, 0, 0, 0, '4', ''),
   (26, 1519, 3, 0, 0, 8, 0, 25316, 0, 0, 0, 0, 0, '2', ''),
@@ -20388,8 +20388,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 73066, 0, 0, 31, 1, 3, 38855, 0, 0, 0, 0, '', ''),
   (13, 1, 73127, 0, 0, 31, 0, 3, 38918, 0, 0, 0, 0, '', ''),
   (13, 1, 73105, 0, 0, 31, 0, 3, 38928, 0, 0, 0, 0, '', ''),
-  (15, 17502239, 0, 0, 0, 9, 0, 25066, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502239, 0, 0, 0, 1, 0, 73427, 0, 0, 1, 0, 0, '', ''),
+  (15, 17502243, 0, 0, 0, 9, 0, 25066, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502243, 0, 0, 0, 1, 0, 73427, 0, 0, 1, 0, 0, '', ''),
   (13, 1, 73425, 0, 0, 31, 0, 5, 202472, 0, 0, 0, 0, '', ''),
   (13, 1, 74958, 0, 0, 31, 0, 3, 39039, 0, 0, 0, 0, '', ''),
   (13, 1, 73430, 0, 0, 31, 0, 3, 75042, 0, 0, 0, 0, '', ''),
@@ -20495,7 +20495,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 5, 84874, 0, 0, 31, 0, 3, 37938, 0, 0, 0, 0, '', ''),
   (13, 5, 84874, 0, 1, 31, 0, 3, 37916, 0, 0, 0, 0, '', ''),
   (13, 5, 84874, 0, 2, 31, 0, 3, 37921, 0, 0, 0, 0, '', ''),
-  (15, 17502248, 0, 0, 0, 28, 0, 14434, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502252, 0, 0, 0, 28, 0, 14434, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 48736, 0, 0, 29, 0, 75139, 20, 0, 1, 0, 0, '', ''),
   (19, 0, 26209, 0, 0, 8, 0, 184, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 26209, 0, 1, 8, 0, 26378, 0, 0, 0, 0, 0, '', ''),
@@ -20616,7 +20616,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 11, 52557, 0, 0, 23, 1, 5019, 0, 0, 1, 0, 0, '', ''),
   (22, 12, 52557, 0, 0, 23, 1, 5019, 0, 0, 0, 0, 0, '', ''),
   (22, 3, 52906, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502301, 0, 0, 0, 9, 0, 29200, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (15, 17502305, 0, 0, 0, 9, 0, 29200, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
   (13, 1, 58552, 0, 0, 31, 0, 3, 3296, 0, 0, 0, 0, '', ''),
   (13, 1, 58533, 0, 0, 31, 0, 3, 68, 0, 0, 0, 0, '', ''),
   (17, 0, 58419, 0, 0, 28, 0, 13189, 0, 0, 0, 0, 0, '', ''),
@@ -20641,34 +20641,34 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (26, 1, 2, 0, 0, 16, 0, 68, 0, 0, 0, 0, 0, '', '2'),
   (26, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, '', '1'),
   (26, 1, 2, 0, 0, 8, 0, 25998, 0, 0, 1, 0, 0, '', '2'),
-  (15, 17502300, 0, 0, 0, 9, 0, 29272, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (15, 17502345, 0, 0, 0, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 0, 29, 0, 53055, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 1, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 1, 29, 0, 53055, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 2, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 2, 29, 0, 53759, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 3, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 3, 29, 0, 53759, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 4, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 4, 29, 0, 53864, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 5, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 5, 29, 0, 53864, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 6, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 6, 29, 0, 53771, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 7, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 7, 29, 0, 53771, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 8, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 8, 29, 0, 53834, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 9, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502345, 0, 0, 9, 29, 0, 53834, 150, 0, 0, 0, 0, '', ''),
-  (15, 17502307, 0, 0, 0, 29, 0, 53301, 50, 0, 1, 0, 0, '', ''),
-  (15, 17502307, 0, 0, 0, 9, 0, 29303, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502308, 0, 0, 0, 29, 0, 53292, 50, 0, 1, 0, 0, '', ''),
-  (15, 17502308, 0, 0, 0, 9, 0, 29310, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502304, 0, 0, 0, 9, 0, 29272, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (15, 17502349, 0, 0, 0, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 0, 29, 0, 53055, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 1, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 1, 29, 0, 53055, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 2, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 2, 29, 0, 53759, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 3, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 3, 29, 0, 53759, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 4, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 4, 29, 0, 53864, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 5, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 5, 29, 0, 53864, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 6, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 6, 29, 0, 53771, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 7, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 7, 29, 0, 53771, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 8, 9, 0, 29243, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 8, 29, 0, 53834, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 9, 9, 0, 29305, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502349, 0, 0, 9, 29, 0, 53834, 150, 0, 0, 0, 0, '', ''),
+  (15, 17502311, 0, 0, 0, 29, 0, 53301, 50, 0, 1, 0, 0, '', ''),
+  (15, 17502311, 0, 0, 0, 9, 0, 29303, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502312, 0, 0, 0, 29, 0, 53292, 50, 0, 1, 0, 0, '', ''),
+  (15, 17502312, 0, 0, 0, 9, 0, 29310, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 76559, 0, 0, 9, 0, 25553, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 76531, 0, 0, 31, 0, 3, 40974, 0, 0, 0, 0, '', ''),
-  (14, 17500643, 8432, 0, 0, 8, 0, 9152, 0, 0, 0, 0, 0, '', ''),
+  (14, 17500643, 17500686, 0, 0, 8, 0, 9152, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 29517, 0, 0, 4, 0, 3433, 0, 0, 0, 0, 0, '', ''),
   (15, 17501963, 0, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
   (15, 17501963, 1, 0, 0, 15, 0, 1, 0, 0, 0, 0, 0, '', ''),
@@ -20752,12 +20752,12 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (18, 44057, 56685, 0, 0, 9, 0, 26769, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 44058, 0, 0, 9, 0, 26769, 0, 0, 0, 0, 0, '', ''),
   (15, 17501562, 0, 0, 0, 28, 0, 29026, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501562, 38001, 0, 0, 28, 0, 29026, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501562, 14591, 0, 0, 28, 0, 29026, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501562, 17502624, 0, 0, 28, 0, 29026, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501562, 17501771, 0, 0, 28, 0, 29026, 0, 0, 1, 0, 0, '', ''),
   (22, 1, 74989, 0, 0, 1, 0, 66002, 0, 0, 0, 0, 0, '', ''),
   (18, 52171, 96479, 0, 0, 9, 0, 29087, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502597, 0, 0, 0, 9, 0, 4021, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502597, 0, 0, 0, 29, 0, 9456, 200, 0, 1, 0, 0, '', ''),
+  (15, 17502601, 0, 0, 0, 9, 0, 4021, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502601, 0, 0, 0, 29, 0, 9456, 200, 0, 1, 0, 0, '', ''),
   (22, 1, 74986, 0, 0, 29, 1, 9524, 21, 0, 1, 0, 0, '', ''),
   (22, 1, 74986, 0, 0, 29, 1, 9456, 60, 0, 1, 0, 0, '', ''),
   (22, 2, 74986, 0, 0, 29, 1, 9524, 21, 0, 1, 0, 0, '', ''),
@@ -20766,8 +20766,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 1, 74985, 0, 0, 29, 1, 9524, 20, 0, 1, 0, 0, '', ''),
   (22, 1, 74985, 0, 0, 29, 1, 9456, 35, 0, 1, 0, 0, '', ''),
   (22, 1, 74985, 0, 0, 9, 0, 4021, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502284, 0, 0, 0, 9, 0, 29109, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502284, 0, 0, 0, 29, 1, 52209, 40, 0, 1, 0, 0, '', ''),
+  (15, 17502288, 0, 0, 0, 9, 0, 29109, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502288, 0, 0, 0, 29, 1, 52209, 40, 0, 1, 0, 0, '', ''),
   (18, 52209, 46598, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
   (18, 52209, 96541, 0, 0, 9, 0, 29109, 0, 0, 0, 0, 0, '', ''),
   (18, 52209, 96541, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
@@ -20775,14 +20775,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (18, 52211, 46598, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
   (22, 6, 52211, 0, 0, 31, 0, 3, 52276, 0, 0, 0, 0, '', ''),
   (18, 52275, 46598, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
-  (15, 17502286, 0, 0, 0, 9, 0, 29111, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502290, 0, 0, 0, 9, 0, 29111, 0, 0, 0, 0, 0, '', ''),
   (22, 2, 74983, 0, 0, 29, 1, 16808, 80, 0, 1, 0, 0, '', ''),
   (22, 2, 74983, 0, 0, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 74983, 0, 0, 29, 1, 54931, 100, 0, 1, 0, 0, '', ''),
   (22, 1, 74983, 0, 0, 29, 1, 16808, 80, 0, 1, 0, 0, '', ''),
   (22, 1, 74983, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', ''),
   (22, 2, 74983, 0, 0, 29, 1, 54933, 100, 0, 1, 0, 0, '', ''),
-  (15, 17502286, 0, 0, 0, 29, 1, 52314, 50, 0, 1, 0, 0, '', ''),
+  (15, 17502290, 0, 0, 0, 29, 1, 52314, 50, 0, 1, 0, 0, '', ''),
   (18, 52334, 46598, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
   (18, 52314, 46598, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
   (18, 52314, 96748, 0, 0, 9, 0, 29111, 0, 0, 0, 0, 0, '', ''),
@@ -20921,14 +20921,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 2, 68380, 0, 0, 31, 0, 3, 74967, 0, 0, 0, 0, '', ''),
   (15, 17501605, 2, 0, 0, 9, 0, 14388, 0, 0, 0, 0, 0, '', 'Show gossip if player is on quest'),
   (15, 17501605, 2, 0, 0, 1, 0, 68710, 1, 0, 0, 0, 0, '', 'Show gossip if player has aura'),
-  (14, 17501605, 14945, 0, 0, 9, 0, 14377, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501605, 14945, 0, 1, 28, 0, 14377, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501605, 14964, 0, 0, 9, 0, 14385, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501605, 14964, 0, 1, 28, 0, 14385, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501605, 14971, 0, 0, 9, 0, 14377, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501605, 14971, 0, 0, 28, 0, 14377, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501605, 14971, 0, 0, 9, 0, 14385, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501605, 14971, 0, 0, 28, 0, 14385, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501605, 17501827, 0, 0, 9, 0, 14377, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501605, 17501827, 0, 1, 28, 0, 14377, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501605, 17501828, 0, 0, 9, 0, 14385, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501605, 17501828, 0, 1, 28, 0, 14385, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501605, 17501832, 0, 0, 9, 0, 14377, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501605, 17501832, 0, 0, 28, 0, 14377, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501605, 17501832, 0, 0, 9, 0, 14385, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501605, 17501832, 0, 0, 28, 0, 14385, 0, 0, 1, 0, 0, '', ''),
   (22, 1, 36379, 0, 0, 14, 0, 14383, 0, 0, 0, 0, 0, '', ''),
   (18, 36437, 56685, 0, 0, 9, 0, 14388, 0, 0, 0, 0, 0, '', ''),
   (15, 17501617, 0, 0, 0, 29, 0, 36156, 40, 0, 1, 0, 0, '', ''),
@@ -20971,7 +20971,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 6, 36816, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (22, 18, 36914, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (18, 36729, 46598, 0, 0, 31, 0, 4, 0, 0, 1, 0, 0, '', ''),
-  (15, 17502376, 0, 0, 0, 9, 0, 14464, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502380, 0, 0, 0, 9, 0, 14464, 0, 0, 0, 0, 0, '', ''),
   (15, 17501628, 0, 0, 0, 8, 0, 24434, 0, 0, 0, 0, 0, '', ''),
   (13, 1, 69370, 0, 0, 31, 0, 3, 36887, 0, 0, 0, 0, '', ''),
   (18, 36900, 56685, 0, 0, 9, 0, 24430, 0, 0, 0, 0, 0, '', ''),
@@ -21022,7 +21022,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (26, 1581, 3, 0, 0, 6, 0, 67, 0, 0, 0, 0, 0, '', 'Horde'),
   (19, 0, 26703, 0, 0, 8, 0, 26695, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 43903, 0, 0, 31, 1, 3, 43903, 17528098, 0, 0, 0, '', ''),
-  (15, 17502189, 1, 0, 1, 28, 0, 26701, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502193, 1, 0, 1, 28, 0, 26701, 0, 0, 0, 0, 0, '', ''),
   (15, 17501004, 0, 0, 0, 9, 0, 27212, 0, 0, 0, 0, 0, '', 'Gossip menu option with quest taken'),
   (15, 17501004, 0, 0, 0, 1, 1, 42734, 0, 0, 1, 0, 0, '', 'Gossip menu option without aura Propagandized!'),
   (22, 1, -17528337, 0, 1, 29, 1, 23928, 30, 0, 1, 0, 0, '', ''),
@@ -21034,7 +21034,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501002, 0, 0, 0, 9, 0, 27241, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 42521, 0, 0, 29, 0, 23864, 60, 0, 1, 0, 0, '', 'Spell Can not be casted Near Zelfrax'),
   (22, 1, -17528337, 0, 1, 1, 0, 42644, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502189, 1, 0, 0, 28, 0, 26702, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502193, 1, 0, 0, 28, 0, 26702, 0, 0, 0, 0, 0, '', ''),
   (15, 17500211, 0, 0, 0, 9, 0, 27240, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 42390, 0, 0, 29, 0, 23768, 10, 0, 1, 0, 0, '', 'Spell can''t be cast while near Lynn Hyal'),
   (17, 0, 62430, 0, 0, 31, 1, 3, 32999, 0, 0, 0, 0, '', ''),
@@ -21246,10 +21246,10 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501936, 0, 0, 0, 9, 0, 26663, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
   (22, 2, 43760, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (22, 2, 43716, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502252, 0, 0, 0, 9, 0, 26697, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (15, 17502252, 1, 0, 1, 9, 0, 26703, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
-  (14, 17502252, 17749, 0, 0, 26, 1, 64, 0, 0, 1, 0, 0, '', ''),
-  (14, 17502252, 16486, 0, 0, 26, 1, 32, 0, 0, 1, 0, 0, '', ''),
+  (15, 17502256, 0, 0, 0, 9, 0, 26697, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (15, 17502256, 1, 0, 1, 9, 0, 26703, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
+  (14, 17502256, 17502506, 0, 0, 26, 1, 64, 0, 0, 1, 0, 0, '', ''),
+  (14, 17502256, 17502217, 0, 0, 26, 1, 32, 0, 0, 1, 0, 0, '', ''),
   (13, 7, 81885, 0, 0, 31, 0, 3, 43717, 0, 0, 0, 0, '', ''),
   (13, 7, 81885, 0, 1, 31, 0, 3, 43726, 0, 0, 0, 0, '', ''),
   (13, 7, 81885, 0, 2, 31, 0, 3, 43790, 0, 0, 0, 0, '', ''),
@@ -21263,8 +21263,8 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (13, 1, 81825, 0, 0, 31, 0, 3, 75044, 0, 0, 0, 0, '', ''),
   (13, 1, 81826, 0, 0, 31, 0, 3, 75045, 0, 0, 0, 0, '', ''),
   (13, 1, 81827, 0, 0, 31, 0, 3, 75046, 0, 0, 0, 0, '', ''),
-  (14, 17501933, 16441, 0, 0, 26, 1, 64, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501933, 16589, 0, 0, 26, 1, 32, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501933, 17502203, 0, 0, 26, 1, 64, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501933, 17502252, 0, 0, 26, 1, 32, 0, 0, 1, 0, 0, '', ''),
   (13, 1, 80856, 0, 0, 31, 0, 3, 43257, 0, 0, 0, 0, '', ''),
   (17, 0, 80914, 0, 0, 9, 0, 26813, 0, 0, 0, 0, 0, '', ''),
   (17, 0, 80914, 0, 1, 9, 0, 26554, 0, 0, 0, 0, 0, '', ''),
@@ -21274,16 +21274,16 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 80914, 0, 3, 8, 0, 26555, 0, 0, 1, 0, 0, '', ''),
   (26, 5287, 6, 0, 0, 9, 0, 29100, 0, 0, 0, 0, 0, '', ''),
   (26, 5287, 6, 0, 1, 9, 0, 29219, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502203, 0, 0, 0, 28, 0, 28750, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502203, 0, 0, 0, 29, 1, 49638, 30, 0, 1, 0, 0, '', ''),
-  (15, 17502204, 0, 0, 0, 28, 0, 28749, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502204, 0, 0, 0, 29, 1, 49637, 30, 0, 1, 0, 0, '', ''),
+  (15, 17502207, 0, 0, 0, 28, 0, 28750, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502207, 0, 0, 0, 29, 1, 49638, 30, 0, 1, 0, 0, '', ''),
+  (15, 17502208, 0, 0, 0, 28, 0, 28749, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502208, 0, 0, 0, 29, 1, 49637, 30, 0, 1, 0, 0, '', ''),
   (18, 49638, 56685, 0, 0, 8, 0, 26703, 0, 0, 0, 0, 0, '', ''),
   (18, 49638, 56685, 0, 0, 8, 0, 28750, 0, 0, 1, 0, 0, '', ''),
   (18, 49637, 56685, 0, 0, 8, 0, 26703, 0, 0, 0, 0, 0, '', ''),
   (18, 49637, 56685, 0, 0, 8, 0, 28749, 0, 0, 1, 0, 0, '', ''),
-  (14, 17502204, 17598, 0, 0, 28, 0, 28749, 0, 0, 0, 0, 0, '', ''),
-  (14, 17502203, 17599, 0, 0, 28, 0, 28750, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502208, 17502475, 0, 0, 28, 0, 28749, 0, 0, 0, 0, 0, '', ''),
+  (14, 17502207, 17502476, 0, 0, 28, 0, 28750, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 14217, 0, 0, 8, 0, 14358, 0, 0, 0, 0, 0, '', ''),
   (19, 0, 14217, 0, 1, 8, 0, 14213, 0, 0, 0, 0, 0, '', ''),
   (26, 405, 7, 0, 1, 6, 0, 469, 0, 0, 0, 0, 0, '', ''),
@@ -21405,12 +21405,12 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501916, 0, 0, 2, 8, 0, 26516, 0, 0, 1, 0, 0, '', ''),
   (15, 17501916, 0, 0, 2, 8, 0, 26525, 0, 0, 1, 0, 0, '', ''),
   (15, 17501916, 0, 0, 2, 8, 0, 26526, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501916, 31020, 0, 0, 9, 0, 26515, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501916, 31020, 0, 1, 28, 0, 26515, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501916, 31020, 0, 2, 8, 0, 26515, 0, 0, 0, 0, 0, '', ''),
-  (14, 17501916, 31020, 0, 2, 8, 0, 26516, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501916, 31020, 0, 2, 8, 0, 26525, 0, 0, 1, 0, 0, '', ''),
-  (14, 17501916, 31020, 0, 2, 8, 0, 26526, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501916, 17502620, 0, 0, 9, 0, 26515, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501916, 17502620, 0, 1, 28, 0, 26515, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501916, 17502620, 0, 2, 8, 0, 26515, 0, 0, 0, 0, 0, '', ''),
+  (14, 17501916, 17502620, 0, 2, 8, 0, 26516, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501916, 17502620, 0, 2, 8, 0, 26525, 0, 0, 1, 0, 0, '', ''),
+  (14, 17501916, 17502620, 0, 2, 8, 0, 26526, 0, 0, 1, 0, 0, '', ''),
   (22, 24, 46478, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (22, 4, 43541, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (15, 17501581, 0, 0, 1, 29, 0, 35316, 40, 0, 1, 0, 0, '', ''),
@@ -21456,7 +21456,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (15, 17501658, 0, 0, 0, 9, 0, 24633, 0, 0, 0, 0, 0, '', 'Only allow gossip option to be visible if player has quest taken'),
   (22, 1, 74903, 0, 0, 1, 0, 71656, 0, 0, 0, 0, 0, '', ''),
   (22, 1, 74903, 0, 0, 28, 0, 24633, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502698, 0, 0, 0, 9, 0, 25191, 0, 0, 0, 0, 0, '', 'Survey the Destruction'),
+  (15, 17502702, 0, 0, 0, 9, 0, 25191, 0, 0, 0, 0, 0, '', 'Survey the Destruction'),
   (26, 4709, 6, 0, 0, 9, 0, 25120, 0, 0, 0, 0, 0, '', ''),
   (26, 4709, 6, 0, 1, 28, 0, 25120, 0, 0, 0, 0, 0, '', ''),
   (15, 17501637, 0, 0, 0, 2, 0, 49769, 1, 0, 0, 0, 0, '', ''),
@@ -21467,14 +21467,14 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (22, 1, 74903, 0, 0, 29, 0, 37812, 0, 0, 1, 0, 0, '', ''),
   (13, 1, 72596, 0, 0, 31, 0, 3, 75042, 0, 0, 0, 0, '', ''),
   (13, 1, 72609, 0, 0, 31, 0, 3, 75042, 0, 0, 0, 0, '', ''),
-  (15, 17502699, 0, 0, 0, 9, 0, 24934, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502699, 0, 0, 1, 28, 0, 24934, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502699, 0, 0, 2, 8, 0, 24934, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502699, 0, 0, 2, 8, 0, 24941, 0, 0, 1, 0, 0, '', ''),
-  (15, 17502700, 0, 0, 0, 9, 0, 24934, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502700, 0, 0, 1, 28, 0, 24934, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502700, 0, 0, 2, 8, 0, 24934, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502700, 0, 0, 2, 8, 0, 24941, 0, 0, 1, 0, 0, '', ''),
+  (15, 17502703, 0, 0, 0, 9, 0, 24934, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502703, 0, 0, 1, 28, 0, 24934, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502703, 0, 0, 2, 8, 0, 24934, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502703, 0, 0, 2, 8, 0, 24941, 0, 0, 1, 0, 0, '', ''),
+  (15, 17502704, 0, 0, 0, 9, 0, 24934, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502704, 0, 0, 1, 28, 0, 24934, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502704, 0, 0, 2, 8, 0, 24934, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502704, 0, 0, 2, 8, 0, 24941, 0, 0, 1, 0, 0, '', ''),
   (22, 2, 38664, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (22, 3, 38661, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
   (22, 4, 38624, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
@@ -21489,7 +21489,7 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (17, 0, 73387, 0, 0, 31, 1, 3, 37743, 0, 0, 0, 0, '', ''),
   (17, 0, 73387, 0, 0, 9, 0, 25057, 0, 0, 0, 0, 0, '', ''),
   (22, 4, 39153, 0, 0, 31, 0, 4, 0, 0, 0, 0, 0, '', ''),
-  (15, 17502702, 0, 0, 0, 9, 0, 25120, 0, 0, 0, 0, 0, '', ''),
+  (15, 17502706, 0, 0, 0, 9, 0, 25120, 0, 0, 0, 0, 0, '', ''),
   (18, 39238, 73679, 0, 0, 9, 0, 25153, 0, 0, 0, 0, 0, '', ''),
   (13, 7, 71505, 0, 1, 31, 0, 3, 74896, 0, 0, 0, 0, '', ''),
   (18, 38109, 71225, 0, 0, 9, 0, 24747, 0, 0, 0, 0, 0, '', ''),

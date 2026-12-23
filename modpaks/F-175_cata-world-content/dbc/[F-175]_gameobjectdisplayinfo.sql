@@ -590,6 +590,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0,
   `geo_box_max_z` = 0;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9073;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 9073,
+  `model_name` = 'world\\kalimdor\\silithus\\passivedoodads\\elven\\nightelfruinwallsilithusrubble01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = 0,
+  `geo_box_min_y` = 0,
+  `geo_box_min_z` = 0,
+  `geo_box_max_x` = 0,
+  `geo_box_max_y` = 0,
+  `geo_box_max_z` = 0;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9079;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 9079,

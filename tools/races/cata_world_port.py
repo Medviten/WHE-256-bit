@@ -58,6 +58,7 @@ MENU_BASE = TEXT_BASE = 17500000
 QUEST_HELPERS = {208829, 208880, 282280, 60011, 60014}
 NELTHARION_SERVER = lambda e: e not in QUEST_HELPERS and (e >= 99000 or 60000 <= e < 60400)
 SUMMON_EFFECTS = (28, 56, 90, 134)   # summon, summon pet, kill credit, kill credit 2: their misc value is a creature
+GO_SUMMON_EFFECTS = (50, 76, 104, 105, 106, 107)   # trans door, summon object wild, object slots 1-4: an object
 # 4.3.4's CreatureDisplayInfo(Extra), CreatureModelData and GameObjectDisplayInfo, extracted from the 4.3.4 client's
 # locale-enGB.MPQ and wow-update-enGB-*.MPQ (layouts as 4.0.6a's; CreatureModelData appends one field)
 DBC434 = "D:/wow-scratch/cata-world/dbc434"
@@ -214,12 +215,14 @@ class Plan:
         for r in T["vehicle_template_accessory"]:
             acc[r["entry"]].append(r["accessory_entry"])
         summons = self.spell_summons()
+        self.spells_used = set()                           # spells the creatures and quests cast: their objects come too
         want = set(seeds)
         for q in quests:
             want |= {q["RequiredNpcOrGo%d" % i] for i in range(1, 5) if q["RequiredNpcOrGo%d" % i] > 0}
             for k in ("RewardSpell", "RewardSpellCast", "SourceSpellId", "RequiredSpellCast1", "RequiredSpellCast2",
                       "RequiredSpellCast3", "RequiredSpellCast4"):
                 want |= summons.get(q[k], set())
+                self.spells_used.add(q[k])
         todo, done = list(want), set()
         lists = set()
         while todo:
@@ -231,6 +234,7 @@ class Plan:
             nxt = [t["KillCredit1"], t["KillCredit2"], t["difficulty_entry_1"]] + acc[e]
             for i in range(1, 9):
                 nxt += summons.get(t["spell%d" % i], ())
+                self.spells_used.add(t["spell%d" % i])
             rows = list(sai[(0, e)])
             for l in range(e * 100, e * 100 + 100):
                 rows += sai.get((9, l), [])
@@ -240,15 +244,17 @@ class Plan:
                     nxt.append(r["action_param1"])
                 if a in G.SAI_SPELL_ACTIONS:
                     nxt += summons.get(r["action_param1"], ())
+                    self.spells_used.add(r["action_param1"])
             todo += [n for n in nxt if n and n not in done and not NELTHARION_SERVER(n)]
         return done
 
-    def spell_summons(self):
-        """{spell: creatures it summons or credits}, following triggered spells (4.0.6a's SpellEffect)."""
+    def spell_summons(self, effects=SUMMON_EFFECTS):
+        """{spell: creatures (or, with GO_SUMMON_EFFECTS, objects) it summons or credits}, following triggered spells
+        (4.0.6a's SpellEffect)."""
         direct, trig = collections.defaultdict(set), collections.defaultdict(set)
         for e in c406.Dbc(os.path.join(G.CATA_DBC, "SpellEffect.dbc")).records:
             sid = e[c406.EFFECT["spell"]]
-            if e[c406.EFFECT["effect"]] in SUMMON_EFFECTS and e[c406.EFFECT["misc_a"]] > 0:
+            if e[c406.EFFECT["effect"]] in effects and e[c406.EFFECT["misc_a"]] > 0:
                 direct[sid].add(e[c406.EFFECT["misc_a"]])
             if e[c406.EFFECT["trigger"]]:
                 trig[sid].add(e[c406.EFFECT["trigger"]])
@@ -444,6 +450,10 @@ def remap(T, P, spawns_c, spawns_g):
         ok = ((st == 0 and (e in own_c or -e in cguids)) or (st == 1 and (e in own_g or -e in gguids))
               or (st == 9 and e // 100 in own_c) or (st == 5 and e in port_q))
         if not ok:
+            continue
+        gos = P.go_summons.get(r["action_param1"]) if r["action_type"] in G.SAI_SPELL_ACTIONS else None
+        if gos and not any(g in P.gmap or g in P.S.gt for g in gos):
+            P.report["SmartAI casts of spells summoning an object nothing has (left out)"] += 1
             continue
         r = dict(r)
         if st == 0 and e > 0:
@@ -840,6 +850,8 @@ def main():
     ap.add_argument("--modpak", default=os.path.join(HERE, "..", "..", "modpaks", "F-175_cata-world-content"))
     ap.add_argument("--world", default="D:/wow-scratch/neltharion-world/world.sql")
     ap.add_argument("--cache", default="D:/wow-scratch/cata-world/nelth01.pickle")
+    ap.add_argument("--out", help="write dbc/ and sql/ here instead of into --modpak (which still counts as this "
+                    "modpak's own ids), so the checkout keeps its files while it runs")
     ap.add_argument("--plan-only", action="store_true", help="print the id decisions and counts, write nothing")
     a = ap.parse_args()
     configure_base_port()
@@ -856,13 +868,15 @@ def main():
     in_zone_g = {r["id"] for r in T["gameobject"] if r["map"] in MAPS and r["zone"] in P.zones}
     quests = P.select_quests(in_zone_c, in_zone_g)
     qrows = [r for r in T["quest_template"] if r["Id"] in quests]
+    P.go_summons = P.spell_summons(GO_SUMMON_EFFECTS)
     P.decide_creatures(P.creature_closure(seeds_c | {r["id"] for r in T["creature_questrelation"]
                                                      + T["creature_involvedrelation"] if r["quest"] in quests
                                                      and r["id"] in in_zone_c}, qrows))
     P.decide_objects(seeds_g | {-r["RequiredNpcOrGo%d" % i] for r in qrows for i in range(1, 5)
                                 if r["RequiredNpcOrGo%d" % i] < 0}
                      | {r["id"] for r in T["gameobject_questrelation"] + T["gameobject_involvedrelation"]
-                        if r["quest"] in quests and r["id"] in in_zone_g})
+                        if r["quest"] in quests and r["id"] in in_zone_g}
+                     | {g for s, gs in P.go_summons.items() if s in P.spells_used for g in gs})
     P.decide_quests(quests)
     print("zones (%d): %s" % (len(P.zones), " ".join(map(str, sorted(P.zones)))))
     for k, v in sorted(P.report.items()):
@@ -872,8 +886,8 @@ def main():
     t = remap(T, P, port_c, port_g)
     for sub in ("dbc", "sql"):
         import shutil
-        shutil.rmtree(os.path.join(a.modpak, sub), ignore_errors=True)
-    port = Port(t, a.modpak, P, {"creature": hide_c, "gameobject": hide_g})
+        shutil.rmtree(os.path.join(a.out or a.modpak, sub), ignore_errors=True)
+    port = Port(t, a.out or a.modpak, P, {"creature": hide_c, "gameobject": hide_g})
     port.run()
     for k, v in sorted(P.report.items()):
         print("  %s: %d" % (k, v))

@@ -1085,6 +1085,8 @@ class Port:
                 st = CONDITION_PHASE_SOURCE[1]
             elif st in (14, 15):
                 g = self.menu.get(g, g)
+                if st == 14:                             # gossip menu: SourceEntry is the menu's npc_text, moved too
+                    e = self.text.get(e, e)
             elif st == 22 and e < 0:
                 e = -(self.cguid if r["SourceId"] == 0 else self.gguid).get(-e, 0)
             elif st in (13, 17):

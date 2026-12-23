@@ -3671,6 +3671,7 @@ world\kalimdor\barrens\passivedoodads\wagon\barrensbustedwagon.m2
 world\kalimdor\desolace\passivedoodads\kodogravebones\bannercentaur04.m2
 world\kalimdor\dragoncave\passivedoodads\blackdragoneggs\blackdragonegg_large_01.m2
 world\kalimdor\feralas\passivedoodads\crystals\feralas_stonegiantcrystal01.m2
+world\kalimdor\silithus\passivedoodads\elven\nightelfruinwallsilithusrubble01.m2
 world\kalimdor\tanaris\passivedoodads\desertholdingpen\desertholdingpen.m2
 world\kalimdor\tanaris\passivedoodads\goblin\go_dynamite_bundle.m2
 world\kalimdor\tanaris\passivedoodads\goblin\go_large_bomb_2.m2

@@ -3077,28 +3077,6 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
--- 23401 SPELL_PlantSpitter_Cast (sound\creature\lostisles_carnivorousplant01_creature: carnivorousplant01_wound01.wav, carnivorousplant01_wound02.wav, carnivorousplant01_wound03.wav, carnivorousplant01_wound04.wav)
-DELETE FROM `soundentries` WHERE `id` = 23401;
-INSERT INTO `soundentries` SET
-  `id` = 23401,
-  `sound_type` = 1,
-  `name` = 'SPELL_PlantSpitter_Cast',
-  `file_1` = 'carnivorousplant01_wound01.wav',
-  `frequency_1` = 1,
-  `file_2` = 'carnivorousplant01_wound02.wav',
-  `frequency_2` = 1,
-  `file_3` = 'carnivorousplant01_wound03.wav',
-  `frequency_3` = 1,
-  `file_4` = 'carnivorousplant01_wound04.wav',
-  `frequency_4` = 1,
-  `base_dir` = 'sound\\creature\\lostisles_carnivorousplant01_creature',
-  `volume` = 0.8,
-  `flags` = 0,
-  `min_distance` = 100,
-  `distance_cutoff` = 100,
-  `eax_def` = 0,
-  `advanced_id` = 0;
-
 -- 23403 SPELL_VenomSpit_Impact (sound\item\weapons\bow: ArrowHitA.wav, ArrowHitB.wav, ArrowHitC.wav)
 DELETE FROM `soundentries` WHERE `id` = 23403;
 INSERT INTO `soundentries` SET
