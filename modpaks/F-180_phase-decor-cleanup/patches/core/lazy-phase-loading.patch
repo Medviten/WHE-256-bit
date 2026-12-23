@@ -1,0 +1,367 @@
+diff --git a/src/server/apps/worldserver/worldserver.conf.dist b/src/server/apps/worldserver/worldserver.conf.dist
+index 396d80180..6c669b110 100644
+--- a/src/server/apps/worldserver/worldserver.conf.dist
++++ b/src/server/apps/worldserver/worldserver.conf.dist
+@@ -1413,6 +1413,22 @@ CheckGameObjectLoS = 1
+ 
+ PreloadAllNonInstancedMapGrids = 0
+ 
++#
++#    Phasing.LazyLoadMask
++#        Description: Phase bits whose spawns load only where needed, to save memory (WHE modpak F-180).
++#                     A creature or object spawn all of whose phase bits are in the mask is left out
++#                     when its grid loads, and spawned while a player in one of its phases (an aura
++#                     phase, or a GM) is in that grid or a neighbouring one, checked every second.
++#                     Five minutes after no such player is near any more, it is removed again; its
++#                     respawn time is kept. Respawns and spawn groups wait for it the same way.
++#                     Spawns in phase 1 always load as usual. Decimal, e.g. 1879048192 = 0x70000000,
++#                     the Cataclysm (F-175), Turtle (F-161) and Forever (F-178) phases.
++#        Range:       Any mask without phase 1 (bit 0x1); a mask with it is rejected, using the default
++#        Default:     1879048192 - (the Cataclysm, Turtle and Forever phases)
++#                     0          - (Disabled, every spawn loads with its grid, stock behaviour)
++
++Phasing.LazyLoadMask = 1879048192
++
+ #
+ #     DontCacheRandomMovementPaths
+ #        Description: Random movement paths (calculated using MoveMaps) can be cached to save cpu time,
+diff --git a/src/server/game/Grids/GridObjectLoader.cpp b/src/server/game/Grids/GridObjectLoader.cpp
+index bb479ecc0..a6f4b957e 100644
+--- a/src/server/game/Grids/GridObjectLoader.cpp
++++ b/src/server/game/Grids/GridObjectLoader.cpp
+@@ -46,6 +46,10 @@ void GridObjectLoader::LoadCreatures(CellGuidSet const& guid_set, Map* map)
+         if (cData && !map->IsSpawnGroupActive(cData->spawnGroupId))
+             continue;
+ 
++        // Custom: F-180, lazy phase spawns load when a player in their phases is near (Map::UpdateLazyPhaseSpawns)
++        if (cData && map->IsLazyPhaseSpawn(cData->phaseMask))
++            continue;
++
+         // Skip pool members this map's pool state has not rolled as spawned
+         if (cData && cData->poolId && !map->GetPoolData().IsSpawnedObject<Creature>(guid))
+             continue;
+@@ -85,6 +89,10 @@ void GridObjectLoader::LoadGameObjects(CellGuidSet const& guid_set, Map* map)
+         if (data && !map->IsSpawnGroupActive(data->spawnGroupId))
+             continue;
+ 
++        // Custom: F-180, lazy phase spawns load when a player in their phases is near (Map::UpdateLazyPhaseSpawns)
++        if (data && map->IsLazyPhaseSpawn(data->phaseMask))
++            continue;
++
+         // Skip pool members this map's pool state has not rolled as spawned
+         if (data && data->poolId && !map->GetPoolData().IsSpawnedObject<GameObject>(guid))
+             continue;
+diff --git a/src/server/game/Maps/Map.cpp b/src/server/game/Maps/Map.cpp
+index ba4c57ed8..742376bb5 100644
+--- a/src/server/game/Maps/Map.cpp
++++ b/src/server/game/Maps/Map.cpp
+@@ -83,6 +83,8 @@ Map::Map(uint32 id, uint32 InstanceId, uint8 SpawnMode, Map* _parent) :
+     _corpseUpdateTimer.SetInterval(20 * MINUTE * IN_MILLISECONDS);
+ 
+     _poolData = sPoolMgr->InitPoolsForMap(this);
++
++    _lazyPhaseMask = sWorld->getIntConfig(CONFIG_LAZY_PHASE_MASK); // Custom: F-180
+ }
+ 
+ // Hook called after map is created AND after added to map list
+@@ -475,6 +477,8 @@ void Map::Update(const uint32 t_diff, const uint32 s_diff, bool  /*thread*/)
+             _respawnCheckTimer -= t_diff;
+     }
+ 
++    UpdateLazyPhaseSpawns(t_diff); // Custom: F-180
++
+     _updatableObjectListRecheckTimer.Update(t_diff);
+     resetMarkedCells();
+ 
+@@ -1047,6 +1051,7 @@ void Map::MoveAllDynamicObjectsInMoveList()
+ 
+ bool Map::UnloadGrid(MapGridType& grid)
+ {
++    _lazyPhaseGrids.erase(grid.GetId()); // Custom: F-180
+     _mapGridManager.UnloadGrid(grid.GetX(), grid.GetY());
+ 
+     ASSERT(i_objectsToRemove.empty());
+@@ -2646,6 +2651,185 @@ bool Map::IsSpawnGroupActive(uint32 groupId) const
+     return toggled != defaultActive; // XOR: toggled flips the default
+ }
+ 
++// Custom: F-180, true unless a lazy phase spawn's phases aren't loaded in the grid at x, y
++bool Map::IsSpawnPhaseLoaded(float x, float y, uint32 phaseMask) const
++{
++    if (!IsLazyPhaseSpawn(phaseMask))
++        return true;
++
++    GridCoord const gridCoord = Acore::ComputeGridCoord(x, y);
++    auto itr = _lazyPhaseGrids.find(gridCoord.y_coord * MAX_NUMBER_OF_GRIDS + gridCoord.x_coord);
++    return itr != _lazyPhaseGrids.end() && (itr->second.LoadedPhases & phaseMask);
++}
++
++// Custom: F-180, once a second: loads the lazy phase spawns of the grids around players in their phases, and
++// unloads them where no such player has been for LAZY_PHASE_UNLOAD_DELAY
++void Map::UpdateLazyPhaseSpawns(uint32 diff)
++{
++    static constexpr uint32 LAZY_PHASE_CHECK_INTERVAL = 1 * IN_MILLISECONDS;
++    static constexpr uint32 LAZY_PHASE_UNLOAD_DELAY = 5 * MINUTE * IN_MILLISECONDS;
++
++    if (!_lazyPhaseMask)
++        return;
++
++    _lazyPhaseTimer += diff;
++    if (_lazyPhaseTimer < LAZY_PHASE_CHECK_INTERVAL)
++        return;
++
++    uint32 const elapsed = _lazyPhaseTimer;
++    _lazyPhaseTimer = 0;
++
++    // A player's own grid and its eight neighbours: a grid is wider than any visibility distance
++    std::unordered_map<uint32, uint32> wantedPhases;
++    for (MapRefMgr::iterator itr = m_mapRefMgr.begin(); itr != m_mapRefMgr.end(); ++itr)
++    {
++        Player* player = itr->GetSource();
++        if (!player || !player->IsInWorld())
++            continue;
++
++        uint32 const phases = player->GetPhaseMask() & _lazyPhaseMask;
++        if (!phases)
++            continue;
++
++        GridCoord const center = Acore::ComputeGridCoord(player->GetPositionX(), player->GetPositionY());
++        for (int32 dx = -1; dx <= 1; ++dx)
++        {
++            for (int32 dy = -1; dy <= 1; ++dy)
++            {
++                int32 const x = int32(center.x_coord) + dx;
++                int32 const y = int32(center.y_coord) + dy;
++                if (x < 0 || y < 0 || x >= MAX_NUMBER_OF_GRIDS || y >= MAX_NUMBER_OF_GRIDS)
++                    continue;
++
++                wantedPhases[y * MAX_NUMBER_OF_GRIDS + x] |= phases;
++            }
++        }
++    }
++
++    for (auto const& [gridId, phases] : wantedPhases)
++    {
++        // A grid not loaded yet gets its lazy spawns on the next check after the grid loader ran
++        if (!_mapGridManager.IsGridLoaded(gridId % MAX_NUMBER_OF_GRIDS, gridId / MAX_NUMBER_OF_GRIDS))
++            continue;
++
++        LazyPhaseGrid& state = _lazyPhaseGrids[gridId];
++        if (uint32 const newPhases = phases & ~state.LoadedPhases)
++        {
++            LoadLazyPhaseSpawns(gridId, newPhases, state.LoadedPhases);
++            state.LoadedPhases |= newPhases;
++        }
++    }
++
++    for (auto itr = _lazyPhaseGrids.begin(); itr != _lazyPhaseGrids.end();)
++    {
++        auto wanted = wantedPhases.find(itr->first);
++        uint32 const phases = wanted != wantedPhases.end() ? wanted->second : 0;
++        LazyPhaseGrid& state = itr->second;
++
++        if (!(state.LoadedPhases & ~phases))
++        {
++            state.IdleTime = 0;
++            ++itr;
++            continue;
++        }
++
++        state.IdleTime += elapsed;
++        if (state.IdleTime < LAZY_PHASE_UNLOAD_DELAY)
++        {
++            ++itr;
++            continue;
++        }
++
++        uint32 const keptPhases = state.LoadedPhases & phases;
++        UnloadLazyPhaseSpawns(itr->first, state.LoadedPhases & ~phases, keptPhases);
++        if (!keptPhases)
++        {
++            itr = _lazyPhaseGrids.erase(itr);
++            continue;
++        }
++
++        state.LoadedPhases = keptPhases;
++        state.IdleTime = 0;
++        ++itr;
++    }
++}
++
++// Custom: F-180, spawns the grid's lazy phase spawns in `phases` that aren't in `loadedPhases` already, with the
++// grid loader's spawn group and pool checks
++void Map::LoadLazyPhaseSpawns(uint32 gridId, uint32 phases, uint32 loadedPhases)
++{
++    CellObjectGuids const& cellGuids = sObjectMgr->GetGridObjectGuids(GetId(), GetSpawnMode(), gridId);
++
++    for (ObjectGuid::LowType const& spawnId : cellGuids.gameobjects)
++    {
++        GameObjectData const* data = sObjectMgr->GetGameObjectData(spawnId);
++        if (!data || !IsLazyPhaseSpawnIn(data->phaseMask, phases, loadedPhases))
++            continue;
++
++        if (!IsSpawnGroupActive(data->spawnGroupId) || _gameobjectBySpawnIdStore.count(spawnId))
++            continue;
++
++        if (data->poolId && !GetPoolData().IsSpawnedObject<GameObject>(spawnId))
++            continue;
++
++        GameObject* gameobject = sObjectMgr->IsGameObjectStaticTransport(data->id) ? new StaticTransport()
++                                                                                  : new GameObject();
++        if (!gameobject->LoadGameObjectFromDB(spawnId, this, true))
++            delete gameobject;
++    }
++
++    for (ObjectGuid::LowType const& spawnId : cellGuids.creatures)
++    {
++        CreatureData const* data = sObjectMgr->GetCreatureData(spawnId);
++        if (!data || !IsLazyPhaseSpawnIn(data->phaseMask, phases, loadedPhases))
++            continue;
++
++        if (!IsSpawnGroupActive(data->spawnGroupId))
++            continue;
++
++        if (data->poolId && !GetPoolData().IsSpawnedObject<Creature>(spawnId))
++            continue;
++
++        // Refuses a spawn that is alive already (spawned by a script or pool)
++        Creature* creature = new Creature();
++        if (!creature->LoadCreatureFromDB(spawnId, this, true))
++            delete creature;
++    }
++}
++
++// Custom: F-180, removes the grid's lazy phase spawns in `phases` that aren't in `keptPhases` too. Respawn times
++// stay with the map, so a dead spawn comes back dead until its respawn is due
++void Map::UnloadLazyPhaseSpawns(uint32 gridId, uint32 phases, uint32 keptPhases)
++{
++    CellObjectGuids const& cellGuids = sObjectMgr->GetGridObjectGuids(GetId(), GetSpawnMode(), gridId);
++    std::vector<WorldObject*> toUnload;
++
++    for (ObjectGuid::LowType const& spawnId : cellGuids.gameobjects)
++    {
++        GameObjectData const* data = sObjectMgr->GetGameObjectData(spawnId);
++        if (!data || !IsLazyPhaseSpawnIn(data->phaseMask, phases, keptPhases))
++            continue;
++
++        auto bounds = _gameobjectBySpawnIdStore.equal_range(spawnId);
++        for (auto itr = bounds.first; itr != bounds.second; ++itr)
++            toUnload.emplace_back(itr->second);
++    }
++
++    for (ObjectGuid::LowType const& spawnId : cellGuids.creatures)
++    {
++        CreatureData const* data = sObjectMgr->GetCreatureData(spawnId);
++        if (!data || !IsLazyPhaseSpawnIn(data->phaseMask, phases, keptPhases))
++            continue;
++
++        auto bounds = _creatureBySpawnIdStore.equal_range(spawnId);
++        for (auto itr = bounds.first; itr != bounds.second; ++itr)
++            toUnload.emplace_back(itr->second);
++    }
++
++    for (WorldObject* obj : toUnload)
++        obj->AddObjectToRemoveList();
++}
++
+ bool Map::SpawnGroupSpawn(uint32 groupId, bool ignoreRespawn /*= false*/, bool force /*= false*/)
+ {
+     SpawnGroupTemplateData const* groupData = sObjectMgr->GetSpawnGroupData(groupId);
+@@ -2703,7 +2887,8 @@ bool Map::SpawnGroupSpawn(uint32 groupId, bool ignoreRespawn /*= false*/, bool f
+         }
+ 
+         // Don't spawn if grid isn't loaded (will be handled in grid loader)
+-        if (!IsGridLoaded(data->posX, data->posY))
++        // Custom: F-180, nor a lazy phase spawn whose phases aren't loaded there (UpdateLazyPhaseSpawns loads it)
++        if (!IsGridLoaded(data->posX, data->posY) || !IsSpawnPhaseLoaded(data->posX, data->posY, data->phaseMask))
+             continue;
+ 
+         switch (data->type)
+@@ -2853,7 +3038,8 @@ void Map::ProcessCreatureRespawn(ObjectGuid::LowType spawnId)
+     }
+ 
+     // Skip if grid isn't loaded (will be handled in grid loader)
+-    if (!IsGridLoaded(data->posX, data->posY))
++    // Custom: F-180, or a lazy phase spawn's phases aren't loaded there (UpdateLazyPhaseSpawns loads it)
++    if (!IsGridLoaded(data->posX, data->posY) || !IsSpawnPhaseLoaded(data->posX, data->posY, data->phaseMask))
+     {
+         _respawnQueue.insert({GameTime::GetGameTime().count() + 5, SPAWN_TYPE_CREATURE, spawnId});
+         return;
+@@ -2943,7 +3129,8 @@ void Map::ProcessGameObjectRespawn(ObjectGuid::LowType spawnId)
+     }
+ 
+     // Skip if grid isn't loaded (will be handled in grid loader)
+-    if (!IsGridLoaded(data->posX, data->posY))
++    // Custom: F-180, or a lazy phase spawn's phases aren't loaded there (UpdateLazyPhaseSpawns loads it)
++    if (!IsGridLoaded(data->posX, data->posY) || !IsSpawnPhaseLoaded(data->posX, data->posY, data->phaseMask))
+     {
+         _respawnQueue.insert({GameTime::GetGameTime().count() + 5, SPAWN_TYPE_GAMEOBJECT, spawnId});
+         return;
+diff --git a/src/server/game/Maps/Map.h b/src/server/game/Maps/Map.h
+index c74bab836..ae05b89f6 100644
+--- a/src/server/game/Maps/Map.h
++++ b/src/server/game/Maps/Map.h
+@@ -449,6 +449,13 @@ public:
+     bool SpawnGroupSpawn(uint32 groupId, bool ignoreRespawn = false, bool force = false);
+     bool SpawnGroupDespawn(uint32 groupId, bool deleteRespawnTimes = false);
+     [[nodiscard]] bool IsSpawnGroupActive(uint32 groupId) const;
++    // Custom: F-180, a spawn all of whose phases are in Phasing.LazyLoadMask loads only while a player in one of them
++    // is near its grid
++    [[nodiscard]] bool IsLazyPhaseSpawn(uint32 phaseMask) const
++    {
++        return _lazyPhaseMask && phaseMask && !(phaseMask & ~_lazyPhaseMask);
++    }
++    [[nodiscard]] bool IsSpawnPhaseLoaded(float x, float y, uint32 phaseMask) const;
+     void ProcessRespawns();
+     void ProcessCreatureRespawn(ObjectGuid::LowType spawnId);
+     void ProcessGameObjectRespawn(ObjectGuid::LowType spawnId);
+@@ -677,6 +684,24 @@ private:
+     std::unordered_set<uint32> _toggledSpawnGroupIds;
+     uint32 _respawnCheckTimer{0};
+ 
++    // Custom: F-180 lazy phase spawns, per grid: the lazy phases loaded and how long no player in all of them was near
++    struct LazyPhaseGrid
++    {
++        uint32 LoadedPhases{0};
++        uint32 IdleTime{0};
++    };
++    // A lazy phase spawn in one of `phases` and none of `excludedPhases`
++    [[nodiscard]] bool IsLazyPhaseSpawnIn(uint32 phaseMask, uint32 phases, uint32 excludedPhases) const
++    {
++        return IsLazyPhaseSpawn(phaseMask) && (phaseMask & phases) && !(phaseMask & excludedPhases);
++    }
++    void UpdateLazyPhaseSpawns(uint32 diff);
++    void LoadLazyPhaseSpawns(uint32 gridId, uint32 phases, uint32 loadedPhases);
++    void UnloadLazyPhaseSpawns(uint32 gridId, uint32 phases, uint32 keptPhases);
++    std::unordered_map<uint32, LazyPhaseGrid> _lazyPhaseGrids;
++    uint32 _lazyPhaseMask{0};
++    uint32 _lazyPhaseTimer{0};
++
+     std::unordered_map<uint32, uint32> _zonePlayerCountMap;
+ 
+     ZoneDynamicInfoMap _zoneDynamicInfo;
+diff --git a/src/server/game/World/WorldConfig.cpp b/src/server/game/World/WorldConfig.cpp
+index a39e23b37..36de9f75a 100644
+--- a/src/server/game/World/WorldConfig.cpp
++++ b/src/server/game/World/WorldConfig.cpp
+@@ -651,6 +651,8 @@ void WorldConfig::BuildConfigCache()
+ 
+     // Preload all grids of all non-instanced maps
+     SetConfigValue<bool>(CONFIG_PRELOAD_ALL_NON_INSTANCED_MAP_GRIDS, "PreloadAllNonInstancedMapGrids", false);
++    // Custom: F-180, phase 1 (every spawn players see by default) can't be lazy
++    SetConfigValue<uint32>(CONFIG_LAZY_PHASE_MASK, "Phasing.LazyLoadMask", 0x70000000, ConfigValueCache::Reloadable::No, [](uint32 const& value) { return !(value & PHASEMASK_NORMAL); }, "phase 1 not set");
+ 
+     // ICC buff override
+     SetConfigValue<uint32>(CONFIG_ICC_BUFF_HORDE, "ICC.Buff.Horde", 73822);
+diff --git a/src/server/game/World/WorldConfig.h b/src/server/game/World/WorldConfig.h
+index 4b6bf0075..ae035304e 100644
+--- a/src/server/game/World/WorldConfig.h
++++ b/src/server/game/World/WorldConfig.h
+@@ -117,6 +117,7 @@ enum ServerConfigs
+     CONFIG_CHECK_GOBJECT_LOS,
+     CONFIG_LFG_LOCATION_ALL,
+     CONFIG_PRELOAD_ALL_NON_INSTANCED_MAP_GRIDS,
++    CONFIG_LAZY_PHASE_MASK, // Custom: F-180 phase bits whose spawns load only near players in them
+     CONFIG_ITEMDELETE_METHOD,
+     CONFIG_ITEMDELETE_VENDOR,
+     CONFIG_DEBUG_BATTLEGROUND,

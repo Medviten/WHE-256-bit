@@ -16,6 +16,19 @@
 - Only spawns in those phases and not in phase 1 are touched: stock spawns and anything everyone sees stay
 - Removes the spawns' creature_addon rows with them
 
+### Lazy phase loading (core patch)
+- `patches/core/lazy-phase-loading.patch` adds `Phasing.LazyLoadMask` to worldserver.conf: spawns all of whose phase
+  bits are in the mask aren't loaded with their grid. They are spawned while a player in one of their phases (with the
+  phase's aura, or a GM) is in the grid or a neighbouring one, checked every second, and removed again five minutes
+  after no such player is near. Respawn times are kept, so a creature killed in the phase stays dead until its respawn
+  is due. Respawns and spawn groups wait for the spawn's phase the same way
+- This saves far more than the SQL: none of the three phases' spawns are in memory until someone in the phase comes by,
+  where otherwise every grid that ever loaded (grids stay loaded until the map unloads) holds all of them
+- The patch defaults the mask to 1879048192 (0x70000000: F-175 0x40000000, F-161 0x20000000, F-178 0x10000000); 0
+  turns it off. It applies on the `whe-patch-base` tag; [azerothcore-wotlk-256-bit](https://github.com/Medviten/azerothcore-wotlk-256-bit)
+  already has it, with the mask at 0 (off) by default
+- Phased content may take up to a second to appear after entering the phase or a new area
+
 ### Requirements
 - Keep it after the modpaks it cleans (F-161, F-175, F-178) in the manifest; with none of them on it does nothing
 - To keep one phase's spawns, drop its bit from `@DecorPhases` at the top of the SQL
