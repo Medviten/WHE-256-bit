@@ -345,6 +345,19 @@ def table(csv_dir, name, key="ID"):
         return {r[key]: r for r in csv.DictReader(fh)}
 
 
+
+def taken_item_names():
+    """item id -> name in the other modpaks' item_template rows written entry, class, subclass, sound, name first."""
+    from mop_wandering_isle_port import MODPAKS, TAG, SHARED_WITH  # noqa: E402 (late: TAG is set per run)
+    out = {}
+    row = re.compile(r"^\s*\(\s*(\d+),\s*-?\d+,\s*-?\d+,\s*-?\d+,\s*'((?:[^'\\]|\\.)*)'", re.M)
+    for path in glob.glob(os.path.join(MODPAKS, "*", "sql", "**", "*item_template*.sql"), recursive=True):
+        if any(os.sep + t in path for t in (TAG,) + SHARED_WITH):
+            continue
+        for m in row.finditer(open(path, encoding="utf8", errors="replace").read()):
+            out[int(m.group(1))] = m.group(2).replace("\\'", "'")
+    return out
+
 class Port:
     def __init__(self, a):
         self.a, self.files, self.dropped = a, {}, collections.defaultdict(list)
@@ -615,13 +628,19 @@ class Port:
             icons[i] = f
         names = self.paths(icons.values())
         tmpl, dbc, disp = [], [], []
+        same_items = None
         for k, i in enumerate(new):
             s, it = sparse.get(str(i)), item.get(str(i))
             if not s or not it:
                 self.dropped["items retail's tables don't have"].append(i)
                 continue
             if i in taken_items:
-                sys.exit("item %d is another modpak's" % i)
+                if same_items is None:
+                    same_items = taken_item_names()
+                if same_items.get(i) != s["Display_lang"]:
+                    sys.exit("item %d is another modpak's" % i)
+                # the same retail item another retail port (F-175) defines too: both rows alike, either may load last
+                self.dropped["items another modpak defines too (the same retail item)"].append(i)
             icon = names.get(icons[i], "").rsplit("/", 1)[-1].rsplit(".", 1)[0]
             if icon:
                 self.assets.add("Interface\\Icons\\%s.blp" % icon)

@@ -42,9 +42,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.2963,
   `geo_box_max_z` = 0.0319;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9241;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146001;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 9241,
+  `id` = 146001,
   `model_name` = 'world\\expansion02\\doodads\\generic\\northrend fires\\northrendorcbonfire.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -105,9 +105,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.582,
   `geo_box_max_z` = 0.6621;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146001;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146002;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146001,
+  `id` = 146002,
   `model_name` = 'world\\generic\\human\\passive doodads\\firewood\\firewoodpile-indoor-only.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -168,9 +168,30 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.243,
   `geo_box_max_z` = 2.095;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9682;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9676;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 9682,
+  `id` = 9676,
+  `model_name` = 'world\\generic\\goblin\\passivedoodads\\battlemaps\\goblin_battlemap_01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.2448,
+  `geo_box_min_y` = -0.4331,
+  `geo_box_min_z` = 0.0027,
+  `geo_box_max_x` = 0.2737,
+  `geo_box_max_y` = 0.4655,
+  `geo_box_max_z` = 0.0269;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146003;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 146003,
   `model_name` = 'world\\azeroth\\karazahn\\passivedoodads\\brokencart\\kn_brokencart.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -231,9 +252,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 2.655,
   `geo_box_max_z` = 0.3186;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9868;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146004;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 9868,
+  `id` = 146004,
   `model_name` = 'world\\generic\\orc\\passive doodads\\barrelsandcrates\\orccratebroken03.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -252,9 +273,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.8333,
   `geo_box_max_z` = 1.0417;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146002;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146005;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146002,
+  `id` = 146005,
   `model_name` = 'world\\generic\\goblin\\passivedoodads\\beanbags\\goblin_beanbag_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -294,9 +315,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 3.753,
   `geo_box_max_z` = 3.02;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146003;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146006;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146003,
+  `id` = 146006,
   `model_name` = 'world\\generic\\goblin\\passivedoodads\\beanbags\\goblin_beanbag_02.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -315,9 +336,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.4914,
   `geo_box_max_z` = 0.4309;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146004;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146007;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146004,
+  `id` = 146007,
   `model_name` = 'world\\generic\\goblin\\passivedoodads\\beanbags\\goblin_beanbag_04.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -336,9 +357,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.5151,
   `geo_box_max_z` = 0.437;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10287;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146008;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 10287,
+  `id` = 146008,
   `model_name` = 'world\\generic\\passivedoodads\\treasurepiles\\goldpilemedium01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -357,9 +378,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.5114,
   `geo_box_max_z` = 0.7207;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10298;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146009;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 10298,
+  `id` = 146009,
   `model_name` = 'world\\generic\\goblin\\passivedoodads\\lostisles\\goblinbottle_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -378,9 +399,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.1866,
   `geo_box_max_z` = 0.3541;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10313;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146010;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 10313,
+  `id` = 146010,
   `model_name` = 'world\\skillactivated\\containers\\treasurechest02.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -420,9 +441,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.2687,
   `geo_box_max_z` = 1.1797;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146005;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146011;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146005,
+  `id` = 146011,
   `model_name` = 'world\\generic\\goblin\\passivedoodads\\beanbags\\goblin_beanbag_03.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -483,9 +504,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 6.357,
   `geo_box_max_z` = 2.35;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 10519;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146012;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 10519,
+  `id` = 146012,
   `model_name` = 'world\\generic\\human\\passive doodads\\clothing\\bootsleatherbrown01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -525,9 +546,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 5.191,
   `geo_box_max_z` = 10.06;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146006;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146013;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146006,
+  `id` = 146013,
   `model_name` = 'world\\expansion04\\doodads\\pandaren\\campfire\\pa_campfire_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -546,9 +567,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.0919,
   `geo_box_max_z` = 1.0514;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146007;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146014;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146007,
+  `id` = 146014,
   `model_name` = 'world\\expansion04\\doodads\\pandaren\\brazier\\pa_brazier_01red.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -588,9 +609,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.7268,
   `geo_box_max_z` = 2.6911;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146008;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146015;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146008,
+  `id` = 146015,
   `model_name` = 'world\\expansion04\\doodads\\bedroll_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -651,9 +672,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.4301,
   `geo_box_max_z` = 2.106;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146009;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146016;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146009,
+  `id` = 146016,
   `model_name` = 'world\\expansion04\\doodads\\pandaren\\mugs\\pa_mug_bamboo_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -818,6 +839,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 7.238,
   `geo_box_max_y` = 6.98,
   `geo_box_max_z` = 4.978;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 13575;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 13575,
+  `model_name` = 'creature\\egg\\eggcreature_white.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.1445,
+  `geo_box_min_y` = -1.1723,
+  `geo_box_min_z` = -0.0087,
+  `geo_box_max_x` = 1.1633,
+  `geo_box_max_y` = 1.1555,
+  `geo_box_max_z` = 14.8836;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 13635;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -1134,9 +1176,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 3.8417,
   `geo_box_max_z` = 6.4793;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146010;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146017;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146010,
+  `id` = 146017,
   `model_name` = 'world\\dungeon\\goldmine\\passivedoodads\\caveminekobolds\\cavekobolddangersign_red_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -1196,6 +1238,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 3.0592,
   `geo_box_max_y` = 1.7242,
   `geo_box_max_z` = 3.4021;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 14674;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 14674,
+  `model_name` = 'world\\expansion05\\doodads\\ogre\\6og_ogre_gate_01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -2.8554,
+  `geo_box_min_y` = -8.8047,
+  `geo_box_min_z` = -0.5117,
+  `geo_box_max_x` = 3.0316,
+  `geo_box_max_y` = 8.8175,
+  `geo_box_max_z` = 12.4287;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 14709;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -1553,6 +1616,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0.2991,
   `geo_box_max_y` = 0.1965,
   `geo_box_max_z` = 0.1058;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 15904;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 15904,
+  `model_name` = 'world\\expansion05\\doodads\\ogre\\6og_ogre_cage01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -3.0259,
+  `geo_box_min_y` = -3.18,
+  `geo_box_min_z` = -0.2946,
+  `geo_box_max_x` = 2.936,
+  `geo_box_max_y` = 3.2063,
+  `geo_box_max_z` = 4.8303;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 16115;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -2583,9 +2667,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.3899,
   `geo_box_max_z` = 3.4802;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146011;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146018;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146011,
+  `id` = 146018,
   `model_name` = 'world\\expansion05\\doodads\\human\\doodads\\6hu_magetower_book_floating01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -2814,6 +2898,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.529,
   `geo_box_max_z` = 0.3087;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 24936;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 24936,
+  `model_name` = 'world\\expansion03\\doodads\\uldum\\uldum_anvil_hammer.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.6335,
+  `geo_box_min_y` = -0.1307,
+  `geo_box_min_z` = -0.3305,
+  `geo_box_max_x` = 0.6335,
+  `geo_box_max_y` = 0.1307,
+  `geo_box_max_z` = 0.3305;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 25025;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 25025,
@@ -2940,9 +3045,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.9869,
   `geo_box_max_z` = 1.2255;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 25514;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146019;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 25514,
+  `id` = 146019,
   `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_scryingbowl.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3066,9 +3171,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.0795,
   `geo_box_max_z` = 0.0443;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 26247;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146020;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 26247,
+  `id` = 146020,
   `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_forge01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3087,9 +3192,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.3597,
   `geo_box_max_z` = 3.1516;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 26248;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146021;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 26248,
+  `id` = 146021,
   `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_anvil01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3129,9 +3234,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 3.0829,
   `geo_box_max_z` = 4.3669;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 26360;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146022;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 26360,
+  `id` = 146022,
   `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_glaive01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3318,9 +3423,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.1399,
   `geo_box_max_z` = 1.4025;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 26854;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146023;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 26854,
+  `id` = 146023,
   `model_name` = 'world\\expansion06\\doodads\\legion\\7lg_legion_cage01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3360,9 +3465,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.3083,
   `geo_box_max_z` = 0.1588;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 26916;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146024;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 26916,
+  `id` = 146024,
   `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_banner01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3486,9 +3591,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 4.4454,
   `geo_box_max_z` = 5.4559;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 27358;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146025;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 27358,
+  `id` = 146025,
   `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_stool01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -3927,9 +4032,30 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 2.2842,
   `geo_box_max_z` = 8.3723;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 28649;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 28634;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 28649,
+  `id` = 28634,
+  `model_name` = 'world\\expansion06\\doodads\\legion\\7lg_legion_soulharvester.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -2.1921,
+  `geo_box_min_y` = -2.1925,
+  `geo_box_min_z` = -2.1361,
+  `geo_box_max_x` = 1.8838,
+  `geo_box_max_y` = 1.7476,
+  `geo_box_max_z` = 8.9;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146026;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 146026,
   `model_name` = 'world\\expansion06\\doodads\\legion\\7lg_legion_abcess03.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -4136,6 +4262,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 9.5195,
   `geo_box_max_y` = 9.0908,
   `geo_box_max_z` = 16.2988;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 28916;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 28916,
+  `model_name` = 'world\\expansion05\\doodads\\orcclans\\6oc_orcclans_guldancup.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.0017,
+  `geo_box_min_y` = -0.1184,
+  `geo_box_min_z` = -0.126,
+  `geo_box_max_x` = 0.4432,
+  `geo_box_max_y` = 0.1552,
+  `geo_box_max_z` = 0.12;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 28928;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -4788,9 +4935,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.846,
   `geo_box_max_z` = 5.0469;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 30007;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146027;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 30007,
+  `id` = 146027,
   `model_name` = 'world\\expansion06\\doodads\\legion\\7lg_legion_portal02.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -4935,9 +5082,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.182,
   `geo_box_max_z` = 3.1084;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146012;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146028;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146012,
+  `id` = 146028,
   `model_name` = 'world\\expansion06\\doodads\\harpy\\7hp_harpy_totem01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -5313,9 +5460,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.5023,
   `geo_box_max_z` = 2.0562;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 30992;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146029;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 30992,
+  `id` = 146029,
   `model_name` = 'world\\expansion06\\doodads\\legion\\7lg_legion_floorrune01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -5375,6 +5522,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 22.2222,
   `geo_box_max_y` = 20.1698,
   `geo_box_max_z` = 0;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 31070;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 31070,
+  `model_name` = 'world\\skillactivated\\tradeskillnodes\\leystone_miningnode_seam.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.549,
+  `geo_box_min_y` = -5.0956,
+  `geo_box_min_z` = -1.1507,
+  `geo_box_max_x` = 0.9003,
+  `geo_box_max_y` = 4.0748,
+  `geo_box_max_z` = 3.2002;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 31205;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -6363,9 +6531,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.708,
   `geo_box_max_z` = 1.1944;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146013;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 146030;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 146013,
+  `id` = 146030,
   `model_name` = 'world\\expansion05\\doodads\\fx\\6fx_campfire01_light.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -6593,6 +6761,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 1.053,
   `geo_box_max_y` = 1.053,
   `geo_box_max_z` = 6.6978;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 34017;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 34017,
+  `model_name` = 'world\\expansion06\\doodads\\demonhunter\\7dh_demonhunter_defenseturret01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -2.3752,
+  `geo_box_min_y` = -5.096,
+  `geo_box_min_z` = -0.171,
+  `geo_box_max_x` = 2.4747,
+  `geo_box_max_y` = 4.9409,
+  `geo_box_max_z` = 10.9068;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 34046;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -6971,6 +7160,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0.1673,
   `geo_box_max_y` = 1.7969,
   `geo_box_max_z` = 5.7228;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 34726;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 34726,
+  `model_name` = 'world\\expansion06\\doodads\\nightborn\\7nb_nightborn_scroll02.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.5347,
+  `geo_box_min_y` = -0.4334,
+  `geo_box_min_z` = -0.0109,
+  `geo_box_max_x` = 0.5347,
+  `geo_box_max_y` = 0.4334,
+  `geo_box_max_z` = 0.1836;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 34772;
 INSERT INTO `gameobjectdisplayinfo` SET

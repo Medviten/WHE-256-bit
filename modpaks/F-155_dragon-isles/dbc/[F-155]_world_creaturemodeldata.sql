@@ -1244,6 +1244,37 @@ DELETE FROM `creaturemodeldata` WHERE `id` = 1550040;
 INSERT INTO `creaturemodeldata` SET
   `id` = 1550040,
   `flags` = 4096,
+  `model_path` = 'CREATURE\\RABBIT2\\RABBIT2.M2',
+  `size_class` = 0,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 4,
+  `footprint_texture_width` = 3,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 114,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -0.5063,
+  `geo_box_min_y` = -0.2294,
+  `geo_box_min_z` = -0.0201,
+  `geo_box_max_x` = 0.3147,
+  `geo_box_max_y` = 0.229,
+  `geo_box_max_z` = 0.5823,
+  `world_effect_scale` = 0.1,
+  `attached_effect_scale` = 0.5,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550041;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1550041,
+  `flags` = 4096,
   `model_path` = 'CREATURE\\WOLFDRAENOR\\WOLFDRAENOR.M2',
   `size_class` = 0,
   `model_scale` = 1,
@@ -1271,9 +1302,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550041;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550042;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550041,
+  `id` = 1550042,
   `flags` = 16,
   `model_path` = 'CREATURE\\DRAENORANCIENT\\DRAENORANCIENTBASIC.M2',
   `size_class` = 3,
@@ -1302,9 +1333,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550042;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550043;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550042,
+  `id` = 1550043,
   `flags` = 12297,
   `model_path` = 'CREATURE\\MANAFIEND2\\MANAFIEND_ARCANE_BLUE.M2',
   `size_class` = 1,
@@ -1333,9 +1364,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550043;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550044;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550043,
+  `id` = 1550044,
   `flags` = 12297,
   `model_path` = 'CREATURE\\MANAFIEND2\\MANAFIEND_ARCANE_WHITE.M2',
   `size_class` = 1,
@@ -1364,9 +1395,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550044;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550045;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550044,
+  `id` = 1550045,
   `flags` = 12289,
   `model_path` = 'CREATURE\\GYROCOPTER\\GYROCOPTER_02.M2',
   `size_class` = 2,
@@ -1395,9 +1426,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550045;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550046;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550045,
+  `id` = 1550046,
   `flags` = 0,
   `model_path` = 'CREATURE\\ARAKKOAGOLEM\\ARAKKOAGOLEM.M2',
   `size_class` = 2,
@@ -1426,9 +1457,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550046;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550047;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550046,
+  `id` = 1550047,
   `flags` = 0,
   `model_path` = 'CREATURE\\ARAKKOA2\\ARAKKOA2.M2',
   `size_class` = 1,
@@ -1457,9 +1488,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 1;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550047;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550048;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550047,
+  `id` = 1550048,
   `flags` = 12297,
   `model_path` = 'CREATURE\\MANAFIEND2\\MANAFIEND_ARCANE_YELLOW.M2',
   `size_class` = 1,
@@ -1488,9 +1519,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550048;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550049;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550048,
+  `id` = 1550049,
   `flags` = 12297,
   `model_path` = 'CREATURE\\MANAFIEND2\\MANAFIEND_ARCANE_PINK.M2',
   `size_class` = 1,
@@ -1519,9 +1550,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550049;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550050;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550049,
+  `id` = 1550050,
   `flags` = 12288,
   `model_path` = 'CREATURE\\GREATERSLIME\\GREATERSLIME.M2',
   `size_class` = 0,
@@ -1550,9 +1581,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550050;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550051;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550050,
+  `id` = 1550051,
   `flags` = 4097,
   `model_path` = 'CREATURE\\DRAENORKALIRI\\DRAENORKALIRI.M2',
   `size_class` = 1,
@@ -1581,9 +1612,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550051;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550052;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550051,
+  `id` = 1550052,
   `flags` = 0,
   `model_path` = 'CREATURE\\FIREELEMENTALDRAENOR\\FIREELEMENTALDRAENOR.M2',
   `size_class` = 0,
@@ -1612,9 +1643,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550052;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550053;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550052,
+  `id` = 1550053,
   `flags` = 12288,
   `model_path` = 'CREATURE\\GREATERSLIME\\GREATERSLIME_WATER.M2',
   `size_class` = 0,
@@ -1643,9 +1674,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550053;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550054;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550053,
+  `id` = 1550054,
   `flags` = 0,
   `model_path` = 'CREATURE\\RAPTOR2\\RAPTOR2.M2',
   `size_class` = 1,
@@ -1674,9 +1705,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550054;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550055;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550054,
+  `id` = 1550055,
   `flags` = 12299,
   `model_path` = 'CREATURE\\FIREELEMENTAL2\\FIREELEMENTAL2.M2',
   `size_class` = 1,
@@ -1705,9 +1736,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550055;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550056;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550055,
+  `id` = 1550056,
   `flags` = 3,
   `model_path` = 'CREATURE\\INVISIBLESTALKER\\INVISIBLESTALKER.M2',
   `size_class` = 1,
@@ -1736,9 +1767,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550056;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550057;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550056,
+  `id` = 1550057,
   `flags` = 12290,
   `model_path` = 'CREATURE\\FELGOLEM\\FELGOLEM.M2',
   `size_class` = 2,
@@ -1767,9 +1798,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550057;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550058;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550057,
+  `id` = 1550058,
   `flags` = 2,
   `model_path` = 'CREATURE\\INFERNAL2\\INFERNAL2.M2',
   `size_class` = 1,
@@ -1798,9 +1829,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550058;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550059;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550058,
+  `id` = 1550059,
   `flags` = 4097,
   `model_path` = 'CREATURE\\MANAWURM2\\MANAWURM2.M2',
   `size_class` = 0,
@@ -1829,9 +1860,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550059;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1550060;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1550059,
+  `id` = 1550060,
   `flags` = 4096,
   `model_path` = 'CREATURE\\NIGHTSABER\\NIGHTSABER.M2',
   `size_class` = 1,
@@ -1856,37 +1887,6 @@ INSERT INTO `creaturemodeldata` SET
   `geo_box_max_z` = 1.1903,
   `world_effect_scale` = 1.3,
   `attached_effect_scale` = 1,
-  `missile_collision_radius` = 0,
-  `missile_collision_push` = 0,
-  `missile_collision_raise` = 0;
-
-DELETE FROM `creaturemodeldata` WHERE `id` = 1550060;
-INSERT INTO `creaturemodeldata` SET
-  `id` = 1550060,
-  `flags` = 4096,
-  `model_path` = 'CREATURE\\RABBIT2\\RABBIT2.M2',
-  `size_class` = 0,
-  `model_scale` = 1,
-  `blood_id` = 0,
-  `footprint_texture_id` = 0,
-  `footprint_texture_length` = 4,
-  `footprint_texture_width` = 3,
-  `footprint_particle_scale` = 1,
-  `foley_material_id` = 0,
-  `footstep_shake_size` = 0,
-  `death_thud_shake_size` = 0,
-  `sound_data` = 114,
-  `collision_width` = 0.6111,
-  `collision_height` = 2.0313,
-  `mount_height` = 0,
-  `geo_box_min_x` = -0.5063,
-  `geo_box_min_y` = -0.2294,
-  `geo_box_min_z` = -0.0201,
-  `geo_box_max_x` = 0.3147,
-  `geo_box_max_y` = 0.229,
-  `geo_box_max_z` = 0.5823,
-  `world_effect_scale` = 0.1,
-  `attached_effect_scale` = 0.5,
   `missile_collision_radius` = 0,
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;

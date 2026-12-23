@@ -20,8 +20,7 @@
 - Creatures, objects and gathering nodes from Shadowlands Dekk-Core's world database (devovh/Shadowlands_Dekk-Core's
   `sql/full_DB/DekkCore_DB_20220829`, 9.2), made by `tools/races/legion_world_port.py --map 2222`
   (`zz_[AUTO,F-166]_world_*.sql`, `dbc/[F-166]_world_*.sql`): the ~50,800 creature spawns retail shows everyone
-  (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs, mailboxes and anvils/forges. No
-  scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or creature loot yet; NPCs in retail's
+  (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs, mailboxes and anvils/forges. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts; NPCs in retail's
   dressed (HD) looks show as a stock NPC of the same calling where their names share words (Death Knight
   Vanguard as a Death Knight Initiate), else of their race; retail's flying and hovering creatures fly (Flight 1); the Shadowlands' own factions are hostile (14) or friendly to
   all (35)
@@ -37,10 +36,21 @@
   portal 74) from Dalaran's portal trainer. Made by `tools/races/retail_mage_portals.py` (`dbc/[F-166]_mage_*.sql`,
   `[F-166]_mage_portals.sql`); the portal has stock Portal to Dalaran's look. TDB has no destination for them, so
   they land on `.tele Oribos`
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no quests, flight paths, graveyards, lights
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no graveyards, lights
   or music
 - `[F-166]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 8: the core refuses expansion 5+ to a
   3.3.5 account), the directory `Shadowlands` and retail's loading screen
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from Dekk-Core's Shadowlands DB:
+  167 quests whose objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's
+  band, min two below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight
+  masters, equipment and loot where the source has them
+- SmartAI: 44 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 1139 creature texts, English only
+  (BroadcastText, then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `patch-Shadowlands.MPQ` (the creatures' and objects' models, tiles in

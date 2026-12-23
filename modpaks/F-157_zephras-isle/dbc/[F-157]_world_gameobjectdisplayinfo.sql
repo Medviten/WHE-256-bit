@@ -84,6 +84,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 9.0108,
   `geo_box_max_z` = 12.9136;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 113623;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 113623,
+  `model_name` = 'world\\expansion05\\doodads\\orcclans\\6oc_orcclans_leatherbag01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.0774,
+  `geo_box_min_y` = -0.2923,
+  `geo_box_min_z` = -0.0081,
+  `geo_box_max_x` = 0.3057,
+  `geo_box_max_y` = 0.2996,
+  `geo_box_max_z` = 0.5409;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 114063;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 114063,
@@ -167,6 +188,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0.1589,
   `geo_box_max_y` = 0.1524,
   `geo_box_max_z` = 0;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 117719;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 117719,
+  `model_name` = 'world\\expansion06\\doodads\\aszuna\\7az_olivetreedarkbranch_b01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -10.9437,
+  `geo_box_min_y` = -5.2047,
+  `geo_box_min_z` = -6.3851,
+  `geo_box_max_x` = 0.8429,
+  `geo_box_max_y` = 1.7126,
+  `geo_box_max_z` = 0.558;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 117816;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -356,6 +398,48 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 2.9969,
   `geo_box_max_y` = 2.9604,
   `geo_box_max_z` = 0.6305;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 120538;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 120538,
+  `model_name` = 'models\\creature\\unk_exp00_7506756\\7506756.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -3.2082,
+  `geo_box_min_y` = -2.2494,
+  `geo_box_min_z` = -0.0139,
+  `geo_box_max_x` = 4.0584,
+  `geo_box_max_y` = 2.8822,
+  `geo_box_max_z` = 5.5128;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 122169;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 122169,
+  `model_name` = 'world\\expansion05\\doodads\\human\\doodads\\6hu_storehouse_opencrate2.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.9164,
+  `geo_box_min_y` = -0.8605,
+  `geo_box_min_z` = 0,
+  `geo_box_max_x` = 0.9258,
+  `geo_box_max_y` = 0.8903,
+  `geo_box_max_z` = 0.8647;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 123027;
 INSERT INTO `gameobjectdisplayinfo` SET

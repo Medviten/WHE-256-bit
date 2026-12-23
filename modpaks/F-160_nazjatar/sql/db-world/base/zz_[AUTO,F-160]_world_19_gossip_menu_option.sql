@@ -3,12 +3,12 @@
 DELETE FROM `gossip_menu_option` WHERE `MenuID` BETWEEN 1600000 AND 1699999;
 INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionText`, `OptionBroadcastTextID`, `OptionType`, `OptionNpcFlag`, `ActionMenuID`, `ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, `BoxBroadcastTextID`, `VerifiedBuild`) VALUES
   (1600000, 0, 0, 'Return me to life.', 0, 6, 16384, 1600000, 0, 0, 0, NULL, 0, 0),
-  (1600001, 0, 5, 'Make this inn your home.', 0, 8, 65536, 0, 0, 0, 0, NULL, 0, 0),
+  (1600001, 0, 5, 'Bind your hearthstone to this inn.', 0, 8, 65536, 0, 0, 0, 0, NULL, 0, 0),
   (1600001, 1, 1, 'I want to browse your goods.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
   (1600002, 0, 2, 'I need a ride.', 0, 4, 8192, 0, 0, 0, 0, NULL, 0, 0),
   (1600003, 0, 1, 'I would like to buy from you.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
   (1600004, 0, 2, 'Show me where I can fly.', 0, 4, 8192, 0, 0, 0, 0, NULL, 0, 0),
-  (1600005, 0, 5, 'Make this inn your home.', 0, 8, 65536, 0, 0, 0, 0, NULL, 0, 0),
+  (1600005, 0, 5, 'Bind your hearthstone to this inn.', 0, 8, 65536, 0, 0, 0, 0, NULL, 0, 0),
   (1600005, 1, 1, 'Let me browse your goods.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
   (1600008, 0, 0, 'Tell me about the Waveblade Ankoan.', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
   (1600010, 4, 1, 'Let me browse your goods.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),

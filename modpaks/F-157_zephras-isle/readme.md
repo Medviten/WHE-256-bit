@@ -17,8 +17,7 @@
   TDB with Forever's `sql/custom/world` files applied by `tools/races/forever_world.py`), made by
   `tools/races/legion_world_port.py <forever_world.pickle> <Forever 1.60.1.71139 DB2 CSVs> modpaks/F-157_zephras-isle
   --map 2991 --tdb ""`: 2,303 creature spawns of 307 creatures and 1,071 object spawns (props, chairs, mailboxes,
-  anvils/forges, nodes), Forever's models. No scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or
-  creature texts
+  anvils/forges, nodes), Forever's models. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts
   - Forever's own levels (1-20, its classic levels). Nine creatures are 60 (Forever's top, e.g. Rohash); the base files put them at the zone's 1-20
     and `sql/db-world/extra/[F-157]_retail_levels.sql` gives them back their 60
   - Forever's own gathering objects (252 spawns), open to anyone like Forever's (no profession), dropping Forever's
@@ -28,7 +27,18 @@
     quest materials stay quest-bound items with no quest to use them
   - Forever's stock herbs and ores (Peacebloom, Silverleaf, Earthroot, Mageroyal, Copper Vein) with stock loot: Forever's
     extras on them (Frilled Lichen, Pyrite, herb seeds) would change every stock node, so they're left out
-- No quests, flight paths, graveyards, lights or music
+- No flight paths, graveyards, lights or music
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from Forever's world DB: 65
+  quests whose objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's
+  band, min two below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight
+  masters, equipment and loot where the source has them
+- SmartAI: 70 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 99 creature texts, English only
+  (BroadcastText, then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `patch-ZephrasIsle.MPQ` (tiles in `World/Maps/ZephrasIsle`, minimap in

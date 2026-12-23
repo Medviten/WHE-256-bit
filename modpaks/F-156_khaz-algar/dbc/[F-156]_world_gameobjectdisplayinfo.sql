@@ -420,6 +420,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.1317,
   `geo_box_max_z` = 0.1398;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 86919;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 86919,
+  `model_name` = 'world\\expansion10\\doodads\\earthen\\11ea_earthen_sack01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.4066,
+  `geo_box_min_y` = -0.4335,
+  `geo_box_min_z` = -0.0895,
+  `geo_box_max_x` = 0.4036,
+  `geo_box_max_y` = 0.4842,
+  `geo_box_max_z` = 0.9484;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 87152;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 87152,

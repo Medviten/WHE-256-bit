@@ -57,9 +57,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 32962;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660002;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 32962,
+  `id` = 1660002,
   `model_id` = 1660003,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -76,9 +76,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660002;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660003;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660002,
+  `id` = 1660003,
   `model_id` = 1660004,
   `sound_id` = 81,
   `extended_display_info_id` = 0,
@@ -95,9 +95,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660003;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660004;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660003,
+  `id` = 1660004,
   `model_id` = 1660005,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -114,9 +114,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660004;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660005;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660004,
+  `id` = 1660005,
   `model_id` = 1660006,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -133,9 +133,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 34170;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660006;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 34170,
+  `id` = 1660006,
   `model_id` = 1660006,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -209,9 +209,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 35371;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660007;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 35371,
+  `id` = 1660007,
   `model_id` = 1660008,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -228,9 +228,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 35372;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660008;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 35372,
+  `id` = 1660008,
   `model_id` = 1660008,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -247,9 +247,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660005;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660009;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660005,
+  `id` = 1660009,
   `model_id` = 1660009,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -266,9 +266,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660006;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660010;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660006,
+  `id` = 1660010,
   `model_id` = 1660010,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -304,9 +304,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 36638;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660011;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 36638,
+  `id` = 1660011,
   `model_id` = 1660006,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -399,9 +399,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660007;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660012;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660007,
+  `id` = 1660012,
   `model_id` = 1660000,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -475,9 +475,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660008;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660013;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660008,
+  `id` = 1660013,
   `model_id` = 1660000,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -494,9 +494,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660009;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660014;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660009,
+  `id` = 1660014,
   `model_id` = 1660017,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -513,9 +513,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660010;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660015;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660010,
+  `id` = 1660015,
   `model_id` = 1660018,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -570,9 +570,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660011;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660016;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660011,
+  `id` = 1660016,
   `model_id` = 1660021,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -589,9 +589,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660012;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660017;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660012,
+  `id` = 1660017,
   `model_id` = 1660018,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -627,9 +627,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660013;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660018;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660013,
+  `id` = 1660018,
   `model_id` = 1660022,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -665,9 +665,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660014;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660019;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660014,
+  `id` = 1660019,
   `model_id` = 1660024,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -684,9 +684,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660015;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660020;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660015,
+  `id` = 1660020,
   `model_id` = 1660023,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -741,9 +741,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660016;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660021;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660016,
+  `id` = 1660021,
   `model_id` = 1660026,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -836,9 +836,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 46710;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660022;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 46710,
+  `id` = 1660022,
   `model_id` = 1660000,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -855,9 +855,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660017;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660023;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660017,
+  `id` = 1660023,
   `model_id` = 1660030,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -893,9 +893,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660018;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660024;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660018,
+  `id` = 1660024,
   `model_id` = 1660032,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -1539,9 +1539,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660019;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660025;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660019,
+  `id` = 1660025,
   `model_id` = 1660045,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -1653,9 +1653,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660020;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660026;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660020,
+  `id` = 1660026,
   `model_id` = 1660047,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -1729,9 +1729,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660021;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660027;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660021,
+  `id` = 1660027,
   `model_id` = 1660049,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -3135,9 +3135,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660022;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660028;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660022,
+  `id` = 1660028,
   `model_id` = 1660068,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -4123,9 +4123,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660023;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660029;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660023,
+  `id` = 1660029,
   `model_id` = 1660097,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12426,9 +12426,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660024;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660030;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660024,
+  `id` = 1660030,
   `model_id` = 1660168,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12445,9 +12445,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660025;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660031;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660025,
+  `id` = 1660031,
   `model_id` = 1660168,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12464,9 +12464,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660026;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660032;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660026,
+  `id` = 1660032,
   `model_id` = 1660168,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12483,9 +12483,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660027;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660033;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660027,
+  `id` = 1660033,
   `model_id` = 1660168,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12502,9 +12502,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660028;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660034;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660028,
+  `id` = 1660034,
   `model_id` = 1660168,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12521,9 +12521,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660029;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660035;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660029,
+  `id` = 1660035,
   `model_id` = 1660168,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12578,9 +12578,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660030;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660036;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660030,
+  `id` = 1660036,
   `model_id` = 1660149,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12597,9 +12597,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660031;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660037;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660031,
+  `id` = 1660037,
   `model_id` = 1660149,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12654,9 +12654,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660032;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660038;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660032,
+  `id` = 1660038,
   `model_id` = 1660169,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12673,9 +12673,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660033;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660039;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660033,
+  `id` = 1660039,
   `model_id` = 1660169,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12692,9 +12692,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660034;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660040;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660034,
+  `id` = 1660040,
   `model_id` = 1660114,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12711,9 +12711,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4285530097,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660035;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660041;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660035,
+  `id` = 1660041,
   `model_id` = 1660114,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12730,9 +12730,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4281495538,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660036;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660042;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660036,
+  `id` = 1660042,
   `model_id` = 1660115,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12749,9 +12749,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4294910962,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660037;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660043;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660037,
+  `id` = 1660043,
   `model_id` = 1660153,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12768,9 +12768,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 289682194,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660038;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660044;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660038,
+  `id` = 1660044,
   `model_id` = 1660153,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12787,9 +12787,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4280435731,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660039;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660045;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660039,
+  `id` = 1660045,
   `model_id` = 1660153,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12806,9 +12806,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4281680914,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660040;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660046;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660040,
+  `id` = 1660046,
   `model_id` = 1660150,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -12825,9 +12825,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4294906159,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660041;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660047;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660041,
+  `id` = 1660047,
   `model_id` = 1660153,
   `sound_id` = 0,
   `extended_display_info_id` = 0,
@@ -22990,9 +22990,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 4059165732,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660042;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 1660048;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1660042,
+  `id` = 1660048,
   `model_id` = 1660009,
   `sound_id` = 0,
   `extended_display_info_id` = 0,

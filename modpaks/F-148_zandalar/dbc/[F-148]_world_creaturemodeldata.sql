@@ -7939,6 +7939,37 @@ INSERT INTO `creaturemodeldata` SET
 DELETE FROM `creaturemodeldata` WHERE `id` = 1480256;
 INSERT INTO `creaturemodeldata` SET
   `id` = 1480256,
+  `flags` = 0,
+  `model_path` = 'CREATURE\\SYLVANAS\\SYLVANAS.M2',
+  `size_class` = 0,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 18,
+  `footprint_texture_width` = 12,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 2898,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -0.5977,
+  `geo_box_min_y` = -0.4839,
+  `geo_box_min_z` = -0.004,
+  `geo_box_max_x` = 0.2998,
+  `geo_box_max_y` = 0.3283,
+  `geo_box_max_z` = 1.9739,
+  `world_effect_scale` = 1,
+  `attached_effect_scale` = 1,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480257;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1480257,
   `flags` = 128,
   `model_path` = 'CREATURE\\NIGHTBORNEMALECREATURE\\NIGHTBORNEMALECREATURE.M2',
   `size_class` = 0,
@@ -7967,9 +7998,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480257;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480258;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480257,
+  `id` = 1480258,
   `flags` = 0,
   `model_path` = 'CREATURE\\NIGHTBORNEFEMALECITIZEN\\NIGHTBORNEFEMALECITIZEN2.M2',
   `size_class` = 1,
@@ -7998,9 +8029,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480258;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480259;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480258,
+  `id` = 1480259,
   `flags` = 0,
   `model_path` = 'CREATURE\\NIGHTBORNEMALECITIZEN\\NIGHTBORNEMALECITIZEN2.M2',
   `size_class` = 0,
@@ -8029,9 +8060,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480259;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480260;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480259,
+  `id` = 1480260,
   `flags` = 8192,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_BALLISTA01.M2',
   `size_class` = 2,
@@ -8060,9 +8091,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480260;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480261;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480260,
+  `id` = 1480261,
   `flags` = 0,
   `model_path` = 'CREATURE\\SPELLS\\CREATURE_GOO_ORB_BLOODTROLL_NODRIPPILE.M2',
   `size_class` = 0,
@@ -8091,9 +8122,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480261;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480262;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480261,
+  `id` = 1480262,
   `flags` = 2,
   `model_path` = 'CREATURE\\ARCANECONSTRUCT\\ARCANECONSTRUCT.M2',
   `size_class` = 1,
@@ -8122,9 +8153,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480262;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480263;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480262,
+  `id` = 1480263,
   `flags` = 12291,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_DINOEGG02.M2',
   `size_class` = 0,
@@ -8153,9 +8184,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480263;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480264;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480263,
+  `id` = 1480264,
   `flags` = 0,
   `model_path` = 'CREATURE\\DRUIDTRAVELZANDALARITROLL\\DRUIDTRAVELZANDALARITROLL.M2',
   `size_class` = 1,
@@ -8184,9 +8215,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480264;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480265;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480264,
+  `id` = 1480265,
   `flags` = 0,
   `model_path` = 'CREATURE\\CRYSTALFURY2\\CRYSTALFURY2.M2',
   `size_class` = 1,
@@ -8215,9 +8246,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480265;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480266;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480265,
+  `id` = 1480266,
   `flags` = 12291,
   `model_path` = 'WORLD\\GENERIC\\GOBLIN\\PASSIVEDOODADS\\KEZAN\\ITEMS\\GOBLIN_KEZAN_HANGINGLAMP.M2',
   `size_class` = 0,
@@ -8246,9 +8277,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480266;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480267;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480266,
+  `id` = 1480267,
   `flags` = 12291,
   `model_path` = 'WORLD\\EXPANSION05\\DOODADS\\ORC\\DOODADS\\6OR_INSCRIPTION_INCENSEJAR01.M2',
   `size_class` = 0,
@@ -8277,9 +8308,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480267;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480268;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480267,
+  `id` = 1480268,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION04\\DOODADS\\TROLL\\TROLL_SUPPLIES_04.M2',
   `size_class` = 0,
@@ -8308,9 +8339,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480268;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480269;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480268,
+  `id` = 1480269,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\BLOODTROLL\\8TR_BLOOD_CAGE01.M2',
   `size_class` = 0,
@@ -8339,9 +8370,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480269;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480270;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480269,
+  `id` = 1480270,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION05\\DOODADS\\HUMAN\\DOODADS\\6HU_GARRISON_MINE_CART01.M2',
   `size_class` = 0,
@@ -8370,9 +8401,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480270;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480271;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480270,
+  `id` = 1480271,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\SERPENTINE\\8SE_SERPENTINE_CAGE02.M2',
   `size_class` = 0,
@@ -8401,9 +8432,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480271;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480272;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480271,
+  `id` = 1480272,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_CAULDRONMEDIUM01.M2',
   `size_class` = 1,
@@ -8432,9 +8463,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480272;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480273;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480272,
+  `id` = 1480273,
   `flags` = 8227,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\8XP_ALBINOSLUG02.M2',
   `size_class` = 0,
@@ -8463,9 +8494,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480273;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480274;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480273,
+  `id` = 1480274,
   `flags` = 19,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_CRATE01.M2',
   `size_class` = 0,
@@ -8494,9 +8525,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480274;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480275;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480274,
+  `id` = 1480275,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\BLOODTROLL\\8TR_BLOOD_POST03.M2',
   `size_class` = 0,
@@ -8525,9 +8556,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480275;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480276;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480275,
+  `id` = 1480276,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\VULPERA\\8VP_VULPERA_CART01_VEHICLE.M2',
   `size_class` = 0,
@@ -8556,9 +8587,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480276;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480277;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480276,
+  `id` = 1480277,
   `flags` = 19,
   `model_path` = 'WORLD\\EXPANSION06\\DOODADS\\7XP_PRIMITIVERACE_WARNINGTOTEM01.M2',
   `size_class` = 0,
@@ -8587,9 +8618,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480277;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480278;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480277,
+  `id` = 1480278,
   `flags` = 128,
   `model_path` = 'CREATURE\\SANDTROLLCOUNCILOR\\SANDTROLLCOUNCILOR.M2',
   `size_class` = 0,
@@ -8618,9 +8649,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480278;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480279;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480278,
+  `id` = 1480279,
   `flags` = 4096,
   `model_path` = 'CREATURE\\THUNDERLIZARD2\\THUNDERLIZARD2.M2',
   `size_class` = 2,
@@ -8649,9 +8680,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480279;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480280;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480279,
+  `id` = 1480280,
   `flags` = 4096,
   `model_path` = 'CREATURE\\AZERITEELEMENTAL\\AZERITEELEMENTAL.M2',
   `size_class` = 0,
@@ -8680,9 +8711,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480280;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480281;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480280,
+  `id` = 1480281,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_DINOEGG01.M2',
   `size_class` = 1,
@@ -8711,9 +8742,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480281;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480282;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480281,
+  `id` = 1480282,
   `flags` = 12297,
   `model_path` = 'CREATURE\\SHARK2\\SHARK2.M2',
   `size_class` = 1,
@@ -8742,9 +8773,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480282;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480283;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480282,
+  `id` = 1480283,
   `flags` = 8195,
   `model_path` = 'CREATURE\\INVISIBLEMAN\\INVISIBLEMAN.M2',
   `size_class` = 1,
@@ -8773,9 +8804,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480283;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480284;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480283,
+  `id` = 1480284,
   `flags` = 0,
   `model_path` = 'SPELLS\\7FX_ARGUS_VOIDPORTAL.M2',
   `size_class` = 0,
@@ -8804,9 +8835,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480284;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480285;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480284,
+  `id` = 1480285,
   `flags` = 0,
   `model_path` = 'CREATURE\\KEZANCROWDPUMMELER\\KEZANCROWDPUMMELER.M2',
   `size_class` = 1,
@@ -8835,9 +8866,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480285;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480286;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480285,
+  `id` = 1480286,
   `flags` = 12291,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\BLOODTROLL\\8TR_BLOOD_BARGE01.M2',
   `size_class` = 1,
@@ -8866,9 +8897,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480286;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480287;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480286,
+  `id` = 1480287,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION05\\DOODADS\\FROSTWINDDESERT\\DOODADS\\6FW_GOREN_EGG02.M2',
   `size_class` = 0,
@@ -8897,9 +8928,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480287;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480288;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480287,
+  `id` = 1480288,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\SERPENTINE\\8SE_SERPENTINE_PILLAR01.M2',
   `size_class` = 0,
@@ -8928,9 +8959,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480288;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480289;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480288,
+  `id` = 1480289,
   `flags` = 0,
   `model_path` = 'CREATURE\\FUNGARIAN\\FUNGARIAN.M2',
   `size_class` = 0,
@@ -8959,9 +8990,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480289;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480290;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480289,
+  `id` = 1480290,
   `flags` = 12296,
   `model_path` = 'CREATURE\\BABYBRONTOSAURUS\\BABYBRONTOSAURUS.M2',
   `size_class` = 1,
@@ -8990,9 +9021,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480290;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480291;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480290,
+  `id` = 1480291,
   `flags` = 12296,
   `model_path` = 'CREATURE\\BRONTOSAURUSPET\\BRONTOSAURUSPET.M2',
   `size_class` = 1,
@@ -9021,9 +9052,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480291;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480292;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480291,
+  `id` = 1480292,
   `flags` = 0,
   `model_path` = 'CREATURE\\ZANDALARIRAPTOR\\ZANDALARIRAPTOR.M2',
   `size_class` = 1,
@@ -9052,9 +9083,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480292;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480293;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480292,
+  `id` = 1480293,
   `flags` = 0,
   `model_path` = 'CREATURE\\FLYINGMONKEY\\FLYINGMONKEY.M2',
   `size_class` = 0,
@@ -9083,9 +9114,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480293;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480294;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480293,
+  `id` = 1480294,
   `flags` = 4112,
   `model_path` = 'CREATURE\\FERRET\\FERRET.M2',
   `size_class` = 0,
@@ -9114,9 +9145,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480294;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480295;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480294,
+  `id` = 1480295,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION05\\DOODADS\\FX\\6FX_TORCHFIRE_DOODAD_PURPLE.M2',
   `size_class` = 1,
@@ -9145,9 +9176,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480295;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480296;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480295,
+  `id` = 1480296,
   `flags` = 0,
   `model_path` = 'CREATURE\\VULPERACHILD\\VULPERACHILD.M2',
   `size_class` = 0,
@@ -9176,9 +9207,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480296;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480297;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480296,
+  `id` = 1480297,
   `flags` = 19,
   `model_path` = 'WORLD\\EXPANSION06\\DOODADS\\FX\\7FX_BLACKROOK_BARRIER01.M2',
   `size_class` = 2,
@@ -9207,9 +9238,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480297;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480298;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480297,
+  `id` = 1480298,
   `flags` = 12288,
   `model_path` = 'CREATURE\\GREATERSLIME_AZERITE\\GREATERSLIME_AZERITE.M2',
   `size_class` = 0,
@@ -9238,9 +9269,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480298;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480299;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480298,
+  `id` = 1480299,
   `flags` = 12339,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\BLOODTROLL\\8TR_BLOOD_SKULL01.M2',
   `size_class` = 0,
@@ -9269,9 +9300,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480299;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480300;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480299,
+  `id` = 1480300,
   `flags` = 0,
   `model_path` = 'CREATURE\\FACELESSONE2\\FACELESSONE2.M2',
   `size_class` = 0,
@@ -9300,9 +9331,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480300;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480301;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480300,
+  `id` = 1480301,
   `flags` = 3,
   `model_path` = 'WORLD\\EXPANSION03\\DOODADS\\TWILIGHTHIGHLANDS\\TENTACLES\\TH_TENTACLE_02.M2',
   `size_class` = 1,
@@ -9331,9 +9362,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480301;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480302;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480301,
+  `id` = 1480302,
   `flags` = 0,
   `model_path` = 'CREATURE\\ZUL\\ZUL.M2',
   `size_class` = 1,
@@ -9362,9 +9393,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480302;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480303;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480302,
+  `id` = 1480303,
   `flags` = 4097,
   `model_path` = 'CREATURE\\VULTUREMOUNT\\VULTUREMOUNT.M2',
   `size_class` = 1,
@@ -9393,9 +9424,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480303;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480304;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480303,
+  `id` = 1480304,
   `flags` = 12288,
   `model_path` = 'SPELLS\\PRIEST_VOIDTENDRIL_BASE_STATE_V2.M2',
   `size_class` = 1,
@@ -9424,9 +9455,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480304;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480305;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480304,
+  `id` = 1480305,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\FX\\8FX_VOLDUN_SETHRAK_ELECTRICBARRIER02.M2',
   `size_class` = 0,
@@ -9455,9 +9486,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480305;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480306;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480305,
+  `id` = 1480306,
   `flags` = 12291,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_TOTEM_AIR.M2',
   `size_class` = 0,
@@ -9486,9 +9517,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480306;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480307;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480306,
+  `id` = 1480307,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\BLOODTROLL\\8TR_BLOOD_CANOE01.M2',
   `size_class` = 0,
@@ -9517,9 +9548,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480307;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480308;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480307,
+  `id` = 1480308,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION05\\DOODADS\\SHADOWMOON\\DOODADS\\6SM_FAERIEDRAGON_EGG01.M2',
   `size_class` = 1,
@@ -9548,9 +9579,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480308;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480309;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480308,
+  `id` = 1480309,
   `flags` = 0,
   `model_path` = 'CREATURE\\BLOODGODTENTACLE\\BLOODGODTENTACLE.M2',
   `size_class` = 0,
@@ -9579,9 +9610,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480309;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480310;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480309,
+  `id` = 1480310,
   `flags` = 4112,
   `model_path` = 'CREATURE\\DRUIDBEARZANDALARITROLL\\DRUIDBEARZANDALARITROLL.M2',
   `size_class` = 1,
@@ -9610,9 +9641,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480310;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480311;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480310,
+  `id` = 1480311,
   `flags` = 3,
   `model_path` = 'CREATURE\\SHAHAUNTBLOOD\\SHAHAUNTBLOOD.M2',
   `size_class` = 1,
@@ -9641,9 +9672,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480311;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480312;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480311,
+  `id` = 1480312,
   `flags` = 12291,
   `model_path` = 'CREATURE\\VICIOUSGOBLINTRIKE\\VICIOUSGOBLINTRIKE.M2',
   `size_class` = 0,
@@ -9672,9 +9703,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480312;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480313;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480312,
+  `id` = 1480313,
   `flags` = 12291,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_TOTEM_WATER.M2',
   `size_class` = 0,
@@ -9703,9 +9734,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480313;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480314;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480313,
+  `id` = 1480314,
   `flags` = 12291,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_TOTEM_EARTH.M2',
   `size_class` = 0,
@@ -9734,9 +9765,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480314;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480315;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480314,
+  `id` = 1480315,
   `flags` = 12297,
   `model_path` = 'CREATURE\\DOLPHIN2\\DOLPHIN2.M2',
   `size_class` = 1,
@@ -9765,9 +9796,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480315;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480316;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480315,
+  `id` = 1480316,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION06\\DOODADS\\7XP_AZERITE_NODE_02.M2',
   `size_class` = 0,
@@ -9796,9 +9827,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480316;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480317;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480316,
+  `id` = 1480317,
   `flags` = 0,
   `model_path` = 'CREATURE\\BABYTURTLE\\BABYTURTLE.M2',
   `size_class` = 0,
@@ -9827,9 +9858,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480317;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480318;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480317,
+  `id` = 1480318,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION06\\DOODADS\\7XP_AZERITE_NODE_02_SAND.M2',
   `size_class` = 0,
@@ -9858,9 +9889,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480318;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480319;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480318,
+  `id` = 1480319,
   `flags` = 2,
   `model_path` = 'CREATURE\\VIGO\\CAPTUREDTITANCONSTRUCT.M2',
   `size_class` = 3,
@@ -9889,9 +9920,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480319;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480320;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480319,
+  `id` = 1480320,
   `flags` = 12296,
   `model_path` = 'CREATURE\\BRONTOSAURUSMOUNT\\BRONTOSAURUSMOUNT.M2',
   `size_class` = 1,
@@ -9920,9 +9951,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480320;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480321;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480320,
+  `id` = 1480321,
   `flags` = 51,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\SERPENTINE\\8SE_SERPENTINE_VASE06.M2',
   `size_class` = 0,
@@ -9951,9 +9982,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480321;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480322;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480321,
+  `id` = 1480322,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\TORTOLLAN\\8TO_TORTOLLAN_SCROLLCASE01.M2',
   `size_class` = 0,
@@ -9982,9 +10013,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480322;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480323;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480322,
+  `id` = 1480323,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_JUGSET01.M2',
   `size_class` = 0,
@@ -10013,9 +10044,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480323;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480324;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480323,
+  `id` = 1480324,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ZANDALARITROLL\\8TR_ZANDALARI_FOODDISHSET01.M2',
   `size_class` = 0,
@@ -10044,9 +10075,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480324;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480325;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480324,
+  `id` = 1480325,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\TORTOLLAN\\8TO_TORTOLLAN_BOTTLE02.M2',
   `size_class` = 0,
@@ -10075,9 +10106,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480325;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480326;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480325,
+  `id` = 1480326,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ORC\\8OR_ORC_WARCAMPAIGN_TABLE01.M2',
   `size_class` = 0,
@@ -10106,9 +10137,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480326;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480327;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480326,
+  `id` = 1480327,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\SERPENTINE\\8SE_SERPENTINE_KEYSTONE01.M2',
   `size_class` = 0,
@@ -10137,9 +10168,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480327;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480328;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480327,
+  `id` = 1480328,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\SERPENTINE\\8SE_SERPENTINE_KEYSTONE02.M2',
   `size_class` = 0,
@@ -10168,9 +10199,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480328;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480329;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480328,
+  `id` = 1480329,
   `flags` = 0,
   `model_path` = 'WORLD\\EXPANSION06\\DOODADS\\7XP_AZERITE_ROCK_C01_FX.M2',
   `size_class` = 0,
@@ -10199,9 +10230,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480329;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480330;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480329,
+  `id` = 1480330,
   `flags` = 4097,
   `model_path` = 'CREATURE\\BUTTERFLY\\BUTTERFLY.M2',
   `size_class` = 1,
@@ -10230,9 +10261,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480330;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480331;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480330,
+  `id` = 1480331,
   `flags` = 51,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\SERPENTINE\\8SE_SERPENTINE_LIGHTNINGSPIRE01.M2',
   `size_class` = 1,
@@ -10261,9 +10292,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480331;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480332;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480331,
+  `id` = 1480332,
   `flags` = 4112,
   `model_path` = 'CREATURE\\DRUIDBEARZANDALARITROLL_NOARMOR\\DRUIDBEARZANDALARITROLL_NOARMOR.M2',
   `size_class` = 1,
@@ -10292,9 +10323,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480332;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480333;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480332,
+  `id` = 1480333,
   `flags` = 4112,
   `model_path` = 'CREATURE\\DRUIDCATZANDALARITROLL_NOARMOR\\DRUIDCATZANDALARITROLL_NOARMOR.M2',
   `size_class` = 1,
@@ -10323,9 +10354,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480333;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480334;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480333,
+  `id` = 1480334,
   `flags` = 4096,
   `model_path` = 'CREATURE\\MONKEY\\MONKEY_FEZ.M2',
   `size_class` = 0,
@@ -10354,9 +10385,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480334;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480335;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480334,
+  `id` = 1480335,
   `flags` = 0,
   `model_path` = 'CREATURE\\EPICDRUIDFLIGHTTROLL\\EPICDRUIDFLIGHTTROLL.M2',
   `size_class` = 0,
@@ -10385,9 +10416,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480335;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480336;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480335,
+  `id` = 1480336,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION04\\DOODADS\\ZANDALARI\\ZANDALARI_MAP_2.M2',
   `size_class` = 0,
@@ -10416,9 +10447,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480336;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480337;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480336,
+  `id` = 1480337,
   `flags` = 0,
   `model_path` = 'CREATURE\\ETHERIAL\\ETHERIAL.M2',
   `size_class` = 1,
@@ -10447,9 +10478,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480337;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480338;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480337,
+  `id` = 1480338,
   `flags` = 19,
   `model_path` = 'ITEM\\OBJECTCOMPONENTS\\SHOULDER\\SHOULDER_ARMOR_ZANDALARITROLL_D_01_R.M2',
   `size_class` = 0,
@@ -10478,9 +10509,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480338;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480339;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480338,
+  `id` = 1480339,
   `flags` = 12387,
   `model_path` = 'WORLD\\GENERIC\\GOBLIN\\PASSIVEDOODADS\\CRAZYMACHINES\\GOBLIN_CRAZYMACHINE_03.M2',
   `size_class` = 0,
@@ -10509,9 +10540,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480339;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480340;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480339,
+  `id` = 1480340,
   `flags` = 51,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\DEATHTROLLS\\8TR_ANCIENTTROLL_BRAZIER02.M2',
   `size_class` = 0,
@@ -10540,9 +10571,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480340;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480341;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480340,
+  `id` = 1480341,
   `flags` = 0,
   `model_path` = 'CREATURE\\ALPACA\\ALPACA.M2',
   `size_class` = 1,
@@ -10571,9 +10602,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480341;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480342;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480341,
+  `id` = 1480342,
   `flags` = 4097,
   `model_path` = 'CREATURE\\DRAGONHAWK\\DRAGONHAWK.M2',
   `size_class` = 1,
@@ -10602,9 +10633,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480342;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480343;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480342,
+  `id` = 1480343,
   `flags` = 12288,
   `model_path` = 'CREATURE\\SEAMONSTER\\SEAMONSTER.M2',
   `size_class` = 4,
@@ -10633,9 +10664,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480343;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480344;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480343,
+  `id` = 1480344,
   `flags` = 0,
   `model_path` = 'CREATURE\\BLOODGODTENTACLEHEAD\\BLOODGODTENTACLEHEAD.M2',
   `size_class` = 0,
@@ -10664,9 +10695,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480344;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480345;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480344,
+  `id` = 1480345,
   `flags` = 0,
   `model_path` = 'CREATURE\\NIGHTELFARCHER_F\\NIGHTELFARCHER_F.M2',
   `size_class` = 1,
@@ -10695,9 +10726,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480345;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480346;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480345,
+  `id` = 1480346,
   `flags` = 3,
   `model_path` = 'CREATURE\\SHAHAUNT_GHOST\\SHAHAUNT_GHOST.M2',
   `size_class` = 1,
@@ -10726,9 +10757,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480346;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480347;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480346,
+  `id` = 1480347,
   `flags` = 0,
   `model_path` = 'CREATURE\\GHOSTELEMENTAL\\GHOSTELEMENTAL.M2',
   `size_class` = 1,
@@ -10757,9 +10788,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480347;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480348;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480347,
+  `id` = 1480348,
   `flags` = 12288,
   `model_path` = 'WORLD\\EXPANSION07\\DOODADS\\ORC\\8OR_ORC_WARCAMPAIGN_TABLE02.M2',
   `size_class` = 0,
@@ -10788,9 +10819,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480348;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480349;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480348,
+  `id` = 1480349,
   `flags` = 0,
   `model_path` = 'CREATURE\\NIGHTELFARCHER_M\\NIGHTELFARCHER_M.M2',
   `size_class` = 1,
@@ -10819,9 +10850,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480349;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480350;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480349,
+  `id` = 1480350,
   `flags` = 0,
   `model_path` = 'CREATURE\\KEZANCROWDPUMMELER_GALLYWIX\\KEZANCROWDPUMMELER_GALLYWIX.M2',
   `size_class` = 1,
@@ -10850,9 +10881,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1480350;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1480351;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1480350,
+  `id` = 1480351,
   `flags` = 0,
   `model_path` = 'CREATURE\\BABYRAPTOR\\BABYRAPTOR.M2',
   `size_class` = 0,

@@ -84,9 +84,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.3726,
   `geo_box_max_z` = 0.3928;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 9547;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160001;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 9547,
+  `id` = 160001,
   `model_name` = 'world\\generic\\human\\passive doodads\\meat\\meat_04.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -126,9 +126,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 6.5343,
   `geo_box_max_z` = 10.8093;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160001;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160002;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 160001,
+  `id` = 160002,
   `model_name` = 'world\\expansion04\\doodads\\bedroll_01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -987,9 +987,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 2.6645,
   `geo_box_max_z` = 2.0442;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160002;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160003;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 160002,
+  `id` = 160003,
   `model_name` = 'world\\expansion07\\doodads\\nazjatar\\8ng_nazjatar_cage01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -1092,9 +1092,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 1.0192,
   `geo_box_max_z` = 1.5752;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160003;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160004;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 160003,
+  `id` = 160004,
   `model_name` = 'world\\expansion06\\doodads\\nightelf\\7ne_nightelf_bookshelf_small01_emptyold.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -1701,9 +1701,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.5602,
   `geo_box_max_z` = 0.916;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160004;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160005;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 160004,
+  `id` = 160005,
   `model_name` = 'world\\expansion07\\doodads\\jinyu\\8jn_deepjinyu_crate01_large.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -1722,9 +1722,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.7226,
   `geo_box_max_z` = 1.145;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160005;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160006;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 160005,
+  `id` = 160006,
   `model_name` = 'world\\expansion07\\doodads\\jinyu\\8jn_deepjinyu_bedding01.mdx',
   `sound_1` = 0,
   `sound_2` = 0,
@@ -1785,9 +1785,9 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.5436,
   `geo_box_max_z` = 0.258;
 
-DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160006;
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 160007;
 INSERT INTO `gameobjectdisplayinfo` SET
-  `id` = 160006,
+  `id` = 160007,
   `model_name` = 'world\\expansion05\\doodads\\human\\doodads\\6hu_townhall_architect_mugwood.mdx',
   `sound_1` = 0,
   `sound_2` = 0,

@@ -9,7 +9,18 @@
   (`zz_[AUTO,F-169]_world_*.sql`, `dbc/[F-169]_world_*.sql`): 15 creature spawns (the Tazavesh town services, Om,
   Zo, Warpweaver Lo, Slateback Alpha, Thorntail Matriarch, ...)
   - levels: 80
-  - No scripts, quests, gossip or vendor wares. NPCs in retail's dressed (HD) looks show as a stock NPC of their race
+  - Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts. NPCs in retail's dressed (HD) looks show as a stock NPC of their race
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from TrinityCore's TDB 1210: 15
+  quests whose objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's
+  band, min two below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight
+  masters, equipment and loot where the source has them
+- SmartAI: 6 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 1 creature texts, English only (BroadcastText,
+  then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `patch-Karesh.MPQ` (tiles, models). Copy it into the client's Data folder as

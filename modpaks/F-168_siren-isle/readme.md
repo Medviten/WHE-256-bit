@@ -10,7 +10,7 @@
   move above (`zz_[AUTO,F-168]_world_*.sql`, `dbc/[F-168]_world_*.sql`): 236 creature spawns of 31 creatures and 22
   object spawns of 4 objects
   - levels: 80
-  - No scripts, quests, gossip, vendor wares or gathering nodes. NPCs in retail's dressed (HD) looks show as a stock
+  - Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts. NPCs in retail's dressed (HD) looks show as a stock
     NPC of their race
 - Zones (`dbc/[F-168]_areatable.sql`, flyable): the island's subzones no other modpak has, made by `tools/races/retail_zones_port.py <AreaTable CSV>
   ../References/original-client-dbc <the 25 tiles as on map 2552> modpaks modpaks/F-168_siren-isle --map 2552
@@ -29,6 +29,17 @@
 - Minimap: retail's `world/minimaps/abandonedmines` tiles (`tools/models/mop_minimaps.py` with `--source
   abandonedmines`), renamed six rows north into Khaz Algar's `Textures/Minimap/KhazAlgar` in WHE-common's
   patch-KhazAlgar.MPQ (replacing its open-sea tiles there)
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from TrinityCore's TDB 1210: 0
+  quests whose objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's
+  band, min two below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight
+  masters, equipment and loot where the source has them
+- SmartAI: 4 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 3 creature texts, English only (BroadcastText,
+  then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: the tiles are in WHE-common's `patch-KhazAlgar.MPQ` (with Khaz Algar's WDT and WDL listing them), the

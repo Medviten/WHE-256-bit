@@ -38,9 +38,9 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
-DELETE FROM `creaturedisplayinfo` WHERE `id` = 1670000;
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 40188;
 INSERT INTO `creaturedisplayinfo` SET
-  `id` = 1670000,
+  `id` = 40188,
   `model_id` = 1670002,
   `sound_id` = 0,
   `extended_display_info_id` = 0,

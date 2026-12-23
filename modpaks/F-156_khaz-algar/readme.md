@@ -12,7 +12,7 @@
   composites retail's picture and logo)
 - `.tele` targets from TrinityCore's retail TDB (41), e.g. `.tele Dornogal`, `.tele IsleOfDorn`, `.tele TheRingingDeeps`,
   `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no quests, flight paths, music, world map or minimap. The two maps are joined in Dornogal's Coreway, with no loading screen, when F-164 is on (its `STACKED` rows in `seamless_ocean_boundary`, mod-seamless-ocean with `dz`, a client from 2026-12-17); otherwise use `.tele`
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no music, world map or minimap. The two maps are joined in Dornogal's Coreway, with no loading screen, when F-164 is on (its `STACKED` rows in `seamless_ocean_boundary`, mod-seamless-ocean with `dz`, a client from 2026-12-17); otherwise use `.tele`
 - Creatures and objects from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle>
   <retail CSVs> modpaks/F-156_khaz-algar --map 2552 --tdb ""`, both maps in one run): 2,821 creature spawns of 457
   creatures and 946 props, chairs and mailboxes, all TDB has: the Isle of Dorn and Dornogal (2,778), and 43 creatures
@@ -21,8 +21,7 @@
   - levels: the Isle of Dorn 68-72, the Ringing Deeps 71-75, Hallowfall 74-77, Azj-Kahet 76-78, Dornogal and the City
     of Threads 80 (bosses three above). TDB's creatures scale (no levels of their own), so
     `sql/db-world/extra/[F-156]_retail_levels.sql` only sets them to 80 / 83
-  - No scripts, quests, gossip, trainers, vendor wares,
-  flight masters, equipment or creature loot; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
+  - Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
   no gathering nodes (TDB has none). TDB is incomplete: better than nothing until a fuller source turns up
 - Mage teleport and portal to Dornogal: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-156]_mage_*.sql`, `[F-156]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 - Lights: retail's (`dbc/[F-156]_light*.sql` for the surface, `dbc/[F-156,UG]_light*.sql` for the underground), from
@@ -34,6 +33,17 @@
   are left out), and the underground, which has no global light, gets the Ringing Deeps' lowest band as one (light
   10013437), so its caves no longer show light 1's open night sky
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-156]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from TrinityCore's TDB 1210: 2
+  quests whose objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's
+  band, min two below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight
+  masters, equipment and loot where the source has them
+- SmartAI: 25 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 13 creature texts, English only
+  (BroadcastText, then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `patch-KhazAlgar.MPQ` (tiles in `World/Maps/KhazAlgar` and `World/Maps/KhazAlgarUnderground`, terrain

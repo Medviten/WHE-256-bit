@@ -13,8 +13,7 @@
 - Creatures, objects and gathering nodes from Dekk-Core's world database (devovh/Dragonflight_Dekk-Core, 10.1), made by
   `tools/races/legion_world_port.py --map 2444` (`zz_[AUTO,F-155]_world_*.sql`, `dbc/[F-155]_world_*.sql`): the ~28,900
   creature spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs,
-  mailboxes and anvils/forges. No scripts, quests, gossip, trainers, vendor wares, flight masters, equipment or creature
-  loot yet; NPCs in retail's dressed (HD) looks show as a stock NPC of their race; Dragonflight's own factions are
+  mailboxes and anvils/forges. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts; NPCs in retail's dressed (HD) looks show as a stock NPC of their race; Dragonflight's own factions are
   hostile (14) or friendly to all (35)
   - levels squashed to Northrend's: The Waking Shores 68-72, Ohn'ahran Plains 71-75, The Azure Span 74-77,
     Thaldraszus 76-78, the Forbidden Reach 78-80, Valdrakken 80 (bosses three above their zone). Dekk-Core's creatures
@@ -27,6 +26,17 @@
   quests, flight paths, lights, music, world map or minimap
 - Mage teleport and portal to Valdrakken: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-155]_mage_*.sql`, `[F-155]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-155]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from Dekk-Core: 253 quests whose
+  objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's band, min two
+  below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight masters, equipment
+  and loot where the source has them
+- SmartAI: 87 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 40 creature texts, English only
+  (BroadcastText, then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `patch-DragonIsles.MPQ` (tiles in `World/Maps/DragonIsles`, terrain textures, WMOs and doodads, the creatures' and objects' models). Copy it into

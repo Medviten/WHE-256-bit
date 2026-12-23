@@ -23,9 +23,10 @@ TrinityCore's retail TDB tables (retail_world_port.py's cache): LegionCore's nam
 machine translations, so names and titles come from TDB's creature_template and gameobject_template where it has them.
 
 - spawns: those retail shows everyone (no PhaseId), outside the order halls (Acherus, the Dreamgrove); trigger and
-  helper creatures (flags_extra 0x80, bunnies, stalkers, credits, effects, targets) left out. Scripts (SmartAI, ScriptName) are not ported.
-  Gossip, quests, trainers, vendors' wares, flight masters, equipment and creature loot only for maps whose MAPS entry
-  has `extras` (Nazjatar: world_extras.py, which needs the source's extra tables and --tdb); elsewhere only money
+  helper creatures (flags_extra 0x80, bunnies, stalkers, credits, effects, targets) left out. C++ scripts (ScriptName)
+  are not ported. SmartAI, gossip, quests, trainers, vendors' wares, flight masters, equipment and creature loot for maps
+  whose MAPS entry has `extras` (all: world_extras.py and world_smart.py, from the source's own tables, load_extras;
+  TDB's from TDB_WORLD_SQL); without, only money
 - levels: Legion's zones scale 98-110, BfA's 110-120, Dragonflight's to 70, Shadowlands' 50-60; here each zone gets a Northrend band in the expansion's zone
   order (zone_levels), the cap (110 / 120 / 70 / 60) and below becoming the band, each level above it one level above the band
   (to 83). Critters and levels under 60 keep theirs. extra/[TAG]_retail_levels.sql puts the source's levels back
@@ -157,7 +158,8 @@ MAPS[2444] = dict(source="Dekk-Core", build="10.1", era="Dragonflight", cap=70, 
                   guid=15500001, path=15500000, display=1550000, go_display=155000, remap=15500000,
                   zone_levels={13644: (68, 72), 13645: (71, 75), 13646: (74, 77),  # Waking Shores, Ohn'ahran, Azure Span
                                13647: (76, 78), 13862: (80, 80), 14433: (78, 80)},  # Thaldraszus, Valdrakken, Forbidden Reach
-                  default_levels=(78, 80))
+                  default_levels=(78, 80),
+                  extras=dict(zone=13644, menu=1550000, trainer=15500))
 # Warlords' herbs and ores (from LegionCore: Dekk-Core and BfaCore have fewer, no Fireweed or Nagrand Arrowbloom, and
 # DynastyCore's dump has no objects on Draenor); Sorcerous Air / Earth are retail's extras from Draenor's herbs / ores
 WOD_ORES = {228493: (1800, 350, 109119, 1, 2),       # True Iron Deposit = Cobalt Deposit
@@ -262,6 +264,12 @@ MAPS[1718] = dict(BFA, source="Dekk-Core", build="10.1", cap=70,
                   # world_extras.py: quests, loot, gossip, vendors, trainers, flight paths, equipment; menus and texts
                   # from 1600000, trainers from 16000, WorldMapArea 1355 (the quests' POIs)
                   extras=dict(zone=10052, world_map_area=1355, menu=1600000, trainer=16000))
+# world_extras.py (quests, SmartAI, gossip, vendors, trainers, flight paths, loot, equipment) everywhere: the zone
+# of quests nobody spawned gives a zone to; gossip menus and texts from the tag x 10000, trainers from the tag x 100
+for _map, _zone in {1220: 7334, 1669: 8574, 1469: 7745, 1643: 8567, 1642: 8499, 1116: 6720, 2222: 10534, 2991: 16593,
+                    2552: 14717, 2694: 15355, 2127: 10416, 2738: 0}.items():
+    _tag = int(MAPS[_map]["tag"][2:])
+    MAPS[_map].setdefault("extras", dict(zone=_zone or None, menu=_tag * 10000, trainer=_tag * 100))
 # whole words: "Invisible Stalker" is a helper, a Hillstalker Worg or a Voidstalker Runt isn't
 # (BfaCore leaves spell-effect creatures unflagged: "Effect", "Explosion", "Boulder Target")
 HELPER = re.compile(r"\b(bunny|stalker|trigger|credit|controller|dummy|invisible|dnd|effects?|explosion|target|missile)\b"
@@ -397,6 +405,94 @@ def tdb_shape(t, cap):
     return dekk_shape(t, cap)
 
 
+TDB_WORLD_SQL = "D:/wow-scratch/tdb/TDB_full_world_1210.26091_2026_09_09.sql"
+LEGACY_EXTRAS = ("npc_trainer", "gossip_menu_option_action", "gossip_menu_option_box")
+
+
+def load_extras(a, m, t):
+    """world_extras.EXTRA_TABLES of the map's source in Dekk-Core's (TrinityCore 10.x) shape."""
+    tables = world_extras.EXTRA_TABLES + LEGACY_EXTRAS
+    cache = a.cache and a.cache + ".extras2"            # .extras2: with SmartAI and creature texts
+    src = m["source"]
+    if src == "TrinityCore-Forever":                    # forever_world.py's pickle holds them already
+        x = {k: t.get(k, []) for k in tables}
+    elif src == "TrinityCore":                          # the pickle has the spawns only: the full dump's
+        x = rwp.tdb_tables(TDB_WORLD_SQL, "D:/wow-scratch/tdb/tdb_extras.pickle", tables)
+    elif src in ("Dekk-Core", "BfaCore-Reforged"):
+        x = heidi_tables(a.lc_world, cache, tables)
+    elif src == "Shadowlands Dekk-Core":
+        x = rwp.tdb_tables(a.lc_world, cache, tables)
+    else:                                               # LegionCore: five mysqldump parts
+        x = rwp.tdb_tables(None, cache, tables) if cache and os.path.exists(cache) else None
+        if x is None:
+            joined = os.path.join(os.path.dirname(a.cache or "."), "lc_world_extras.sql")
+            with open(joined, "wb") as out:
+                for f in sorted(glob.glob(os.path.join(a.lc_world, "world_database_0*.sql"))):
+                    out.write(open(f, "rb").read())
+            x = rwp.tdb_tables(joined, cache, tables)
+            os.remove(joined)
+    return extras_shape({k: x.get(k, []) for k in tables}, t)
+
+
+def extras_shape(x, t):
+    """Older TrinityCores' extras (LegionCore 7.x, BfaCore 8.x, Shadowlands Dekk-Core 9.x) and TDB's in Dekk-Core's
+    columns: loot ids and gossip menus from creature_template, npc_trainer as trainers, 8.x's split gossip options,
+    TDB's loot references by ItemType."""
+    ren = lambda rows, **kw: [r.update({new: r[old] for new, old in kw.items() if old in r}) for r in rows]
+    if not t.get("creature_template_difficulty"):
+        t["creature_template_difficulty"] = [dict(Entry=r["entry"], DifficultyID="0", LootID=r.get("lootid") or "0")
+                                             for r in t["creature_template"]]
+    if not x["creature_template_gossip"]:
+        x["creature_template_gossip"] = [dict(CreatureID=r["entry"], MenuID=r["gossip_menu_id"])
+                                         for r in t["creature_template"] if n(r.get("gossip_menu_id"))]
+    for r in t["creature_template"]:                    # LegionCore keeps kill credits in creature_template_wdb
+        r.setdefault("KillCredit1", None)
+        r.setdefault("KillCredit2", None)
+    wdb = {r["Entry"]: r for r in t.get("creature_template_wdb", [])}
+    for r in t["creature_template"]:
+        w = wdb.get(r["entry"], {})
+        for k in ("KillCredit1", "KillCredit2"):
+            if not n(r[k]) and n(w.get(k)):
+                r[k] = w[k]
+    ren(x["gossip_menu"], MenuID="MenuId", TextID="TextId")
+    ren(x["creature_text"], BroadcastTextId="BroadcastTextID")
+    ren(x["gossip_menu_option"], MenuID="MenuId", OptionID="OptionIndex", OptionBroadcastTextID="OptionBroadcastTextId")
+    act = {(r["MenuId"], r["OptionIndex"]): r for r in x["gossip_menu_option_action"]}
+    box = {(r["MenuId"], r["OptionIndex"]): r for r in x["gossip_menu_option_box"]}
+    for r in x["gossip_menu_option"]:
+        if "ActionMenuID" not in r:
+            k = (r["MenuID"], r["OptionID"])
+            r.update(ActionMenuID=act.get(k, {}).get("ActionMenuId", "0"), ActionPoiID=act.get(k, {}).get("ActionPoiId", "0"),
+                     BoxCoded=box.get(k, {}).get("BoxCoded", "0"), BoxMoney=box.get(k, {}).get("BoxMoney", "0"),
+                     BoxText=box.get(k, {}).get("BoxText"), BoxBroadcastTextID=box.get(k, {}).get("BoxBroadcastTextId", "0"))
+    ren(x["creature_trainer"], CreatureID="CreatureId", TrainerID="TrainerId")
+    if not x["trainer_spell"] and x["npc_trainer"]:     # 7.x: one list per creature, negative spells = another's list
+        own = collections.defaultdict(list)
+        for r in x["npc_trainer"]:
+            own[n(r["entry"])].append(r)
+        def skills(e, depth=0):
+            out = []
+            for r in own.get(e, []):
+                s = n(r["spell"])
+                out += skills(-s, depth + 1) if s < 0 and depth < 3 else [] if s < 0 else [r["reqskill"]]
+            return out
+        for e in sorted(own):
+            if e > 0:
+                x["trainer_spell"] += [dict(TrainerId=str(e), ReqSkillLine=s) for s in skills(e)]
+                x["creature_trainer"].append(dict(CreatureID=str(e), TrainerID=str(e)))
+    for r in x["quest_objectives"]:
+        r.setdefault("Order", "0")
+    for r in x["conditions"]:
+        r.setdefault("ErrorType", "0")
+    for k in ("creature_loot_template", "gameobject_loot_template"):
+        for r in x[k]:                                  # TDB 1210 marks references and currencies by ItemType
+            r.setdefault("Reference", r["Item"] if n(r.get("ItemType")) else "0")
+    for r in x["npc_vendor"]:
+        r.setdefault("type", "1")
+        r.setdefault("ExtendedCost", "0")
+    return x
+
+
 def materials(item):
     return item if isinstance(item, tuple) else (item,)
 
@@ -441,6 +537,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
         self.got = {n(r["entry"]): r for r in t["gameobject_template"]}
         if a.tdb:                                       # retail's names (LegionCore's 7.3 ones are machine translated)
             tdb = rwp.tdb_tables(None, a.tdb, ("creature_template", "gameobject_template"))
+            self.tdb_creature_text = tdb.get("creature_text", [])
             for r in tdb["creature_template"]:
                 w = self.wdb.get(n(r["entry"]))
                 if w and r["name"]:
@@ -480,7 +577,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
         self.keep_gos, self.taxi_ok, self.renamed = set(), False, {"creature_template": {}, "gameobject_template": {}}
         if m.get("extras"):                             # world_extras.py: quests and the rest (their objects come in)
             self.stock_locks, self.stock_qinfo = dbc_ids("Lock"), dbc_ids("QuestInfo")
-            x = heidi_tables(a.lc_world, a.cache and a.cache + ".extras", world_extras.EXTRA_TABLES)
+            x = load_extras(a, m, t)
             tq = rwp.tdb_tables(None, a.tdb, world_extras.TDB_TABLES) if a.tdb else {}
             self.prepare_taxi()
             self.select(x, tq)
@@ -522,7 +619,8 @@ class LegionPort(world_extras.Extras, rwp.Port):
             for r in spawns:
                 e = n(r["id"])
                 if e in other and e not in same:
-                    remap.setdefault(e, m["remap"] + len(remap))
+                    # objects 50000 above: self.orig maps both kinds' new ids back
+                    remap.setdefault(e, m["remap"] + (50000 if kind == "gameobject_template" else 0) + len(remap))
                     new = remap[e]
                     self.renamed[kind][e] = new
                     r["id"] = str(new)
@@ -610,7 +708,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
             lo, hi = self.levels(e, zones[e])
             if (n(r["minlevel"]), n(r["maxlevel"])) != (lo, hi):
                 retail[(n(r["minlevel"]), n(r["maxlevel"]))].append(e)
-            if r["ScriptName"] or r["AIName"]:
+            if r["ScriptName"] or (r["AIName"] and not self.m.get("extras")):
                 self.dropped["scripts not ported"].append("%d %s" % (e, r["ScriptName"] or r["AIName"]))
             tmpl.append([e, 0, 0, 0, 0, 0, w["Name1"], w["Title"] or None, w["CursorName"] or None, 0, lo, hi, 2,
                          self.faction(n(r["faction"])), n(r["npcflag"]) & NPCFLAGS, n(r["speed_walk"], 1) or 1,
@@ -761,7 +859,8 @@ class LegionPort(world_extras.Extras, rwp.Port):
                 data = data[:2] + [0] * 22
             else:
                 data = [0] * 24
-            tmpl.append([e, typ, disp.get(d, d), r["name"], "", "", "", n(r["size"], 1) or 1] + data + ["", "", 0])
+            ai = "SmartGameObjectAI" if self.m.get("extras") and (self.prepare_smart() or e in self.smart_go_ai) else ""
+            tmpl.append([e, typ, disp.get(d, d), r["name"], "", "", "", n(r["size"], 1) or 1] + data + [ai, "", 0])
         cols = ("entry type displayId name IconName castBarCaption unk1 size " + " ".join("Data%d" % i for i in range(24))
                 + " AIName ScriptName VerifiedBuild").split()
         gents = in_list(self.goentries)
@@ -802,7 +901,7 @@ class LegionPort(world_extras.Extras, rwp.Port):
         for sub in (os.path.join("sql", "db-world", "base"), os.path.join("sql", "db-world", "extra"), "dbc"):
             folder = os.path.join(self.a.modpak, sub)
             for f in os.listdir(folder) if os.path.isdir(folder) else ():
-                if f.startswith(prefix):
+                if f.startswith(prefix) and not f.endswith("_43_game_event.sql"):   # retail_event_spawns.py's
                     os.remove(os.path.join(folder, f))
         for rel, text in sorted(self.files.items()):
             path = os.path.join(self.a.modpak, rel)

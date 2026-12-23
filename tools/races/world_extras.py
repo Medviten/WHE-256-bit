@@ -1,12 +1,14 @@
-"""legion_world_port.py's extras for a map whose MAPS entry has `extras` (Nazjatar, F-160): what makes its NPCs work
-beyond standing there, from the same TrinityCore 10.x world database (Dekk-Core) and TrinityCore's retail TDB (English
-texts, quest POIs). Retail's looks give way to stock 3.3.5a's where there is a choice.
+"""legion_world_port.py's extras for a map whose MAPS entry has `extras` (all of them): what makes its NPCs work
+beyond standing there, from the same world database (legion_world_port.load_extras puts LegionCore's, BfaCore's and the
+Dekk-Cores' tables in Dekk-Core's columns) and TrinityCore's retail TDB (English texts, quest POIs). Retail's looks give way to stock 3.3.5a's where there is a choice.
 
-- quests: the zone's (QuestSortID) and those its spawned NPCs give, normal and daily ones (QuestInfoID 0, 266; no world
-  quests), whose every objective works without scripts: kills of spawned creatures (or their KillCredit), spawned
-  objects, items a spawned creature or chest drops, area triggers retail places; given and taken by spawned NPCs or
-  objects. Chains skip the quests left out. Texts from TDB where it has them (Dekk-Core's are partly Spanish).
-  Level 80 (min 78), money as stock's level-80 quests of the same XP difficulty, no retail reputation or currency.
+- quests: the map's zones' (QuestSortID) and those its spawned NPCs give, normal and daily ones (QuestInfoID 0, 266;
+  no world quests), whose every objective works with what's ported: kills of spawned creatures (or their KillCredit),
+  kill and talk-to credits the ported SmartAI gives, spawned objects, items a spawned creature or chest drops, area
+  triggers retail places; given and taken by spawned NPCs or objects. Chains skip the quests left out. Texts from TDB
+  where it has them (Dekk-Core's are partly Spanish). Level: the top of the quest's zone's band (its QuestSortID's, or
+  where its givers stand), min two below the band; money as stock's level-80 quests of the same XP difficulty, no
+  retail reputation or currency.
   Gear rewards are left out; the rest of the quests' items come over (icon-only displays)
 - creature loot: retail's quest drops and non-gear (trade goods, reagents, grey junk), plus a stock level-80 Northrend
   humanoid's (Icecrown's Ymirheim Defender: world-drop reference, food, cloth scraps; Frostweave for humanoids)
@@ -19,23 +21,36 @@ texts, quest POIs). Retail's looks give way to stock 3.3.5a's where there is a c
   trainer per set of professions (AzerothCore has one trainer per creature)
 - flight paths: retail's TaxiNodes / TaxiPath / TaxiPathNode on the map, under free ids below 2048 (the core's taxi
   masks), with stock mounts (wind rider, gryphon)
-Not ported: SmartAI and C++ scripts (Dekk-Core scripts Nazjatar in C++), creature texts, skinning, pickpocketing.
+- SmartAI and creature texts: world_smart.py
+Not ported: C++ scripts (Dekk-Core scripts most of its maps in C++), phased spawns (retail's quest-progress phases:
+their givers), skinning, pickpocketing.
 """
-import collections, hashlib, os, re, sys
+import collections, glob, hashlib, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import retail_world_port as rwp  # noqa: E402
 from retail_world_port import n, table  # noqa: E402
+import world_smart  # noqa: E402
 from cata_gilneas_port import insert, in_list  # noqa: E402
-from mop_wandering_isle_port import dbc_ids, taken  # noqa: E402
+from mop_wandering_isle_port import dbc_ids  # noqa: E402
+import mop_wandering_isle_port as wi  # noqa: E402
+
+
+def taken(table, column):
+    """wi.taken() counting the sibling map modpaks too: flight nodes, paths and area triggers aren't shared."""
+    keep, wi.SHARED_WITH = wi.SHARED_WITH, ()
+    try:
+        return wi.taken(table, column)
+    finally:
+        wi.SHARED_WITH = keep
 
 AC_WORLD = os.path.normpath(os.path.join(HERE, "..", "..", "..", "azerothcore-wotlk-256-bit", "data", "sql", "base", "db_world"))
 EXTRA_TABLES = ("creature_loot_template", "npc_vendor", "gossip_menu", "gossip_menu_option", "npc_text",
                 "quest_template", "quest_objectives", "creature_queststarter", "creature_questender",
                 "gameobject_queststarter", "gameobject_questender", "quest_offer_reward", "quest_request_items",
                 "quest_template_addon", "creature_equip_template", "trainer_spell", "creature_trainer", "conditions",
-                "creature_template_gossip", "gameobject_loot_template")
+                "creature_template_gossip", "gameobject_loot_template", "smart_scripts", "creature_text")
 TDB_TABLES = ("quest_template", "quest_objectives", "quest_offer_reward", "quest_request_items", "quest_details",
               "quest_poi", "quest_poi_points")
 QUEST_INFO = {0, 266}                   # normal and daily quests; world quests and the like need retail's systems
@@ -75,12 +90,33 @@ def ac_rows(name):
     return out
 
 
+TDB_HOTFIXES = "D:/wow-scratch/tdb/TDB_full_hotfixes_1210.26091_2026_09_09.sql"
+TDB_BROADCAST = "D:/wow-scratch/forever-world-db/tdb_broadcast.pickle"   # forever_world_port.py's cache of it
+
+
+def broadcast_texts(csv_dir):
+    """ID -> BroadcastText row: the CSV export (wago.tools stops at ~10,000 rows) and TDB's hotfixes' broadcast_text."""
+    out = dict(table(csv_dir, "BroadcastText"))
+    for r in rwp.tdb_tables(TDB_HOTFIXES, TDB_BROADCAST, {"broadcast_text"}).get("broadcast_text", []):
+        out.setdefault(r["ID"], dict(Text_lang=r["Text"] or "", Text1_lang=r["Text1"] or "", ID=r["ID"]))
+    return out
+
+
+def world_map_areas():
+    """(map, zone) -> WorldMapArea id from the modpaks' worldmaparea rows (F-149's retail maps; zone 0 = continent)."""
+    out = {}
+    for path in glob.glob(os.path.join(HERE, "..", "..", "modpaks", "F-*", "dbc", "*worldmaparea*.sql")):
+        for m in re.finditer(r"`id` = (\d+),\s*`map_id` = (\d+),\s*`area_id` = (\d+)", open(path, encoding="utf8").read()):
+            out.setdefault((int(m.group(2)), int(m.group(3))), int(m.group(1)))
+    return out
+
+
 def pick(candidates, key):
     """A stable choice among candidates for a retail id (the same retail item, the same stock item)."""
     return candidates[int(hashlib.md5(str(key).encode()).hexdigest(), 16) % len(candidates)]
 
 
-class Extras:
+class Extras(world_smart.Smart):
     """Mixed into LegionPort: select() runs in __init__ between the creature and object spawns, write_extras() last."""
 
     # ---- selection (before the object spawns and the items) --------------------------------------------------------
@@ -131,10 +167,13 @@ class Extras:
         at = table(self.a.csv_dir, "AreaTrigger")
         here_c = lambda ids: ids & (S | present)
         # the core gives kill credit only for kills: scripted (unported) or unattackable NPCs give none
-        killable = lambda e: (e in S or e in present) and not (self.ct[e]["ScriptName"] or self.ct[e]["AIName"]) \
+        killable = lambda e: (e in S or e in present) and not self.ct[e]["ScriptName"] \
             and not n(self.ct[e]["unit_flags"]) & (0x2 | 0x100 | 0x200 | 0x2000000)
-        here_g = lambda ids: {g for g in ids & G if n(self.got[g]["type"]) in QUEST_GO_TYPES} if ids else set()
-        cand = {q for q, r in qt.items() if n(r["QuestSortID"]) == ex["zone"]}
+        smart = self.smart_credits(S | present, G)       # SmartAI kill credits (ported with the scripts)
+        named = lambda g: world_smart.english(self.got[g]["name"])   # LegionCore's own objects: Russian names
+        here_g = lambda ids: {g for g in ids & G if n(self.got[g]["type"]) in QUEST_GO_TYPES and named(g)} if ids else set()
+        zones = set(m["zone_levels"]) | ({ex["zone"]} if ex.get("zone") else set())
+        cand = {q for q, r in qt.items() if n(r["QuestSortID"]) in zones}
         cand |= {q for q in rel["creature_queststarter"] if rel["creature_queststarter"][q] & (S | present)}
         cand -= ex.get("skip_quests", set())
         self.quests, self.keep_gos, self.credits, self.objectives = {}, set(), set(), {}
@@ -162,18 +201,29 @@ class Extras:
                     if any(killable(c) for c in credit.get(oid, ())) and oid in self.ct and oid in self.wdb:
                         creatures.add(oid)
                         continue
+                    if smart.get(oid) and (oid in S or (oid in self.ct and oid in self.wdb and any(
+                            n(self.wdb[oid]["Displayid%d" % i]) for i in range(1, 5)))):
+                        if oid not in S:
+                            creatures.add(oid)      # a credit-only creature: its template comes along
+                        continue
                     why = "kill objectives nothing spawned and killable gives (scripted credits, rescues)"
                 elif t == 3:
-                    why = "talk-to objectives (they need scripts)"
+                    npc += 1
+                    if smart.get(oid) and (oid in S or (oid in self.ct and oid in self.wdb and any(
+                            n(self.wdb[oid]["Displayid%d" % i]) for i in range(1, 5)))):
+                        if oid not in S:
+                            creatures.add(oid)      # a credit-only creature: its template comes along
+                        continue
+                    why = "talk-to objectives without a SmartAI credit"
                 elif t == 2:
                     npc += 1
-                    if oid in G and oid in self.got:
+                    if oid in G and oid in self.got and named(oid):
                         gos.add(oid)
                         continue
-                    why = "object objectives of objects not spawned"
+                    why = "object objectives of objects not spawned (or without an English name)"
                 elif t == 1:
                     items += 1
-                    src = drops.get(oid, set())
+                    src = {(k, g) for k, g in drops.get(oid, set()) if k == "c" or named(g)}
                     if src and (oid in self.stock_items or (str(oid) in self.csv_item and str(oid) in self.csv_sparse)):
                         gos |= {g for k, g in src if k == "g"}
                         continue
@@ -202,9 +252,30 @@ class Extras:
             self.keep_gos |= gos | here_g(rel["gameobject_queststarter"][q]) | here_g(rel["gameobject_questender"][q])
             self.extra_creatures |= creatures
         self.rel = {k: {q: v for q, v in d.items() if q in self.quests} for k, d in rel.items()}
+        # each quest's zone: its own QuestSortID when that's one of the map's zones, else where most of its givers stand
+        spawn_zone = collections.defaultdict(collections.Counter)
+        for r in self.spawns:
+            spawn_zone[n(r["id"])][n(r["zoneId"])] += 1
+        self.quest_zone = {}
+        for q, r in self.quests.items():
+            z = n(r["QuestSortID"])
+            if z not in zones:
+                c = sum((spawn_zone[e] for e in rel["creature_queststarter"][q]), collections.Counter())
+                z = next((z for z, _ in c.most_common() if z in zones), ex.get("zone") or 0)
+            self.quest_zone[q] = z
+        # objective id -> (quest, slot), as write_quests numbers them (gossip conditions, written first, need them)
+        self.objective_slot = {}
+        for q in self.quests:
+            k = 0
+            for o in self.objectives[q]:
+                if n(o["Type"]) in (0, 2, 3):
+                    self.objective_slot[n(o["ID"])], k = (q, k), k + 1
         # kill credits: the credit targets ported quests ask for
         targets = {n(o["ObjectID"]) for q in self.quests for o in self.objectives[q] if n(o["Type"]) in (0, 3)}
         self.credits = targets
+        summons, self.smart_items = self.smart_extras(S | present)
+        self.extra_creatures |= {e for e in summons if e in self.ct and e in self.wdb and e not in self.stock_creatures
+                                 and any(n(self.wdb[e]["Displayid%d" % i]) for i in range(1, 5))}
         self.extra_creatures -= S
         self.prepare_npcs()
         return self.keep_gos
@@ -227,6 +298,7 @@ class Extras:
             out |= {n(s[k]) for k in ["StartItem"] + ["RewardItem%d" % i for i in range(1, 5)]
                     + ["ItemDrop%d" % i for i in range(1, 5)] + ["RewardChoiceItemID%d" % i for i in range(1, 7)]}
         out = {i for i in out if i and self.portable(i)} | self.objective_items
+        out |= {i for i in getattr(self, "smart_items", ()) if self.portable(i)}
         for rows in [self.cloot[l] for l in self.lootid.values()] + \
                 [self.gloot[n(self.got[g]["Data1"])] for g in self.keep_gos if n(self.got[g]["type"]) == 3]:
             for r in rows:
@@ -321,6 +393,9 @@ class Extras:
         row[14] = flags
         if src in self.lootid:
             row[34] = e
+        self.prepare_smart()
+        if e in self.smart_ai:
+            row[41] = "SmartAI"
 
     def equipment_of(self, e):
         return 1 if self.equip.get(self.orig.get(e, e)) else 0
@@ -336,11 +411,14 @@ class Extras:
         self.write_vendors()
         self.write_trainers()
         self.write_quests()
+        self.write_smart()
         self.write_taxi()
         cols = ("SourceTypeOrReferenceId SourceGroup SourceEntry SourceId ElseGroup ConditionTypeOrReference "
                 "ConditionTarget ConditionValue1 ConditionValue2 ConditionValue3 NegativeCondition ErrorType ErrorTextId "
                 "ScriptName Comment").split()
         ex = self.m["extras"]
+        seen = set()     # AzerothCore's key: the first ten columns
+        self.conditions = [r for r in self.conditions if tuple(r[:10]) not in seen and not seen.add(tuple(r[:10]))]
         self.write("60_conditions", insert("conditions", cols, self.conditions,
                                            "DELETE FROM `conditions` WHERE (`SourceTypeOrReferenceId` = 19 AND `SourceEntry` IN %s)"
                                            " OR (`SourceTypeOrReferenceId` IN (14, 15) AND `SourceGroup` BETWEEN %d AND %d);"
@@ -436,15 +514,14 @@ class Extras:
 
     def menu_text(self, bt_id, fallback):
         b = self.bt.get(str(bt_id)) if bt_id else None
-        text = (b and (b["Text_lang"] or b["Text1_lang"])) or fallback or ""
-        return text
+        return (b and (b["Text_lang"] or b["Text1_lang"])) or world_smart.english(fallback) or ""
 
     def write_gossip(self):
         x, ex = self.x, self.m["extras"]
-        self.bt = table(self.a.csv_dir, "BroadcastText")
+        self.bt = getattr(self, "bt", None) or broadcast_texts(self.a.csv_dir)
         texts = {n(r["ID"]): r for r in x["npc_text"]}
         menus, npc_text, opts = [], [], []
-        text_id = {}
+        text_id = self.text_id = {}
         for r in sorted(x["gossip_menu"], key=lambda r: (n(r["MenuID"]), n(r["TextID"]))):
             mid = n(r["MenuID"])
             if mid not in self.menu_id or n(r["TextID"]) not in texts:
@@ -464,13 +541,14 @@ class Extras:
         for mid in sorted(self.menu_id):
             seen = set()  # retail repeats options per faction behind conditions this port drops
             for o in sorted(self.options[mid], key=lambda o: n(o["OptionID"])):
-                key = (o["OptionNpc"], o["OptionText"], o["ActionMenuID"])
+                key = (o.get("OptionNpc", o.get("OptionType")), o["OptionText"], o["ActionMenuID"])
                 if key in seen:
                     continue
                 seen.add(key)
-                kind = OPTION_NPC.get(n(o["OptionNpc"]))
+                kind = (n(o["OptionIcon"]), n(o["OptionType"]), n(o["OptionNpcFlag"])) if "OptionType" in o \
+                    and n(o["OptionType"]) <= 19 else OPTION_NPC.get(n(o.get("OptionNpc")))
                 if not kind:
-                    self.dropped["gossip options of kinds 3.3.5a lacks"].append("%d %s" % (mid, o["OptionNpc"]))
+                    self.dropped["gossip options of kinds 3.3.5a lacks"].append("%d %s" % (mid, o.get("OptionNpc", o.get("OptionType"))))
                     continue
                 to = n(o["ActionMenuID"])
                 opts.append([self.menu_id[mid], n(o["OptionID"]), kind[0],
@@ -566,15 +644,17 @@ class Extras:
 
     # ---- quests ---------------------------------------------------------------------------------------------------
     def quest_level(self, q, s):
-        """(QuestLevel, MinLevel, QuestSortID): the map's level-80 quests in its zone."""
-        return 80, 78, self.m["extras"]["zone"]
+        """(QuestLevel, MinLevel, QuestSortID): the top of the quest's zone's level band, two below its bottom."""
+        z = self.quest_zone[q]
+        lo, hi = self.m["zone_levels"].get(z, self.m["default_levels"])
+        return hi, max(1, lo - 2), z
 
     def quest_money(self, q, s, xp, level):
         return QUEST_MONEY[xp]
 
     def text(self, kind, key, col, fallback):
         r = self.tdb_rows[kind].get(key)
-        return (r and r.get(col)) or fallback or ""
+        return (r and r.get(col)) or world_smart.english(fallback) or ""
 
     def write_quests(self):
         if not self.quests:
@@ -616,7 +696,8 @@ class Extras:
                         sys.exit("area trigger %d is another modpak's" % oid)
                     involved.append([oid, q])
                     if oid not in {x["id"] for x in triggers}:
-                        triggers.append(dict(id=oid, map_id=n(r["ContinentID"]), x=float(r["Pos_0"]), y=float(r["Pos_1"]),
+                        mp, dx, dy = self.m.get("move") or (n(r["ContinentID"]), 0.0, 0.0)   # moved islands
+                        triggers.append(dict(id=oid, map_id=mp, x=float(r["Pos_0"]) + dx, y=float(r["Pos_1"]) + dy,
                                              z=float(r["Pos_2"]), radius=float(r["Radius"]),
                                              box_length=float(r["Box_length"]), box_width=float(r["Box_width"]),
                                              box_height=float(r["Box_height"]), box_yaw=float(r["Box_yaw"])))
@@ -738,16 +819,20 @@ class Extras:
                 elif n(o["Type"]) == 1:
                     slot[n(o["ID"])], k_item = 4 + k_item, k_item + 1
         poi, seen = [], set()
+        maps = self.m.get("maps", (self.a.map,))
+        wma = world_map_areas()
         for r in sorted(self.tq.get("quest_poi", []), key=lambda r: (n(r["QuestID"]), n(r["Idx1"]), n(r["BlobIndex"]))):
             q = n(r["QuestID"])
-            if q in self.quests and n(r["MapID"]) == self.a.map and (q, n(r["Idx1"])) not in seen:
+            if q in self.quests and n(r["MapID"]) in maps and not self.m.get("move") and (q, n(r["Idx1"])) not in seen:
                 idx = n(r["ObjectiveIndex"])
                 if idx >= 0:
                     if n(r["QuestObjectiveID"]) not in slot:
                         continue
                     idx = slot[n(r["QuestObjectiveID"])]
                 seen.add((q, n(r["Idx1"])))
-                poi.append([q, n(r["Idx1"]), idx, self.a.map, ex["world_map_area"], 0, n(r["Priority"]), n(r["Flags"]), 0])
+                mp = n(r["MapID"])
+                area = wma.get((mp, self.quest_zone[q])) or ex.get("world_map_area") or wma.get((mp, 0), 0)
+                poi.append([q, n(r["Idx1"]), idx, mp, area, 0, n(r["Priority"]), n(r["Flags"]), 0])
         pts = [[n(r["QuestID"]), n(r["Idx1"]), n(r["Idx2"]), n(r["X"]), n(r["Y"]), 0] for r in self.tq.get("quest_poi_points", [])
                if (n(r["QuestID"]), n(r["Idx1"])) in seen]
         self.write("35_quest_poi", insert("quest_poi", "QuestID id ObjectiveIndex MapID WorldMapAreaId Floor Priority "
@@ -760,6 +845,9 @@ class Extras:
     def prepare_taxi(self):
         csvd = self.a.csv_dir
         maps = self.m.get("maps", (self.a.map,))
+        if not os.path.exists(os.path.join(csvd, "TaxiNodes.csv")):     # Forever's CSVs: no flight paths fetched
+            self.taxi_nodes, self.taxi_ok = {}, False
+            return
         retail = [r for r in table(csvd, "TaxiNodes").values() if n(r["ContinentID"]) in maps
                   and (n(r["MountCreatureID_0"]) or n(r["MountCreatureID_1"]))]
         used = dbc_ids("TaxiNodes") | taken("taxinodes", "id")
@@ -774,7 +862,8 @@ class Extras:
         nodes = []
         for rid, (i, r) in sorted(self.taxi_nodes.items()):
             h, al = n(r["MountCreatureID_0"]), n(r["MountCreatureID_1"])
-            nodes.append(dict(id=i, map=n(r["ContinentID"]), x=round(float(r["Pos_0"]), 4), y=round(float(r["Pos_1"]), 4),
+            mp, dx, dy = self.m.get("move") or (n(r["ContinentID"]), 0.0, 0.0)   # moved islands
+            nodes.append(dict(id=i, map=mp, x=round(float(r["Pos_0"]) + dx, 4), y=round(float(r["Pos_1"]) + dy, 4),
                               z=round(float(r["Pos_2"]), 4), name_enus=r["Name_lang"], name_flags=16712190,
                               mount_creature_id_1=HORDE_MOUNT if h else 0, mount_creature_id_2=ALLIANCE_MOUNT if al else 0))
         used = dbc_ids("TaxiPath") | taken("taxipath", "id")
@@ -786,8 +875,10 @@ class Extras:
                 pid[n(r["ID"])] = next(free)
                 paths.append(dict(id=pid[n(r["ID"])], from_taxi_node=self.taxi_nodes[a][0],
                                   to_taxi_node=self.taxi_nodes[b][0], cost=n(r["Cost"])))
-        points = sorted((pid[n(r["PathID"])], n(r["NodeIndex"]), n(r["ContinentID"]), round(float(r["Loc_0"]), 4),
-                         round(float(r["Loc_1"]), 4), round(float(r["Loc_2"]), 4), n(r["Flags"]) & 0x3, n(r["Delay"]))
+        mv = self.m.get("move")
+        points = sorted((pid[n(r["PathID"])], n(r["NodeIndex"]), mv[0] if mv else n(r["ContinentID"]),
+                         round(float(r["Loc_0"]) + (mv[1] if mv else 0), 4), round(float(r["Loc_1"]) + (mv[2] if mv else 0), 4),
+                         round(float(r["Loc_2"]), 4), n(r["Flags"]) & 0x3, n(r["Delay"]))
                         for r in table(csvd, "TaxiPathNode").values() if n(r["PathID"]) in pid)
         assert all(nd["id"] < TAXI_LIMIT for nd in nodes)
         self.write_dbc("taxinodes", nodes, "Retail's taxi nodes of %s under free ids (the core's masks end at %d)"

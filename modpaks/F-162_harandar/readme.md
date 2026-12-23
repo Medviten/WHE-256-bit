@@ -15,17 +15,27 @@
 - On the Eastern Kingdoms' continent map: Harandar's zone art painted where the island lies, hovered and clicked like
   the other zones (its highlight and `Azeroth.zmp` cells). The World map doesn't draw it (Open Azeroth's art)
 - `.tele Harandar` (TrinityCore's retail TDB's target for the map, moved with the island)
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no quests, flight paths, lights or
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no lights or
   music
 - Creatures from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle> <retail CSVs>
   modpaks/F-162_harandar --map 2694 --tdb ""`), moved with the island onto map 0 (X + 15 tiles, Y - 25 tiles): 151
   creature spawns of 28 creatures (Har'mara, the Haranir allied-race start hub, which retail shows Haranir until their
   first quest: everyone sees it here) and one prop
   - levels 78-80 (bosses three above); `sql/db-world/extra/[F-162]_retail_levels.sql` sets them to 80 / 83
-  - No scripts, quests, gossip, trainers, vendor wares,
-  flight masters, equipment or creature loot; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
+  - Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts; NPCs in retail's dressed (HD) looks show as a stock NPC of their race;
   no gathering nodes (TDB has none). TDB is incomplete: better than nothing until a fuller source turns up
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-162]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from TrinityCore's TDB 1210: 0
+  quests whose objectives work here (kills, items and talk-to credits of spawned NPCs; level the top of the zone's
+  band, min two below; POIs on the zone's WorldMapArea), and their givers' gossip, vendor wares, trainers, flight
+  masters, equipment and loot where the source has them
+- SmartAI: 0 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 0 creature texts, English only (BroadcastText,
+  then TDB's creature_text, then the source's own)
+- Not ported: C++ scripts (ScriptName), quest phases (a quest whose giver is only spawned in a phase is left out) and
+  world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `modpaks/F-162_harandar` (the island's tiles in the Eastern Kingdoms' grid, `World/Maps/Azeroth`,

@@ -1533,6 +1533,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 3.4188,
   `geo_box_max_z` = 8.8169;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 58879;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 58879,
+  `model_name` = 'world\\expansion08\\doodads\\valkyr\\9vl_valkyr_scrolls_floating01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.133,
+  `geo_box_min_y` = -0.3565,
+  `geo_box_min_z` = 0.0031,
+  `geo_box_max_x` = 0.1325,
+  `geo_box_max_y` = 0.3565,
+  `geo_box_max_z` = 1.7911;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 58899;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 58899,
@@ -4052,6 +4073,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 3.6751,
   `geo_box_max_y` = 3.132,
   `geo_box_max_z` = 2.7874;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 61419;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 61419,
+  `model_name` = 'world\\expansion08\\doodads\\fairy\\9fa_fae_scroll01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.579,
+  `geo_box_min_y` = -0.5279,
+  `geo_box_min_z` = -0.0248,
+  `geo_box_max_x` = 0.5772,
+  `geo_box_max_y` = 0.5168,
+  `geo_box_max_z` = 0.165;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 61434;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -7329,6 +7371,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.8258,
   `geo_box_max_z` = 0.1104;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 65249;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 65249,
+  `model_name` = 'world\\expansion08\\doodads\\fairy\\9fa_fae_sinkhole01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -5.5588,
+  `geo_box_min_y` = -5.6692,
+  `geo_box_min_z` = 0.0099,
+  `geo_box_max_x` = 5.5332,
+  `geo_box_max_y` = 5.6882,
+  `geo_box_max_z` = 1.7379;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 65302;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 65302,
@@ -7370,6 +7433,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0.3422,
   `geo_box_max_y` = 0.365,
   `geo_box_max_z` = 0.5425;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 65505;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 65505,
+  `model_name` = 'world\\expansion08\\doodads\\maw\\9mw_domination_turret_vertical01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.7623,
+  `geo_box_min_y` = -1.7623,
+  `geo_box_min_z` = -0.0311,
+  `geo_box_max_x` = 1.7623,
+  `geo_box_max_y` = 1.7623,
+  `geo_box_max_z` = 5.4571;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 65582;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -7748,6 +7832,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 1.7834,
   `geo_box_max_y` = 0.9226,
   `geo_box_max_z` = 1.5475;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 66016;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 66016,
+  `model_name` = 'world\\expansion08\\doodads\\fx\\9fx_generic_broker_orb.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.0154,
+  `geo_box_min_y` = -0.9192,
+  `geo_box_min_z` = -0.9192,
+  `geo_box_max_x` = 0,
+  `geo_box_max_y` = 0.9192,
+  `geo_box_max_z` = 0.9192;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 66084;
 INSERT INTO `gameobjectdisplayinfo` SET
