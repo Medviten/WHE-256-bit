@@ -3,6 +3,7 @@
 
     python quest_check.py --zone 4737 --race 9 --class 1            # Kezan, goblin warrior
     python quest_check.py --zone 4737 --race 9 --refresh            # fetch the realm's tables again first
+    python quest_check.py --zone 4755,4714 --race 22                # Gilneas City + Gilneas, one chain, Worgen
     python quest_check.py --selftest
 
 Reads a realm's deployed data: its world DB and the built `dbc` database (Spell, AreaTable) on gai1gai1, fetched once
@@ -43,7 +44,7 @@ TABLES = {  # table -> columns ('*' = all)
     "item_template": "entry,name,startquest,ScriptName,spellid_1,spellid_2,spellid_3,spellid_4,spellid_5",
     "smart_scripts": "*", "conditions": "*", "spell_area": "*", "spell_script_names": "*", "spell_linked_spell": "*",
     "areatrigger_involvedrelation": "*", "npc_spellclick_spells": "*", "npc_vendor": "entry,item",
-    "event_scripts": "*", "creature_template_spell": "*", "phase_definitions": "*",
+    "event_scripts": "*", "spell_scripts": "*", "creature_template_spell": "*", "phase_definitions": "*",
 }
 DBC_TABLES = {"spell": "id,spell_name_enus," + ",".join(
     "%s_%d" % (c, i) for c in ("effect", "effect_apply_aura_name", "effect_misc_value_a", "effect_trigger_spell",
@@ -169,7 +170,7 @@ class World:
         self.triggers = self._group(L("areatrigger_involvedrelation"), "quest", "id")
         self.spellclick = self._group(L("npc_spellclick_spells"), "npc_entry", "spell_id")
         self.vendor = self._group(L("npc_vendor"), "item", "entry")
-        self.events = self._group(L("event_scripts"), "id", None)
+        self.script_rows = [("event", r) for r in L("event_scripts")] + [("spell script", r) for r in L("spell_scripts")]
         self.ctspells = self._group(L("creature_template_spell"), "CreatureID", "Spell")
         self.spells = {n(r["id"]): r for r in L("spell")}
         self.areas = {n(r["id"]): r for r in L("areatable")}
@@ -195,10 +196,9 @@ class World:
         self.sa_by = collections.defaultdict(list)              # (action, param1) -> smart rows
         for r in self.smart:
             self.sa_by[(n(r["action_type"]), n(r["action_param1"]))].append(r)
-        self.ev_by = collections.defaultdict(list)               # (command, datalong) -> event ids
-        for eid, rows in self.events.items():
-            for r in rows:
-                self.ev_by[(n(r["command"]), n(r["datalong"]))].append(eid)
+        self.ev_by = collections.defaultdict(list)               # (command, datalong) -> "event 123" / "spell script 123"
+        for kind, r in self.script_rows:                         # same commands (a goober door's spell gives credit)
+            self.ev_by[(n(r["command"]), n(r["datalong"]))].append("%s %d" % (kind, n(r["id"])))
         roots = set()                                            # spells something in the world can cast
         for it in self.items.values():
             roots |= {n(it["spellid_%d" % i]) for i in range(1, 6)}
@@ -435,7 +435,7 @@ def summoned(world, entry):
     """How creature entry gets summoned, or '' if nothing does."""
     how = ["spell %d" % x for x in sorted(world.by_effect.get((SE_SUMMON, entry), ()))]
     how += ["SmartAI of %d" % n(r["entryorguid"]) for r in world.sa_by.get((SA_SUMMON, entry), [])[:2]]
-    how += ["event %d" % e for e in world.ev_by.get((EV_SUMMON, entry), [])[:2]]
+    how += world.ev_by.get((EV_SUMMON, entry), [])[:2]
     return ", ".join(how[:3])
 
 
@@ -460,7 +460,7 @@ def credit_for_npc(world, player, q, entry, rep, label):
     if world.sa_by.get((SA_SUMMON, entry)) or world.by_effect.get((SE_SUMMON, entry)) or world.ev_by.get((EV_SUMMON, entry)):
         src.append("summoned")
     for eid in world.ev_by.get((EV_KILL_CREDIT, entry), []):
-        src.append("event %d" % eid)
+        src.append(eid)
     uncast = sorted(set().union(*(world.any_effect.get((e, entry), set()) for e in (SE_KILL_CREDIT, SE_KILL_CREDIT2)))
                     - world.castable)
     cpp = mentions(world, entry) or mentions(world, q) or [f for s in uncast for f in mentions(world, s)]
@@ -659,15 +659,21 @@ def check_quest(world, player, qid):
     return title, rep
 
 
+def prereqs(world, qid):
+    prev = [n(world.addon.get(qid, {}).get("PrevQuestID"))] + world.next_of.get(qid, [])
+    return [p for p in prev if p and abs(p) in world.quests]
+
+
 def prev_ok(world, player, qid):
     """Player::SatisfyQuestPreviousQuest: prevQuests = PrevQuestID + every quest whose NextQuestID is qid; any one
     rewarded (or, if negative, active) is enough, unless its exclusive group is < 0 (then the whole group)."""
-    prev = [n(world.addon.get(qid, {}).get("PrevQuestID"))] + world.next_of.get(qid, [])
-    prev = [p for p in prev if p and abs(p) in world.quests]
+    prev = prereqs(world, qid)
     if not prev:
         return True
     for p in prev:
-        if n(world.quests[abs(p)]["QuestSortID"]) != player.zone:
+        if not has_starter(world, abs(p)):
+            continue                             # nothing gives it (Cata beta leftovers): never done, as in the core
+        if abs(p) not in player.walked:
             return True                          # earlier zones count as done, so a zone can be walked alone
         grp = n(world.addon.get(abs(p), {}).get("ExclusiveGroup"))
         if p > 0 and player.st(p) == ST_REWARDED:
@@ -696,24 +702,52 @@ def available(world, player, qid):
     return not rows or cond_ok(world, player, rows)
 
 
-def has_starter(world, qid):
+def has_starter(world, qid, _seen=None):
     """Anything at all can give the quest (tracking events and unused copies have nothing)."""
+    _seen = _seen or set()
+    _seen.add(qid)
     return bool(world.c_start.get(qid) or world.g_start.get(qid) or world.sa_by.get((SA_OFFER_QUEST, qid))
                 or world.by_effect.get((SE_QUEST_START, qid)) or qid in world.item_starts or mentions(world, qid)
-                or any(n(p["RewardNextQuest"]) == qid for p in world.quests.values()))
+                or any(p not in _seen and has_starter(world, p, _seen) for p in world.reward_next_of.get(qid, [])))
 
 
-def walk(world, zone, race, cls):
+def quest_zone(world, player, q, zones):
+    z = n(world.quests[q]["QuestSortID"])
+    return z if z in player.zones else player.zone or zones[0]   # a pulled-in link: where the chain is
+
+
+def giver_seen(world, player, q, zones):
+    if not world.c_start.get(q) and not world.g_start.get(q):
+        return True
+    keep, player.zone = player.zone, quest_zone(world, player, q, zones)
+    seen = any(visible_spawns(world, player, "c", c)[0] for c in world.c_start.get(q, [])) or \
+        any(visible_spawns(world, player, "g", g)[0] for g in world.g_start.get(q, []))
+    player.zone = keep
+    return seen
+
+
+def walk(world, zones, race, cls):
+    """zones: one chain may cross zones (Gilneas City and Gilneas); the player stands in each quest's own zone."""
     player = Player(race, cls)
-    player.zone = zone
-    zone_q = sorted(q for q, r in world.quests.items() if n(r["QuestSortID"]) == zone and has_starter(world, q))
+    player.zones = set(zones)
+    zone_q = {q for q, r in world.quests.items() if n(r["QuestSortID"]) in player.zones and has_starter(world, q)}
+    while True:                                 # a link sorted elsewhere (Alas, Gilneas! is QuestSortID 0) stays in
+        more = {abs(p) for q in zone_q for p in prereqs(world, q) if abs(p) not in zone_q
+                and has_starter(world, abs(p)) and any(abs(x) in zone_q for x in prereqs(world, abs(p)))}
+        if not more:
+            break
+        zone_q |= more
+    zone_q = sorted(zone_q)
+    player.walked = set(zone_q)
     done, results, offered = [], [], []         # offered: in the order they first became available
     while True:
         offered += [q for q in zone_q if q not in offered and available(world, player, q)]
         nxt = [q for q in offered if available(world, player, q)]
         if not nxt:
             break
-        q = nxt[0]
+        # a quest the phase gates instead of a prerequisite (14375 after Last Stand) waits until its giver shows
+        q = next((q for q in nxt if giver_seen(world, player, q, zones)), nxt[0])
+        player.zone = quest_zone(world, player, q, zones)
         results.append((q,) + check_quest(world, player, q))
         done.append(q)
     never = [q for q in zone_q if q not in done]
@@ -732,6 +766,10 @@ def prepare(world):
             world.next_of[n(a["NextQuestID"])].append(q)
         if n(a.get("ExclusiveGroup")):
             world.groups[n(a["ExclusiveGroup"])].append(q)
+    world.reward_next_of = collections.defaultdict(list)
+    for p, pq in world.quests.items():
+        if n(pq["RewardNextQuest"]):
+            world.reward_next_of[n(pq["RewardNextQuest"])].append(p)
     world.item_starts = {n(it["startquest"]) for it in world.items.values() if n(it["startquest"])}
     world.ct_by_loot = collections.defaultdict(list)
     for e, t in world.ct.items():
@@ -743,9 +781,9 @@ def prepare(world):
             world.go_by_loot[n(g["Data1"])].append(e)
 
 
-def report(world, results, never, zone, race, cls):
-    out = ["# Quest check: zone %d (%s), race %d, class %d" % (
-        zone, world.areas.get(zone, {}).get("name_enus", "?"), race, cls), ""]
+def report(world, results, never, zones, race, cls):
+    out = ["# Quest check: zone %s, race %d, class %d" % (", ".join("%d (%s)" % (z, world.areas.get(z, {}).get(
+        "name_enus", "?")) for z in zones), race, cls), ""]
     blockers = sum(1 for *_, r in results if r.block)
     out.append("%d quests walked, %d with blockers, %d never offered." % (len(results), blockers, len(never)))
     out.append("")
@@ -754,7 +792,7 @@ def report(world, results, never, zone, race, cls):
         out.append("## %d %s: %s" % (q, title, mark))
         out += ["- **blocker:** " + b for b in r.block] + ["- warning: " + w for w in r.warn]
         out.append("")
-    dead = sorted(q for q, r in world.quests.items() if n(r["QuestSortID"]) == zone and not has_starter(world, q))
+    dead = sorted(q for q, r in world.quests.items() if n(r["QuestSortID"]) in zones and not has_starter(world, q))
     if dead:
         out.append("## Nothing gives these (tracking events, unused copies)")
         out += ["- %d %s" % (q, world.quests[q]["LogTitle"]) for q in dead]
@@ -795,7 +833,8 @@ def selftest():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--zone", type=int)
+    ap.add_argument("--zone", type=lambda v: [int(z) for z in v.split(",")],
+                    help="QuestSortID; several, comma-separated, walk one chain across zones (4755,4714)")
     ap.add_argument("--race", type=int)
     ap.add_argument("--class", dest="cls", type=int, default=1)
     ap.add_argument("--world", default="256_world", help="world database (256_world, war_world)")
@@ -820,7 +859,7 @@ def main():
     prepare(world)
     results, never, _ = walk(world, a.zone, a.race, a.cls)
     text = report(world, results, never, a.zone, a.race, a.cls)
-    out = a.out or os.path.join(cache, "%d-%d-%d.md" % (a.zone, a.race, a.cls))
+    out = a.out or os.path.join(cache, "%s-%d-%d.md" % ("+".join(map(str, a.zone)), a.race, a.cls))
     open(out, "w", encoding="utf-8").write(text)
     print(text)
     print("written to", out, file=sys.stderr)
