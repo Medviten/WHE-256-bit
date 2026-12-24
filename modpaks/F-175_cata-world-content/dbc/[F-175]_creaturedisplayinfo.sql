@@ -2624,6 +2624,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 29162;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 29162,
+  `model_id` = 203,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSkin1Green',
+  `texture_variation_2` = 'DragonSkin2Green',
+  `texture_variation_3` = 'DragonSkin3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 29166;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 29166,
@@ -3220,6 +3239,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `sound_id` = 2457,
   `extended_display_info_id` = 0,
   `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 29220;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 29220,
+  `model_id` = 2555,
+  `sound_id` = 2457,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.75,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
   `texture_variation_2` = '',
@@ -5303,6 +5341,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 29752;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 29752,
+  `model_id` = 2923,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GoblinShredderMountSkin1_01',
+  `texture_variation_2` = 'GoblinShredderMountSkin1_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 29753;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 29753,
@@ -6329,6 +6386,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30081;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30081,
+  `model_id` = 170,
+  `sound_id` = 168,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SnakeSkinBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 30084;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 30084,
@@ -6652,6 +6728,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30103;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30103,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 19947,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 84,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 30106;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 30106,
@@ -6779,6 +6874,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = 'inv_misc_enggizmos_27',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30126;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30126,
+  `model_id` = 3172,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'LostIsles_CarniPlant02_Violet',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -8039,6 +8153,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30334;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30334,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20130,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30335;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30335,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20133,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30336;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30336,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20134,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 44,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30337;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30337,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20135,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 30338;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 30338,
@@ -8048,6 +8238,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 3.5,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30339;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30339,
+  `model_id` = 3078,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'YoggSaronBodySkinTentacleBlue',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -8244,6 +8453,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30408;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30408,
+  `model_id` = 2367,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20178,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -10224,6 +10452,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30782;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30782,
+  `model_id` = 3330,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 30787;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 30787,
@@ -11725,6 +11972,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 30970;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 30970,
+  `model_id` = 3262,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 30971;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 30971,
@@ -12770,6 +13036,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31188;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31188,
+  `model_id` = 1571,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'RagnarosSkin',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 4,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31193;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31193,
@@ -12884,6 +13169,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31208;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31208,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20773,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31209;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31209,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20775,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31210;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31210,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20774,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 57,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31211;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31211,
+  `model_id` = 2613,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20776,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31212;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31212,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20778,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31213;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31213,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20779,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31214;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31214,
@@ -12910,6 +13309,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `sound_id` = 0,
   `extended_display_info_id` = 20780,
   `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31216;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31216,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20782,
+  `creature_model_scale` = 1.2,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
   `texture_variation_2` = '',
@@ -14309,6 +14727,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31379;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31379,
+  `model_id` = 3163,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31380;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31380,
@@ -14955,6 +15392,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31431;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31431,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20955,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31432;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31432,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20957,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31433;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31433,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20956,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31434;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31434,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20958,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 42,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31436;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31436,
@@ -15012,6 +15525,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31439;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31439,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20962,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31441;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31441,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20965,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31446;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31446,
@@ -15046,6 +15597,310 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 182,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31449;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31449,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20964,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31451;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31451,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20968,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31452;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31452,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20969,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31453;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31453,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20970,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31454;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31454,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20973,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31455;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31455,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20982,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31456;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31456,
+  `model_id` = 51,
+  `sound_id` = 3083,
+  `extended_display_info_id` = 20975,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31457;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31457,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20976,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31458;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31458,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20977,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31459;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31459,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20967,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31461;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31461,
+  `model_id` = @WorgenMaleModel,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20978,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31462;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31462,
+  `model_id` = @WorgenMaleModel,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20979,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31463;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31463,
+  `model_id` = 3019,
+  `sound_id` = 2892,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAKESKINRED1',
+  `texture_variation_2` = 'DRAKESKINRED2',
+  `texture_variation_3` = 'DRAKESKINRED3',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31467;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31467,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20980,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31469;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31469,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20983,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31470;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31470,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20974,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -15145,6 +16000,234 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31487;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31487,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20995,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31488;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31488,
+  `model_id` = 43,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 102,
+  `texture_variation_1` = 'WolfSkinBlack',
+  `texture_variation_2` = 'WolfSkinBlackAlpha',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31495;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31495,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20996,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 426,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31508;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31508,
+  `model_id` = 3304,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSpawnTwilight_Purple1',
+  `texture_variation_2` = 'DragonSpawnTwilightArmored_Purple2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31510;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31510,
+  `model_id` = 3305,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSpawnTwilightCaster_Purple1',
+  `texture_variation_2` = 'DragonSpawnTwilightCaster_Purple2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31516;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31516,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20998,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31517;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31517,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20999,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31518;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31518,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21000,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 69,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31519;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31519,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21001,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31520;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31520,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21002,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31523;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31523,
+  `model_id` = 1431,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreWarlordSkinBlack',
+  `texture_variation_2` = 'OgreWarlordSkinArmorBlack',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31524;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31524,
+  `model_id` = 2401,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreMageLordSkinBlack512',
+  `texture_variation_2` = 'TogaBlack',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31530;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31530,
@@ -15202,6 +16285,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31535;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31535,
+  `model_id` = 3312,
+  `sound_id` = 3068,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'COREHOUNDPETSKIN',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 333,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31540;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31540,
+  `model_id` = 3311,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MurlocDeepSeaBlack',
+  `texture_variation_2` = 'MurlocDeepSea_NoGlowMap2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31542;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31542,
+  `model_id` = 2639,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HippogryphSkin01',
+  `texture_variation_2` = 'HippogryphSkin02',
+  `texture_variation_3` = 'Hippogryph_ArmorPurple',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31543;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31543,
+  `model_id` = 3313,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Basilisk_OutlandRed',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31546;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31546,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22535,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31550;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31550,
@@ -15217,6 +16395,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31556;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31556,
+  `model_id` = 3316,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_twilightshammer_magicaldevice_04',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31558;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31558,
+  `model_id` = 3317,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_twilightshammer_magicaldevice_04',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31559;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31559,
+  `model_id` = 3318,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_twilightshammer_magicaldevice_04',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31560;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31560,
+  `model_id` = 3319,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_twilightshammer_magicaldevice_04',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31561;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31561,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_misc_shell_04',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31563;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31563,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 15320,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31566;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31566,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 14757,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -15278,6 +16589,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31584;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31584,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21031,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31585;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31585,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21032,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31586;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31586,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21033,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31587;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31587,
@@ -15316,6 +16684,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31592;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31592,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21037,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 77,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31593;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31593,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21023,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31594;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31594,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21040,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 71,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31596;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31596,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21039,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 205,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31598;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31598,
+  `model_id` = 2367,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21038,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 214,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31599;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31599,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21024,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 56,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31600;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31600,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20992,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31601;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31601,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21042,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31604;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31604,
@@ -15335,6 +16855,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31605;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31605,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21048,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 427,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31608;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31608,
+  `model_id` = 2367,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21057,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 214,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31611;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31611,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21058,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31612;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31612,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21059,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31615;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31615,
@@ -15350,6 +16946,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 73,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31618;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31618,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21155,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31625;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31625,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21064,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31626;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31626,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21063,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 72,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -15639,6 +17292,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31673;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31673,
+  `model_id` = 3327,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessoneAquatic1Grey',
+  `texture_variation_2` = 'FacelessOneAquatic2Grey',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31674;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31674,
+  `model_id` = 3327,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessoneAquatic1Green',
+  `texture_variation_2` = 'FacelessOneAquatic2Green',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31675;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31675,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21101,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31689;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31689,
@@ -15673,6 +17383,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31693;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31693,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21487,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -15753,6 +17482,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31710;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31710,
+  `model_id` = 2533,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'KarshSteelbender',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31728;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31728,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21124,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 361,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31729;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31729,
@@ -15810,6 +17577,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31771;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31771,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_black_1',
+  `texture_variation_2` = 'monstrouseel_black_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31773;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31773,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_blue_1',
+  `texture_variation_2` = 'monstrouseel_blue_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31777;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31777,
@@ -15825,6 +17630,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 67,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31779;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31779,
+  `model_id` = 2321,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Lobstrok_Outland_White',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -15943,6 +17767,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31801;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31801,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21147,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31809;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31809,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21156,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31810;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31810,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21157,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31811;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31811,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21158,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31814;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31814,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21164,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31816;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31816,
@@ -15958,6 +17877,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31818;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31818,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21171,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -16399,6 +18337,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31882;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31882,
+  `model_id` = 3347,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31883;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31883,
@@ -16494,6 +18451,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31893;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31893,
+  `model_id` = 2401,
+  `sound_id` = 2367,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreMageLordSkinGray512',
+  `texture_variation_2` = 'TogaGray',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31894;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31894,
@@ -16585,6 +18561,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 94,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31904;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31904,
+  `model_id` = 3349,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -16760,6 +18755,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31922;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31922,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21229,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31927;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31927,
+  `model_id` = 2265,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TurtleSkinGreen',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31928;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31928,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21235,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31929;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31929,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21236,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31930;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31930,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21237,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31931;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31931,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21238,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31932;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31932,
@@ -16870,6 +18979,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 107,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31941;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31941,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21244,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -17102,6 +19230,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31966;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31966,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20069,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31967;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31967,
@@ -17178,6 +19325,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31976;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31976,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21236,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31979;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31979,
+  `model_id` = 3361,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ArcticCondorBlue',
+  `texture_variation_2` = 'ArcticCondorBlue',
+  `texture_variation_3` = 'ArcticCondorBlue',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31981;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31981,
+  `model_id` = 3361,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ArcticCondorGold',
+  `texture_variation_2` = 'ArcticCondorGold',
+  `texture_variation_3` = 'ArcticCondorGold',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 31982;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 31982,
@@ -17191,6 +19395,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31984;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31984,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_white_1',
+  `texture_variation_2` = 'monstrouseel_white_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -17216,6 +19439,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31990;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31990,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 10581,
+  `creature_model_scale` = 1.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31991;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31991,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21266,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 31993;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 31993,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabGreen',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32000;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32000,
+  `model_id` = 3370,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaSnake_purple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32008;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32008,
@@ -17231,6 +19530,177 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 189,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32010;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32010,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21279,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32011;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32011,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21268,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32012;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32012,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21276,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32013;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32013,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21278,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32014;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32014,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21277,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32015;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32015,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21275,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32016;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32016,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21764,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 44,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32018;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32018,
+  `model_id` = 3327,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessoneAquatic1Grey',
+  `texture_variation_2` = 'FacelessOneAquatic2Grey',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32020;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32020,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21280,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -17634,6 +20104,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32057;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32057,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabGreen',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentBlue',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32063;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32063,
@@ -17644,6 +20133,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'DeepSeaCrabOrange',
   `texture_variation_2` = 'DeepSeaCrabBiolucentPurple',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32070;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32070,
+  `model_id` = 3378,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaTurtle',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32075;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32075,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabRed',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
@@ -17786,6 +20313,348 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32086;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32086,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21314,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 70,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32087;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32087,
+  `model_id` = 3380,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyBaseSkin_A',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32088;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32088,
+  `model_id` = 3380,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyBaseSkin_B',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32089;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32089,
+  `model_id` = 3380,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyBaseSkin_C',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32090;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32090,
+  `model_id` = 3380,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyBaseSkin_D',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32091;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32091,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21308,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32092;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32092,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21309,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32093;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32093,
+  `model_id` = 3381,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyHunterSkin_A_01',
+  `texture_variation_2` = 'PygmyHunterSkin_A_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32094;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32094,
+  `model_id` = 3381,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyHunterSkin_B_01',
+  `texture_variation_2` = 'PygmyHunterSkin_B_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32096;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32096,
+  `model_id` = 3381,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyHunterSkin_D_01',
+  `texture_variation_2` = 'PygmyHunterSkin_D_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32098;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32098,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21311,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32101;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32101,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21312,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32103;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32103,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21313,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32107;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32107,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21315,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32113;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32113,
+  `model_id` = 3384,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyWarriorSkin_A_01',
+  `texture_variation_2` = 'PygmyWarriorSkin_A_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32116;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32116,
+  `model_id` = 3384,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyWarriorSkin_D_01',
+  `texture_variation_2` = 'PygmyWarriorSkin_D_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32119;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32119,
+  `model_id` = 3370,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaSnake_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32120;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32120,
+  `model_id` = 3370,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaSnake_purple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32121;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32121,
@@ -17824,6 +20693,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32123;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32123,
+  `model_id` = 3362,
+  `sound_id` = 2354,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GilgoblinTeal',
+  `texture_variation_2` = 'GilgoblinHair00_00',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32124;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32124,
@@ -17837,6 +20725,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32127;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32127,
+  `model_id` = 73,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 155,
+  `texture_variation_1` = 'DireWolfSkinLightBlue',
+  `texture_variation_2` = 'DireWolfSkinLightBlueAlpha',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32129;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32129,
+  `model_id` = 12,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 155,
+  `texture_variation_1` = 'HarpyIvory',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -17972,6 +20898,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32143;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32143,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlack',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -18261,6 +21206,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32159;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32159,
+  `model_id` = 3311,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MurlocDeepSeaRed',
+  `texture_variation_2` = 'MurlocDeepSeaBioluminescentRed',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32160;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32160,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlack',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32161;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32161,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlack',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32163;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32163,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabGreen',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32164;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32164,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabRed',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32165;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32165,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabRed',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32166;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32166,
@@ -18546,6 +21605,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32187;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32187,
+  `model_id` = 3390,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ThresherShark_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32189;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32189,
+  `model_id` = 3390,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ThresherShark_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32192;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32192,
@@ -18603,6 +21700,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32195;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32195,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21630,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 363,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32198;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32198,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21364,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32199;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32199,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21365,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 191,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32203;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32203,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21357,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 75,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32207;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32207,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21362,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32209;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32209,
@@ -18615,6 +21807,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = 'inv_crate_04',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32214;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32214,
+  `model_id` = 3399,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Grouper_Red',
+  `texture_variation_2` = 'Grouper_Eye',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
@@ -18694,6 +21905,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 120,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32221;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32221,
+  `model_id` = 3399,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Grouper_Yellow',
+  `texture_variation_2` = 'Grouper_Eye',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -18850,6 +22080,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32234;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32234,
+  `model_id` = 12,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HarpyIvory',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 443,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32235;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32235,
@@ -18907,6 +22156,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32238;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32238,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21375,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32239;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32239,
@@ -18945,6 +22213,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32242;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32242,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21164,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32244;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32244,
@@ -18964,6 +22251,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32245;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32245,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21377,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32246;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32246,
+  `model_id` = 4011,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MoltenGiant',
+  `texture_variation_2` = 'MoltenGiant_glow',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32248;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32248,
+  `model_id` = 3390,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ThresherShark_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32251;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32251,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21378,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32252;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32252,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21379,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 69,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32253;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32253,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21380,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 70,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32254;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32254,
@@ -18979,6 +22380,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32255;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32255,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21383,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32256;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32256,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21384,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 70,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32257;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32257,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21385,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32258;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32258,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21386,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 67,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32262;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32262,
+  `model_id` = 3362,
+  `sound_id` = 2354,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GilgoblinPurple',
+  `texture_variation_2` = 'GilgoblinHair00_00',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -19053,6 +22549,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = 'creatureportrait_ropeladder01',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32268;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32268,
+  `model_id` = 3304,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSpawnTwilight_Green1',
+  `texture_variation_2` = 'DragonSpawnTwilightArmored_Green2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -19458,6 +22973,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32308;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32308,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21420,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32310;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32310,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21162,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32314;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32314,
+  `model_id` = 2842,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaVrykulMaleSkin_Dark',
+  `texture_variation_2` = 'SeaVrykulMaleBeard_Dark',
+  `texture_variation_3` = 'SeaVrykulMaleNet_Dark',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32317;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32317,
@@ -19629,6 +23201,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32327;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32327,
+  `model_id` = 3410,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32328;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32328,
@@ -19644,6 +23235,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 366,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32329;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32329,
+  `model_id` = 2369,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21445,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -19800,6 +23410,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32338;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32338,
+  `model_id` = 3362,
+  `sound_id` = 2354,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GilgoblinRed',
+  `texture_variation_2` = 'GilgoblinHair00_00',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32339;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32339,
@@ -19809,6 +23438,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 5,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'MineSpiderSkinJungle',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32341;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32341,
+  `model_id` = 3309,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSpawnTwilightArmored_Red1',
+  `texture_variation_2` = 'DragonSpawnTwilightArmored_Red2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32350;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32350,
+  `model_id` = 2369,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21446,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32352;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32352,
+  `model_id` = 2369,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21447,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SkeletonNakedSkin_White',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -19834,6 +23520,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32355;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32355,
+  `model_id` = 571,
+  `sound_id` = 2803,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightDrake1Purple',
+  `texture_variation_2` = 'TwilightDrake2Purple',
+  `texture_variation_3` = 'TwilightDrake3Purple',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -19933,6 +23638,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32361;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32361,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21454,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32362;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32362,
@@ -20028,6 +23752,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32367;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32367,
+  `model_id` = 3353,
+  `sound_id` = 191,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSkin1Twightlight',
+  `texture_variation_2` = 'DragonSkin2Twightlight',
+  `texture_variation_3` = 'DragonSkin3Twightlight',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32369;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32369,
@@ -20066,6 +23809,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32371;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32371,
+  `model_id` = 3336,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GoblinHotAirBalloonVehicle',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32372;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32372,
@@ -20081,6 +23843,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32377;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32377,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21467,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 71,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -20537,6 +24318,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32408;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32408,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_lightblue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32409;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32409,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_lightyellow',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -21548,6 +25367,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32470;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32470,
+  `model_id` = 3424,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'trade_blacksmithing',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32473;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32473,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21163,
+  `creature_model_scale` = 1.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32474;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32474,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21160,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32476;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32476,
@@ -21561,6 +25437,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = 'inv_gizmo_07',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32478;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32478,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21159,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32479;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32479,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21155,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -21643,6 +25557,253 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32487;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32487,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21542,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32488;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32488,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21543,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 69,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32489;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32489,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21545,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 69,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32490;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32490,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21547,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32491;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32491,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21546,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32492;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32492,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21548,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32493;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32493,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21549,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32494;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32494,
+  `model_id` = 2401,
+  `sound_id` = 2367,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreMageLordSkinGray512',
+  `texture_variation_2` = 'TogaRed',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32496;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32496,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21553,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32497;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32497,
+  `model_id` = 3426,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_box_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32498;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32498,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21554,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32499;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32499,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21155,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32500;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32500,
+  `model_id` = 3427,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Seahorse_purple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32502;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32502,
@@ -21652,6 +25813,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32503;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32503,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21155,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32504;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32504,
+  `model_id` = 2265,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TurtleSkinGreen',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -21776,6 +25975,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32515;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32515,
+  `model_id` = 2841,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaVrykulMaleSkin_Dark',
+  `texture_variation_2` = 'SeaVrykulMaleBeard_Dark',
+  `texture_variation_3` = 'SeaVrykulMaleNet_Dark',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32516;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32516,
@@ -21791,6 +26009,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32517;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32517,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabOrange',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -21985,6 +26222,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32532;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32532,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21570,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32533;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32533,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21571,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32534;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32534,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21572,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32535;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32535,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21573,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32538;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32538,
@@ -22055,6 +26368,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32542;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32542,
+  `model_id` = 3431,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32543;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32543,
+  `model_id` = 3327,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessoneAquatic1Blue',
+  `texture_variation_2` = 'FacelessOneAquatic2Blue',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -22327,6 +26678,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32565;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32565,
+  `model_id` = 3399,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Grouper_Yellow',
+  `texture_variation_2` = 'Grouper_Eye',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32567;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32567,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21597,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32570;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32570,
+  `model_id` = 3363,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MercilessOnePurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32571;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32571,
+  `model_id` = 3363,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MercilessOneRed',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32574;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32574,
@@ -22361,6 +26788,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32576;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32576,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21599,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -22460,6 +26906,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32583;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32583,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21601,
+  `creature_model_scale` = 2.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32584;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32584,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21602,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32585;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32585,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21603,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32586;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32586,
@@ -22475,6 +26978,253 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32587;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32587,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21606,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32588;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32588,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21607,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 84,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32589;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32589,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21608,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32590;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32590,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21609,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 75,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32591;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32591,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21610,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32592;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32592,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21611,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32593;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32593,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21612,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32594;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32594,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21613,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32595;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32595,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21614,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 193,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32596;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32596,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21615,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 44,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32597;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32597,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21620,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32598;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32598,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21617,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32599;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32599,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21616,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 205,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -22536,6 +27286,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32605;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32605,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21625,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32606;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32606,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21628,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32608;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32608,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21629,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 71,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32611;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32611,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21631,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32612;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32612,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21632,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32613;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32613,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21633,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32614;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32614,
@@ -22589,6 +27453,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32617;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32617,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_blue_1',
+  `texture_variation_2` = 'monstrouseel_blue_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32618;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32618,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21637,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32620;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32620,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21640,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -22688,6 +27609,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32627;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32627,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21647,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 71,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32628;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32628,
@@ -22717,6 +27657,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
   `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32631;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32631,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21649,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 165,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32634;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32634,
+  `model_id` = 3311,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MurlocDeepSeaBioluminescentPurple',
+  `texture_variation_2` = 'MURLOCDEEPSEABIOLUMINESCENTBLACK',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32635;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32635,
+  `model_id` = 3311,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MurlocDeepSeaBioluminescentRed',
+  `texture_variation_2` = 'MURLOCDEEPSEABIOLUMINESCENTBLACK',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32636;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32636,
+  `model_id` = 3311,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MurlocDeepSeaBioluminescentBlue',
+  `texture_variation_2` = 'MURLOCDEEPSEABIOLUMINESCENTBLACK',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32637;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32637,
+  `model_id` = 3311,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MurlocDeepSeaBioluminescentGreen',
+  `texture_variation_2` = 'MURLOCDEEPSEABIOLUMINESCENTBLACK',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
@@ -22760,6 +27795,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32640;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32640,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlack',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentBlue',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32641;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32641,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlack',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentPurple',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32642;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32642,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlue',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentPurple',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -22821,6 +27913,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32647;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32647,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21656,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32648;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32648,
@@ -22834,6 +27945,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32650;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32650,
+  `model_id` = 3078,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 7.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'YoggSaronBodySkinTentacleBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -22855,6 +27985,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 195,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32653;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32653,
+  `model_id` = 3327,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessoneAquatic1Green',
+  `texture_variation_2` = 'FacelessOneAquatic2Green',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32654;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32654,
+  `model_id` = 3327,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessoneAquatic1Blue',
+  `texture_variation_2` = 'FacelessOneAquatic2Blue',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -22931,6 +28099,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 66,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32660;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32660,
+  `model_id` = 3439,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SnailBrown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -23106,6 +28293,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32672;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32672,
+  `model_id` = 3378,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaTurtleBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32673;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32673,
+  `model_id` = 3378,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaTurtlePurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32674;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32674,
+  `model_id` = 3427,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Seahorse_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32675;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32675,
+  `model_id` = 3427,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Seahorse_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32676;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32676,
+  `model_id` = 3427,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Seahorse_orange',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32677;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32677,
+  `model_id` = 3427,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Seahorse_purple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32680;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32680,
@@ -23163,6 +28464,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32691;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32691,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21676,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32692;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32692,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21677,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32693;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32693,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21678,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32694;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32694,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21672,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32695;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32695,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21674,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32696;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32696,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21673,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32697;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32697,
+  `model_id` = 183,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21675,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32698;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32698,
@@ -23191,6 +28625,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 0.3,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'TigerSkinSnow',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32703;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32703,
+  `model_id` = 3078,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 19.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'YoggSaronBodySkinTentacleBlue',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -23239,6 +28692,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32706;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32706,
+  `model_id` = 3370,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaSnake_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32710;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32710,
@@ -23269,6 +28741,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_1` = 'DragonSkin1Green',
   `texture_variation_2` = 'DragonSkin2Green',
   `texture_variation_3` = 'DragonSkin3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32712;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32712,
+  `model_id` = 2504,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreMage02SkinBlack',
+  `texture_variation_2` = 'OgreMage02ShoulderBlack',
+  `texture_variation_3` = 'OgreMage02SkinRuneGlowBlack',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32713;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32713,
+  `model_id` = 2504,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreMage02SkinRed',
+  `texture_variation_2` = 'OgreMage02ShoulderRed',
+  `texture_variation_3` = 'OgreMage02SkinRuneGlowRed',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32714;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32714,
+  `model_id` = 2401,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'OgreMageLordSkinBlack512',
+  `texture_variation_2` = 'TogaYellow',
+  `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 3,
   `blood_id` = 0,
@@ -23311,6 +28840,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 375,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32724;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32724,
+  `model_id` = 2924,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'RevenantwaterBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -23385,6 +28933,177 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32733;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32733,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21692,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32734;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32734,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21694,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32735;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32735,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21693,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32736;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32736,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21695,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32737;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32737,
+  `model_id` = 831,
+  `sound_id` = 1128,
+  `extended_display_info_id` = 21697,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32738;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32738,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21698,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32739;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32739,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21699,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32740;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32740,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21700,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32741;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32741,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21696,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -23558,6 +29277,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32755;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32755,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21712,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32756;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32756,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21713,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32757;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32757,
+  `model_id` = 182,
+  `sound_id` = 131,
+  `extended_display_info_id` = 21714,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32758;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32758,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21715,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32759;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32759,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21716,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32760;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32760,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21717,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32761;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32761,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21718,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32762;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32762,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21719,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -23885,6 +29756,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32786;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32786,
+  `model_id` = 3448,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32789;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32789,
@@ -23932,6 +29822,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 0.3,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'CrabSkinSaphire',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32792;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32792,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_black',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32794;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32794,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_brown',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -24075,6 +30003,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32802;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32802,
+  `model_id` = 2924,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'RevenantwaterBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32806;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32806,
@@ -24113,6 +30060,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32811;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32811,
+  `model_id` = 3451,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CrocodileCataclysmBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32812;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32812,
+  `model_id` = 3451,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CrocodileCataclysmBrown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32813;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32813,
@@ -24145,6 +30130,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32815;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32815,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.01,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'achievement_zone_stonetalon_01',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -24455,6 +30459,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32832;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32832,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 10,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32833;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32833,
@@ -24607,6 +30630,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32841;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32841,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21540,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32842;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32842,
@@ -24622,6 +30664,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 42,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32844;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32844,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21750,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32845;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32845,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21758,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32846;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32846,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21759,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32847;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32847,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21760,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32848;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32848,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21761,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 44,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -24702,6 +30839,234 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32862;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32862,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21766,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 195,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32865;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32865,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21787,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32866;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32866,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21775,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32869;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32869,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21792,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32870;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32870,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21805,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32871;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32871,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21808,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 78,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32872;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32872,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21807,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 195,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32873;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32873,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21806,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32874;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32874,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21801,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32875;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32875,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21802,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32876;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32876,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21803,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32877;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32877,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21804,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32878;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32878,
@@ -24717,6 +31082,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32879;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32879,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21810,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32880;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32880,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21355,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32881;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32881,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21811,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32882;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32882,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21809,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32883;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32883,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21747,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 363,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -24793,6 +31253,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 45,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32889;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32889,
+  `model_id` = 2842,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaVrykulMaleSkin_Dark',
+  `texture_variation_2` = 'SeaVrykulMaleBeard_Dark',
+  `texture_variation_3` = 'SeaVrykulMaleNet_Dark',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -24946,6 +31425,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 1,
   `npc_sound_id` = 0,
   `praticle_color_id` = 311,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32902;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32902,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21822,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
@@ -25367,6 +31865,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32943;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32943,
+  `model_id` = 3462,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32944;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32944,
@@ -25538,6 +32055,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32957;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32957,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21851,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 203,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 32959;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 32959,
@@ -25572,6 +32108,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32963;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32963,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21853,
+  `creature_model_scale` = 1.05,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 370,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -26051,6 +32606,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 32999;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 32999,
+  `model_id` = 3449,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33001;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33001,
@@ -26108,6 +32682,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33004;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33004,
+  `model_id` = 2631,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SnowyEagle',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33006;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33006,
@@ -26137,6 +32730,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'GreaterSlimeGreen',
   `texture_variation_2` = 'GreaterSlimeTrailGreen',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33010;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33010,
+  `model_id` = 3466,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GreaterSlimeOldGod',
+  `texture_variation_2` = 'GreaterSlimeTrailOldGod',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
@@ -26237,6 +32849,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 370,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33020;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33020,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21886,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 446,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -26412,6 +33043,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33035;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33035,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21855,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 77,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33037;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33037,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21856,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 211,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33041;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33041,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21910,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33042;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33042,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21916,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33043;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33043,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21917,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 211,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33046;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33046,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21919,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 205,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33048;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33048,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21921,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 71,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33054;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33054,
@@ -26425,6 +33189,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33055;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33055,
+  `model_id` = 3470,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -26716,6 +33499,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33080;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33080,
+  `model_id` = 3428,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessOneCaster2Green',
+  `texture_variation_2` = 'FacelessOneCaster1Green',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33081;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33081,
@@ -26849,6 +33651,196 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33089;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33089,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21905,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33090;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33090,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21906,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33091;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33091,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21907,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 56,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33092;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33092,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21908,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 71,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33093;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33093,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21909,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33094;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33094,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21911,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 207,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33095;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33095,
+  `model_id` = 2367,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21913,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 214,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33096;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33096,
+  `model_id` = 2367,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21915,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 216,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33098;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33098,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21945,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33099;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33099,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21946,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33100;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33100,
@@ -26862,6 +33854,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33101;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33101,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21947,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 105,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33102;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33102,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21948,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 113,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33103;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33103,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabOrange',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -26978,6 +34027,177 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33115;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33115,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21953,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 73,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33116;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33116,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21954,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 371,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33117;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33117,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21970,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 124,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33120;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33120,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21958,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33122;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33122,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlack',
+  `texture_variation_2` = 'DeepSeaCrabNonBiolucent',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33125;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33125,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21961,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33126;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33126,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21965,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33129;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33129,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21963,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33130;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33130,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21964,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -27134,6 +34354,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33147;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33147,
+  `model_id` = 3475,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'RomOgg',
+  `texture_variation_2` = 'RomOggShoulder',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33155;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33155,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21984,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33156;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33156,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21986,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33157;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33157,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21985,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33159;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33159,
+  `model_id` = 183,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21988,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 102,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33169;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33169,
@@ -27210,6 +34525,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33177;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33177,
+  `model_id` = 3483,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33178;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33178,
@@ -27244,6 +34578,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33180;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33180,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 21990,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 207,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -27856,6 +35209,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33243;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33243,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22040,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 78,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33244;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33244,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22041,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 83,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33245;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33245,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22044,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 116,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33246;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33246,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22042,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 190,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33247;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33247,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22045,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 57,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33248;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33248,
+  `model_id` = 183,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22047,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 101,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33249;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33249,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22046,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 127,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33250;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33250,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22043,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 142,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33257;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33257,
@@ -27871,6 +35376,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33258;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33258,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22055,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33259;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33259,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22051,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 69,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33260;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33260,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22056,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33261;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33261,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22050,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33262;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33262,
+  `model_id` = 2299,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22052,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33263;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33263,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22053,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 439,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33264;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33264,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22054,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -28179,6 +35817,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33283;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33283,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22071,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33284;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33284,
@@ -28293,6 +35950,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33294;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33294,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22078,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33295;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33295,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22079,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33296;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33296,
+  `model_id` = 2299,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22082,
+  `creature_model_scale` = 1.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33297;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33297,
@@ -28308,6 +36022,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33298;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33298,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22086,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 369,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33299;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33299,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22087,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 106,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -28654,6 +36406,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33335;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33335,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22098,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 59,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33336;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33336,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22099,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33337;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33337,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22101,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 122,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33338;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33338,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22100,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 133,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33341;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33341,
@@ -28669,6 +36497,272 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 100,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33342;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33342,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22102,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 128,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33343;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33343,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22104,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 128,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33344;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33344,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22105,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 124,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33345;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33345,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22106,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 124,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33346;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33346,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22107,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33347;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33347,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22108,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33348;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33348,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22109,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33349;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33349,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22110,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33350;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33350,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22111,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33351;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33351,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22112,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33352;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33352,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22113,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33357;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33357,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22116,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 51,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33358;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33358,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22115,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 69,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33359;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33359,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22118,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 121,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -28958,6 +37052,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33382;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33382,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22139,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33384;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33384,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22140,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33386;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33386,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22142,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 120,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33387;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33387,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22141,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 59,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33388;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33388,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22143,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 131,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33389;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33389,
@@ -29110,6 +37299,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33405;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33405,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22152,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 117,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33406;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33406,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22151,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 116,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33407;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33407,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22153,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 134,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33408;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33408,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22154,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 122,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33409;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33409,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22155,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 121,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33410;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33410,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22156,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 134,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33411;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33411,
@@ -29163,6 +37466,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33414;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33414,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22160,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 125,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33415;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33415,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22161,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33416;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33416,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22158,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 116,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -29277,6 +37637,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33434;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33434,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22169,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33435;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33435,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22170,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33436;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33436,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22168,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 56,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33437;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33437,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22167,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -29562,6 +37998,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33465;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33465,
+  `model_id` = 3508,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -31713,6 +40168,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33628;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33628,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22328,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 56,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33629;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33629,
@@ -31861,6 +40335,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33649;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33649,
+  `model_id` = 3524,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundEarthElemental_Red1',
+  `texture_variation_2` = 'BoundEarthElemental_Red2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -32070,6 +40563,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33693;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33693,
+  `model_id` = 3524,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundEarthElemental_Purple1',
+  `texture_variation_2` = 'BoundEarthElemental_Purple2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -32416,6 +40928,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33719;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33719,
+  `model_id` = 3437,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'pufferfish_red',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33720;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33720,
@@ -32425,6 +40956,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 1,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'pufferfish_yellow',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33722;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33722,
+  `model_id` = 3527,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'stingraySkin_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33725;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33725,
+  `model_id` = 3527,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'stingraySkin_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33729;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33729,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22380,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -33252,6 +41840,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33791;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33791,
+  `model_id` = 3452,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33793;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33793,
@@ -34050,6 +42657,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33853;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33853,
+  `model_id` = 3751,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'Spell_Fire_SealOfFire',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 33858;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 33858,
@@ -34065,6 +42691,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 103,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33860;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33860,
+  `model_id` = 3431,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.65,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_helmet_49',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -34097,6 +42742,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 0.7,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'pufferfish_red',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33866;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33866,
+  `model_id` = 3527,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'stingraySkin_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33867;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33867,
+  `model_id` = 3527,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'stingraySkin_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33868;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33868,
+  `model_id` = 3527,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'stingraySkin_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 33869;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 33869,
+  `model_id` = 3527,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'stingraySkin_blue',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -35741,6 +44462,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34026;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34026,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22575,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34030;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34030,
@@ -35756,6 +44496,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34036;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34036,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22589,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34037;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34037,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22587,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34038;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34038,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22586,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34039;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34039,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22584,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34040;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34040,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22583,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34041;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34041,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22581,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34042;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34042,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22580,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34043;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34043,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22582,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -36098,6 +44990,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 72,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34069;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34069,
+  `model_id` = 3531,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ShaleSpiderPurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -36704,6 +45615,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34134;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34134,
+  `model_id` = 3539,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -37983,6 +46913,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34238;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34238,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22753,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34239;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34239,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22754,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34241;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34241,
@@ -38040,6 +47008,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34244;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34244,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22760,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34245;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34245,
@@ -38093,6 +47080,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 76,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34248;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34248,
+  `model_id` = 2499,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TigerSkinRed',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -38268,6 +47274,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34269;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34269,
+  `model_id` = 3557,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundWaterElemental_Blue1',
+  `texture_variation_2` = 'BoundWaterElemental_Blue2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34274;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34274,
+  `model_id` = 3557,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundWaterElemental_Blue1',
+  `texture_variation_2` = 'BoundWaterElemental_Blue2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34276;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34276,
@@ -38281,6 +47325,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34277;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34277,
+  `model_id` = 3558,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -38458,6 +47521,500 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34288;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34288,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22763,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 523,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34289;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34289,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22764,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34290;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34290,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22766,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34291;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34291,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22767,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34292;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34292,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22770,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34293;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34293,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22771,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 205,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34294;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34294,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22772,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34295;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34295,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22773,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34296;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34296,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22774,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34297;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34297,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22775,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34298;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34298,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22779,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34299;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34299,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22780,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34300;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34300,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22781,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34301;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34301,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22776,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34302;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34302,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22777,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34303;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34303,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22790,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34304;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34304,
+  `model_id` = 2354,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22791,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34305;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34305,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22778,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34307;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34307,
+  `model_id` = 176,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GOBLIN',
+  `texture_variation_2` = 'GOBLINSHREDDERSKIN01',
+  `texture_variation_3` = 'GOBLINSHREDDERSKIN02',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34309;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34309,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22793,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34310;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34310,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22794,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34311;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34311,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22795,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34313;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34313,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22796,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34314;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34314,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22797,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34315;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34315,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22798,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34316;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34316,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22799,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34321;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34321,
@@ -38572,6 +48129,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34331;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34331,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22806,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34332;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34332,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22807,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34333;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34333,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22808,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34334;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34334,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22809,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34336;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34336,
@@ -38644,6 +48277,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34342;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34342,
+  `model_id` = 3565,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'LadyNazjar',
+  `texture_variation_2` = 'LadyNazjarShoulders',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -38872,6 +48524,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34371;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34371,
+  `model_id` = 3567,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 442,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -39123,6 +48794,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34394;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34394,
+  `model_id` = 3570,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34396;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34396,
@@ -39313,6 +49003,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34432;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34432,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34433;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34433,
+  `model_id` = 1451,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FelBeastSkinRedBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34434;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34434,
+  `model_id` = 3003,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessOneSkinGreen',
+  `texture_variation_2` = 'FacelessOneSkinGlow',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34435;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34435,
@@ -39408,6 +49155,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34443;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34443,
+  `model_id` = 3575,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WatcherSkinDark',
+  `texture_variation_2` = 'WatcherCloakHairShoulderDark',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34444;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34444,
+  `model_id` = 3575,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WatcherSkinLight',
+  `texture_variation_2` = 'WatcherCloakHairShoulderLight',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34446;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34446,
@@ -39440,6 +49225,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34449;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34449,
+  `model_id` = 3003,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessOneSkinGreen',
+  `texture_variation_2` = 'FacelessOneSkinGlow',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -39883,6 +49687,386 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34523;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34523,
+  `model_id` = 3349,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34524;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34524,
+  `model_id` = 3349,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34525;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34525,
+  `model_id` = 3349,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34526;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34526,
+  `model_id` = 3349,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34527;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34527,
+  `model_id` = 3349,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34528;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34528,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34529;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34529,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34530;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34530,
+  `model_id` = 2739,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAGONSKIN1RED',
+  `texture_variation_2` = 'DRAGONSKIN2RED',
+  `texture_variation_3` = 'DRAGONSKIN3RED',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34531;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34531,
+  `model_id` = 2739,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAGONSKIN1RED',
+  `texture_variation_2` = 'DRAGONSKIN2RED',
+  `texture_variation_3` = 'DRAGONSKIN3RED',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34533;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34533,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22966,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 151,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34534;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34534,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22967,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 151,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34535;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34535,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22953,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34536;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34536,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22954,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34537;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34537,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22957,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34538;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34538,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22959,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34539;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34539,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22963,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34540;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34540,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22960,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34541;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34541,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22987,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34542;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34542,
+  `model_id` = 3576,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundAirElemental_Blue_Frame',
+  `texture_variation_2` = 'BoundAirElemental_Blue_Cloud',
+  `texture_variation_3` = 'BoundAirElemental_Blue_Lightning',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34546;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34546,
+  `model_id` = 3576,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundAirElemental_Yellow_Frame',
+  `texture_variation_2` = 'BoundAirElemental_Yellow_Cloud',
+  `texture_variation_3` = 'BoundAirElemental_Yellow_Lightning',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34548;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34548,
@@ -39900,6 +50084,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34550;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34550,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34551;
@@ -40301,6 +50504,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34573;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34573,
+  `model_id` = 3539,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34576;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34576,
+  `model_id` = 3548,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ChogallTop',
+  `texture_variation_2` = 'ChogallBottom',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34582;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34582,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22994,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34585;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34585,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22995,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34586;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34586,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22996,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34587;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34587,
+  `model_id` = 1011,
+  `sound_id` = 47,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSpawnCasterSkinRed',
+  `texture_variation_2` = 'DragonSpawnCasterBodySkinRed',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34588;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34588,
+  `model_id` = 1891,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonFootSoldierSkinRed',
+  `texture_variation_2` = 'Reflective2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34589;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34589,
+  `model_id` = 1031,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSpawnSkinRed',
+  `texture_variation_2` = 'DragonSpawnBodySkinRed',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34590;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34590,
@@ -40354,6 +50709,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34602;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34602,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22997,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 79,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34605;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34605,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22998,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -40415,6 +50808,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34613;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34613,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 20988,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 434,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34615;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34615,
@@ -40451,6 +50863,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34617;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34617,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34621;
@@ -40517,6 +50948,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `sound_id` = 0,
   `extended_display_info_id` = 23011,
   `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34625;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34625,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34626;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34626,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
   `texture_variation_2` = '',
@@ -40795,6 +51264,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34652;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34652,
+  `model_id` = 3473,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightDrake1Purple',
+  `texture_variation_2` = 'TwilightDrake2Purple',
+  `texture_variation_3` = 'TwilightDrake3Purple',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34657;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34657,
@@ -40924,6 +51412,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34664;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34664,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23069,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34665;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34665,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23070,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34666;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34666,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23071,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34667;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34667,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23072,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -41061,6 +51625,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34676;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34676,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23037,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34677;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34677,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23039,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34678;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34678,
@@ -41076,6 +51678,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34679;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34679,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23038,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34680;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34680,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23040,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -41232,6 +51872,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34700;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34700,
+  `model_id` = 3584,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34701;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34701,
+  `model_id` = 3585,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34702;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34702,
+  `model_id` = 3586,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34705;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34705,
@@ -41247,6 +51944,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34706;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34706,
+  `model_id` = 3220,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Ettin_Yellow_01',
+  `texture_variation_2` = 'Ettin_Yellow_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -41536,6 +52252,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34734;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34734,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 289,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34737;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34737,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23062,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 205,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34738;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34738,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Grey',
+  `texture_variation_2` = 'Tolvir2Grey',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34739;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34739,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23068,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 211,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34741;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34741,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Blue',
+  `texture_variation_2` = 'Tolvir2Blue',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34742;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34742,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Green',
+  `texture_variation_2` = 'Tolvir2Green',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34751;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34751,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23047,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34752;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34752,
+  `model_id` = 3590,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34753;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34753,
@@ -41688,6 +52556,272 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34761;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34761,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23081,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34762;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34762,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23082,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34763;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34763,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23083,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34764;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34764,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23084,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34767;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34767,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23087,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34768;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34768,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23086,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34774;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34774,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23088,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 76,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34775;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34775,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23089,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 77,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34776;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34776,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23090,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 78,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34777;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34777,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23091,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 73,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34778;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34778,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23092,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34779;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34779,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23093,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34780;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34780,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23094,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34781;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34781,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23095,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34782;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34782,
@@ -41726,6 +52860,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34784;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34784,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23100,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 77,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34785;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34785,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23097,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 100,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34786;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34786,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23098,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 100,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34787;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34787,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23099,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 100,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34788;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34788,
@@ -41741,6 +52951,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34789;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34789,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Red',
+  `texture_variation_2` = 'Tolvir2Red',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 274,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34792;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34792,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23109,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34795;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34795,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23110,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34796;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34796,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23111,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34797;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34797,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23112,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34798;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34798,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23113,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -41817,6 +53141,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34803;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34803,
+  `model_id` = 3595,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CenariusBody',
+  `texture_variation_2` = 'CenariusAccessories',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34804;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34804,
+  `model_id` = 3595,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CenariusBody',
+  `texture_variation_2` = 'CenariusAccessories',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34805;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34805,
+  `model_id` = 3595,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 155,
+  `texture_variation_1` = 'CenariusBody',
+  `texture_variation_2` = 'CenariusAccessories',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34806;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34806,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Red',
+  `texture_variation_2` = 'Tolvir2Red',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34809;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34809,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23118,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34810;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34810,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23119,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -41916,6 +53354,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34828;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34828,
+  `model_id` = 2353,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23124,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34829;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34829,
+  `model_id` = 3496,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ChoGallDisciple',
+  `texture_variation_2` = 'ChoGallDisciple_shoulder',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 225,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34830;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34830,
@@ -42011,6 +53487,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34835;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34835,
+  `model_id` = 3539,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34837;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34837,
@@ -42045,6 +53540,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 149,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34840;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34840,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23133,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34844;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34844,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23069,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34845;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34845,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23070,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34846;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34846,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23071,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34847;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34847,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23072,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34848;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34848,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23135,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -42144,6 +53753,234 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34876;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34876,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23163,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 66,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34877;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34877,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23164,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 63,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34880;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34880,
+  `model_id` = 3596,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'Gryphon_ArmorRed',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34887;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34887,
+  `model_id` = 3596,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01BLACK',
+  `texture_variation_2` = 'Gryphon_Skin02Black',
+  `texture_variation_3` = 'GRYPHON_ARMOR',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34888;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34888,
+  `model_id` = 3596,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'GRYPHON_ARMOR',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34890;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34890,
+  `model_id` = 2376,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01BLACK',
+  `texture_variation_2` = 'Gryphon_Skin02Black',
+  `texture_variation_3` = 'Gryphon_Armor',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34891;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34891,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23432,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34892;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34892,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23165,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34893;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34893,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23166,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34894;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34894,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23167,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34895;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34895,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23168,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34896;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34896,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23169,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34903;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34903,
@@ -42176,6 +54013,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34908;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34908,
+  `model_id` = 871,
+  `sound_id` = 132,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UldumScarabSkinPurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34910;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34910,
+  `model_id` = 3597,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundAirElemental_Brown_Frame',
+  `texture_variation_2` = 'BoundAirElemental_Brown_Cloud',
+  `texture_variation_3` = 'BoundAirElemental_Brown_Lightning',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34911;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34911,
+  `model_id` = 871,
+  `sound_id` = 132,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UldumScarabSkinBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34912;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34912,
+  `model_id` = 871,
+  `sound_id` = 132,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UldumScarabSkinRed',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34913;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34913,
+  `model_id` = 871,
+  `sound_id` = 132,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UldumScarabSkinTeal',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34916;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34916,
+  `model_id` = 3220,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Ettin_Yellow_01',
+  `texture_variation_2` = 'Ettin_Yellow_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -42296,6 +54247,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34926;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34926,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23177,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34927;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34927,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23179,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34928;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34928,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23180,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34929;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34929,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23178,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34930;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34930,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23181,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34931;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34931,
@@ -42334,6 +54380,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34933;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34933,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23194,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34934;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34934,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23197,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34935;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34935,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23195,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34936;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34936,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23196,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34937;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34937,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23202,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34938;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34938,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23199,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34939;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34939,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23201,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34940;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34940,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23200,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34941;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34941,
@@ -42349,6 +54547,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 66,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34942;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34942,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Amber1',
+  `texture_variation_2` = 'BoundFireElemental_Amber2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -42581,6 +54798,196 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34959;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34959,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23229,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34960;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34960,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23230,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34961;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34961,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23231,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34962;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34962,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23232,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34963;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34963,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23226,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34964;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34964,
+  `model_id` = 182,
+  `sound_id` = 131,
+  `extended_display_info_id` = 23227,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34965;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34965,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23228,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34966;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34966,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23222,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34967;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34967,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23223,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34968;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34968,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23224,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 34971;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 34971,
@@ -42615,6 +55022,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 65,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34973;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34973,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23225,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34974;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34974,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23233,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -42961,6 +55406,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34995;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34995,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 322,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34996;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34996,
+  `model_id` = 3451,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CrocodileCataclysmBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 34998;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 34998,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Red1',
+  `texture_variation_2` = 'BoundFireElemental_Red2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35002;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35002,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Amber1',
+  `texture_variation_2` = 'BoundFireElemental_Amber2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35004;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35004,
+  `model_id` = 3603,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35007;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35007,
+  `model_id` = 3382,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.85,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmyRoadieSkin_D_01',
+  `texture_variation_2` = 'PygmyRoadieSkin_D_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35008;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35008,
+  `model_id` = 3604,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeahorseMount_purple',
+  `texture_variation_2` = 'Seahorse_saddle_gold',
+  `texture_variation_3` = 'Seahorse_saddle_gold',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35012;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35012,
@@ -42999,6 +55577,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35019;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35019,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23258,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35020;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35020,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23259,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35021;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35021,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23260,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35022;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35022,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23261,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35023;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35023,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23255,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35025;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35025,
@@ -43012,6 +55685,424 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35026;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35026,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23256,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35027;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35027,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23257,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35028;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35028,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23268,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35029;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35029,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23269,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35030;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35030,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23270,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35031;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35031,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23271,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35032;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35032,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23266,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35033;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35033,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23265,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35034;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35034,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23267,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35035;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35035,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23272,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35036;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35036,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23275,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35037;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35037,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23274,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35038;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35038,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23273,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35039;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35039,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23262,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 56,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35040;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35040,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23263,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35041;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35041,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23264,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35043;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35043,
+  `model_id` = 3597,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundAirElemental_Yellow_Frame',
+  `texture_variation_2` = 'BoundAirElemental_Yellow_Cloud',
+  `texture_variation_3` = 'BoundAirElemental_Yellow_Lightning',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35044;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35044,
+  `model_id` = 3592,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundWaterElemental_Blue1',
+  `texture_variation_2` = 'UnboundWaterElemental_Blue2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 588,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35045;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35045,
+  `model_id` = 2858,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DrakeSkinBlack1',
+  `texture_variation_2` = 'DrakeSkinBlack2',
+  `texture_variation_3` = 'DrakeSkinBlack3',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35046;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35046,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23278,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35047;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35047,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23284,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35048;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35048,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23280,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -43075,6 +56166,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35054;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35054,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23279,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 155,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35059;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35059,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23281,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35060;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35060,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23917,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35061;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35061,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23283,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35064;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35064,
+  `model_id` = 3608,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35065;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35065,
@@ -43088,6 +56274,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35066;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35066,
+  `model_id` = 3609,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -43130,6 +56335,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 50,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35083;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35083,
+  `model_id` = 2891,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23299,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 68,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35085;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35085,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 306,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35087;
@@ -43208,6 +56451,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35092;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35092,
+  `model_id` = 2739,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAGONSKIN1RED',
+  `texture_variation_2` = 'DRAGONSKIN2RED',
+  `texture_variation_3` = 'DRAGONSKIN3RED',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 313,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35093;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35093,
+  `model_id` = 3610,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35095;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35095,
@@ -43261,6 +56542,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 211,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35103;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35103,
+  `model_id` = 871,
+  `sound_id` = 132,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UldumScarabSkinBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35105;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35105,
+  `model_id` = 871,
+  `sound_id` = 132,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UldumScarabSkinRed',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35108;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35108,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23303,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -43322,6 +56660,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35115;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35115,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Panther',
+  `texture_variation_2` = 'Tolvir2panther',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35116;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35116,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Jaguar',
+  `texture_variation_2` = 'Tolvir2Jaguar',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 321,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35117;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35117,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Puma',
+  `texture_variation_2` = 'Tolvir2Puma',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35119;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35119,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Jaguar',
+  `texture_variation_2` = 'Tolvir2Jaguar',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 305,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35120;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35120,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.95,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Jaguar',
+  `texture_variation_2` = 'Tolvir2Jaguar',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35121;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35121,
@@ -43339,6 +56772,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 63,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35123;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35123,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Jaguar',
+  `texture_variation_2` = 'Tolvir2Jaguar',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35124;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35124,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23306,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35125;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35125,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23307,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35127;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35127,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Desert',
+  `texture_variation_2` = 'Tolvir2Desert',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 273,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35130;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35130,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Puma',
+  `texture_variation_2` = 'Tolvir2Puma',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 305,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35131;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35131,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Tiger',
+  `texture_variation_2` = 'Tolvir2Tiger',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1041,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35133;
@@ -43436,6 +56983,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35143;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35143,
+  `model_id` = 671,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GnomeSpiderTankSkinBlack',
+  `texture_variation_2` = 'PilotSkin_Yellow_01',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35146;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35146,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23316,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35147;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35147,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23318,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35148;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35148,
@@ -43455,6 +57059,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35149;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35149,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23317,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35150;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35150,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23319,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35152;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35152,
+  `model_id` = 3531,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ShaleSpiderPurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35158;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35158,
+  `model_id` = 853,
+  `sound_id` = 750,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GnomeSpiderTankSkinBlue',
+  `texture_variation_2` = 'PilotSkin_Yellow_01',
+  `texture_variation_3` = 'PilotGoggles_Yellow_01',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35159;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35159,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23282,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35160;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35160,
+  `model_id` = 182,
+  `sound_id` = 131,
+  `extended_display_info_id` = 23324,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35161;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35161,
@@ -43470,6 +57188,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 142,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35172;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35172,
+  `model_id` = 3576,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundAirElemental_Yellow_Frame',
+  `texture_variation_2` = 'BoundAirElemental_Yellow_Cloud',
+  `texture_variation_3` = 'BoundAirElemental_Yellow_Lightning',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 317,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35175;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35175,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23326,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35176;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35176,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23327,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35177;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35177,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23328,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35178;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35178,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23329,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35179;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35179,
+  `model_id` = 3608,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35180;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35180,
+  `model_id` = 3608,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35182;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35182,
+  `model_id` = 182,
+  `sound_id` = 131,
+  `extended_display_info_id` = 23330,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -43702,6 +57572,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35199;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35199,
+  `model_id` = 3616,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35200;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35200,
@@ -43719,6 +57608,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 446,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35201;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35201,
+  `model_id` = 3617,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = 'UnboundEarthElemental_Red2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35207;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35207,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 10,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 306,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35209;
@@ -44006,6 +57933,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35240;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35240,
+  `model_id` = 2663,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'INV_Gizmo_06',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35241;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35241,
@@ -44097,6 +58043,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35251;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35251,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23368,
+  `creature_model_scale` = 1.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35253;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35253,
+  `model_id` = 3625,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 599,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -44291,6 +58275,519 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35269;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35269,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23381,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35270;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35270,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23386,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35271;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35271,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23377,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35272;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35272,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23378,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35273;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35273,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23398,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35274;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35274,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23465,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35275;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35275,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23466,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35276;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35276,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23378,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35277;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35277,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23379,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35278;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35278,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23380,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35279;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35279,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23403,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35280;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35280,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23390,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35281;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35281,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23394,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35282;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35282,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23395,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35283;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35283,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23391,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35284;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35284,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23369,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35285;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35285,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23392,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35286;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35286,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23393,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35288;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35288,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23371,
+  `creature_model_scale` = 1.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35289;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35289,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23372,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35290;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35290,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23373,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35291;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35291,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23374,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35292;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35292,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23375,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35293;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35293,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23376,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35294;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35294,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23396,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35295;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35295,
+  `model_id` = 110,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WaterElementalSkin',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 290,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35297;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35297,
+  `model_id` = 2780,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FireRevenant',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35301;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35301,
@@ -44306,6 +58803,234 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35303;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35303,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23389,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35304;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35304,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23387,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35305;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35305,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23370,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35306;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35306,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23388,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35308;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35308,
+  `model_id` = 4033,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35309;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35309,
+  `model_id` = 4034,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35310;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35310,
+  `model_id` = 4035,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35311;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35311,
+  `model_id` = 4036,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35312;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35312,
+  `model_id` = 3627,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35313;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35313,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Purple1',
+  `texture_variation_2` = 'BoundFireElemental_Purple2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35315;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35315,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Purple1',
+  `texture_variation_2` = 'BoundFireElemental_Purple2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35316;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35316,
+  `model_id` = 3628,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwillightAscendantAir01',
+  `texture_variation_2` = 'TwillightAscendantAir02',
+  `texture_variation_3` = 'TwilightAscendantAir_Cloud_Base',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -44329,6 +59054,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35321;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35321,
+  `model_id` = 3631,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35323;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35323,
@@ -44341,6 +59085,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35324;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35324,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_mace_2h_hammeroftwilight_d_01',
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
@@ -44424,6 +59187,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35332;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35332,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23416,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35338;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35338,
@@ -44439,6 +59221,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 444,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35346;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35346,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23402,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35347;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35347,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23401,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35348;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35348,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23427,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35349;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35349,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23428,
+  `creature_model_scale` = 0.8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35350;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35350,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23426,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -44500,6 +59377,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35362;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35362,
+  `model_id` = 124,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeerSkin',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35363;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35363,
@@ -44515,6 +59411,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35365;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35365,
+  `model_id` = 3633,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_fishingpole_06',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35370;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35370,
+  `model_id` = 3625,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 150,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -44570,6 +59504,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35374;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35374,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23047,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35375;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35375,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23437,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -44652,6 +59624,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35382;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35382,
+  `model_id` = 2555,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35383;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35383,
@@ -44686,6 +59677,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35386;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35386,
+  `model_id` = 3635,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -44747,6 +59757,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35395;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35395,
+  `model_id` = 2914,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'INV_Gizmo_TheBiggerOne',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35399;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35399,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Desert',
+  `texture_variation_2` = 'Tolvir2Desert',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 305,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35400;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35400,
+  `model_id` = 3637,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35401;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35401,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Puma',
+  `texture_variation_2` = 'Tolvir2Puma',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1089,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35414;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35414,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 4654,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35415;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35415,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'spell_mage_flameorb',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35417;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35417,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23453,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35419;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35419,
@@ -44804,6 +59947,177 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35422;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35422,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23455,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35423;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35423,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23454,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35424;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35424,
+  `model_id` = 30,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MineSpiderSkinSteel',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35425;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35425,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23456,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 149,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35429;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35429,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23451,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 78,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35430;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35430,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23448,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35431;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35431,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23463,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35433;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35433,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23462,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35434;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35434,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23464,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35435;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35435,
@@ -44819,6 +60133,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35436;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35436,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23482,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35439;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35439,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23481,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35440;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35440,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23483,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35441;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35441,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23484,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35442;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35442,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23485,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35443;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35443,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23486,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 199,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35444;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35444,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23467,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 66,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -44876,6 +60323,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 113,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35448;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35448,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23494,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -45184,6 +60650,291 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35468;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35468,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23510,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35469;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35469,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23511,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35470;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35470,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23512,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35471;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35471,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23513,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35473;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35473,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23514,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 199,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35474;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35474,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23515,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 199,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35475;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35475,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23517,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35480;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35480,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23523,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 191,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35481;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35481,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23524,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 193,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35482;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35482,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23527,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35483;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35483,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23526,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35484;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35484,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23528,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35485;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35485,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23529,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35486;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35486,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23530,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35487;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35487,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23531,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35490;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35490,
@@ -45336,6 +61087,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35505;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35505,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Amber1',
+  `texture_variation_2` = 'BoundFireElemental_Amber2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35507;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35507,
+  `model_id` = 3645,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_misc_orb_04',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35508;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35508,
@@ -45431,6 +61220,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35513;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35513,
+  `model_id` = 3628,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwillightAscendantAir01',
+  `texture_variation_2` = 'TwillightAscendantAir02',
+  `texture_variation_3` = 'TwilightAscendantAir_Cloud_Base',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35514;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35514,
+  `model_id` = 3619,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Djinn',
+  `texture_variation_2` = 'Djinnglow',
+  `texture_variation_3` = 'Djinn_Vortex_3',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 286,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35516;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35516,
@@ -45465,6 +61292,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 115,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35520;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35520,
+  `model_id` = 2375,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'GRYPHON_ARMOR',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35521;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35521,
+  `model_id` = 2375,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'GRYPHON_ARMOR',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -45545,6 +61410,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35534;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35534,
+  `model_id` = 2376,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'Gryphon_ArmorRed',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35535;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35535,
+  `model_id` = 2376,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'Gryphon_ArmorRed',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35536;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35536,
@@ -45619,6 +61522,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 50,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35541;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35541,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 529,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35542;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35542,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Red',
+  `texture_variation_2` = 'Tolvir2Red',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 529,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35543;
@@ -45712,6 +61653,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35548;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35548,
+  `model_id` = 2376,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'Gryphon_ArmorGreen',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35549;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35549,
+  `model_id` = 2376,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GRYPHON_SKIN01',
+  `texture_variation_2` = 'GRYPHON_SKIN02',
+  `texture_variation_3` = 'Gryphon_ArmorGreen',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -45963,6 +61942,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35568;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35568,
+  `model_id` = 2618,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WorgBlack',
+  `texture_variation_2` = 'WorgBlackAlpha',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35569;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35569,
+  `model_id` = 2618,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WorgBlack',
+  `texture_variation_2` = 'WorgBlackAlpha',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35570;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35570,
@@ -46077,6 +62094,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35580;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35580,
+  `model_id` = 3651,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAKESKINBLACK1',
+  `texture_variation_2` = 'DRAKESKINBLACK2',
+  `texture_variation_3` = 'DRAKESKINBLACK3',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35581;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35581,
@@ -46092,6 +62128,310 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 44,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35584;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35584,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23596,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35585;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35585,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23608,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35586;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35586,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23602,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35587;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35587,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23604,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35588;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35588,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23599,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35589;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35589,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23592,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35591;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35591,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23615,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35592;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35592,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23601,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35594;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35594,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23606,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35595;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35595,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23607,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35596;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35596,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23595,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35597;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35597,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23603,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35599;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35599,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23611,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35600;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35600,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23612,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35601;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35601,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23605,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35602;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35602,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23593,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -46149,6 +62489,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 82,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35608;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35608,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23620,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35609;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35609,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23618,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35610;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35610,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23619,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -46495,6 +62892,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35631;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35631,
+  `model_id` = 1917,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tier2RidingHorseSkinGray',
+  `texture_variation_2` = 'RidingHorseEyeGlowGreen',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35632;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35632,
+  `model_id` = 1917,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tier2RidingHorseSkinGray',
+  `texture_variation_2` = 'RidingHorseEyeGlowGreen',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35633;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35633,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23568,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35634;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35634,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23569,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35635;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35635,
@@ -46506,6 +62979,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_1` = 'SalamanderMaleSkinRed',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35636;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35636,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23638,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 191,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35637;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35637,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23635,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35639;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35639,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23636,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35640;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35640,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23637,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35643;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35643,
+  `model_id` = 3652,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightAscendantWaterBlue01',
+  `texture_variation_2` = 'TwilightAscendantWaterBlue02',
+  `texture_variation_3` = 'TwilightAscendantWaterBlue01',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35645;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35645,
+  `model_id` = 3652,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightAscendantWater01PurpleBioluminescent',
+  `texture_variation_2` = 'TwilightAscendantWater02Purple',
+  `texture_variation_3` = 'TwilightAscendantWater01PurpleBioluminescent',
   `portrait_texture_name` = '',
   `blood_level` = -1,
   `blood_id` = 0,
@@ -46742,6 +63329,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35666;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35666,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23651,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 197,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35667;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35667,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23652,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35668;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35668,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23650,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35669;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35669,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23494,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35670;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35670,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23653,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 418,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35672;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35672,
@@ -46852,6 +63534,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 107,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35681;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35681,
+  `model_id` = 3634,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UnboundFireElemental_Red1',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -47027,6 +63728,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35691;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35691,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Grey',
+  `texture_variation_2` = 'Tolvir2Grey',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1089,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35693;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35693,
@@ -47063,6 +63783,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 197,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35696;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35696,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Grey',
+  `texture_variation_2` = 'Tolvir2Grey',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1089,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35697;
@@ -47346,6 +64085,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 59,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35725;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35725,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23692,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35726;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35726,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23694,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35727;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35727,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23697,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35728;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35728,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23695,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35729;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35729,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23696,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -47711,6 +64545,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35770;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35770,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Tiger',
+  `texture_variation_2` = 'Tolvir2Tiger',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 545,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35771;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35771,
@@ -47724,6 +64577,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35772;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35772,
+  `model_id` = 3651,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAKESKINBLACK1',
+  `texture_variation_2` = 'DRAKESKINBLACK2',
+  `texture_variation_3` = 'DRAKESKINBLACK3',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -47768,6 +64640,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35778;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35778,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23731,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35779;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35779,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23732,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35781;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35781,
+  `model_id` = 3466,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GreaterSlimeOldGod',
+  `texture_variation_2` = 'GreaterSlimeTrailOldGod',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35782;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35782,
@@ -47785,6 +64714,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 146,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35784;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35784,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Puma',
+  `texture_variation_2` = 'Tolvir2Puma',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 817,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35785;
@@ -47844,6 +64792,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35791;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35791,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Blue',
+  `texture_variation_2` = 'Tolvir2Blue',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1297,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35792;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35792,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23740,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35793;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35793,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23734,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35794;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35794,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23736,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35795;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35795,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23737,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35796;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35796,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23738,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 76,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35797;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35797,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Green',
+  `texture_variation_2` = 'Tolvir2Green',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 785,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35798;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35798,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Green',
+  `texture_variation_2` = 'Tolvir2Green',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1090,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35800;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35800,
@@ -47863,6 +64963,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35801;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35801,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Red',
+  `texture_variation_2` = 'Tolvir2Red',
+  `texture_variation_3` = 'Tolvir3Red',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 785,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35802;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35802,
@@ -47872,6 +64991,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_model_scale` = 0.75,
   `creature_model_alpha` = 255,
   `texture_variation_1` = 'SnakeSkinBrown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35803;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35803,
+  `model_id` = 170,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SnakeSkinRed',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
@@ -47901,6 +65039,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35805;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35805,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Green',
+  `texture_variation_2` = 'Tolvir2Green',
+  `texture_variation_3` = 'Tolvir3Green',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 817,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35806;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35806,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 818,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35807;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35807,
@@ -47918,6 +65094,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 172,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35809;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35809,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23742,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 75,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35810;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35810,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 546,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35811;
@@ -48053,6 +65267,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35821;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35821,
+  `model_id` = 3672,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35822;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35822,
@@ -48110,6 +65343,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35826;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35826,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Grey',
+  `texture_variation_2` = 'Tolvir2Grey',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1041,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35827;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35827,
@@ -48127,6 +65379,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35828;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35828,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1041,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35836;
@@ -48357,6 +65628,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35852;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35852,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23744,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 78,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35857;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35857,
@@ -48391,6 +65681,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35862;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35862,
+  `model_id` = 3019,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DRAKESKINRED1',
+  `texture_variation_2` = 'DRAKESKINRED2',
+  `texture_variation_3` = 'DRAKESKINRED3',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -48680,6 +65989,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35899;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35899,
+  `model_id` = 3463,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Camel_gray',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35900;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35900,
+  `model_id` = 3463,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Camel_tan',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35901;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35901,
+  `model_id` = 3463,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Camel_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35907;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35907,
@@ -48889,6 +66255,272 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35918;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35918,
+  `model_id` = 3652,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightAscendantWater01RedBioluminescent',
+  `texture_variation_2` = 'TwilightAscendantWater02Red',
+  `texture_variation_3` = 'TwilightAscendantWater01RedBioluminescent',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35919;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35919,
+  `model_id` = 3592,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundWaterElemental_Blue1',
+  `texture_variation_2` = 'UnboundWaterElemental_Blue2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 588,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35921;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35921,
+  `model_id` = 3652,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightAscendantWater01PurpleBioluminescent',
+  `texture_variation_2` = 'TwilightAscendantWater02Purple',
+  `texture_variation_3` = 'TwilightAscendantWater01PurpleBioluminescent',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35926;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35926,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23809,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35927;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35927,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23810,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35928;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35928,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23811,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35929;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35929,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Panther',
+  `texture_variation_2` = 'Tolvir2panther',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 529,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35932;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35932,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23814,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35934;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35934,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23816,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 191,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35935;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35935,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23817,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35936;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35936,
+  `model_id` = 3466,
+  `sound_id` = 81,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GreaterSlimeBlack',
+  `texture_variation_2` = 'GreaterSlimeTrailBlack',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35937;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35937,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23609,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35938;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35938,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23610,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35939;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35939,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23603,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35940;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35940,
@@ -48908,6 +66540,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35941;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35941,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23605,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35942;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35942,
+  `model_id` = 3634,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2.5,
+  `creature_model_alpha` = 150,
+  `texture_variation_1` = 'UnboundFireElemental_Red1',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35947;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35947,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23819,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35948;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35948,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Jaguar',
+  `texture_variation_2` = 'Tolvir2Jaguar',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 785,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35949;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35949,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23820,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35950;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35950,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23821,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 44,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35951;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35951,
@@ -48923,6 +66669,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35953;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35953,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 15320,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 130,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -48965,6 +66730,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35958;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35958,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23822,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35959;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 35959,
@@ -48999,6 +66783,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35961;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35961,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23823,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -49132,6 +66935,101 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 380,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35975;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35975,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23833,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35976;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35976,
+  `model_id` = 3628,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwillightAscendantAir01',
+  `texture_variation_2` = 'TwillightAscendantAir02',
+  `texture_variation_3` = 'TwilightAscendantAir_Cloud_Base',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35978;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35978,
+  `model_id` = 3652,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwilightAscendantWaterBlue01',
+  `texture_variation_2` = 'TwilightAscendantWaterBlue02',
+  `texture_variation_3` = 'TwilightAscendantWaterBlue01',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35979;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35979,
+  `model_id` = 3699,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwillightAscendantEarth01',
+  `texture_variation_2` = 'TwillightAscendantEarth02',
+  `texture_variation_3` = 'PebbleDrop',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35980;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35980,
+  `model_id` = 3699,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwillightAscendantEarth01',
+  `texture_variation_2` = 'TwillightAscendantEarth02',
+  `texture_variation_3` = 'PebbleDrop',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -49381,6 +67279,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 196,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 35995;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 35995,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Puma',
+  `texture_variation_2` = 'Tolvir2Puma',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 545,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 35996;
@@ -49801,6 +67718,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36027;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36027,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23858,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36028;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36028,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23859,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36029;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36029,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23860,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36030;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36030,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23861,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36033;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36033,
@@ -49877,6 +67870,234 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36040;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36040,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23868,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36041;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36041,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23867,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36042;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36042,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23866,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36043;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36043,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23869,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36045;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36045,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23870,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36046;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36046,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23871,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36047;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36047,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23873,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36048;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36048,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23872,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36049;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36049,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23874,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36050;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36050,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23875,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36051;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36051,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23876,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36052;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36052,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23877,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36061;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36061,
@@ -49893,6 +68114,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 452,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36064;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36064,
+  `model_id` = 3703,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ARMADILLOBROWN',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
@@ -49968,6 +68208,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 381,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36073;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36073,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23885,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -50048,6 +68307,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36079;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36079,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23886,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 49,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36080;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36080,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22169,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36081;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36081,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22107,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36082;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36082,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22104,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36083;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36083,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22170,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36084;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36084,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23887,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36097;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36097,
@@ -50065,6 +68438,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 360,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36099;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36099,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Puma',
+  `texture_variation_2` = 'Tolvir2Puma',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 529,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36100;
@@ -50276,6 +68668,177 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36124;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36124,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23911,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36125;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36125,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23909,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36126;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36126,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23910,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36128;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36128,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23912,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36138;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36138,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23918,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36139;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36139,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23919,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36143;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36143,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23922,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36144;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36144,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23923,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36145;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36145,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23924,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36154;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36154,
@@ -50409,6 +68972,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36171;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36171,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Tiger',
+  `texture_variation_2` = 'Tolvir2Tiger',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 785,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36172;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36172,
@@ -50424,6 +69006,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 82,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36176;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36176,
+  `model_id` = 3494,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CritterGeodeWhite',
+  `texture_variation_2` = 'GeoGlowWhite',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36180;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36180,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 546,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36181;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36181,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23938,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36182;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36182,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23939,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 63,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -50599,6 +69257,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36192;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36192,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 22742,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 3,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36194;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36194,
@@ -50766,6 +69443,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 53,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36203;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36203,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23947,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36204;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36204,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23951,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36205;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36205,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23949,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36206;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36206,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23960,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -51053,6 +69806,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36237;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36237,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Panther',
+  `texture_variation_2` = 'Tolvir2panther',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 305,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36238;
@@ -51454,6 +70226,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36267;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36267,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24002,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36268;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36268,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24003,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36269;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36269,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24004,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36270;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36270,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24005,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36271;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36271,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24006,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36272;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36272,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24007,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36273;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36273,
@@ -51511,6 +70397,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36277;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36277,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24011,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36278;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36278,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24012,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36279;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36279,
@@ -51526,6 +70450,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36282;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36282,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabRed',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentPurple',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36283;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36283,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabGreen',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentPurple',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36284;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36284,
+  `model_id` = 3368,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DeepSeaCrabBlue',
+  `texture_variation_2` = 'DeepSeaCrabBiolucentPurple',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -51606,6 +70587,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36292;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36292,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_black_1',
+  `texture_variation_2` = 'monstrouseel_black_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36293;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36293,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_blue_1',
+  `texture_variation_2` = 'monstrouseel_blue_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36294;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36294,
@@ -51644,6 +70663,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36297;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36297,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_green_1',
+  `texture_variation_2` = 'monstrouseel_green_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36298;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36298,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_red_1',
+  `texture_variation_2` = 'monstrouseel_red_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36299;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36299,
+  `model_id` = 3337,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'monstrouseel_white_1',
+  `texture_variation_2` = 'monstrouseel_white_2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36300;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36300,
@@ -51678,6 +70754,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 80,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36313;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36313,
+  `model_id` = 3439,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.7,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SnailPurple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36314;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36314,
+  `model_id` = 132,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'CrabSkinTrueSilver',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -51777,6 +70891,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36322;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36322,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24024,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 366,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36323;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36323,
+  `model_id` = 3592,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundWaterElemental_Blue1',
+  `texture_variation_2` = 'UnboundWaterElemental_Blue2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 588,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36330;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36330,
@@ -51792,6 +70944,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36332;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36332,
+  `model_id` = 3212,
+  `sound_id` = 3067,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GryphonPet',
+  `texture_variation_2` = 'GryphonPet3',
+  `texture_variation_3` = 'GryphonPet2',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 324,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -51841,6 +71012,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `sound_id` = 0,
   `extended_display_info_id` = 24028,
   `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36336;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36336,
+  `model_id` = 3212,
+  `sound_id` = 3067,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GryphonPet',
+  `texture_variation_2` = 'GryphonPet3',
+  `texture_variation_3` = 'GryphonPet2',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 324,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36337;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36337,
+  `model_id` = 3262,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.75,
   `creature_model_alpha` = 255,
   `texture_variation_1` = '',
   `texture_variation_2` = '',
@@ -52081,6 +71290,215 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36361;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36361,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24047,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36362;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36362,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24048,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36363;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36363,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24049,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36364;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36364,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24050,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36365;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36365,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24051,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36366;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36366,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24052,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36367;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36367,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24053,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36368;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36368,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24054,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 34,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36369;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36369,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23902,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36370;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36370,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24046,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36371;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36371,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24045,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 35,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36375;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36375,
@@ -52172,6 +71590,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 84,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36384;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36384,
+  `model_id` = 2800,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'INV_Cask_03',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36385;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36385,
+  `model_id` = 3370,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaSnake_purple',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36386;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36386,
+  `model_id` = 3370,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SeaSnake_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -52271,6 +71746,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36395;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36395,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.25,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Panther',
+  `texture_variation_2` = 'Tolvir2panther',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1297,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36396;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36396,
@@ -52284,6 +71778,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36400;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36400,
+  `model_id` = 3740,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 9,
+  `creature_model_alpha` = 70,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -52345,6 +71858,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `npc_sound_id` = 82,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36415;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36415,
+  `model_id` = 3744,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36416;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36416,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Panther',
+  `texture_variation_2` = 'Tolvir2panther',
+  `texture_variation_3` = 'Tolvir3Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 529,
   `obj_effect_package_id` = 0;
 
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36417;
@@ -52461,6 +72012,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36426;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36426,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Tiger',
+  `texture_variation_2` = 'Tolvir2Tiger',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 817,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36427;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36427,
@@ -52474,6 +72044,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 2,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36428;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36428,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -52537,6 +72126,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36447;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36447,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24083,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36450;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36450,
@@ -52556,6 +72164,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36451;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36451,
+  `model_id` = 3573,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36453;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36453,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24085,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 98,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36454;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36454,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24086,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 126,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36456;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36456,
@@ -52571,6 +72236,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 66,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36458;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36458,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24043,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 113,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -52685,6 +72369,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 80,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36465;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36465,
+  `model_id` = 3699,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'TwillightAscendantEarth01',
+  `texture_variation_2` = 'TwillightAscendantEarth02',
+  `texture_variation_3` = 'PebbleDrop',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36466;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36466,
+  `model_id` = 3466,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GreaterSlimeOldGod',
+  `texture_variation_2` = 'GreaterSlimeTrailOldGod',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -52936,6 +72658,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36482;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36482,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24101,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 116,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36483;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36483,
@@ -52951,6 +72692,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 375,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36484;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36484,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24042,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36485;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36485,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24109,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 363,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36486;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36486,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24112,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36488;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36488,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24110,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 370,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36489;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36489,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24111,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36492;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36492,
+  `model_id` = 3755,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -53012,6 +72867,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36531;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36531,
+  `model_id` = 3759,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_misc_book_17',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36533;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36533,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24120,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36534;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36534,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24121,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 370,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36536;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36536,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24122,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 360,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36537;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36537,
+  `model_id` = 3595,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 155,
+  `texture_variation_1` = 'CenariusBody',
+  `texture_variation_2` = 'CenariusAccessories',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36539;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36539,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24123,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 368,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36540;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36540,
@@ -53069,6 +73038,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36546;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36546,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24415,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36551;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36551,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24421,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36555;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36555,
@@ -53088,6 +73095,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36556;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36556,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24127,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36559;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36559,
@@ -53103,6 +73129,158 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 61,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36561;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36561,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24516,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36564;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36564,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24130,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36565;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36565,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24131,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36566;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36566,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24132,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36567;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36567,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24133,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 33,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36568;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36568,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24134,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 366,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36569;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36569,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24135,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 363,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36570;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36570,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24136,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 365,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -53487,6 +73665,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36596;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36596,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24153,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36597;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36597,
@@ -53616,6 +73813,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36614;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36614,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24160,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 124,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -53768,6 +73984,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 42,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36627;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36627,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24165,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -54053,6 +74288,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 64,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36660;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36660,
+  `model_id` = 2535,
+  `sound_id` = 2282,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'LadyVashj',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -54665,6 +74919,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36699;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36699,
+  `model_id` = 182,
+  `sound_id` = 0,
+  `extended_display_info_id` = 18956,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 44,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36700;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36700,
+  `model_id` = 3505,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ForgemasterThrongus_01',
+  `texture_variation_2` = 'ForgemasterThrongus_02',
+  `texture_variation_3` = 'ForgemasterThrongus_03',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36701;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36701,
+  `model_id` = 2384,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36707;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36707,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir3Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1090,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36710;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36710,
+  `model_id` = 3285,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36711;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36711,
+  `model_id` = 3608,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36714;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36714,
+  `model_id` = 3495,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonManBodyTH',
+  `texture_variation_2` = 'DragonManArmorTH',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36720;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36720,
@@ -54737,6 +75124,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 152,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36726;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36726,
+  `model_id` = 171,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WolfSkin_Ghost',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36728;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36728,
+  `model_id` = 3773,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HordeScorpion',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -55007,6 +75432,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36763;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36763,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24240,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 130,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36764;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36764,
@@ -55064,6 +75508,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36767;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36767,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24241,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36768;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36768,
@@ -55102,6 +75565,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36783;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36783,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'spell_shadow_rune',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36785;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36785,
@@ -55136,6 +75618,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 48,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36787;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36787,
+  `model_id` = 2375,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Gryphon_Skin01Black',
+  `texture_variation_2` = 'Gryphon_Skin02Black',
+  `texture_variation_3` = 'GRYPHON_ARMOR',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36788;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36788,
+  `model_id` = 2375,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Gryphon_Skin01Black',
+  `texture_variation_2` = 'Gryphon_Skin02Black',
+  `texture_variation_3` = 'GRYPHON_ARMOR',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -55288,6 +75808,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 341,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36805;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36805,
+  `model_id` = 203,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'DragonSkin1Black',
+  `texture_variation_2` = 'DragonSkin2Black',
+  `texture_variation_3` = 'DragonSkin3Black',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -55767,6 +76306,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36832;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36832,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24291,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36833;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36833,
@@ -55782,6 +76340,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36834;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36834,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24292,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36835;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36835,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24293,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36836;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36836,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24294,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -55820,6 +76435,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 112,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36843;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36843,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24299,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36844;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36844,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24301,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 84,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36845;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36845,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24300,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36846;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36846,
+  `model_id` = 58,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24302,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 81,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -55900,6 +76591,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36863;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36863,
+  `model_id` = 3636,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PolarBearCubSkinbrown',
+  `texture_variation_2` = 'PolarBearCubSkinbrown',
+  `texture_variation_3` = 'PolarBearCubSkinbrown',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 36864;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 36864,
@@ -55972,6 +76682,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 38,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36869;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36869,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 14770,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 57,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -56546,6 +77275,728 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36973;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36973,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24410,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 96,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36974;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36974,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24411,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 100,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36975;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36975,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24412,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 97,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36976;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36976,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24413,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 36,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36977;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36977,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24414,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 99,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36978;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36978,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24416,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 100,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36979;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36979,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24417,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 97,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36980;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36980,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24418,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 98,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36981;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36981,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24419,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36982;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36982,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24420,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 99,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36983;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36983,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24422,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 116,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36984;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36984,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24423,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36985;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36985,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24424,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36986;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36986,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24425,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36987;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36987,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24426,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 95,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36988;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36988,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24427,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36989;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36989,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24428,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 100,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36990;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36990,
+  `model_id` = 54,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24429,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 96,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36991;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36991,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24430,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 66,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36992;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36992,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24431,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 371,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36993;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36993,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24432,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 369,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36994;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36994,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24433,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 360,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36995;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36995,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24434,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36996;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36996,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24435,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 124,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36997;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36997,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24436,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36998;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36998,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24437,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 124,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 36999;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 36999,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24438,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 126,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37000;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37000,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24439,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 127,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37001;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37001,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24440,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37002;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37002,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24441,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37003;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37003,
+  `model_id` = 185,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24442,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 77,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37004;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37004,
+  `model_id` = 60,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24443,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 130,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37005;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37005,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24444,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 126,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37006;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37006,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24445,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 135,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37007;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37007,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24446,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 128,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37008;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37008,
+  `model_id` = 2209,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24447,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 192,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37009;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37009,
+  `model_id` = 832,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24448,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 360,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37010;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37010,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24449,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 128,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37012;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37012,
@@ -56717,6 +78168,234 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37024;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37024,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37025;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37025,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_brown',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37026;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37026,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_lightblue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37027;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37027,
+  `model_id` = 3420,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'GiantRemora_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37028;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37028,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24463,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 128,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37029;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37029,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24464,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 126,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37030;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37030,
+  `model_id` = 3321,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 282,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37031;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37031,
+  `model_id` = 3785,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.75,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_cannon03',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37038;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37038,
+  `model_id` = 3789,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_altaroffrost_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37041;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37041,
+  `model_id` = 3788,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_altarofair_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37042;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37042,
+  `model_id` = 3790,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_altarofearth_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37043;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37043,
+  `model_id` = 3791,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'creatureportrait_altarofair_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37046;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37046,
@@ -56793,6 +78472,481 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37050;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37050,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24476,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 362,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37051;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37051,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24477,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 84,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37052;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37052,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24478,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 369,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37053;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37053,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24479,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 144,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37054;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37054,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24480,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 126,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37055;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37055,
+  `model_id` = 831,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24481,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 369,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37057;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37057,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24483,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 198,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37058;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37058,
+  `model_id` = 186,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24484,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 135,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37059;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37059,
+  `model_id` = 57,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24485,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 144,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37060;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37060,
+  `model_id` = 2208,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24486,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 198,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37061;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37061,
+  `model_id` = 2248,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24487,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 210,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37062;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37062,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24488,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37063;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37063,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24489,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 98,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37064;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37064,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24490,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 113,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37065;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37065,
+  `model_id` = 2250,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24491,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 204,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37066;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37066,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24492,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 113,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37067;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37067,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24493,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 113,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37068;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37068,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24494,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37069;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37069,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24495,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 115,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37070;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37070,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24496,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37071;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37071,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24497,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 113,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37072;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37072,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24498,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 114,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37073;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37073,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24499,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 112,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37074;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37074,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24502,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 115,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37075;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37075,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24508,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 111,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37076;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37076,
@@ -56831,6 +78985,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37078;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37078,
+  `model_id` = 49,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24509,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 115,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37081;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37081,
@@ -56865,6 +79038,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 37,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37084;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37084,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24510,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 99,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37085;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37085,
+  `model_id` = 50,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24512,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37086;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37086,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24514,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 38,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -56960,6 +79190,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 50,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37096;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37096,
+  `model_id` = 3792,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'KrakkenSkinBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 4,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37098;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37098,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24523,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37099;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37099,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24525,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37100;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37100,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24531,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 62,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -57439,6 +79745,120 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37131;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37131,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24553,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 128,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37132;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37132,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24554,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37133;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37133,
+  `model_id` = 51,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24555,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 60,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37134;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37134,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24556,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37135;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37135,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 24557,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37137;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37137,
+  `model_id` = 912,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.45,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SkeletonNakedSkin_Black',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37138;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37138,
@@ -57452,6 +79872,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37141;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37141,
+  `model_id` = 3796,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'PygmySand_A_01',
+  `texture_variation_2` = 'PygmySand_A_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -57473,6 +79912,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 318,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37148;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37148,
+  `model_id` = 3798,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_misc_drum_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -57528,6 +79986,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37162;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37162,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'ability_hunter_mastermarksman',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37168;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37168,
+  `model_id` = 3806,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ALLIANCELION',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37169;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37169,
+  `model_id` = 3806,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ALLIANCELION',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -57591,6 +80106,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37210;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37210,
+  `model_id` = 3463,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Camel_white',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37212;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37212,
@@ -57625,6 +80159,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 453,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37282;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37282,
+  `model_id` = 3631,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -57667,6 +80220,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37307;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37307,
+  `model_id` = 69,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'RockElementalSkinBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37308;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37308,
+  `model_id` = 3427,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Seahorse_blue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37310;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37310,
@@ -57701,6 +80292,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 45,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37312;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37312,
+  `model_id` = 3815,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'NagaFemale_Blue',
+  `texture_variation_2` = 'NagaFemale_Blue',
+  `texture_variation_3` = 'NagaFemale_Blue',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -57777,6 +80387,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 58,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37335;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37335,
+  `model_id` = 3428,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FacelessOneCaster2Red',
+  `texture_variation_2` = 'FacelessOneCaster1Red',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37338;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37338,
+  `model_id` = 3369,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 20,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WhaleShark_green',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -57952,6 +80600,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37352;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37352,
+  `model_id` = 3806,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37353;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37353,
+  `model_id` = 3817,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'ARMADILLOSTONE',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37354;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37354,
@@ -57984,6 +80670,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37359;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37359,
+  `model_id` = 3773,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HordeScorpionBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37360;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37360,
+  `model_id` = 3773,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HordeScorpionRed',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37361;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37361,
+  `model_id` = 3773,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HordeScorpionBlue',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37362;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37362,
+  `model_id` = 3773,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HordeScorpionGreen',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -58161,6 +80923,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37396;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37396,
+  `model_id` = 3822,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37400;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37400,
@@ -58231,6 +81012,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37414;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37414,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_misc_net_01',
+  `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -59453,6 +82253,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37539;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37539,
+  `model_id` = 3773,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HordeScorpionBlack',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37540;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37540,
@@ -59485,6 +82304,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37557;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37557,
+  `model_id` = 3979,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 4,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -59582,6 +82420,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 71,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37565;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37565,
+  `model_id` = 1731,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'spell_holy_circleofrenewal',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -60726,6 +83583,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37743;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37743,
+  `model_id` = 92,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SilithidWaspBossSkin5',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 37747;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 37747,
@@ -61043,6 +83919,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_3` = '',
   `portrait_texture_name` = '',
   `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 37866;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 37866,
+  `model_id` = 3861,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 3,
+  `creature_model_alpha` = 160,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 0,
   `praticle_color_id` = 0,
@@ -61581,6 +84476,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38012;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38012,
+  `model_id` = 3875,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FireHawk_NoArmorRed',
+  `texture_variation_2` = 'FireHawk_BodyFlameRed',
+  `texture_variation_3` = 'FireHawk_WingFlameRed',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38017;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38017,
+  `model_id` = 3895,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 8,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Malorne',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38043;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38043,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25131,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 315,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38047;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38047,
@@ -61748,6 +84700,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 47,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38089;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38089,
+  `model_id` = 3885,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = 'inv_misc_head_tauren_01',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38116;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38116,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25193,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 54,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38141;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38141,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25207,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 55,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -62132,6 +85141,63 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38255;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38255,
+  `model_id` = 3871,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38256;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38256,
+  `model_id` = 3903,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FireSpiderBoss_red',
+  `texture_variation_2` = 'FireSpiderBoss_armor_blue',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 330,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38258;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38258,
+  `model_id` = 3893,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'HellHoundRed',
+  `texture_variation_2` = 'HellHoundFireRed',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38266;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38266,
@@ -62398,6 +85464,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38364;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38364,
+  `model_id` = 3895,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 8,
+  `creature_model_alpha` = 100,
+  `texture_variation_1` = 'Malorne',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38376;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38376,
@@ -62569,6 +85654,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38427;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38427,
+  `model_id` = 3648,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 22.5,
+  `creature_model_alpha` = 140,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 219,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38440;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38440,
+  `model_id` = 110,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 5,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'WaterElementalSkin',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 290,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38462;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38462,
+  `model_id` = 3898,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FireSpider_orange',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38481;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38481,
+  `model_id` = 3634,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'UnboundFireElemental_Purple1',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 615,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38487;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38487,
@@ -62585,6 +85746,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_id` = 0,
   `npc_sound_id` = 79,
   `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38489;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38489,
+  `model_id` = 2699,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Kalecgos',
+  `texture_variation_2` = 'KalecgosHair',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 527,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38494;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38494,
+  `model_id` = 3598,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'BoundFireElemental_Amber1',
+  `texture_variation_2` = 'BoundFireElemental_Amber2',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 615,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
@@ -62664,6 +85863,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38593;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38593,
+  `model_id` = 3886,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 15,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38596;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38596,
@@ -62721,6 +85939,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38629;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38629,
+  `model_id` = 3922,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'LORDANTHRICYST_01',
+  `texture_variation_2` = 'LORDANTHRICYST_02',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38631;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38631,
@@ -62732,6 +85969,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `texture_variation_1` = 'DragonHawkSkin04',
   `texture_variation_2` = '',
   `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38634;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38634,
+  `model_id` = 4005,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 225,
+  `texture_variation_1` = 'OwlSpirit_Green',
+  `texture_variation_2` = 'OwlSpirit_smoke',
+  `texture_variation_3` = 'PlasmaPartiBaseGlow3',
   `portrait_texture_name` = '',
   `blood_level` = -1,
   `blood_id` = 0,
@@ -62755,6 +86011,82 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 83,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38656;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38656,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25359,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38658;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38658,
+  `model_id` = 59,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23825,
+  `creature_model_scale` = 1.3,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 67,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38673;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38673,
+  `model_id` = 4011,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MoltenGiantRed',
+  `texture_variation_2` = 'MoltenGiantRed_glow',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38674;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38674,
+  `model_id` = 4014,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.65,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'MoltenGiantGreen',
+  `texture_variation_2` = 'MoltenGiantGreen_glow',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 3,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -62873,6 +86205,44 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38689;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38689,
+  `model_id` = 3648,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.9,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 219,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38692;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38692,
+  `model_id` = 52,
+  `sound_id` = 0,
+  `extended_display_info_id` = 23780,
+  `creature_model_scale` = 1.1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 447,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 38697;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 38697,
@@ -62945,6 +86315,215 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 1,
   `blood_id` = 0,
   `npc_sound_id` = 46,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38748;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38748,
+  `model_id` = 3087,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SpectralTigerGreen',
+  `texture_variation_2` = 'SpectralTigerGreen',
+  `texture_variation_3` = 'SpectralTigerGreen',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38749;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38749,
+  `model_id` = 3087,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'SpectralTigerBlue',
+  `texture_variation_2` = 'SpectralTigerBlue',
+  `texture_variation_3` = 'SpectralTigerBlue',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38754;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38754,
+  `model_id` = 4027,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 600,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38761;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38761,
+  `model_id` = 4029,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 0.6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'FireHawk_NoArmorRed',
+  `texture_variation_2` = 'FireHawk_BodyFlameRed',
+  `texture_variation_3` = 'FireHawk_WingFlameRed',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38762;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38762,
+  `model_id` = 4030,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38767;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38767,
+  `model_id` = 4032,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = -1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38769;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38769,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25417,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38770;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38770,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25418,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38771;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38771,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25419,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38772;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38772,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25420,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38781;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38781,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25421,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 52,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -63177,6 +86756,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
 
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 38846;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 38846,
+  `model_id` = 2699,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.6,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = 'Kalecgos',
+  `texture_variation_2` = 'KalecgosHair',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 527,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
 DELETE FROM `creaturedisplayinfo` WHERE `id` = 39021;
 INSERT INTO `creaturedisplayinfo` SET
   `id` = 39021,
@@ -63325,6 +86923,139 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 211,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39071;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39071,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = 'Tolvir1Grey',
+  `texture_variation_2` = 'Tolvir2Grey',
+  `texture_variation_3` = 'Tolvir3Grey',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 1089,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39072;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39072,
+  `model_id` = 3549,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = 'Tolvir1Obsidian',
+  `texture_variation_2` = 'Tolvir2Obsidian',
+  `texture_variation_3` = 'Tolvir2Obsidian',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 817,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39076;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39076,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25558,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39077;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39077,
+  `model_id` = 53,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25559,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39082;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39082,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25563,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39085;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39085,
+  `model_id` = 56,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25564,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39086;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39086,
+  `model_id` = 55,
+  `sound_id` = 0,
+  `extended_display_info_id` = 25562,
+  `creature_model_scale` = 1.2,
+  `creature_model_alpha` = 180,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 1,
+  `blood_id` = 0,
+  `npc_sound_id` = 0,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;
@@ -63762,6 +87493,25 @@ INSERT INTO `creaturedisplayinfo` SET
   `blood_level` = 0,
   `blood_id` = 0,
   `npc_sound_id` = 228,
+  `praticle_color_id` = 0,
+  `creature_geoset_data` = 0,
+  `obj_effect_package_id` = 0;
+
+DELETE FROM `creaturedisplayinfo` WHERE `id` = 39620;
+INSERT INTO `creaturedisplayinfo` SET
+  `id` = 39620,
+  `model_id` = 4214,
+  `sound_id` = 0,
+  `extended_display_info_id` = 0,
+  `creature_model_scale` = 1.4,
+  `creature_model_alpha` = 255,
+  `texture_variation_1` = '',
+  `texture_variation_2` = '',
+  `texture_variation_3` = '',
+  `portrait_texture_name` = '',
+  `blood_level` = 0,
+  `blood_id` = 0,
+  `npc_sound_id` = 173,
   `praticle_color_id` = 0,
   `creature_geoset_data` = 0,
   `obj_effect_package_id` = 0;

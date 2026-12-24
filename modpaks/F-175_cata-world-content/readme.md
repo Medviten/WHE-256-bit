@@ -5,21 +5,30 @@
 - F-153's "Cataclysm World" aura (spell 153001) now brings Cataclysm's NPCs, objects and quests along with its
   terrain: the old world's zones of the Eastern Kingdoms and Kalimdor as Cataclysm 4.3.4 had them (Project
   Neltharion's world database), in phase 0x40000000. Players without the aura keep WotLK's world, unchanged
-- 65 zones: every zone of maps 0 and 1 Cataclysm has spawns in, from Elwynn Forest, Durotar and the capitals to the
+- 72 zones: every zone of maps 0 and 1 Cataclysm has spawns in, from Elwynn Forest, Durotar and the capitals to the
   Barrens (and the Southern Barrens), flooded Thousand Needles, Azshara, Darkshore, Desolace, Stranglethorn (and the
-  Cape), the Ruins of Gilneas and Silithus. Left out: Cataclysm's new zones (Mount Hyjal, Uldum, Vashj'ir, the
-  Twilight Highlands), Gilneas (F-130, on map 654) and GM Island
+  Cape), the Ruins of Gilneas and Silithus, and Cataclysm's new zones Open Azeroth has the terrain of: Mount Hyjal,
+  Uldum, the Twilight Highlands and Vashj'ir (Kelp'thar Forest, the Shimmering Expanse, the Abyssal Depths). Left
+  out: Gilneas (F-130, on map 654) and GM Island
+- Vashj'ir is for everyone, not only the phase: its story (the naga, Ozumat, Neptulon) never needs Deathwing. Its
+  NPCs, objects, quests and quest phases, the two "Call of Duty" quests that lead there (Recruiter Burns in Stormwind,
+  Commander Thorak in Orgrimmar) and those two NPCs are seen without the aura. Mount Hyjal (Deathwing's Twilight's
+  Hammer and Ragnaros), Uldum (the Neferset serve Deathwing) and the Twilight Highlands (the Worldbreaker) stay in
+  the phase (`OPEN_ZONES` in the generator)
+- Graveyards of the new zones: Cataclysm's 33 (Neltharion's zone links, 4.0.6a's places) on ids 1750000 + Cataclysm's
+  id, for everyone, with their spirit healers' spawns; the 11 with no healer in Neltharion's data (Vashj'ir's 10 among
+  them) get one each (Mount Hyjal's two Turtle graveyards from F-161 keep their phase-only healers)
 - Spawns: a Cataclysm NPC or object with a stock (or WHE) spawn of the same entry within 10 yards is that spawn, and
-  stays for everyone. Cataclysm's other spawns (about 71,000 creatures and 38,000 objects) are added in the phase;
+  stays for everyone. Cataclysm's other spawns (about 93,000 creatures and 44,000 objects) are added in the phase;
   the stock spawns of those zones Cataclysm has nothing at (about 33,000 creatures and 19,000 objects) are hidden from
   players with the aura (object visibility conditions: a hidden creature can't see, aggro or attack them either).
   WHE's own spawns are never hidden
 - Quests: a quest stock has under the same id and title stays stock's, for everyone (about 3300). Cataclysm's new
-  quests (about 3600) and the ones it rewrote under a stock id (about 300, as copies on new ids) are offered only in
+  quests (about 4500, 261 of them Vashj'ir's, for everyone) and the ones it rewrote under a stock id (about 300, as copies on new ids) are offered only in
   the phase; the stock quests of those zones Cataclysm dropped or rewrote (300) are not offered there
 - Creatures and objects stock has under the same id and name keep stock's template and get Cataclysm's quests;
   Cataclysm's own come with their SmartAI, texts, gossip, loot, vendors, trainers, vehicles and spell clicks.
-  Cataclysm's spells (2550), items (4315) and their displays and NPC voices stock lacks come from the 4.0.6a client
+  Cataclysm's spells (3211), items (5776) and their displays and NPC voices stock lacks come from the 4.0.6a client
   data, creature and object displays from 4.3.4's
 - Cataclysm's in-zone quest phases (phase_definitions in 23 zones) apply only with the aura
 
@@ -70,5 +79,8 @@ existing.
   the phase shows as water or air
 - GMs see every phase in the 23 zones with phase definitions (PhaseMgr gives them all), the stock and Cataclysm
   versions at once
+- "Call of Duty" is a scripted boat ride in Cataclysm (the kraken pulls the ship down); without the script, get to
+  Erunak Stonespeaker in Kelp'thar Forest yourself (Open Azeroth's Vashj'ir is reachable by flying and swimming)
+- Open Azeroth edited some of the new zones' terrain; spawns there are Cataclysm's positions, not checked against it
 - Cities whose buildings Cataclysm changed but F-153's tiles don't (they only swap where the terrain differs) may
   show Cataclysm's NPCs at WotLK's buildings

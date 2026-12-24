@@ -1,6 +1,26 @@
 -- soundentries rows ported from Cataclysm 4.0.6a (build 13623) by tools/races/cata406_dbc_port.py,
 -- for F-130 (see its readme). Regenerate them with it rather than editing them here.
 
+-- 15226 Ashenvale 4.x (Ashenvale Wrecker: Flaming Ball) (Sound\Spells: BoulderImpact1.wav, BoulderImpact2.wav, BoulderImpact3.wav)
+DELETE FROM `soundentries` WHERE `id` = 15226;
+INSERT INTO `soundentries` SET
+  `id` = 15226,
+  `sound_type` = 1,
+  `name` = 'Ashenvale 4.x (Ashenvale Wrecker: Flaming Ball)',
+  `file_1` = 'BoulderImpact1.wav',
+  `frequency_1` = 1,
+  `file_2` = 'BoulderImpact2.wav',
+  `frequency_2` = 0,
+  `file_3` = 'BoulderImpact3.wav',
+  `frequency_3` = 0,
+  `base_dir` = 'Sound\\Spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 15,
+  `distance_cutoff` = 60,
+  `eax_def` = 2,
+  `advanced_id` = 0;
+
 -- 15829 Archimonde_Fire (w/fade) (sound\doodad: FlameCircleLoop.wav)
 DELETE FROM `soundentries` WHERE `id` = 15829;
 INSERT INTO `soundentries` SET
@@ -85,6 +105,22 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 15974 Mortar Tube Launch (sound\doodad: g_mortar.wav)
+DELETE FROM `soundentries` WHERE `id` = 15974;
+INSERT INTO `soundentries` SET
+  `id` = 15974,
+  `sound_type` = 1,
+  `name` = 'Mortar Tube Launch',
+  `file_1` = 'g_mortar.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 15975 Mortar_Tube_Launch_02 (sound\doodad: pvp_lordaeron_door_close.wav)
 DELETE FROM `soundentries` WHERE `id` = 15975;
 INSERT INTO `soundentries` SET
@@ -98,6 +134,22 @@ INSERT INTO `soundentries` SET
   `flags` = 0,
   `min_distance` = 8,
   `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 15978 Quest - Kezan - "Life Of The Party" - Music (sound\events: ud_discoballmusic.wav)
+DELETE FROM `soundentries` WHERE `id` = 15978;
+INSERT INTO `soundentries` SET
+  `id` = 15978,
+  `sound_type` = 1,
+  `name` = 'Quest - Kezan - "Life Of The Party" - Music',
+  `file_1` = 'ud_discoballmusic.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\events',
+  `volume` = 0.8,
+  `flags` = 32,
+  `min_distance` = 75,
+  `distance_cutoff` = 150,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -182,6 +234,38 @@ INSERT INTO `soundentries` SET
   `flags` = 0,
   `min_distance` = 8,
   `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 17464 Gnome Female Wound Critical A (sound\character\playerexertions\gnomefemalefinal: gnomefemalemainwoundcrita.wav)
+DELETE FROM `soundentries` WHERE `id` = 17464;
+INSERT INTO `soundentries` SET
+  `id` = 17464,
+  `sound_type` = 1,
+  `name` = 'Gnome Female Wound Critical A',
+  `file_1` = 'gnomefemalemainwoundcrita.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\character\\playerexertions\\gnomefemalefinal',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 17465 Tree Climbing (loud) (sound\creature\ancienttreeofwar: ancienttreeofwarattackd.wav)
+DELETE FROM `soundentries` WHERE `id` = 17465;
+INSERT INTO `soundentries` SET
+  `id` = 17465,
+  `sound_type` = 1,
+  `name` = 'Tree Climbing (loud)',
+  `file_1` = 'ancienttreeofwarattackd.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\creature\\ancienttreeofwar',
+  `volume` = 0.86,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 100,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -479,6 +563,56 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 18235 Green Slime Bubbling Loop (sound\ambience\water: greenslimeloop1.wav)
+DELETE FROM `soundentries` WHERE `id` = 18235;
+INSERT INTO `soundentries` SET
+  `id` = 18235,
+  `sound_type` = 1,
+  `name` = 'Green Slime Bubbling Loop',
+  `file_1` = 'greenslimeloop1.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\ambience\\water',
+  `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 18322 SPELL_Bubbleblast_Cast (sound\spells: fx_bubbleblast_cast_01.wav, fx_bubbleblast_cast_02.wav, fx_bubbleblast_cast_03.wav, fx_bubbleblast_cast_04.wav, fx_bubbleblast_cast_05.wav, fx_bubbleblast_cast_06.wav, fx_bubbleblast_cast_07.wav, fx_bubbleblast_cast_08.wav, fx_bubbleblast_cast_09.wav, fx_bubbleblast_cast_10.wav)
+DELETE FROM `soundentries` WHERE `id` = 18322;
+INSERT INTO `soundentries` SET
+  `id` = 18322,
+  `sound_type` = 1,
+  `name` = 'SPELL_Bubbleblast_Cast',
+  `file_1` = 'fx_bubbleblast_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_bubbleblast_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_bubbleblast_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_bubbleblast_cast_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_bubbleblast_cast_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'fx_bubbleblast_cast_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'fx_bubbleblast_cast_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'fx_bubbleblast_cast_08.wav',
+  `frequency_8` = 1,
+  `file_9` = 'fx_bubbleblast_cast_09.wav',
+  `frequency_9` = 1,
+  `file_10` = 'fx_bubbleblast_cast_10.wav',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 18323 SPELL_ArcaneInfusion_Cast (sound\spells: fx_arcane_infusion_cast_01.wav, fx_arcane_infusion_cast_02.wav, fx_arcane_infusion_cast_03.wav, fx_arcane_infusion_cast_04.wav, fx_arcane_infusion_cast_05.wav)
 DELETE FROM `soundentries` WHERE `id` = 18323;
 INSERT INTO `soundentries` SET
@@ -643,6 +777,78 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 18372 SPELL_FireStrike3Missile_AreaImpact (sound\spells: fx_firestrike3missile_areaimpact_01.wav, fx_firestrike3missile_areaimpact_02.wav, fx_firestrike3missile_areaimpact_03.wav, fx_firestrike3missile_areaimpact_04.wav, fx_firestrike3missile_areaimpact_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 18372;
+INSERT INTO `soundentries` SET
+  `id` = 18372,
+  `sound_type` = 1,
+  `name` = 'SPELL_FireStrike3Missile_AreaImpact',
+  `file_1` = 'fx_firestrike3missile_areaimpact_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_firestrike3missile_areaimpact_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_firestrike3missile_areaimpact_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_firestrike3missile_areaimpact_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_firestrike3missile_areaimpact_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.4,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 18373 SPELL_FireStrike3Missile_Missile_Loop (sound\spells: fx_firestrike3missile_missile_lp_01.wav, fx_firestrike3missile_missile_lp_02.wav, fx_firestrike3missile_missile_lp_03.wav, fx_firestrike3missile_missile_lp_04.wav, fx_firestrike3missile_missile_lp_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 18373;
+INSERT INTO `soundentries` SET
+  `id` = 18373,
+  `sound_type` = 1,
+  `name` = 'SPELL_FireStrike3Missile_Missile_Loop',
+  `file_1` = 'fx_firestrike3missile_missile_lp_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_firestrike3missile_missile_lp_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_firestrike3missile_missile_lp_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_firestrike3missile_missile_lp_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_firestrike3missile_missile_lp_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.4,
+  `flags` = 512,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 18376 SPELL_ArcaneInfusion_Cast (Large Radius) (sound\spells: fx_arcane_infusion_cast_01.wav, fx_arcane_infusion_cast_02.wav, fx_arcane_infusion_cast_03.wav, fx_arcane_infusion_cast_04.wav, fx_arcane_infusion_cast_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 18376;
+INSERT INTO `soundentries` SET
+  `id` = 18376,
+  `sound_type` = 1,
+  `name` = 'SPELL_ArcaneInfusion_Cast (Large Radius)',
+  `file_1` = 'fx_arcane_infusion_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_arcane_infusion_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_arcane_infusion_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_arcane_infusion_cast_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_arcane_infusion_cast_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 30,
+  `distance_cutoff` = 80,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 18411 SPELL_FrostBurst_Impact (sound\spells: iceblastimpact.wav)
 DELETE FROM `soundentries` WHERE `id` = 18411;
 INSERT INTO `soundentries` SET
@@ -656,6 +862,28 @@ INSERT INTO `soundentries` SET
   `flags` = 0,
   `min_distance` = 8,
   `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 18418 SPELL_SummonSunOrb_Channel (sound\spells: fx_summonsunorb_channel01.wav, fx_summonsunorb_channel02.wav, fx_summonsunorb_channel03.wav, fx_summonsunorb_channel04.wav)
+DELETE FROM `soundentries` WHERE `id` = 18418;
+INSERT INTO `soundentries` SET
+  `id` = 18418,
+  `sound_type` = 1,
+  `name` = 'SPELL_SummonSunOrb_Channel',
+  `file_1` = 'fx_summonsunorb_channel01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_summonsunorb_channel02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_summonsunorb_channel03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_summonsunorb_channel04.wav',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 20,
+  `distance_cutoff` = 70,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -783,6 +1011,30 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 19291 ShadowPetPrecast (Boss Radius) (sound\spells: fx_summonpet_impact_base_lp_01.wav, fx_summonpet_impact_base_lp_02.wav, fx_summonpet_impact_base_lp_03.wav, fx_summonpet_impact_base_lp_04.wav, fx_summonpet_impact_base_lp_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 19291;
+INSERT INTO `soundentries` SET
+  `id` = 19291,
+  `sound_type` = 1,
+  `name` = 'ShadowPetPrecast (Boss Radius)',
+  `file_1` = 'fx_summonpet_impact_base_lp_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_summonpet_impact_base_lp_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_summonpet_impact_base_lp_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_summonpet_impact_base_lp_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_summonpet_impact_base_lp_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 30,
+  `distance_cutoff` = 60,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 19365 SPELL_Evolution_PreCast (sound\spells: Ingvar_PreResPurpleBeamLoop.wav)
 DELETE FROM `soundentries` WHERE `id` = 19365;
 INSERT INTO `soundentries` SET
@@ -796,6 +1048,26 @@ INSERT INTO `soundentries` SET
   `flags` = 512,
   `min_distance` = 8,
   `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 19487 SPELL_BlessingOfTheSun_Effect (sound\spells: Ulduar_Freya_Sunbeam_1.wav, Ulduar_Freya_Sunbeam_2.wav, Ulduar_Freya_Sunbeam_3.wav)
+DELETE FROM `soundentries` WHERE `id` = 19487;
+INSERT INTO `soundentries` SET
+  `id` = 19487,
+  `sound_type` = 1,
+  `name` = 'SPELL_BlessingOfTheSun_Effect',
+  `file_1` = 'Ulduar_Freya_Sunbeam_1.wav',
+  `frequency_1` = 1,
+  `file_2` = 'Ulduar_Freya_Sunbeam_2.wav',
+  `frequency_2` = 1,
+  `file_3` = 'Ulduar_Freya_Sunbeam_3.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 20,
+  `distance_cutoff` = 70,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -1001,6 +1273,40 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 19904 SPELL_SandBurst_Impact (sound\doodad: go_explodingstoneimpact01_01.wav, go_explodingstoneimpact01_02.wav, go_explodingstoneimpact01_03.wav, go_explodingstoneimpact01_04.wav, go_explodingstoneimpact01_05.wav, go_explodingstoneimpact01_06.wav, go_explodingstoneimpact01_07.wav, go_explodingstoneimpact01_08.wav, go_explodingstoneimpact01_09.wav, go_explodingstoneimpact01_10.wav)
+DELETE FROM `soundentries` WHERE `id` = 19904;
+INSERT INTO `soundentries` SET
+  `id` = 19904,
+  `sound_type` = 1,
+  `name` = 'SPELL_SandBurst_Impact',
+  `file_1` = 'go_explodingstoneimpact01_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'go_explodingstoneimpact01_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'go_explodingstoneimpact01_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'go_explodingstoneimpact01_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'go_explodingstoneimpact01_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'go_explodingstoneimpact01_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'go_explodingstoneimpact01_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'go_explodingstoneimpact01_08.wav',
+  `frequency_8` = 1,
+  `file_9` = 'go_explodingstoneimpact01_09.wav',
+  `frequency_9` = 1,
+  `file_10` = 'go_explodingstoneimpact01_10.wav',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 19909 SPELL_BuryBlade_ State_Loop (sound\spells: festergut_inhale_gas_loop_01.wav, festergut_inhale_gas_loop_02.wav)
 DELETE FROM `soundentries` WHERE `id` = 19909;
 INSERT INTO `soundentries` SET
@@ -1052,6 +1358,38 @@ INSERT INTO `soundentries` SET
   `flags` = 0,
   `min_distance` = 15,
   `distance_cutoff` = 60,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20050 SPELL_ConsumingFlames_State_Loop (sound\doodad: StratholmeFireSmokeEmberS.wav)
+DELETE FROM `soundentries` WHERE `id` = 20050;
+INSERT INTO `soundentries` SET
+  `id` = 20050,
+  `sound_type` = 1,
+  `name` = 'SPELL_ConsumingFlames_State_Loop',
+  `file_1` = 'StratholmeFireSmokeEmberS.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.4,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20054 SPELL_VermillionStrafe_State_Loop (sound\doodad: hellfire_braizer.wav)
+DELETE FROM `soundentries` WHERE `id` = 20054;
+INSERT INTO `soundentries` SET
+  `id` = 20054,
+  `sound_type` = 1,
+  `name` = 'SPELL_VermillionStrafe_State_Loop',
+  `file_1` = 'hellfire_braizer.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.4,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -1153,6 +1491,40 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20151 SPELL_VermillionFlameBreathAura_Cast (sound\creature\dragonnefarianzombified: dragonnefarianzombified_attackcrit_01.wav, dragonnefarianzombified_attackcrit_02.wav, dragonnefarianzombified_attackcrit_03.wav, dragonnefarianzombified_attackcrit_04.wav, dragonnefarianzombified_attackcrit_05.wav, dragonnefarianzombified_attackcrit_06.wav, dragonnefarianzombified_attackcrit_07.wav, dragonnefarianzombified_attackcrit_08.wav, dragonnefarianzombified_attackcrit_09.wav, dragonnefarianzombified_attackcrit_10.wav)
+DELETE FROM `soundentries` WHERE `id` = 20151;
+INSERT INTO `soundentries` SET
+  `id` = 20151,
+  `sound_type` = 1,
+  `name` = 'SPELL_VermillionFlameBreathAura_Cast',
+  `file_1` = 'dragonnefarianzombified_attackcrit_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'dragonnefarianzombified_attackcrit_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'dragonnefarianzombified_attackcrit_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'dragonnefarianzombified_attackcrit_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'dragonnefarianzombified_attackcrit_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'dragonnefarianzombified_attackcrit_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'dragonnefarianzombified_attackcrit_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'dragonnefarianzombified_attackcrit_08.wav',
+  `frequency_8` = 1,
+  `file_9` = 'dragonnefarianzombified_attackcrit_09.wav',
+  `frequency_9` = 1,
+  `file_10` = 'dragonnefarianzombified_attackcrit_10.wav',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\creature\\dragonnefarianzombified',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 20,
+  `distance_cutoff` = 60,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20152 SPELL_FlameBreath_State_Loop (sound\doodad: SunwellRaid_Gate04Loop.wav)
 DELETE FROM `soundentries` WHERE `id` = 20152;
 INSERT INTO `soundentries` SET
@@ -1166,6 +1538,22 @@ INSERT INTO `soundentries` SET
   `flags` = 512,
   `min_distance` = 13,
   `distance_cutoff` = 60,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20153 SPELL_VermillionStrafe_Impact (sound\spells: MeltOreTarget.wav)
+DELETE FROM `soundentries` WHERE `id` = 20153;
+INSERT INTO `soundentries` SET
+  `id` = 20153,
+  `sound_type` = 1,
+  `name` = 'SPELL_VermillionStrafe_Impact',
+  `file_1` = 'MeltOreTarget.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -1330,6 +1718,30 @@ INSERT INTO `soundentries` SET
   `flags` = 0,
   `min_distance` = 10,
   `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20274 FX_Breath_InhaleBubbles (sound\spells: spell_pufferbreath_impact_01.wav, spell_pufferbreath_impact_02.wav, spell_pufferbreath_impact_03.wav, spell_pufferbreath_impact_04.wav, spell_pufferbreath_impact_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 20274;
+INSERT INTO `soundentries` SET
+  `id` = 20274,
+  `sound_type` = 1,
+  `name` = 'FX_Breath_InhaleBubbles',
+  `file_1` = 'spell_pufferbreath_impact_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_pufferbreath_impact_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_pufferbreath_impact_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_pufferbreath_impact_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_pufferbreath_impact_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -1675,6 +2087,26 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20569 SPELL_DeathBladeShredderMissileLauncherVisual_PreCast (sound\spells: WaterSteam_Impact1.wav, WaterSteam_Impact2.wav, WaterSteam_Impact3.wav)
+DELETE FROM `soundentries` WHERE `id` = 20569;
+INSERT INTO `soundentries` SET
+  `id` = 20569,
+  `sound_type` = 1,
+  `name` = 'SPELL_DeathBladeShredderMissileLauncherVisual_PreCast',
+  `file_1` = 'WaterSteam_Impact1.wav',
+  `frequency_1` = 1,
+  `file_2` = 'WaterSteam_Impact2.wav',
+  `frequency_2` = 1,
+  `file_3` = 'WaterSteam_Impact3.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20572 SPELL_SpiritBurst_Cast (sound\spells: AntiHoly.wav)
 DELETE FROM `soundentries` WHERE `id` = 20572;
 INSERT INTO `soundentries` SET
@@ -1745,6 +2177,22 @@ INSERT INTO `soundentries` SET
   `min_distance` = 8,
   `distance_cutoff` = 45,
   `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20581 SPELL_BlindingWebs_Cast (sound\spells: ThrowNet.wav)
+DELETE FROM `soundentries` WHERE `id` = 20581;
+INSERT INTO `soundentries` SET
+  `id` = 20581,
+  `sound_type` = 1,
+  `name` = 'SPELL_BlindingWebs_Cast',
+  `file_1` = 'ThrowNet.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
   `advanced_id` = 0;
 
 -- 20584 SPELL_VoidSoul_Cast (sound\spells: spell_spectreblast_impact_01.wav, spell_spectreblast_impact_02.wav, spell_spectreblast_impact_03.wav, spell_spectreblast_impact_04.wav, spell_spectreblast_impact_05.wav)
@@ -1901,6 +2349,30 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20622 SPELL_FoulJuice_Cast (sound\spells: spell_fouljuice_cast_01.wav, spell_fouljuice_cast_02.wav, spell_fouljuice_cast_03.wav, spell_fouljuice_cast_04.wav, spell_fouljuice_cast_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 20622;
+INSERT INTO `soundentries` SET
+  `id` = 20622,
+  `sound_type` = 1,
+  `name` = 'SPELL_FoulJuice_Cast',
+  `file_1` = 'spell_fouljuice_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_fouljuice_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_fouljuice_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_fouljuice_cast_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_fouljuice_cast_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20625 SPELL_GatheredStorms_State_Loop (sound\spells: spell_gatheredstorms_state_loop_01.wav, spell_gatheredstorms_state_loop_02.wav, spell_gatheredstorms_state_loop_03.wav)
 DELETE FROM `soundentries` WHERE `id` = 20625;
 INSERT INTO `soundentries` SET
@@ -1916,6 +2388,70 @@ INSERT INTO `soundentries` SET
   `base_dir` = 'sound\\spells',
   `volume` = 0.8,
   `flags` = 512,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20629 SPELL_FuryOfAlakir_State_Loop (sound\spells: spell_furyofalakir_state_loop_01.wav, spell_furyofalakir_state_loop_02.wav, spell_furyofalakir_state_loop_03.wav)
+DELETE FROM `soundentries` WHERE `id` = 20629;
+INSERT INTO `soundentries` SET
+  `id` = 20629,
+  `sound_type` = 1,
+  `name` = 'SPELL_FuryOfAlakir_State_Loop',
+  `file_1` = 'spell_furyofalakir_state_loop_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_furyofalakir_state_loop_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_furyofalakir_state_loop_03.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.5,
+  `flags` = 512,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20637 SPELL_Mangle_Cast (sound\spells: spell_mangle_cast_01.wav, spell_mangle_cast_02.wav, spell_mangle_cast_03.wav, spell_mangle_cast_04.wav)
+DELETE FROM `soundentries` WHERE `id` = 20637;
+INSERT INTO `soundentries` SET
+  `id` = 20637,
+  `sound_type` = 1,
+  `name` = 'SPELL_Mangle_Cast',
+  `file_1` = 'spell_mangle_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_mangle_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_mangle_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_mangle_cast_04.wav',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20638 SPELL_Maul_Impact (sound\spells: spell_maul_impact_01.wav, spell_maul_impact_02.wav, spell_maul_impact_03.wav, spell_maul_impact_04.wav)
+DELETE FROM `soundentries` WHERE `id` = 20638;
+INSERT INTO `soundentries` SET
+  `id` = 20638,
+  `sound_type` = 1,
+  `name` = 'SPELL_Maul_Impact',
+  `file_1` = 'spell_maul_impact_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_maul_impact_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_maul_impact_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_maul_impact_04.wav',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
   `min_distance` = 10,
   `distance_cutoff` = 50,
   `eax_def` = 0,
@@ -2085,6 +2621,48 @@ INSERT INTO `soundentries` SET
   `eax_def` = 2,
   `advanced_id` = 0;
 
+-- 20717 SPELL_ShellShock_Missile_Loop (sound\doodad: goblin_kezanbillboard_02_bubbles_02.wav, goblin_kezanbillboard_02_bubbles_03.wav, goblin_kezanbillboard_02_bubbles_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 20717;
+INSERT INTO `soundentries` SET
+  `id` = 20717,
+  `sound_type` = 1,
+  `name` = 'SPELL_ShellShock_Missile_Loop',
+  `file_1` = 'goblin_kezanbillboard_02_bubbles_02.wav',
+  `frequency_1` = 1,
+  `file_2` = 'goblin_kezanbillboard_02_bubbles_03.wav',
+  `frequency_2` = 1,
+  `file_3` = 'goblin_kezanbillboard_02_bubbles_05.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20718 SPELL_ShellShock_Cast (sound\spells: fx_battlemaidenbigswimboost_cast_01.wav, fx_battlemaidenbigswimboost_cast_02.wav, fx_battlemaidenbigswimboost_cast_03.wav, fx_battlemaidenbigswimboost_cast_04.wav)
+DELETE FROM `soundentries` WHERE `id` = 20718;
+INSERT INTO `soundentries` SET
+  `id` = 20718,
+  `sound_type` = 1,
+  `name` = 'SPELL_ShellShock_Cast',
+  `file_1` = 'fx_battlemaidenbigswimboost_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_battlemaidenbigswimboost_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_battlemaidenbigswimboost_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_battlemaidenbigswimboost_cast_04.wav',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.5,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20721 SPELL_WindStorm_State_Loop (sound\spells: EnvelopingWindLoop.wav)
 DELETE FROM `soundentries` WHERE `id` = 20721;
 INSERT INTO `soundentries` SET
@@ -2121,6 +2699,22 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20816 SPELL_Backhand_Cast (sound\item\weapons\weaponswings: mWooshLargeCrit.wav)
+DELETE FROM `soundentries` WHERE `id` = 20816;
+INSERT INTO `soundentries` SET
+  `id` = 20816,
+  `sound_type` = 1,
+  `name` = 'SPELL_Backhand_Cast',
+  `file_1` = 'mWooshLargeCrit.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\item\\weapons\\weaponswings',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 20,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20818 SPELL_ExplosionFire_Impact (sound\spells: halion_fiery_explosion.wav)
 DELETE FROM `soundentries` WHERE `id` = 20818;
 INSERT INTO `soundentries` SET
@@ -2135,6 +2729,44 @@ INSERT INTO `soundentries` SET
   `min_distance` = 10,
   `distance_cutoff` = 50,
   `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20871 SPELL_SerpentineLunge_Cast (sound\spells: fx_battlemaidenbigswimboost_cast_01.wav, fx_battlemaidenbigswimboost_cast_02.wav, fx_battlemaidenbigswimboost_cast_03.wav, fx_battlemaidenbigswimboost_cast_04.wav)
+DELETE FROM `soundentries` WHERE `id` = 20871;
+INSERT INTO `soundentries` SET
+  `id` = 20871,
+  `sound_type` = 1,
+  `name` = 'SPELL_SerpentineLunge_Cast',
+  `file_1` = 'fx_battlemaidenbigswimboost_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_battlemaidenbigswimboost_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_battlemaidenbigswimboost_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_battlemaidenbigswimboost_cast_04.wav',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20883 SPELL_ChestOpen_State (sound\doodad: ChestOpen.wav)
+DELETE FROM `soundentries` WHERE `id` = 20883;
+INSERT INTO `soundentries` SET
+  `id` = 20883,
+  `sound_type` = 1,
+  `name` = 'SPELL_ChestOpen_State',
+  `file_1` = 'ChestOpen.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.5,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
   `advanced_id` = 0;
 
 -- 20884 SPELL_ChestClose_State (sound\doodad: ChestOpen.wav)
@@ -2305,6 +2937,158 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 21841 SPELL_GreenBraidChannel_Channel_Loop (sound\spells: fx_nature_precast_low_hand_lp_01.wav, fx_nature_precast_low_hand_lp_02.wav, fx_nature_precast_low_hand_lp_03.wav, fx_nature_precast_low_hand_lp_04.wav, fx_nature_precast_low_hand_lp_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 21841;
+INSERT INTO `soundentries` SET
+  `id` = 21841,
+  `sound_type` = 1,
+  `name` = 'SPELL_GreenBraidChannel_Channel_Loop',
+  `file_1` = 'fx_nature_precast_low_hand_lp_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_nature_precast_low_hand_lp_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_nature_precast_low_hand_lp_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_nature_precast_low_hand_lp_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_nature_precast_low_hand_lp_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 5,
+  `distance_cutoff` = 30,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21915 SPELL_YseraTrance_State_Loop (sound\spells: PreCastFrostMagicLow.wav)
+DELETE FROM `soundentries` WHERE `id` = 21915;
+INSERT INTO `soundentries` SET
+  `id` = 21915,
+  `sound_type` = 1,
+  `name` = 'SPELL_YseraTrance_State_Loop',
+  `file_1` = 'PreCastFrostMagicLow.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
+  `advanced_id` = 0;
+
+-- 21933 SPELL_TwilightStrike_Precast_Loop (sound\doodad: AzjolLighting_BlueLoop.wav)
+DELETE FROM `soundentries` WHERE `id` = 21933;
+INSERT INTO `soundentries` SET
+  `id` = 21933,
+  `sound_type` = 1,
+  `name` = 'SPELL_TwilightStrike_Precast_Loop',
+  `file_1` = 'AzjolLighting_BlueLoop.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.5,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21951 SPELL_FieryAlesplosion_Cast (sound\spells: spell_uni_firecast_01.wav, spell_uni_firecast_02.wav, spell_uni_firecast_03.wav, spell_uni_firecast_04.wav, spell_uni_firecast_05.wav, spell_uni_firecast_06.wav)
+DELETE FROM `soundentries` WHERE `id` = 21951;
+INSERT INTO `soundentries` SET
+  `id` = 21951,
+  `sound_type` = 1,
+  `name` = 'SPELL_FieryAlesplosion_Cast',
+  `file_1` = 'spell_uni_firecast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_uni_firecast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_uni_firecast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_uni_firecast_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_uni_firecast_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'spell_uni_firecast_06.wav',
+  `frequency_6` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21953 SPELL_FieryAlesplosion_AreaImpact (sound\spells: Shaman_LavaBurstImpact1.wav, Shaman_LavaBurstImpact2.wav, Shaman_LavaBurstImpact3.wav)
+DELETE FROM `soundentries` WHERE `id` = 21953;
+INSERT INTO `soundentries` SET
+  `id` = 21953,
+  `sound_type` = 1,
+  `name` = 'SPELL_FieryAlesplosion_AreaImpact',
+  `file_1` = 'Shaman_LavaBurstImpact1.wav',
+  `frequency_1` = 1,
+  `file_2` = 'Shaman_LavaBurstImpact2.wav',
+  `frequency_2` = 1,
+  `file_3` = 'Shaman_LavaBurstImpact3.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.9,
+  `flags` = 0,
+  `min_distance` = 12,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21954 SPELL_ShadowPrison_Cast (sound\spells: DeathKnight_DeathpactCaster.wav)
+DELETE FROM `soundentries` WHERE `id` = 21954;
+INSERT INTO `soundentries` SET
+  `id` = 21954,
+  `sound_type` = 1,
+  `name` = 'SPELL_ShadowPrison_Cast',
+  `file_1` = 'DeathKnight_DeathpactCaster.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.6,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21964 FX_Acid_GaseousCorrosive (sound\spells: spell_rottenstench_impact_01.wav, spell_rottenstench_impact_02.wav, spell_rottenstench_impact_03.wav, spell_rottenstench_impact_04.wav, spell_rottenstench_impact_05.wav, spell_rottenstench_impact_06.wav, spell_rottenstench_impact_07.wav, spell_rottenstench_impact_08.wav, spell_rottenstench_impact_09.wav, spell_rottenstench_impact_10.wav)
+DELETE FROM `soundentries` WHERE `id` = 21964;
+INSERT INTO `soundentries` SET
+  `id` = 21964,
+  `sound_type` = 1,
+  `name` = 'FX_Acid_GaseousCorrosive',
+  `file_1` = 'spell_rottenstench_impact_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_rottenstench_impact_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_rottenstench_impact_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_rottenstench_impact_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_rottenstench_impact_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'spell_rottenstench_impact_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'spell_rottenstench_impact_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'spell_rottenstench_impact_08.wav',
+  `frequency_8` = 1,
+  `file_9` = 'spell_rottenstench_impact_09.wav',
+  `frequency_9` = 1,
+  `file_10` = 'spell_rottenstench_impact_10.wav',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 21969 FX_ShadowMagic_GaseousAiry_Loop (sound\spells: Creature_SpellPortal_LargeShadow.wav)
 DELETE FROM `soundentries` WHERE `id` = 21969;
 INSERT INTO `soundentries` SET
@@ -2347,6 +3131,28 @@ INSERT INTO `soundentries` SET
   `eax_def` = 2,
   `advanced_id` = 0;
 
+-- 22000 SPELL_TwilightFlameBreathAura_State (sound\spells: spell_twilightflamebreathaura_cast_01.wav, spell_twilightflamebreathaura_cast_02.wav, spell_twilightflamebreathaura_cast_03.wav, spell_twilightflamebreathaura_cast_04.wav)
+DELETE FROM `soundentries` WHERE `id` = 22000;
+INSERT INTO `soundentries` SET
+  `id` = 22000,
+  `sound_type` = 1,
+  `name` = 'SPELL_TwilightFlameBreathAura_State',
+  `file_1` = 'spell_twilightflamebreathaura_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_twilightflamebreathaura_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_twilightflamebreathaura_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_twilightflamebreathaura_cast_04.wav',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.5,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22003 SPELL_DarkPlague_Channel_Loop (sound\spells: spell_darkplague_channel_loop_01.wav, spell_darkplague_channel_loop_02.wav)
 DELETE FROM `soundentries` WHERE `id` = 22003;
 INSERT INTO `soundentries` SET
@@ -2385,6 +3191,26 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 22047 SPELL_PiercingHowl_Cast (sound\creature\mistfox: mistfox_creaturespecial_01.wav, mistfox_creaturespecial_02.wav, mistfox_creaturespecial_03.wav)
+DELETE FROM `soundentries` WHERE `id` = 22047;
+INSERT INTO `soundentries` SET
+  `id` = 22047,
+  `sound_type` = 1,
+  `name` = 'SPELL_PiercingHowl_Cast',
+  `file_1` = 'mistfox_creaturespecial_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'mistfox_creaturespecial_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'mistfox_creaturespecial_03.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\mistfox',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22050 SPELL_Blackout_State_Loop (sound\doodad: go_earthen_pylon_01_01.wav, go_earthen_pylon_01_02.wav, go_earthen_pylon_01_03.wav, go_earthen_pylon_01_04.wav, go_earthen_pylon_01_05.wav)
 DELETE FROM `soundentries` WHERE `id` = 22050;
 INSERT INTO `soundentries` SET
@@ -2409,6 +3235,48 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 22051 SPELL_Nature Beam_State_Loop (sound\spells: Holy_Form_Precast.wav)
+DELETE FROM `soundentries` WHERE `id` = 22051;
+INSERT INTO `soundentries` SET
+  `id` = 22051,
+  `sound_type` = 1,
+  `name` = 'SPELL_Nature Beam_State_Loop',
+  `file_1` = 'Holy_Form_Precast.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.07,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22226 SPELL_Runetotem-Earth'sRage_Precast (sound\spells: spell_uni_firecast_01.wav, spell_uni_firecast_02.wav, spell_uni_firecast_03.wav, spell_uni_firecast_04.wav, spell_uni_firecast_05.wav, spell_uni_firecast_06.wav)
+DELETE FROM `soundentries` WHERE `id` = 22226;
+INSERT INTO `soundentries` SET
+  `id` = 22226,
+  `sound_type` = 1,
+  `name` = 'SPELL_Runetotem-Earth''sRage_Precast',
+  `file_1` = 'spell_uni_firecast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_uni_firecast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_uni_firecast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_uni_firecast_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_uni_firecast_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'spell_uni_firecast_06.wav',
+  `frequency_6` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
+  `advanced_id` = 0;
+
 -- 22227 SPELL_Petrify_Impact (sound\spells: bonegolem_cleave_impact_chest_01.wav, bonegolem_cleave_impact_chest_02.wav, bonegolem_cleave_impact_chest_03.wav)
 DELETE FROM `soundentries` WHERE `id` = 22227;
 INSERT INTO `soundentries` SET
@@ -2429,6 +3297,126 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 22230 SPELL_LavaStrike_Missle_Loop (sound\spells: Fire_Form_Precast.wav)
+DELETE FROM `soundentries` WHERE `id` = 22230;
+INSERT INTO `soundentries` SET
+  `id` = 22230,
+  `sound_type` = 1,
+  `name` = 'SPELL_LavaStrike_Missle_Loop',
+  `file_1` = 'Fire_Form_Precast.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.6,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22267 SPELL_FireCyclone_State_Loop (sound\spells: spell_twilightflamebreathaura_precast_loop_01.wav)
+DELETE FROM `soundentries` WHERE `id` = 22267;
+INSERT INTO `soundentries` SET
+  `id` = 22267,
+  `sound_type` = 1,
+  `name` = 'SPELL_FireCyclone_State_Loop',
+  `file_1` = 'spell_twilightflamebreathaura_precast_loop_01.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.45,
+  `flags` = 512,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22302 SPELL_LavaStrike_Area_Loop (sound\doodad: StratholmeFireSmokeEmberS.wav)
+DELETE FROM `soundentries` WHERE `id` = 22302;
+INSERT INTO `soundentries` SET
+  `id` = 22302,
+  `sound_type` = 1,
+  `name` = 'SPELL_LavaStrike_Area_Loop',
+  `file_1` = 'StratholmeFireSmokeEmberS.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.5,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22341 SPELL_LightningTendrils_Cast (sound\spells: lightningbolt_saurfang_01.wav, lightningbolt_saurfang_02.wav, lightningbolt_saurfang_03.wav, lightningbolt_saurfang_04.wav, lightningbolt_saurfang_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 22341;
+INSERT INTO `soundentries` SET
+  `id` = 22341,
+  `sound_type` = 1,
+  `name` = 'SPELL_LightningTendrils_Cast',
+  `file_1` = 'lightningbolt_saurfang_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'lightningbolt_saurfang_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'lightningbolt_saurfang_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'lightningbolt_saurfang_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'lightningbolt_saurfang_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.6,
+  `flags` = 0,
+  `min_distance` = 12,
+  `distance_cutoff` = 60,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22434 SPELL_AuraofAcceleration_State_Loop (sound\doodad: go_earthen_pylon_01_01.wav, go_earthen_pylon_01_02.wav, go_earthen_pylon_01_03.wav, go_earthen_pylon_01_04.wav, go_earthen_pylon_01_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 22434;
+INSERT INTO `soundentries` SET
+  `id` = 22434,
+  `sound_type` = 1,
+  `name` = 'SPELL_AuraofAcceleration_State_Loop',
+  `file_1` = 'go_earthen_pylon_01_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'go_earthen_pylon_01_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'go_earthen_pylon_01_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'go_earthen_pylon_01_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'go_earthen_pylon_01_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.25,
+  `flags` = 512,
+  `min_distance` = 200,
+  `distance_cutoff` = 500,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22436 SPELL_TinyTeeth_Impact (sound\spells: spell_fouljuice_cast_01.wav, spell_fouljuice_cast_02.wav, spell_fouljuice_cast_03.wav, spell_fouljuice_cast_04.wav, spell_fouljuice_cast_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 22436;
+INSERT INTO `soundentries` SET
+  `id` = 22436,
+  `sound_type` = 1,
+  `name` = 'SPELL_TinyTeeth_Impact',
+  `file_1` = 'spell_fouljuice_cast_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_fouljuice_cast_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_fouljuice_cast_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_fouljuice_cast_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_fouljuice_cast_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22461 SPELL_InvokingTheSerpent_State_Loop (sound\spells: EnvelopingWindLoop.wav)
 DELETE FROM `soundentries` WHERE `id` = 22461;
 INSERT INTO `soundentries` SET
@@ -2439,6 +3427,22 @@ INSERT INTO `soundentries` SET
   `frequency_1` = 1,
   `base_dir` = 'sound\\spells',
   `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22465 SPELL_EarthsRage_Channel_Loop (sound\doodad: UL_Throne.wav)
+DELETE FROM `soundentries` WHERE `id` = 22465;
+INSERT INTO `soundentries` SET
+  `id` = 22465,
+  `sound_type` = 1,
+  `name` = 'SPELL_EarthsRage_Channel_Loop',
+  `file_1` = 'UL_Throne.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.5,
   `flags` = 512,
   `min_distance` = 8,
   `distance_cutoff` = 45,
@@ -2477,6 +3481,22 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 22484 SPELL_ArcaneShield_State_Loop (sound\spells: FarsightLoop.wav)
+DELETE FROM `soundentries` WHERE `id` = 22484;
+INSERT INTO `soundentries` SET
+  `id` = 22484,
+  `sound_type` = 1,
+  `name` = 'SPELL_ArcaneShield_State_Loop',
+  `file_1` = 'FarsightLoop.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.25,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
+  `advanced_id` = 0;
+
 -- 22488 SPELL_ExodarPortalState_State_Loop (sound\doodad: MagePortals.wav)
 DELETE FROM `soundentries` WHERE `id` = 22488;
 INSERT INTO `soundentries` SET
@@ -2493,6 +3513,22 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 22493 SPELL_UldumStatue_State_Loop (sound\ambience\wmoambience: SunwellProgressionLight2.wav)
+DELETE FROM `soundentries` WHERE `id` = 22493;
+INSERT INTO `soundentries` SET
+  `id` = 22493,
+  `sound_type` = 1,
+  `name` = 'SPELL_UldumStatue_State_Loop',
+  `file_1` = 'SunwellProgressionLight2.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\ambience\\wmoambience',
+  `volume` = 1,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22495 SPELL_InfernoLeap_State_Loop (sound\doodad: ShadowmoonVolcanoTop.wav)
 DELETE FROM `soundentries` WHERE `id` = 22495;
 INSERT INTO `soundentries` SET
@@ -2503,6 +3539,106 @@ INSERT INTO `soundentries` SET
   `frequency_1` = 1,
   `base_dir` = 'sound\\doodad',
   `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22502 SPELL_LightningExplosion_Cast (sound\doodad: fx_explosionprojectilelaunchmedium_01.wav, fx_explosionprojectilelaunchmedium_02.wav, fx_explosionprojectilelaunchmedium_03.wav, fx_explosionprojectilelaunchmedium_04.wav, fx_explosionprojectilelaunchmedium_05.wav, fx_explosionprojectilelaunchmedium_06.wav, fx_explosionprojectilelaunchmedium_07.wav, fx_explosionprojectilelaunchmedium_08.wav, fx_explosionprojectilelaunchmedium_09.wav, fx_explosionprojectilelaunchmedium_10.wav)
+DELETE FROM `soundentries` WHERE `id` = 22502;
+INSERT INTO `soundentries` SET
+  `id` = 22502,
+  `sound_type` = 1,
+  `name` = 'SPELL_LightningExplosion_Cast',
+  `file_1` = 'fx_explosionprojectilelaunchmedium_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_explosionprojectilelaunchmedium_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_explosionprojectilelaunchmedium_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_explosionprojectilelaunchmedium_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_explosionprojectilelaunchmedium_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'fx_explosionprojectilelaunchmedium_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'fx_explosionprojectilelaunchmedium_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'fx_explosionprojectilelaunchmedium_08.wav',
+  `frequency_8` = 1,
+  `file_9` = 'fx_explosionprojectilelaunchmedium_09.wav',
+  `frequency_9` = 1,
+  `file_10` = 'fx_explosionprojectilelaunchmedium_10.wav',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 20,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22503 FX_StoneCrumble (sound\doodad: fx_rock_fallingsmall_01.wav, fx_rock_fallingsmall_02.wav, fx_rock_fallingsmall_03.wav, fx_rock_fallingsmall_04.wav, fx_rock_fallingsmall_05.wav, fx_rock_fallingsmall_06.wav, fx_rock_fallingsmall_07.wav, fx_rock_fallingsmall_08.wav, fx_rock_fallingsmall_09.wav, fx_rock_fallingsmall_10.wav)
+DELETE FROM `soundentries` WHERE `id` = 22503;
+INSERT INTO `soundentries` SET
+  `id` = 22503,
+  `sound_type` = 1,
+  `name` = 'FX_StoneCrumble',
+  `file_1` = 'fx_rock_fallingsmall_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_rock_fallingsmall_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_rock_fallingsmall_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_rock_fallingsmall_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_rock_fallingsmall_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'fx_rock_fallingsmall_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'fx_rock_fallingsmall_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'fx_rock_fallingsmall_08.wav',
+  `frequency_8` = 1,
+  `file_9` = 'fx_rock_fallingsmall_09.wav',
+  `frequency_9` = 1,
+  `file_10` = 'fx_rock_fallingsmall_10.wav',
+  `frequency_10` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22510 SPELL_ForcePunch_Precast_Loop (sound\spells: Mage_ArcaneBarrage_MissileLoop.wav)
+DELETE FROM `soundentries` WHERE `id` = 22510;
+INSERT INTO `soundentries` SET
+  `id` = 22510,
+  `sound_type` = 1,
+  `name` = 'SPELL_ForcePunch_Precast_Loop',
+  `file_1` = 'Mage_ArcaneBarrage_MissileLoop.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.25,
+  `flags` = 512,
+  `min_distance` = 5,
+  `distance_cutoff` = 20,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22518 SPELL_HackingtheGibson_State (sound\doodad: TorchFireLoop.wav)
+DELETE FROM `soundentries` WHERE `id` = 22518;
+INSERT INTO `soundentries` SET
+  `id` = 22518,
+  `sound_type` = 1,
+  `name` = 'SPELL_HackingtheGibson_State',
+  `file_1` = 'TorchFireLoop.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.47,
   `flags` = 512,
   `min_distance` = 8,
   `distance_cutoff` = 45,
@@ -2565,6 +3701,46 @@ INSERT INTO `soundentries` SET
   `eax_def` = 2,
   `advanced_id` = 0;
 
+-- 22571 SPELL_JadefireBarrier_Impact (sound\spells: DeathCoilTarget.wav)
+DELETE FROM `soundentries` WHERE `id` = 22571;
+INSERT INTO `soundentries` SET
+  `id` = 22571,
+  `sound_type` = 1,
+  `name` = 'SPELL_JadefireBarrier_Impact',
+  `file_1` = 'DeathCoilTarget.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.5,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
+  `advanced_id` = 0;
+
+-- 22710 SPELL_SH_UnleashFrost (sound\spells: spell_sh_unleashfrost_impact_01.wav, spell_sh_unleashfrost_impact_02.wav, spell_sh_unleashfrost_impact_03.wav, spell_sh_unleashfrost_impact_04.wav, spell_sh_unleashfrost_impact_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 22710;
+INSERT INTO `soundentries` SET
+  `id` = 22710,
+  `sound_type` = 1,
+  `name` = 'SPELL_SH_UnleashFrost',
+  `file_1` = 'spell_sh_unleashfrost_impact_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_sh_unleashfrost_impact_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_sh_unleashfrost_impact_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_sh_unleashfrost_impact_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_sh_unleashfrost_impact_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22714 SPELL_DK_DarkSimulacrum_Impact (sound\spells: spell_dk_darksimulacrum_impact_01.wav, spell_dk_darksimulacrum_impact_02.wav, spell_dk_darksimulacrum_impact_03.wav, spell_dk_darksimulacrum_impact_04.wav, spell_dk_darksimulacrum_impact_05.wav)
 DELETE FROM `soundentries` WHERE `id` = 22714;
 INSERT INTO `soundentries` SET
@@ -2624,6 +3800,36 @@ INSERT INTO `soundentries` SET
   `base_dir` = 'sound\\spells',
   `volume` = 0.4,
   `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22802 SPELL_PlagueExplosion_Cast (sound\doodad: go_goblinhordeflare_stand_burst_01.wav, go_goblinhordeflare_stand_burst_02.wav, go_goblinhordeflare_stand_burst_03.wav, go_goblinhordeflare_stand_burst_04.wav, go_goblinhordeflare_stand_burst_05.wav, go_goblinhordeflare_stand_burst_06.wav, go_goblinhordeflare_stand_burst_07.wav, go_goblinhordeflare_stand_burst_08.wav)
+DELETE FROM `soundentries` WHERE `id` = 22802;
+INSERT INTO `soundentries` SET
+  `id` = 22802,
+  `sound_type` = 1,
+  `name` = 'SPELL_PlagueExplosion_Cast',
+  `file_1` = 'go_goblinhordeflare_stand_burst_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'go_goblinhordeflare_stand_burst_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'go_goblinhordeflare_stand_burst_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'go_goblinhordeflare_stand_burst_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'go_goblinhordeflare_stand_burst_05.wav',
+  `frequency_5` = 1,
+  `file_6` = 'go_goblinhordeflare_stand_burst_06.wav',
+  `frequency_6` = 1,
+  `file_7` = 'go_goblinhordeflare_stand_burst_07.wav',
+  `frequency_7` = 1,
+  `file_8` = 'go_goblinhordeflare_stand_burst_08.wav',
+  `frequency_8` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.6,
+  `flags` = 0,
   `min_distance` = 8,
   `distance_cutoff` = 45,
   `eax_def` = 0,
@@ -2763,6 +3969,38 @@ INSERT INTO `soundentries` SET
   `frequency_5` = 1,
   `base_dir` = 'sound\\spells',
   `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23051 SPELL_Viper'sCallTrigger_State (sound\spells: earthshield_impact_base.wav)
+DELETE FROM `soundentries` WHERE `id` = 23051;
+INSERT INTO `soundentries` SET
+  `id` = 23051,
+  `sound_type` = 1,
+  `name` = 'SPELL_Viper''sCallTrigger_State',
+  `file_1` = 'earthshield_impact_base.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.4,
+  `flags` = 0,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23053 SPELL_PactofDarkness_Cast (sound\spells: shadowfury_impact_base.wav)
+DELETE FROM `soundentries` WHERE `id` = 23053;
+INSERT INTO `soundentries` SET
+  `id` = 23053,
+  `sound_type` = 1,
+  `name` = 'SPELL_PactofDarkness_Cast',
+  `file_1` = 'shadowfury_impact_base.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.6,
   `flags` = 0,
   `min_distance` = 10,
   `distance_cutoff` = 50,
@@ -2917,6 +4155,30 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 23196 SPELL_QuicksandAreal_State_Loop  (sound\spells: spell_chokingsandsvisual_state_loop_01.wav, spell_chokingsandsvisual_state_loop_02.wav, spell_chokingsandsvisual_state_loop_03.wav, spell_chokingsandsvisual_state_loop_04.wav, spell_chokingsandsvisual_state_loop_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 23196;
+INSERT INTO `soundentries` SET
+  `id` = 23196,
+  `sound_type` = 1,
+  `name` = 'SPELL_QuicksandAreal_State_Loop ',
+  `file_1` = 'spell_chokingsandsvisual_state_loop_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_chokingsandsvisual_state_loop_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_chokingsandsvisual_state_loop_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'spell_chokingsandsvisual_state_loop_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'spell_chokingsandsvisual_state_loop_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.25,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 23197 SPELL_LightningRod_Impact (sound\spells: LightningBoltImpact.wav)
 DELETE FROM `soundentries` WHERE `id` = 23197;
 INSERT INTO `soundentries` SET
@@ -3029,6 +4291,26 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 23263 SPELL_LavaPoolAura_State (sound\doodad: deepholm_mercurypool_01.wav, deepholm_mercurypool_02.wav, deepholm_mercurypool_03.wav)
+DELETE FROM `soundentries` WHERE `id` = 23263;
+INSERT INTO `soundentries` SET
+  `id` = 23263,
+  `sound_type` = 1,
+  `name` = 'SPELL_LavaPoolAura_State',
+  `file_1` = 'deepholm_mercurypool_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'deepholm_mercurypool_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'deepholm_mercurypool_03.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 23265 SPELL_ThrowFood_Impact (sound\effects\deathimpacts: mDeathImpactMediumDirtA.wav)
 DELETE FROM `soundentries` WHERE `id` = 23265;
 INSERT INTO `soundentries` SET
@@ -3045,6 +4327,54 @@ INSERT INTO `soundentries` SET
   `eax_def` = 2,
   `advanced_id` = 0;
 
+-- 23273 SPELL_OilBalloon_State (sound\doodad: goblin_crazymachine_02.wav)
+DELETE FROM `soundentries` WHERE `id` = 23273;
+INSERT INTO `soundentries` SET
+  `id` = 23273,
+  `sound_type` = 1,
+  `name` = 'SPELL_OilBalloon_State',
+  `file_1` = 'goblin_crazymachine_02.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.51,
+  `flags` = 512,
+  `min_distance` = 5,
+  `distance_cutoff` = 30,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23284 SPELL_CorruptedFlame_Channel (sound\spells\missile: FireMissileLoop.wav)
+DELETE FROM `soundentries` WHERE `id` = 23284;
+INSERT INTO `soundentries` SET
+  `id` = 23284,
+  `sound_type` = 1,
+  `name` = 'SPELL_CorruptedFlame_Channel',
+  `file_1` = 'FireMissileLoop.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells\\missile',
+  `volume` = 0.48,
+  `flags` = 512,
+  `min_distance` = 20,
+  `distance_cutoff` = 60,
+  `eax_def` = 2,
+  `advanced_id` = 0;
+
+-- 23286 SPELL_StomachAcid_State (sound\spells: AcidCloudBreathFast.wav)
+DELETE FROM `soundentries` WHERE `id` = 23286;
+INSERT INTO `soundentries` SET
+  `id` = 23286,
+  `sound_type` = 1,
+  `name` = 'SPELL_StomachAcid_State',
+  `file_1` = 'AcidCloudBreathFast.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.29,
+  `flags` = 512,
+  `min_distance` = 50,
+  `distance_cutoff` = 100,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 23290 Quest - Twilight Highlands (Blast Tape) - Precast (sound\item\usesounds: usebandage.wav)
 DELETE FROM `soundentries` WHERE `id` = 23290;
 INSERT INTO `soundentries` SET
@@ -3058,6 +4388,30 @@ INSERT INTO `soundentries` SET
   `flags` = 0,
   `min_distance` = 8,
   `distance_cutoff` = 30,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23331 Goblin Lottery (sound\doodad: goblin_lottery_open01.wav, goblin_lottery_open02.wav, goblin_lottery_open03.wav, goblin_lottery_open04.wav, goblin_lottery_open05.wav)
+DELETE FROM `soundentries` WHERE `id` = 23331;
+INSERT INTO `soundentries` SET
+  `id` = 23331,
+  `sound_type` = 1,
+  `name` = 'Goblin Lottery',
+  `file_1` = 'goblin_lottery_open01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'goblin_lottery_open02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'goblin_lottery_open03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'goblin_lottery_open04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'goblin_lottery_open05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -3097,6 +4451,22 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 23550 SPELL_TenctacleGroundRupture_Loop (sound\creature\elementalearth: ElementalEarthLoop.wav)
+DELETE FROM `soundentries` WHERE `id` = 23550;
+INSERT INTO `soundentries` SET
+  `id` = 23550,
+  `sound_type` = 1,
+  `name` = 'SPELL_TenctacleGroundRupture_Loop',
+  `file_1` = 'ElementalEarthLoop.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\creature\\elementalearth',
+  `volume` = 0.6,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 40,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 23560 SPELL_GodenOrbVisual_State_Loop (sound\spells: Sunwell_BeamFX.wav)
 DELETE FROM `soundentries` WHERE `id` = 23560;
 INSERT INTO `soundentries` SET
@@ -3110,6 +4480,50 @@ INSERT INTO `soundentries` SET
   `flags` = 512,
   `min_distance` = 10,
   `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23561 SPELL_LavaPool_Persistent_Loop  (sound\doodad: fx_bubbleslavamedium_loop_01.wav, fx_bubbleslavamedium_loop_02.wav, fx_bubbleslavamedium_loop_03.wav, fx_bubbleslavamedium_loop_04.wav, fx_bubbleslavamedium_loop_05.wav)
+DELETE FROM `soundentries` WHERE `id` = 23561;
+INSERT INTO `soundentries` SET
+  `id` = 23561,
+  `sound_type` = 1,
+  `name` = 'SPELL_LavaPool_Persistent_Loop ',
+  `file_1` = 'fx_bubbleslavamedium_loop_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'fx_bubbleslavamedium_loop_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'fx_bubbleslavamedium_loop_03.wav',
+  `frequency_3` = 1,
+  `file_4` = 'fx_bubbleslavamedium_loop_04.wav',
+  `frequency_4` = 1,
+  `file_5` = 'fx_bubbleslavamedium_loop_05.wav',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\doodad',
+  `volume` = 0.5,
+  `flags` = 512,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23623 SPELL_CLICKME_State_Loop (sound\spells: spell_pa_holyradiance_state_loop_01.wav, spell_pa_holyradiance_state_loop_02.wav, spell_pa_holyradiance_state_loop_03.wav)
+DELETE FROM `soundentries` WHERE `id` = 23623;
+INSERT INTO `soundentries` SET
+  `id` = 23623,
+  `sound_type` = 1,
+  `name` = 'SPELL_CLICKME_State_Loop',
+  `file_1` = 'spell_pa_holyradiance_state_loop_01.wav',
+  `frequency_1` = 1,
+  `file_2` = 'spell_pa_holyradiance_state_loop_02.wav',
+  `frequency_2` = 1,
+  `file_3` = 'spell_pa_holyradiance_state_loop_03.wav',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\spells',
+  `volume` = 0.3,
+  `flags` = 512,
+  `min_distance` = 10,
+  `distance_cutoff` = 50,
   `eax_def` = 0,
   `advanced_id` = 0;
 
@@ -3155,6 +4569,22 @@ INSERT INTO `soundentries` SET
   `min_distance` = 8,
   `distance_cutoff` = 45,
   `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23797 Spell_SummonTwilightSupplies_AreaImpact (sound\effects\deathimpacts: mDeathImpactGiantDirtA.wav)
+DELETE FROM `soundentries` WHERE `id` = 23797;
+INSERT INTO `soundentries` SET
+  `id` = 23797,
+  `sound_type` = 1,
+  `name` = 'Spell_SummonTwilightSupplies_AreaImpact',
+  `file_1` = 'mDeathImpactGiantDirtA.wav',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\effects\\deathimpacts',
+  `volume` = 0.2,
+  `flags` = 1024,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 2,
   `advanced_id` = 0;
 
 -- 23802 SPELL_BombingExplosion_AreaImpact (sound\spells: Cannon_Impact_Dust1.wav, Cannon_Impact_Dust2.wav, Cannon_Impact_Dust3.wav)

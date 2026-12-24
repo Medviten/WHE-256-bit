@@ -2552,6 +2552,64 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 20747 VO_QE_HJ_Aviana_Pissed (sound\creature\aviana: vo_qe_hj_aviana_hyevent06.ogg)
+DELETE FROM `soundentries` WHERE `id` = 20747;
+INSERT INTO `soundentries` SET
+  `id` = 20747,
+  `sound_type` = 17,
+  `name` = 'VO_QE_HJ_Aviana_Pissed',
+  `file_1` = 'vo_qe_hj_aviana_hyevent06.ogg',
+  `frequency_1` = 1,
+  `base_dir` = 'sound\\creature\\aviana',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20759 VO_QE_HJ_Ortell_Greeting (sound\creature\ortell: vo_qe_hj_ortell_greeting01.ogg, vo_qe_hj_ortell_greeting02.ogg, vo_qe_hj_ortell_greeting03.ogg)
+DELETE FROM `soundentries` WHERE `id` = 20759;
+INSERT INTO `soundentries` SET
+  `id` = 20759,
+  `sound_type` = 17,
+  `name` = 'VO_QE_HJ_Ortell_Greeting',
+  `file_1` = 'vo_qe_hj_ortell_greeting01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_hj_ortell_greeting02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_hj_ortell_greeting03.ogg',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\ortell',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 20767 VO_QE_HJ_Hamuul_Greeting (sound\creature\hamuul: vo_qe_hj_hamuul_greeting01.ogg, vo_qe_hj_hamuul_greeting02.ogg, vo_qe_hj_hamuul_greeting03.ogg, vo_qe_hj_hamuul_greeting04.ogg)
+DELETE FROM `soundentries` WHERE `id` = 20767;
+INSERT INTO `soundentries` SET
+  `id` = 20767,
+  `sound_type` = 17,
+  `name` = 'VO_QE_HJ_Hamuul_Greeting',
+  `file_1` = 'vo_qe_hj_hamuul_greeting01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_hj_hamuul_greeting02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_hj_hamuul_greeting03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_qe_hj_hamuul_greeting04.ogg',
+  `frequency_4` = 1,
+  `base_dir` = 'sound\\creature\\hamuul',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 20811 VO_QE_Malfurion_Greeting (sound\creature\malfurion: vo_qe_malfurion_greeting01.ogg, vo_qe_malfurion_greeting02.ogg)
 DELETE FROM `soundentries` WHERE `id` = 20811;
 INSERT INTO `soundentries` SET
@@ -2603,6 +2661,54 @@ INSERT INTO `soundentries` SET
   `file_4` = 'vo_sw_anduin_greetingb04.ogg',
   `frequency_4` = 1,
   `base_dir` = 'sound\\creature\\anduin',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21264 VO_QE_TH_Garona_Greeting (sound\creature\garona: vo_qe_th_garona_greeting01.ogg, vo_qe_th_garona_greeting02.ogg, vo_qe_th_garona_greeting03.ogg, vo_qe_th_garona_greeting04.ogg, vo_qe_th_garona_greeting05.ogg, vo_qe_th_garona_greeting06.ogg, vo_qe_th_garona_greeting07.ogg)
+DELETE FROM `soundentries` WHERE `id` = 21264;
+INSERT INTO `soundentries` SET
+  `id` = 21264,
+  `sound_type` = 17,
+  `name` = 'VO_QE_TH_Garona_Greeting',
+  `file_1` = 'vo_qe_th_garona_greeting01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_th_garona_greeting02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_th_garona_greeting03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_qe_th_garona_greeting04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_qe_th_garona_greeting05.ogg',
+  `frequency_5` = 1,
+  `file_6` = 'vo_qe_th_garona_greeting06.ogg',
+  `frequency_6` = 1,
+  `file_7` = 'vo_qe_th_garona_greeting07.ogg',
+  `frequency_7` = 1,
+  `base_dir` = 'sound\\creature\\garona',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 21265 VO_QE_TH_Garona_Pissed (sound\creature\garona: vo_qe_th_garona_pissed01.ogg, vo_qe_th_garona_pissed02.ogg, vo_qe_th_garona_pissed03.ogg)
+DELETE FROM `soundentries` WHERE `id` = 21265;
+INSERT INTO `soundentries` SET
+  `id` = 21265,
+  `sound_type` = 17,
+  `name` = 'VO_QE_TH_Garona_Pissed',
+  `file_1` = 'vo_qe_th_garona_pissed01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_th_garona_pissed02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_th_garona_pissed03.ogg',
+  `frequency_3` = 1,
+  `base_dir` = 'sound\\creature\\garona',
   `volume` = 0.8,
   `flags` = 0,
   `min_distance` = 8,
@@ -2716,6 +2822,72 @@ INSERT INTO `soundentries` SET
   `eax_def` = 0,
   `advanced_id` = 0;
 
+-- 21608 VO_QE_Zaela_Pissed (sound\creature\zaela: vo_qe_zaela_pissed01.ogg, vo_qe_zaela_pissed02.ogg)
+DELETE FROM `soundentries` WHERE `id` = 21608;
+INSERT INTO `soundentries` SET
+  `id` = 21608,
+  `sound_type` = 17,
+  `name` = 'VO_QE_Zaela_Pissed',
+  `file_1` = 'vo_qe_zaela_pissed01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_zaela_pissed02.ogg',
+  `frequency_2` = 1,
+  `base_dir` = 'sound\\creature\\zaela',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22249 VO_QE_HJ_Tortolla_Greeting (sound\creature\tortolla: vo_qe_hj_tortolla_hyevent01.ogg, vo_qe_hj_tortolla_hyevent02.ogg, vo_qe_hj_tortolla_hyevent03.ogg, vo_qe_hj_tortolla_hyevent04.ogg, vo_qe_hj_tortolla_hyevent05.ogg)
+DELETE FROM `soundentries` WHERE `id` = 22249;
+INSERT INTO `soundentries` SET
+  `id` = 22249,
+  `sound_type` = 17,
+  `name` = 'VO_QE_HJ_Tortolla_Greeting',
+  `file_1` = 'vo_qe_hj_tortolla_hyevent01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_hj_tortolla_hyevent02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_hj_tortolla_hyevent03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_qe_hj_tortolla_hyevent04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_qe_hj_tortolla_hyevent05.ogg',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\creature\\tortolla',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 22261 VO_QE_HJ_Aviana_Greeting (sound\creature\aviana: vo_qe_hj_aviana_hyevent01.ogg, vo_qe_hj_aviana_hyevent02.ogg, vo_qe_hj_aviana_hyevent03.ogg, vo_qe_hj_aviana_hyevent04.ogg, vo_qe_hj_aviana_hyevent05.ogg)
+DELETE FROM `soundentries` WHERE `id` = 22261;
+INSERT INTO `soundentries` SET
+  `id` = 22261,
+  `sound_type` = 17,
+  `name` = 'VO_QE_HJ_Aviana_Greeting',
+  `file_1` = 'vo_qe_hj_aviana_hyevent01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_hj_aviana_hyevent02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_hj_aviana_hyevent03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_qe_hj_aviana_hyevent04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_qe_hj_aviana_hyevent05.ogg',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\creature\\aviana',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
 -- 22425 PET_LilDeathWing_Clickable (sound\creature\dragonwhelp: mDragonWhelpAttackA.ogg, mDragonWhelpAttackB.ogg, mDragonWhelpAttackC.ogg)
 DELETE FROM `soundentries` WHERE `id` = 22425;
 INSERT INTO `soundentries` SET
@@ -2803,6 +2975,30 @@ INSERT INTO `soundentries` SET
   `file_3` = 'mmurlocfidget3a.ogg',
   `frequency_3` = 1,
   `base_dir` = 'sound\\creature\\murloc',
+  `volume` = 0.8,
+  `flags` = 0,
+  `min_distance` = 8,
+  `distance_cutoff` = 45,
+  `eax_def` = 0,
+  `advanced_id` = 0;
+
+-- 23638 VO_QE_Zaela_Greeting (sound\creature\zaela: vo_qe_zaela_gossip01.ogg, vo_qe_zaela_gossip02.ogg, vo_qe_zaela_gossip03.ogg, vo_qe_zaela_gossip04.ogg, vo_qe_zaela_gossip05.ogg)
+DELETE FROM `soundentries` WHERE `id` = 23638;
+INSERT INTO `soundentries` SET
+  `id` = 23638,
+  `sound_type` = 17,
+  `name` = 'VO_QE_Zaela_Greeting',
+  `file_1` = 'vo_qe_zaela_gossip01.ogg',
+  `frequency_1` = 1,
+  `file_2` = 'vo_qe_zaela_gossip02.ogg',
+  `frequency_2` = 1,
+  `file_3` = 'vo_qe_zaela_gossip03.ogg',
+  `frequency_3` = 1,
+  `file_4` = 'vo_qe_zaela_gossip04.ogg',
+  `frequency_4` = 1,
+  `file_5` = 'vo_qe_zaela_gossip05.ogg',
+  `frequency_5` = 1,
+  `base_dir` = 'sound\\creature\\zaela',
   `volume` = 0.8,
   `flags` = 0,
   `min_distance` = 8,

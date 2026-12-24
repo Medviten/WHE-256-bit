@@ -389,6 +389,24 @@ INSERT INTO `npcsounds` SET
   `sound_entry_3` = 0,
   `sound_entry_4` = 0;
 
+-- 426 VO_QE_HJ_Ortell_Greeting
+DELETE FROM `npcsounds` WHERE `id` = 426;
+INSERT INTO `npcsounds` SET
+  `id` = 426,
+  `sound_entry_1` = 20759,
+  `sound_entry_2` = 0,
+  `sound_entry_3` = 0,
+  `sound_entry_4` = 0;
+
+-- 427 VO_QE_HJ_Hamuul_Greeting
+DELETE FROM `npcsounds` WHERE `id` = 427;
+INSERT INTO `npcsounds` SET
+  `id` = 427,
+  `sound_entry_1` = 20767,
+  `sound_entry_2` = 0,
+  `sound_entry_3` = 0,
+  `sound_entry_4` = 0;
+
 -- 428 VO_QE_Malfurion_Greeting
 DELETE FROM `npcsounds` WHERE `id` = 428;
 INSERT INTO `npcsounds` SET
@@ -416,6 +434,15 @@ INSERT INTO `npcsounds` SET
   `sound_entry_3` = 0,
   `sound_entry_4` = 0;
 
+-- 434 VO_QE_TH_Garona_Greeting, VO_QE_TH_Garona_Pissed
+DELETE FROM `npcsounds` WHERE `id` = 434;
+INSERT INTO `npcsounds` SET
+  `id` = 434,
+  `sound_entry_1` = 21264,
+  `sound_entry_2` = 0,
+  `sound_entry_3` = 21265,
+  `sound_entry_4` = 0;
+
 -- 436 VO_QE_Flintlocke_Greeting, VO_QE_Flintlocke_Farewell, VO_QE_Flintlocke_Pissed
 DELETE FROM `npcsounds` WHERE `id` = 436;
 INSERT INTO `npcsounds` SET
@@ -441,6 +468,33 @@ INSERT INTO `npcsounds` SET
   `sound_entry_1` = 21586,
   `sound_entry_2` = 0,
   `sound_entry_3` = 0,
+  `sound_entry_4` = 0;
+
+-- 439 VO_QE_Zaela_Greeting, VO_QE_Zaela_Pissed
+DELETE FROM `npcsounds` WHERE `id` = 439;
+INSERT INTO `npcsounds` SET
+  `id` = 439,
+  `sound_entry_1` = 23638,
+  `sound_entry_2` = 0,
+  `sound_entry_3` = 21608,
+  `sound_entry_4` = 0;
+
+-- 442 VO_QE_HJ_Tortolla_Greeting
+DELETE FROM `npcsounds` WHERE `id` = 442;
+INSERT INTO `npcsounds` SET
+  `id` = 442,
+  `sound_entry_1` = 22249,
+  `sound_entry_2` = 0,
+  `sound_entry_3` = 0,
+  `sound_entry_4` = 0;
+
+-- 443 VO_QE_HJ_Aviana_Greeting, VO_QE_HJ_Aviana_Pissed
+DELETE FROM `npcsounds` WHERE `id` = 443;
+INSERT INTO `npcsounds` SET
+  `id` = 443,
+  `sound_entry_1` = 22261,
+  `sound_entry_2` = 0,
+  `sound_entry_3` = 20747,
   `sound_entry_4` = 0;
 
 -- 444 PET_LilDeathWing_Clickable

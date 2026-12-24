@@ -197,6 +197,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 2986 <- kit 13762
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 2986;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 2986,
+  `parent_spell_vis_kit_id` = 13762,
+  `spell_vis_effect_name_id` = 6113,
+  `attachment_id` = 12,
+  `offset_x` = 0.4,
+  `offset_y` = 0,
+  `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 2.61799,
+  `roll` = -3.14159;
+
 -- 3204 <- kit 13822
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 3204;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -267,6 +281,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = -0.261799,
   `roll` = 0;
 
+-- 3778 <- kit 14044
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 3778;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 3778,
+  `parent_spell_vis_kit_id` = 14044,
+  `spell_vis_effect_name_id` = 5743,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 3840 <- kit 14088
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 3840;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -280,6 +308,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `yaw` = -0.087266,
   `pitch` = 0,
   `roll` = 0.349066;
+
+-- 3853 <- kit 14106
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 3853;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 3853,
+  `parent_spell_vis_kit_id` = 14106,
+  `spell_vis_effect_name_id` = 5528,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
 
 -- 3900 <- kit 14160
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 3900;
@@ -433,6 +475,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
+  `roll` = 0;
+
+-- 4006 <- kit 14259
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4006;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4006,
+  `parent_spell_vis_kit_id` = 14259,
+  `spell_vis_effect_name_id` = 4901,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = -1.5708,
   `roll` = 0;
 
 -- 4024 <- kit 14285
@@ -631,6 +687,104 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0.610865;
 
+-- 4115 <- kit 14378
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4115;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4115,
+  `parent_spell_vis_kit_id` = 14378,
+  `spell_vis_effect_name_id` = 6489,
+  `attachment_id` = 34,
+  `offset_x` = -0.4,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = -1.48353,
+  `roll` = 0;
+
+-- 4138 <- kit 14410
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4138;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4138,
+  `parent_spell_vis_kit_id` = 14410,
+  `spell_vis_effect_name_id` = 6419,
+  `attachment_id` = 17,
+  `offset_x` = -3,
+  `offset_y` = 1,
+  `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 4.71239,
+  `roll` = 0;
+
+-- 4139 <- kit 14410
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4139;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4139,
+  `parent_spell_vis_kit_id` = 14410,
+  `spell_vis_effect_name_id` = 6419,
+  `attachment_id` = 17,
+  `offset_x` = 0,
+  `offset_y` = 1,
+  `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 4.71239,
+  `roll` = 0;
+
+-- 4149 <- kit 14407
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4149;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4149,
+  `parent_spell_vis_kit_id` = 14407,
+  `spell_vis_effect_name_id` = 7420,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4150 <- kit 14407
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4150;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4150,
+  `parent_spell_vis_kit_id` = 14407,
+  `spell_vis_effect_name_id` = 4517,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4158 <- kit 14424
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4158;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4158,
+  `parent_spell_vis_kit_id` = 14424,
+  `spell_vis_effect_name_id` = 6509,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4167 <- kit 14432
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4167;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4167,
+  `parent_spell_vis_kit_id` = 14432,
+  `spell_vis_effect_name_id` = 6513,
+  `attachment_id` = 34,
+  `offset_x` = -0.38,
+  `offset_y` = 0,
+  `offset_z` = 5.2,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 4180 <- kit 14480
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4180;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -641,6 +795,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4182 <- kit 14485
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4182;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4182,
+  `parent_spell_vis_kit_id` = 14485,
+  `spell_vis_effect_name_id` = 6529,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.5,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -671,6 +839,90 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
+  `roll` = 0;
+
+-- 4189 <- kit 14505
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4189;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4189,
+  `parent_spell_vis_kit_id` = 14505,
+  `spell_vis_effect_name_id` = 4058,
+  `attachment_id` = 19,
+  `offset_x` = -7,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4190 <- kit 14505
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4190;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4190,
+  `parent_spell_vis_kit_id` = 14505,
+  `spell_vis_effect_name_id` = 4058,
+  `attachment_id` = 19,
+  `offset_x` = 7,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4191 <- kit 14505
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4191;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4191,
+  `parent_spell_vis_kit_id` = 14505,
+  `spell_vis_effect_name_id` = 4058,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = -7,
+  `offset_z` = 0,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4192 <- kit 14505
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4192;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4192,
+  `parent_spell_vis_kit_id` = 14505,
+  `spell_vis_effect_name_id` = 4058,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 7,
+  `offset_z` = 0,
+  `yaw` = -1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4202 <- kit 14520
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4202;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4202,
+  `parent_spell_vis_kit_id` = 14520,
+  `spell_vis_effect_name_id` = 6545,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.4,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4207 <- kit 14534
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4207;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4207,
+  `parent_spell_vis_kit_id` = 14534,
+  `spell_vis_effect_name_id` = 6548,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0.610865,
   `roll` = 0;
 
 -- 4235 <- kit 14597
@@ -715,6 +967,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 4321 <- kit 14677
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4321;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4321,
+  `parent_spell_vis_kit_id` = 14677,
+  `spell_vis_effect_name_id` = 6464,
+  `attachment_id` = 22,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4322 <- kit 14677
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4322;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4322,
+  `parent_spell_vis_kit_id` = 14677,
+  `spell_vis_effect_name_id` = 6464,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 4323 <- kit 14686
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4323;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -741,6 +1021,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
+  `roll` = 0;
+
+-- 4326 <- kit 14695
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4326;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4326,
+  `parent_spell_vis_kit_id` = 14695,
+  `spell_vis_effect_name_id` = 6651,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0.436332,
   `roll` = 0;
 
 -- 4341 <- kit 14709
@@ -939,6 +1233,48 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 4518 <- kit 14876
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4518;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4518,
+  `parent_spell_vis_kit_id` = 14876,
+  `spell_vis_effect_name_id` = 8584,
+  `attachment_id` = 1,
+  `offset_x` = 0,
+  `offset_y` = -0.15,
+  `offset_z` = -0.2,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4575 <- kit 14929
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4575;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4575,
+  `parent_spell_vis_kit_id` = 14929,
+  `spell_vis_effect_name_id` = 287,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4578 <- kit 14930
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4578;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4578,
+  `parent_spell_vis_kit_id` = 14930,
+  `spell_vis_effect_name_id` = 6786,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 4726 <- kit 15035
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4726;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1037,6 +1373,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 4868 <- kit 15147
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4868;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4868,
+  `parent_spell_vis_kit_id` = 15147,
+  `spell_vis_effect_name_id` = 4382,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4869 <- kit 15147
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4869;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4869,
+  `parent_spell_vis_kit_id` = 15147,
+  `spell_vis_effect_name_id` = 1016,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 4874 <- kit 15154
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4874;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1107,6 +1471,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = -1.5708,
   `roll` = 0;
 
+-- 4899 <- kit 15164
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4899;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4899,
+  `parent_spell_vis_kit_id` = 15164,
+  `spell_vis_effect_name_id` = 6916,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0.2,
+  `offset_z` = -0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 4933 <- kit 15183
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4933;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1145,6 +1523,48 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4944 <- kit 15192
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4944;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4944,
+  `parent_spell_vis_kit_id` = 15192,
+  `spell_vis_effect_name_id` = 6932,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -16,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4953 <- kit 15208
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4953;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4953,
+  `parent_spell_vis_kit_id` = 15208,
+  `spell_vis_effect_name_id` = 6686,
+  `attachment_id` = 17,
+  `offset_x` = -0.1,
+  `offset_y` = 0,
+  `offset_z` = 0.1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4954 <- kit 15209
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4954;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4954,
+  `parent_spell_vis_kit_id` = 15209,
+  `spell_vis_effect_name_id` = 6944,
+  `attachment_id` = 17,
+  `offset_x` = -0.1,
+  `offset_y` = 0,
+  `offset_z` = 0.1,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -1247,6 +1667,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 4980 <- kit 15236
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4980;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4980,
+  `parent_spell_vis_kit_id` = 15236,
+  `spell_vis_effect_name_id` = 6955,
+  `attachment_id` = 19,
+  `offset_x` = 2,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 4.79965,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 4985 <- kit 15253
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4985;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1275,6 +1709,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 4994 <- kit 15268
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4994;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4994,
+  `parent_spell_vis_kit_id` = 15268,
+  `spell_vis_effect_name_id` = 6961,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 4995 <- kit 15268
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 4995;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 4995,
+  `parent_spell_vis_kit_id` = 15268,
+  `spell_vis_effect_name_id` = 2989,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 5010 <- kit 15278
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5010;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1299,6 +1761,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5020 <- kit 15303
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5020;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5020,
+  `parent_spell_vis_kit_id` = 15303,
+  `spell_vis_effect_name_id` = 6979,
+  `attachment_id` = 17,
+  `offset_x` = -0.175,
+  `offset_y` = 0,
+  `offset_z` = 0.1,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -1387,6 +1863,90 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 5048 <- kit 15330
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5048;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5048,
+  `parent_spell_vis_kit_id` = 15330,
+  `spell_vis_effect_name_id` = 6996,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5049 <- kit 15330
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5049;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5049,
+  `parent_spell_vis_kit_id` = 15330,
+  `spell_vis_effect_name_id` = 6996,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 5.23599,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5050 <- kit 15330
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5050;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5050,
+  `parent_spell_vis_kit_id` = 15330,
+  `spell_vis_effect_name_id` = 6996,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 2.0944,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5051 <- kit 15330
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5051;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5051,
+  `parent_spell_vis_kit_id` = 15330,
+  `spell_vis_effect_name_id` = 6996,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 4.18879,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5052 <- kit 15330
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5052;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5052,
+  `parent_spell_vis_kit_id` = 15330,
+  `spell_vis_effect_name_id` = 6996,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 1.0472,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5053 <- kit 15330
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5053;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5053,
+  `parent_spell_vis_kit_id` = 15330,
+  `spell_vis_effect_name_id` = 6996,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 5059 <- kit 15336
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5059;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1399,6 +1959,62 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0.42,
   `yaw` = 0,
   `pitch` = 0.872665,
+  `roll` = 0;
+
+-- 5061 <- kit 15339
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5061;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5061,
+  `parent_spell_vis_kit_id` = 15339,
+  `spell_vis_effect_name_id` = 6998,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5065 <- kit 15346
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5065;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5065,
+  `parent_spell_vis_kit_id` = 15346,
+  `spell_vis_effect_name_id` = 7002,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -1.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5067 <- kit 15349
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5067;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5067,
+  `parent_spell_vis_kit_id` = 15349,
+  `spell_vis_effect_name_id` = 73,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0.2,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5068 <- kit 15350
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5068;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5068,
+  `parent_spell_vis_kit_id` = 15350,
+  `spell_vis_effect_name_id` = 293,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = -0.1,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
   `roll` = 0;
 
 -- 5079 <- kit 15376
@@ -1551,6 +2167,48 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5131 <- kit 15404
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5131;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5131,
+  `parent_spell_vis_kit_id` = 15404,
+  `spell_vis_effect_name_id` = 6788,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5156 <- kit 15072
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5156;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5156,
+  `parent_spell_vis_kit_id` = 15072,
+  `spell_vis_effect_name_id` = 6960,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 1.2,
+  `offset_z` = 0,
+  `yaw` = -1.39626,
+  `pitch` = 0,
+  `roll` = -2.0944;
+
+-- 5164 <- kit 15437
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5164;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5164,
+  `parent_spell_vis_kit_id` = 15437,
+  `spell_vis_effect_name_id` = 3694,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -2,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -1793,6 +2451,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 5401 <- kit 15694
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5401;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5401,
+  `parent_spell_vis_kit_id` = 15694,
+  `spell_vis_effect_name_id` = 7166,
+  `attachment_id` = 19,
+  `offset_x` = 0.3,
+  `offset_y` = 0,
+  `offset_z` = 1.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5462 <- kit 15747
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5462;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5462,
+  `parent_spell_vis_kit_id` = 15747,
+  `spell_vis_effect_name_id` = 4505,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 5481 <- kit 15769
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5481;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -1943,6 +2629,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 1,
   `offset_y` = 0,
   `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5589 <- kit 15920
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5589;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5589,
+  `parent_spell_vis_kit_id` = 15920,
+  `spell_vis_effect_name_id` = 4901,
+  `attachment_id` = 38,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5590 <- kit 15920
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5590;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5590,
+  `parent_spell_vis_kit_id` = 15920,
+  `spell_vis_effect_name_id` = 4901,
+  `attachment_id` = 22,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -2143,6 +2857,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 5710 <- kit 16059
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5710;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5710,
+  `parent_spell_vis_kit_id` = 16059,
+  `spell_vis_effect_name_id` = 7326,
+  `attachment_id` = 38,
+  `offset_x` = 0,
+  `offset_y` = 0.15,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 5711 <- kit 16062
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5711;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -2154,6 +2882,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_y` = 0,
   `offset_z` = 0,
   `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5712 <- kit 16059
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5712;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5712,
+  `parent_spell_vis_kit_id` = 16059,
+  `spell_vis_effect_name_id` = 7327,
+  `attachment_id` = 38,
+  `offset_x` = -0.15,
+  `offset_y` = 0.15,
+  `offset_z` = 0.08,
+  `yaw` = 3.14159,
   `pitch` = 0,
   `roll` = 0;
 
@@ -2269,6 +3011,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 5782 <- kit 16139
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5782;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5782,
+  `parent_spell_vis_kit_id` = 16139,
+  `spell_vis_effect_name_id` = 6113,
+  `attachment_id` = 12,
+  `offset_x` = -0.15,
+  `offset_y` = 0,
+  `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 3.31613,
+  `roll` = -3.14159;
+
 -- 5821 <- kit 16168
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5821;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -2353,6 +3109,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 5872 <- kit 16265
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5872;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5872,
+  `parent_spell_vis_kit_id` = 16265,
+  `spell_vis_effect_name_id` = 3625,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 5874 <- kit 16268
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5874;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -2391,6 +3161,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 5902 <- kit 16295
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 5902;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 5902,
+  `parent_spell_vis_kit_id` = 16295,
+  `spell_vis_effect_name_id` = 7440,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -1.25,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -3025,6 +3809,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = -1.5708,
   `roll` = 0;
 
+-- 6259 <- kit 16765
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6259;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6259,
+  `parent_spell_vis_kit_id` = 16765,
+  `spell_vis_effect_name_id` = 7631,
+  `attachment_id` = 20,
+  `offset_x` = -2,
+  `offset_y` = 0,
+  `offset_z` = -2.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6263 <- kit 16767
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6263;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -3333,6 +4131,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 6376 <- kit 16984
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6376;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6376,
+  `parent_spell_vis_kit_id` = 16984,
+  `spell_vis_effect_name_id` = 7980,
+  `attachment_id` = 22,
+  `offset_x` = 2.8,
+  `offset_y` = 0,
+  `offset_z` = 2.3,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6377 <- kit 16987
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6377;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -3361,6 +4173,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0.785398,
   `roll` = 0;
 
+-- 6400 <- kit 17028
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6400;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6400,
+  `parent_spell_vis_kit_id` = 17028,
+  `spell_vis_effect_name_id` = 4859,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 1,
+  `offset_z` = -8,
+  `yaw` = 0,
+  `pitch` = -1.5708,
+  `roll` = 0;
+
 -- 6414 <- kit 16964
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6414;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -3371,6 +4197,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6467 <- kit 17082
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6467;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6467,
+  `parent_spell_vis_kit_id` = 17082,
+  `spell_vis_effect_name_id` = 7744,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = -0.5,
+  `offset_z` = 0.7,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -3417,6 +4257,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = -1.5708,
   `roll` = 0;
 
+-- 6484 <- kit 16811
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6484;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6484,
+  `parent_spell_vis_kit_id` = 16811,
+  `spell_vis_effect_name_id` = 7761,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6488 <- kit 17148
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6488;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -3429,6 +4283,160 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
+  `roll` = 0;
+
+-- 6489 <- kit 17159
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6489;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6489,
+  `parent_spell_vis_kit_id` = 17159,
+  `spell_vis_effect_name_id` = 7766,
+  `attachment_id` = 17,
+  `offset_x` = -0.8,
+  `offset_y` = -1,
+  `offset_z` = -0.15,
+  `yaw` = 0,
+  `pitch` = 1.5708,
+  `roll` = 0;
+
+-- 6490 <- kit 17159
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6490;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6490,
+  `parent_spell_vis_kit_id` = 17159,
+  `spell_vis_effect_name_id` = 7766,
+  `attachment_id` = 17,
+  `offset_x` = -0.8,
+  `offset_y` = 1,
+  `offset_z` = 0.15,
+  `yaw` = 0,
+  `pitch` = 1.5708,
+  `roll` = 0;
+
+-- 6491 <- kit 17160
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6491;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6491,
+  `parent_spell_vis_kit_id` = 17160,
+  `spell_vis_effect_name_id` = 6902,
+  `attachment_id` = 17,
+  `offset_x` = -0.5,
+  `offset_y` = 1,
+  `offset_z` = -1.75,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6492 <- kit 17160
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6492;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6492,
+  `parent_spell_vis_kit_id` = 17160,
+  `spell_vis_effect_name_id` = 6902,
+  `attachment_id` = 17,
+  `offset_x` = -0.5,
+  `offset_y` = -1,
+  `offset_z` = -1.75,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6493 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6493;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6493,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7718,
+  `attachment_id` = 32,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.05,
+  `yaw` = -1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6494 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6494;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6494,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7767,
+  `attachment_id` = 12,
+  `offset_x` = 0.05,
+  `offset_y` = 0,
+  `offset_z` = -0.2,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 1.5708;
+
+-- 6495 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6495;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6495,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7721,
+  `attachment_id` = 12,
+  `offset_x` = -0.07,
+  `offset_y` = 0,
+  `offset_z` = 0.08,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6497 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6497;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6497,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7719,
+  `attachment_id` = 33,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.03,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6498 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6498;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6498,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7718,
+  `attachment_id` = 12,
+  `offset_x` = -0.05,
+  `offset_y` = -0.25,
+  `offset_z` = -0.25,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6499 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6499;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6499,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7719,
+  `attachment_id` = 12,
+  `offset_x` = -0.01,
+  `offset_y` = 0.25,
+  `offset_z` = -0.13,
+  `yaw` = 0,
+  `pitch` = -0.785398,
+  `roll` = 0;
+
+-- 6500 <- kit 17025
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6500;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6500,
+  `parent_spell_vis_kit_id` = 17025,
+  `spell_vis_effect_name_id` = 7719,
+  `attachment_id` = 12,
+  `offset_x` = -0.01,
+  `offset_y` = 0.23,
+  `offset_z` = -0.33,
+  `yaw` = -0.261799,
+  `pitch` = -0.837758,
   `roll` = 0;
 
 -- 6504 <- kit 16691
@@ -3468,6 +4476,62 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `attachment_id` = 38,
   `offset_x` = 0.3,
   `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6578 <- kit 17292
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6578;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6578,
+  `parent_spell_vis_kit_id` = 17292,
+  `spell_vis_effect_name_id` = 7833,
+  `attachment_id` = 4294967295,
+  `offset_x` = 2,
+  `offset_y` = 2,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6580 <- kit 17293
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6580;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6580,
+  `parent_spell_vis_kit_id` = 17293,
+  `spell_vis_effect_name_id` = 6447,
+  `attachment_id` = 4294967295,
+  `offset_x` = 2,
+  `offset_y` = 2,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6594 <- kit 17305
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6594;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6594,
+  `parent_spell_vis_kit_id` = 17305,
+  `spell_vis_effect_name_id` = 5850,
+  `attachment_id` = 4294967295,
+  `offset_x` = 2,
+  `offset_y` = 2,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6595 <- kit 17306
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6595;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6595,
+  `parent_spell_vis_kit_id` = 17306,
+  `spell_vis_effect_name_id` = 7827,
+  `attachment_id` = 4294967295,
+  `offset_x` = 2,
+  `offset_y` = 2,
   `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
@@ -3823,6 +4887,62 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 6707 <- kit 17445
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6707;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6707,
+  `parent_spell_vis_kit_id` = 17445,
+  `spell_vis_effect_name_id` = 2122,
+  `attachment_id` = 4294967295,
+  `offset_x` = 1,
+  `offset_y` = 0.3,
+  `offset_z` = 1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6708 <- kit 17446
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6708;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6708,
+  `parent_spell_vis_kit_id` = 17446,
+  `spell_vis_effect_name_id` = 3645,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0.8,
+  `offset_y` = -0.3,
+  `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6709 <- kit 17447
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6709;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6709,
+  `parent_spell_vis_kit_id` = 17447,
+  `spell_vis_effect_name_id` = 3929,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0.8,
+  `offset_y` = -0.3,
+  `offset_z` = 0.4,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6710 <- kit 17448
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6710;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6710,
+  `parent_spell_vis_kit_id` = 17448,
+  `spell_vis_effect_name_id` = 4893,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0.8,
+  `offset_y` = 0,
+  `offset_z` = 0.7,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6711 <- kit 17449
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6711;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -3837,6 +4957,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 6714 <- kit 17460
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6714;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6714,
+  `parent_spell_vis_kit_id` = 17460,
+  `spell_vis_effect_name_id` = 7896,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6722 <- kit 17480
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6722;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6722,
+  `parent_spell_vis_kit_id` = 17480,
+  `spell_vis_effect_name_id` = 717,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6742 <- kit 14675
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6742;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -3847,6 +4995,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 1.8,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6743 <- kit 17514
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6743;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6743,
+  `parent_spell_vis_kit_id` = 17514,
+  `spell_vis_effect_name_id` = 4891,
+  `attachment_id` = 38,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -3905,6 +5067,48 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = -1,
   `yaw` = 0,
   `pitch` = 0,
+  `roll` = 0;
+
+-- 6758 <- kit 17567
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6758;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6758,
+  `parent_spell_vis_kit_id` = 17567,
+  `spell_vis_effect_name_id` = 5915,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0.1,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6759 <- kit 17567
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6759;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6759,
+  `parent_spell_vis_kit_id` = 17567,
+  `spell_vis_effect_name_id` = 7936,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0.1,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 2.61799,
+  `roll` = 0;
+
+-- 6760 <- kit 17567
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6760;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6760,
+  `parent_spell_vis_kit_id` = 17567,
+  `spell_vis_effect_name_id` = 7939,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0.1,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 2.61799,
   `roll` = 0;
 
 -- 6781 <- kit 17588
@@ -4061,6 +5265,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 6823 <- kit 17648
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6823;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6823,
+  `parent_spell_vis_kit_id` = 17648,
+  `spell_vis_effect_name_id` = 7955,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6841 <- kit 17685
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6841;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4068,6 +5286,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `parent_spell_vis_kit_id` = 17685,
   `spell_vis_effect_name_id` = 4920,
   `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6846 <- kit 17679
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6846;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6846,
+  `parent_spell_vis_kit_id` = 17679,
+  `spell_vis_effect_name_id` = 7964,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6850 <- kit 17679
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6850;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6850,
+  `parent_spell_vis_kit_id` = 17679,
+  `spell_vis_effect_name_id` = 7964,
+  `attachment_id` = 22,
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
@@ -4129,6 +5375,146 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0.0872665,
+  `roll` = 0;
+
+-- 6874 <- kit 16984
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6874;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6874,
+  `parent_spell_vis_kit_id` = 16984,
+  `spell_vis_effect_name_id` = 7981,
+  `attachment_id` = 22,
+  `offset_x` = 1,
+  `offset_y` = 0,
+  `offset_z` = 1.3,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6879 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6879;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6879,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0.785398,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6880 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6880;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6880,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 2.35619,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6881 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6881;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6881,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6882 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6882;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6882,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6883 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6883;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6883,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 3.92699,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6884 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6884;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6884,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 4.71239,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6885 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6885;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6885,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 5.49779,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6886 <- kit 17724
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6886;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6886,
+  `parent_spell_vis_kit_id` = 17724,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 6933 <- kit 17904
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6933;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6933,
+  `parent_spell_vis_kit_id` = 17904,
+  `spell_vis_effect_name_id` = 8015,
+  `attachment_id` = 12,
+  `offset_x` = -0.4,
+  `offset_y` = 0,
+  `offset_z` = -0.75,
+  `yaw` = 0,
+  `pitch` = -0.959931,
   `roll` = 0;
 
 -- 6940 <- kit 17916
@@ -4355,6 +5741,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0.785398;
 
+-- 6976 <- kit 17948
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6976;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 6976,
+  `parent_spell_vis_kit_id` = 17948,
+  `spell_vis_effect_name_id` = 8034,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 6985 <- kit 17936
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 6985;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4449,6 +5849,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7062 <- kit 18122
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7062;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7062,
+  `parent_spell_vis_kit_id` = 18122,
+  `spell_vis_effect_name_id` = 8079,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.3,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7065 <- kit 18122
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7065;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7065,
+  `parent_spell_vis_kit_id` = 18122,
+  `spell_vis_effect_name_id` = 4009,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 5.8,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -4775,6 +6203,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7206 <- kit 18304
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7206;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7206,
+  `parent_spell_vis_kit_id` = 18304,
+  `spell_vis_effect_name_id` = 4901,
+  `attachment_id` = 23,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0.523599,
+  `roll` = 0;
+
 -- 7207 <- kit 18309
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7207;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4789,6 +6231,118 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7214 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7214;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7214,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7718,
+  `attachment_id` = 12,
+  `offset_x` = -0.05,
+  `offset_y` = -0.25,
+  `offset_z` = -0.25,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7215 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7215;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7215,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7767,
+  `attachment_id` = 12,
+  `offset_x` = 0.05,
+  `offset_y` = 0,
+  `offset_z` = -0.2,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 1.5708;
+
+-- 7216 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7216;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7216,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7719,
+  `attachment_id` = 12,
+  `offset_x` = -0.01,
+  `offset_y` = 0.23,
+  `offset_z` = -0.33,
+  `yaw` = -0.261799,
+  `pitch` = -0.837758,
+  `roll` = 0;
+
+-- 7217 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7217;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7217,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7719,
+  `attachment_id` = 12,
+  `offset_x` = -0.01,
+  `offset_y` = 0.25,
+  `offset_z` = -0.13,
+  `yaw` = 0,
+  `pitch` = -0.785398,
+  `roll` = 0;
+
+-- 7218 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7218;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7218,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7721,
+  `attachment_id` = 12,
+  `offset_x` = -0.07,
+  `offset_y` = 0,
+  `offset_z` = 0.08,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7219 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7219;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7219,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7718,
+  `attachment_id` = 32,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.05,
+  `yaw` = -1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7220 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7220;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7220,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 7719,
+  `attachment_id` = 33,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.03,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7221 <- kit 18320
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7221;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7221,
+  `parent_spell_vis_kit_id` = 18320,
+  `spell_vis_effect_name_id` = 8145,
+  `attachment_id` = 17,
+  `offset_x` = -0.13,
+  `offset_y` = 0.01,
+  `offset_z` = 0.08,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = -0.0872665;
+
 -- 7232 <- kit 17814
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7232;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4797,6 +6351,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `spell_vis_effect_name_id` = 7990,
   `attachment_id` = 34,
   `offset_x` = 0.15,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7235 <- kit 18347
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7235;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7235,
+  `parent_spell_vis_kit_id` = 18347,
+  `spell_vis_effect_name_id` = 3647,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
   `yaw` = 0,
@@ -4873,6 +6441,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7272 <- kit 18395
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7272;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7272,
+  `parent_spell_vis_kit_id` = 18395,
+  `spell_vis_effect_name_id` = 6697,
+  `attachment_id` = 19,
+  `offset_x` = 5,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7273 <- kit 18399
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7273;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7273,
+  `parent_spell_vis_kit_id` = 18399,
+  `spell_vis_effect_name_id` = 8233,
+  `attachment_id` = 6,
+  `offset_x` = -0.03,
+  `offset_y` = 0,
+  `offset_z` = -1.5,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 7289 <- kit 16111
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7289;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4887,6 +6483,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7290 <- kit 18433
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7290;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7290,
+  `parent_spell_vis_kit_id` = 18433,
+  `spell_vis_effect_name_id` = 8189,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7297 <- kit 18436
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7297;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7297,
+  `parent_spell_vis_kit_id` = 18436,
+  `spell_vis_effect_name_id` = 8191,
+  `attachment_id` = 16,
+  `offset_x` = -0.1,
+  `offset_y` = 0.3,
+  `offset_z` = -0.35,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0.785398;
+
 -- 7337 <- kit 18486
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7337;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4897,6 +6521,132 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7342 <- kit 18491
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7342;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7342,
+  `parent_spell_vis_kit_id` = 18491,
+  `spell_vis_effect_name_id` = 6055,
+  `attachment_id` = 15,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7343 <- kit 18491
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7343;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7343,
+  `parent_spell_vis_kit_id` = 18491,
+  `spell_vis_effect_name_id` = 6863,
+  `attachment_id` = 0,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7344 <- kit 18491
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7344;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7344,
+  `parent_spell_vis_kit_id` = 18491,
+  `spell_vis_effect_name_id` = 7034,
+  `attachment_id` = 23,
+  `offset_x` = 0.3,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7345 <- kit 18491
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7345;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7345,
+  `parent_spell_vis_kit_id` = 18491,
+  `spell_vis_effect_name_id` = 7034,
+  `attachment_id` = 21,
+  `offset_x` = 0.3,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7347 <- kit 18491
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7347;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7347,
+  `parent_spell_vis_kit_id` = 18491,
+  `spell_vis_effect_name_id` = 7034,
+  `attachment_id` = 22,
+  `offset_x` = 0.3,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7348 <- kit 18491
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7348;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7348,
+  `parent_spell_vis_kit_id` = 18491,
+  `spell_vis_effect_name_id` = 8127,
+  `attachment_id` = 16,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7353 <- kit 18399
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7353;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7353,
+  `parent_spell_vis_kit_id` = 18399,
+  `spell_vis_effect_name_id` = 8234,
+  `attachment_id` = 5,
+  `offset_x` = -0.03,
+  `offset_y` = 0,
+  `offset_z` = -1.5,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7355 <- kit 18399
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7355;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7355,
+  `parent_spell_vis_kit_id` = 18399,
+  `spell_vis_effect_name_id` = 8234,
+  `attachment_id` = 6,
+  `offset_x` = 0.07,
+  `offset_y` = 0,
+  `offset_z` = -1.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7356 <- kit 18399
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7356;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7356,
+  `parent_spell_vis_kit_id` = 18399,
+  `spell_vis_effect_name_id` = 8233,
+  `attachment_id` = 5,
+  `offset_x` = 0.07,
+  `offset_y` = 0,
+  `offset_z` = -1.5,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -4929,6 +6679,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 1.5708;
 
+-- 7386 <- kit 18559
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7386;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7386,
+  `parent_spell_vis_kit_id` = 18559,
+  `spell_vis_effect_name_id` = 5897,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 7389 <- kit 18561
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7389;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -4941,6 +6705,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_z` = 0,
   `yaw` = 1.5708,
   `pitch` = 0,
+  `roll` = 0;
+
+-- 7408 <- kit 17460
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7408;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7408,
+  `parent_spell_vis_kit_id` = 17460,
+  `spell_vis_effect_name_id` = 8266,
+  `attachment_id` = 19,
+  `offset_x` = 0.14,
+  `offset_y` = 0,
+  `offset_z` = 0.85,
+  `yaw` = 0,
+  `pitch` = 0.349066,
   `roll` = 0;
 
 -- 7441 <- kit 18600
@@ -4967,6 +6745,48 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = -30,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7497 <- kit 18695
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7497;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7497,
+  `parent_spell_vis_kit_id` = 18695,
+  `spell_vis_effect_name_id` = 7412,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = -0.785398,
+  `roll` = 0;
+
+-- 7517 <- kit 18728
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7517;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7517,
+  `parent_spell_vis_kit_id` = 18728,
+  `spell_vis_effect_name_id` = 6305,
+  `attachment_id` = 10,
+  `offset_x` = -0.2,
+  `offset_y` = 0.01,
+  `offset_z` = -0.45,
+  `yaw` = -1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7518 <- kit 18732
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7518;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7518,
+  `parent_spell_vis_kit_id` = 18732,
+  `spell_vis_effect_name_id` = 8339,
+  `attachment_id` = 38,
+  `offset_x` = 0.12,
+  `offset_y` = 0.2,
+  `offset_z` = -0.25,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -5041,6 +6861,62 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7570 <- kit 18787
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7570;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7570,
+  `parent_spell_vis_kit_id` = 18787,
+  `spell_vis_effect_name_id` = 376,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7571 <- kit 18787
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7571;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7571,
+  `parent_spell_vis_kit_id` = 18787,
+  `spell_vis_effect_name_id` = 4748,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7572 <- kit 18787
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7572;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7572,
+  `parent_spell_vis_kit_id` = 18787,
+  `spell_vis_effect_name_id` = 7923,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7611 <- kit 18814
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7611;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7611,
+  `parent_spell_vis_kit_id` = 18814,
+  `spell_vis_effect_name_id` = 5628,
+  `attachment_id` = 11,
+  `offset_x` = 0.07,
+  `offset_y` = 0,
+  `offset_z` = -0.02,
+  `yaw` = 0,
+  `pitch` = -0.349066,
+  `roll` = 0;
+
 -- 7613 <- kit 18817
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7613;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -5065,6 +6941,62 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 2,
   `offset_y` = 2,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7636 <- kit 18846
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7636;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7636,
+  `parent_spell_vis_kit_id` = 18846,
+  `spell_vis_effect_name_id` = 6954,
+  `attachment_id` = 19,
+  `offset_x` = -1,
+  `offset_y` = -2,
+  `offset_z` = 1.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7643 <- kit 18874
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7643;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7643,
+  `parent_spell_vis_kit_id` = 18874,
+  `spell_vis_effect_name_id` = 8409,
+  `attachment_id` = 16,
+  `offset_x` = -0.2,
+  `offset_y` = 0,
+  `offset_z` = -0.1,
+  `yaw` = 0,
+  `pitch` = -1.5708,
+  `roll` = 0;
+
+-- 7682 <- kit 18916
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7682;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7682,
+  `parent_spell_vis_kit_id` = 18916,
+  `spell_vis_effect_name_id` = 4901,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = -1.5708,
+  `roll` = 0;
+
+-- 7693 <- kit 18931
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7693;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7693,
+  `parent_spell_vis_kit_id` = 18931,
+  `spell_vis_effect_name_id` = 7315,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.25,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -5167,6 +7099,412 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7763 <- kit 19060
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7763;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7763,
+  `parent_spell_vis_kit_id` = 19060,
+  `spell_vis_effect_name_id` = 5950,
+  `attachment_id` = 16,
+  `offset_x` = 0.2,
+  `offset_y` = 0,
+  `offset_z` = -1.05,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7767 <- kit 19069
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7767;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7767,
+  `parent_spell_vis_kit_id` = 19069,
+  `spell_vis_effect_name_id` = 8493,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -1.7,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7768 <- kit 19072
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7768;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7768,
+  `parent_spell_vis_kit_id` = 19072,
+  `spell_vis_effect_name_id` = 8514,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.3,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7769 <- kit 19076
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7769;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7769,
+  `parent_spell_vis_kit_id` = 19076,
+  `spell_vis_effect_name_id` = 8496,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7770 <- kit 19077
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7770;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7770,
+  `parent_spell_vis_kit_id` = 19077,
+  `spell_vis_effect_name_id` = 8497,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7771 <- kit 19078
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7771;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7771,
+  `parent_spell_vis_kit_id` = 19078,
+  `spell_vis_effect_name_id` = 8498,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7772 <- kit 19079
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7772;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7772,
+  `parent_spell_vis_kit_id` = 19079,
+  `spell_vis_effect_name_id` = 8499,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7773 <- kit 19079
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7773;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7773,
+  `parent_spell_vis_kit_id` = 19079,
+  `spell_vis_effect_name_id` = 6741,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1.3,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7774 <- kit 19079
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7774;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7774,
+  `parent_spell_vis_kit_id` = 19079,
+  `spell_vis_effect_name_id` = 3786,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7775 <- kit 19079
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7775;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7775,
+  `parent_spell_vis_kit_id` = 19079,
+  `spell_vis_effect_name_id` = 4676,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1.3,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7776 <- kit 19079
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7776;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7776,
+  `parent_spell_vis_kit_id` = 19079,
+  `spell_vis_effect_name_id` = 6448,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7783 <- kit 19085
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7783;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7783,
+  `parent_spell_vis_kit_id` = 19085,
+  `spell_vis_effect_name_id` = 8500,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7784 <- kit 19086
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7784;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7784,
+  `parent_spell_vis_kit_id` = 19086,
+  `spell_vis_effect_name_id` = 8501,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7785 <- kit 19087
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7785;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7785,
+  `parent_spell_vis_kit_id` = 19087,
+  `spell_vis_effect_name_id` = 8502,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7786 <- kit 19088
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7786;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7786,
+  `parent_spell_vis_kit_id` = 19088,
+  `spell_vis_effect_name_id` = 4756,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7787 <- kit 19091
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7787;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7787,
+  `parent_spell_vis_kit_id` = 19091,
+  `spell_vis_effect_name_id` = 3876,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7788 <- kit 19092
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7788;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7788,
+  `parent_spell_vis_kit_id` = 19092,
+  `spell_vis_effect_name_id` = 287,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7790 <- kit 19095
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7790;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7790,
+  `parent_spell_vis_kit_id` = 19095,
+  `spell_vis_effect_name_id` = 7031,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7791 <- kit 19107
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7791;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7791,
+  `parent_spell_vis_kit_id` = 19107,
+  `spell_vis_effect_name_id` = 126,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7800 <- kit 19111
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7800;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7800,
+  `parent_spell_vis_kit_id` = 19111,
+  `spell_vis_effect_name_id` = 8143,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7801 <- kit 19112
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7801;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7801,
+  `parent_spell_vis_kit_id` = 19112,
+  `spell_vis_effect_name_id` = 88,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7802 <- kit 19113
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7802;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7802,
+  `parent_spell_vis_kit_id` = 19113,
+  `spell_vis_effect_name_id` = 7079,
+  `attachment_id` = 5,
+  `offset_x` = 0,
+  `offset_y` = 0.2,
+  `offset_z` = 0.1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7803 <- kit 19114
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7803;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7803,
+  `parent_spell_vis_kit_id` = 19114,
+  `spell_vis_effect_name_id` = 8516,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7804 <- kit 19115
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7804;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7804,
+  `parent_spell_vis_kit_id` = 19115,
+  `spell_vis_effect_name_id` = 146,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7805 <- kit 19116
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7805;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7805,
+  `parent_spell_vis_kit_id` = 19116,
+  `spell_vis_effect_name_id` = 8517,
+  `attachment_id` = 6,
+  `offset_x` = 0,
+  `offset_y` = -0.2,
+  `offset_z` = 0.1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7813 <- kit 19134
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7813;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7813,
+  `parent_spell_vis_kit_id` = 19134,
+  `spell_vis_effect_name_id` = 8526,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -10,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7814 <- kit 19135
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7814;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7814,
+  `parent_spell_vis_kit_id` = 19135,
+  `spell_vis_effect_name_id` = 8527,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -10,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7815 <- kit 19136
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7815;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7815,
+  `parent_spell_vis_kit_id` = 19136,
+  `spell_vis_effect_name_id` = 8528,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -10,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7816 <- kit 19137
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7816;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7816,
+  `parent_spell_vis_kit_id` = 19137,
+  `spell_vis_effect_name_id` = 8529,
+  `attachment_id` = 18,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -10,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 7829 <- kit 19159
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7829;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -5195,6 +7533,62 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7842 <- kit 19169
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7842;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7842,
+  `parent_spell_vis_kit_id` = 19169,
+  `spell_vis_effect_name_id` = 8492,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7854 <- kit 19180
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7854;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7854,
+  `parent_spell_vis_kit_id` = 19180,
+  `spell_vis_effect_name_id` = 6020,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7855 <- kit 19180
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7855;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7855,
+  `parent_spell_vis_kit_id` = 19180,
+  `spell_vis_effect_name_id` = 6495,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7856 <- kit 19180
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7856;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7856,
+  `parent_spell_vis_kit_id` = 19180,
+  `spell_vis_effect_name_id` = 3672,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 7888 <- kit 14480
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7888;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -5203,6 +7597,76 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `spell_vis_effect_name_id` = 8536,
   `attachment_id` = 4294967295,
   `offset_x` = 1,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7904 <- kit 19203
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7904;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7904,
+  `parent_spell_vis_kit_id` = 19203,
+  `spell_vis_effect_name_id` = 8570,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7905 <- kit 19203
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7905;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7905,
+  `parent_spell_vis_kit_id` = 19203,
+  `spell_vis_effect_name_id` = 8570,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7906 <- kit 19220
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7906;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7906,
+  `parent_spell_vis_kit_id` = 19220,
+  `spell_vis_effect_name_id` = 4832,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7907 <- kit 19220
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7907;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7907,
+  `parent_spell_vis_kit_id` = 19220,
+  `spell_vis_effect_name_id` = 5342,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7908 <- kit 19221
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7908;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7908,
+  `parent_spell_vis_kit_id` = 19221,
+  `spell_vis_effect_name_id` = 7343,
+  `attachment_id` = 34,
+  `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
   `yaw` = 0,
@@ -5223,6 +7687,300 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 7931 <- kit 19260
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7931;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7931,
+  `parent_spell_vis_kit_id` = 19260,
+  `spell_vis_effect_name_id` = 8515,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7932 <- kit 19260
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7932;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7932,
+  `parent_spell_vis_kit_id` = 19260,
+  `spell_vis_effect_name_id` = 4953,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7934 <- kit 19274
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7934;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7934,
+  `parent_spell_vis_kit_id` = 19274,
+  `spell_vis_effect_name_id` = 4976,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7935 <- kit 19274
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7935;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7935,
+  `parent_spell_vis_kit_id` = 19274,
+  `spell_vis_effect_name_id` = 2642,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = -1.5708,
+  `roll` = 0;
+
+-- 7936 <- kit 19274
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7936;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7936,
+  `parent_spell_vis_kit_id` = 19274,
+  `spell_vis_effect_name_id` = 7606,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7938 <- kit 19273
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7938;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7938,
+  `parent_spell_vis_kit_id` = 19273,
+  `spell_vis_effect_name_id` = 7397,
+  `attachment_id` = 22,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7939 <- kit 19273
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7939;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7939,
+  `parent_spell_vis_kit_id` = 19273,
+  `spell_vis_effect_name_id` = 7397,
+  `attachment_id` = 21,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7940 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7940;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7940,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7941 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7941;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7941,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 3622,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7942 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7942;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7942,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7943 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7943;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7943,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7944 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7944;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7944,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 3.14159,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7947 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7947;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7947,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7948 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7948;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7948,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 1.5708,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7949 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7949;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7949,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 1,
+  `yaw` = 4.71239,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7950 <- kit 19275
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7950;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7950,
+  `parent_spell_vis_kit_id` = 19275,
+  `spell_vis_effect_name_id` = 7609,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 4.71239,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7952 <- kit 19277
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7952;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7952,
+  `parent_spell_vis_kit_id` = 19277,
+  `spell_vis_effect_name_id` = 4268,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7953 <- kit 19279
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7953;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7953,
+  `parent_spell_vis_kit_id` = 19279,
+  `spell_vis_effect_name_id` = 6902,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7955 <- kit 19278
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7955;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7955,
+  `parent_spell_vis_kit_id` = 19278,
+  `spell_vis_effect_name_id` = 8590,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.4,
+  `yaw` = 0,
+  `pitch` = 1.5708,
+  `roll` = 0;
+
+-- 7956 <- kit 19278
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7956;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7956,
+  `parent_spell_vis_kit_id` = 19278,
+  `spell_vis_effect_name_id` = 8589,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 1.5708,
+  `roll` = 0;
+
+-- 7957 <- kit 19278
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7957;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7957,
+  `parent_spell_vis_kit_id` = 19278,
+  `spell_vis_effect_name_id` = 8591,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0.75,
+  `yaw` = 0,
+  `pitch` = 1.5708,
+  `roll` = 0;
+
 -- 7965 <- kit 19299
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7965;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -5233,6 +7991,118 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0.9,
   `offset_y` = 0,
   `offset_z` = 0.05,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7976 <- kit 19314
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7976;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7976,
+  `parent_spell_vis_kit_id` = 19314,
+  `spell_vis_effect_name_id` = 3356,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7984 <- kit 19321
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7984;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7984,
+  `parent_spell_vis_kit_id` = 19321,
+  `spell_vis_effect_name_id` = 7212,
+  `attachment_id` = 34,
+  `offset_x` = -0.2,
+  `offset_y` = 0,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7985 <- kit 19321
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7985;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7985,
+  `parent_spell_vis_kit_id` = 19321,
+  `spell_vis_effect_name_id` = 7212,
+  `attachment_id` = 34,
+  `offset_x` = -0.2,
+  `offset_y` = 0,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7986 <- kit 19321
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7986;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7986,
+  `parent_spell_vis_kit_id` = 19321,
+  `spell_vis_effect_name_id` = 7212,
+  `attachment_id` = 34,
+  `offset_x` = -0.2,
+  `offset_y` = 0,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7987 <- kit 19321
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7987;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7987,
+  `parent_spell_vis_kit_id` = 19321,
+  `spell_vis_effect_name_id` = 7212,
+  `attachment_id` = 34,
+  `offset_x` = -0.2,
+  `offset_y` = 0,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7988 <- kit 19321
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7988;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7988,
+  `parent_spell_vis_kit_id` = 19321,
+  `spell_vis_effect_name_id` = 7212,
+  `attachment_id` = 34,
+  `offset_x` = -0.2,
+  `offset_y` = 0,
+  `offset_z` = 0.2,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 7989 <- kit 19322
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7989;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7989,
+  `parent_spell_vis_kit_id` = 19322,
+  `spell_vis_effect_name_id` = 6754,
+  `attachment_id` = 19,
+  `offset_x` = -0.7,
+  `offset_y` = 0,
+  `offset_z` = 3.5,
+  `yaw` = 0,
+  `pitch` = -3.14159,
+  `roll` = 0;
+
+-- 7991 <- kit 19324
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 7991;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 7991,
+  `parent_spell_vis_kit_id` = 19324,
+  `spell_vis_effect_name_id` = 5104,
+  `attachment_id` = 34,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -5279,6 +8149,132 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 3.14159,
   `roll` = 1.5708;
 
+-- 8006 <- kit 19362
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8006;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8006,
+  `parent_spell_vis_kit_id` = 19362,
+  `spell_vis_effect_name_id` = 8618,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.4,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8007 <- kit 19367
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8007;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8007,
+  `parent_spell_vis_kit_id` = 19367,
+  `spell_vis_effect_name_id` = 8623,
+  `attachment_id` = 17,
+  `offset_x` = -0.16,
+  `offset_y` = 0.02,
+  `offset_z` = -0.13,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8009 <- kit 19368
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8009;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8009,
+  `parent_spell_vis_kit_id` = 19368,
+  `spell_vis_effect_name_id` = 8626,
+  `attachment_id` = 17,
+  `offset_x` = -0.16,
+  `offset_y` = 0.02,
+  `offset_z` = -0.13,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8017 <- kit 19373
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8017;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8017,
+  `parent_spell_vis_kit_id` = 19373,
+  `spell_vis_effect_name_id` = 5696,
+  `attachment_id` = 19,
+  `offset_x` = 0.2,
+  `offset_y` = -0.5,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8018 <- kit 19373
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8018;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8018,
+  `parent_spell_vis_kit_id` = 19373,
+  `spell_vis_effect_name_id` = 5696,
+  `attachment_id` = 19,
+  `offset_x` = -0.2,
+  `offset_y` = 0.5,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8019 <- kit 19373
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8019;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8019,
+  `parent_spell_vis_kit_id` = 19373,
+  `spell_vis_effect_name_id` = 5696,
+  `attachment_id` = 19,
+  `offset_x` = -0.2,
+  `offset_y` = -0.5,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8020 <- kit 19373
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8020;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8020,
+  `parent_spell_vis_kit_id` = 19373,
+  `spell_vis_effect_name_id` = 5696,
+  `attachment_id` = 19,
+  `offset_x` = 0.2,
+  `offset_y` = 0.5,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8021 <- kit 19373
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8021;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8021,
+  `parent_spell_vis_kit_id` = 19373,
+  `spell_vis_effect_name_id` = 5696,
+  `attachment_id` = 19,
+  `offset_x` = -0.5,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8022 <- kit 19373
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8022;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8022,
+  `parent_spell_vis_kit_id` = 19373,
+  `spell_vis_effect_name_id` = 5696,
+  `attachment_id` = 19,
+  `offset_x` = 0.5,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 8036 <- kit 14675
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8036;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -5289,6 +8285,34 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0.5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8086 <- kit 19419
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8086;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8086,
+  `parent_spell_vis_kit_id` = 19419,
+  `spell_vis_effect_name_id` = 8656,
+  `attachment_id` = 4294967295,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8119 <- kit 19440
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8119;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8119,
+  `parent_spell_vis_kit_id` = 19440,
+  `spell_vis_effect_name_id` = 8548,
+  `attachment_id` = 20,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -0.5,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;
@@ -5335,6 +8359,20 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `pitch` = 0,
   `roll` = 0;
 
+-- 8211 <- kit 16811
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8211;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8211,
+  `parent_spell_vis_kit_id` = 16811,
+  `spell_vis_effect_name_id` = 3050,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 5,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
 -- 8219 <- kit 16258
 DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8219;
 INSERT INTO `spellvisualkitmodelattach` SET
@@ -5345,6 +8383,104 @@ INSERT INTO `spellvisualkitmodelattach` SET
   `offset_x` = 0,
   `offset_y` = 0,
   `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8260 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8260;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8260,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 8012,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8261 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8261;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8261,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 8173,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = 0,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8262 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8262;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8262,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 6864,
+  `attachment_id` = 19,
+  `offset_x` = 0,
+  `offset_y` = 0,
+  `offset_z` = -1,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8263 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8263;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8263,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 8176,
+  `attachment_id` = 22,
+  `offset_x` = -0.02,
+  `offset_y` = -0.04,
+  `offset_z` = 0.08,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8264 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8264;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8264,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 8177,
+  `attachment_id` = 17,
+  `offset_x` = -0.02,
+  `offset_y` = 0.04,
+  `offset_z` = 0.08,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8265 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8265;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8265,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 8176,
+  `attachment_id` = 21,
+  `offset_x` = -0.02,
+  `offset_y` = -0.04,
+  `offset_z` = 0.08,
+  `yaw` = 0,
+  `pitch` = 0,
+  `roll` = 0;
+
+-- 8266 <- kit 19645
+DELETE FROM `spellvisualkitmodelattach` WHERE `id` = 8266;
+INSERT INTO `spellvisualkitmodelattach` SET
+  `id` = 8266,
+  `parent_spell_vis_kit_id` = 19645,
+  `spell_vis_effect_name_id` = 8177,
+  `attachment_id` = 17,
+  `offset_x` = -0.02,
+  `offset_y` = -0.04,
+  `offset_z` = 0.08,
   `yaw` = 0,
   `pitch` = 0,
   `roll` = 0;

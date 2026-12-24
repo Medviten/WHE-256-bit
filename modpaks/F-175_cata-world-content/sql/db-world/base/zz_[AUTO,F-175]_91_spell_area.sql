@@ -5,6 +5,10 @@ DELETE FROM `spell_area` WHERE `spell` = 60922 AND `area` = 14;
 DELETE FROM `spell_area` WHERE `spell` = 55164 AND `area` = 46;
 DELETE FROM `spell_area` WHERE `spell` = 55164 AND `area` = 51;
 DELETE FROM `spell_area` WHERE `spell` = 75627 AND `area` = 400;
+DELETE FROM `spell_area` WHERE `spell` = 73701 AND `area` = 5144;
+DELETE FROM `spell_area` WHERE `spell` = 73701 AND `area` = 5145;
+DELETE FROM `spell_area` WHERE `spell` = 73701 AND `area` = 5146;
+DELETE FROM `spell_area` WHERE `spell` = 73701 AND `area` = 4815;
 DELETE FROM `spell_area` WHERE `spell` = 68725 AND `area` = 2100;
 DELETE FROM `spell_area` WHERE `spell` = 55173 AND `area` = 51;
 DELETE FROM `spell_area` WHERE `spell` = 71775 AND `area` = 490;
@@ -13,6 +17,12 @@ DELETE FROM `spell_area` WHERE `spell` = 55164 AND `area` = 38;
 DELETE FROM `spell_area` WHERE `spell` = 55173 AND `area` = 46;
 DELETE FROM `spell_area` WHERE `spell` = 29534 AND `area` = 1377;
 DELETE FROM `spell_area` WHERE `spell` = 82942 AND `area` = 5287;
+DELETE FROM `spell_area` WHERE `spell` = 55164 AND `area` = 5034;
+DELETE FROM `spell_area` WHERE `spell` = 55173 AND `area` = 5034;
+DELETE FROM `spell_area` WHERE `spell` = 55173 AND `area` = 616;
+DELETE FROM `spell_area` WHERE `spell` = 55164 AND `area` = 616;
+DELETE FROM `spell_area` WHERE `spell` = 55173 AND `area` = 4922;
+DELETE FROM `spell_area` WHERE `spell` = 55164 AND `area` = 4922;
 DELETE FROM `spell_area` WHERE `spell` = 49417 AND `area` = 14;
 DELETE FROM `spell_area` WHERE `spell` = 49416 AND `area` = 14;
 DELETE FROM `spell_area` WHERE `spell` = 81447 AND `area` = 44;
@@ -25,6 +35,10 @@ INSERT INTO `spell_area` (`spell`, `area`, `quest_start`, `quest_end`, `aura_spe
   (55164, 46, 0, 0, 8326, @HumanMask | @OrcMask | @DwarfMask | @UndeadMask | @TaurenMask | @GnomeMask | @TrollMask | @GoblinMask | @BloodElfMask | @DraeneiMask | @WorgenMask, 2, 1, 64, 11),
   (55164, 51, 0, 0, 8326, @HumanMask | @OrcMask | @DwarfMask | @UndeadMask | @TaurenMask | @GnomeMask | @TrollMask | @GoblinMask | @BloodElfMask | @DraeneiMask | @WorgenMask, 2, 1, 64, 11),
   (75627, 400, 0, 0, 0, 0, 2, 1, 64, 11),
+  (73701, 5144, 0, 0, 0, 0, 2, 1, 64, 11),
+  (73701, 5145, 0, 0, 0, 0, 2, 1, 64, 11),
+  (73701, 5146, 0, 0, 0, 0, 2, 1, 64, 11),
+  (73701, 4815, 0, 0, 0, 0, 2, 1, 64, 11),
   (68725, 2100, 14330, 14394, 0, 0, 2, 1, 74, 11),
   (55173, 51, 0, 0, 8326, @NightElfMask, 2, 1, 64, 11),
   (71775, 490, 0, 0, 0, 0, 2, 0, 0, 0),
@@ -33,6 +47,12 @@ INSERT INTO `spell_area` (`spell`, `area`, `quest_start`, `quest_end`, `aura_spe
   (55173, 46, 0, 0, 8326, @NightElfMask, 2, 1, 64, 11),
   (29534, 1377, 0, 0, 0, 0, 2, 0, 0, 0),
   (82942, 5287, 26629, 26678, 0, 0, 2, 1, 64, 11),
+  (55164, 5034, 0, 0, 8326, @HumanMask | @OrcMask | @DwarfMask | @UndeadMask | @TaurenMask | @GnomeMask | @TrollMask | @GoblinMask | @BloodElfMask | @DraeneiMask | @WorgenMask, 2, 1, 64, 11),
+  (55173, 5034, 0, 0, 8326, @NightElfMask, 2, 1, 64, 11),
+  (55173, 616, 0, 0, 8326, @NightElfMask, 2, 1, 64, 11),
+  (55164, 616, 0, 0, 8326, @HumanMask | @OrcMask | @DwarfMask | @UndeadMask | @TaurenMask | @GnomeMask | @TrollMask | @GoblinMask | @BloodElfMask | @DraeneiMask | @WorgenMask, 2, 1, 64, 11),
+  (55173, 4922, 0, 0, 8326, @NightElfMask, 2, 1, 64, 11),
+  (55164, 4922, 0, 0, 8326, @HumanMask | @OrcMask | @DwarfMask | @UndeadMask | @TaurenMask | @GnomeMask | @TrollMask | @GoblinMask | @BloodElfMask | @DraeneiMask | @WorgenMask, 2, 1, 64, 11),
   (49417, 14, 25187, 25189, 0, 0, 2, 1, 64, 11),
   (49416, 14, 25227, 25187, 0, 0, 2, 1, 64, 11),
   (81447, 44, 26646, 26651, 0, 0, 2, 1, 72, 11),

@@ -265,6 +265,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 5754 Spells\CycloneWater_State.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 5754;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 5754,
+  `name` = 'CycloneWater State',
+  `file_name` = 'Spells\\CycloneWater_State.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 5756 Spells\Cyclone_State.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 5756;
 INSERT INTO `spellvisualeffectname` SET
@@ -529,6 +540,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 5929 world\kalimdor\hyjal\lavaeffects\hyjal_lavasmoke01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 5929;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 5929,
+  `name` = 'Billowing Smoke',
+  `file_name` = 'world\\kalimdor\\hyjal\\lavaeffects\\hyjal_lavasmoke01.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.35,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 5933 Spells\HolyBomb_Missle.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 5933;
 INSERT INTO `spellvisualeffectname` SET
@@ -537,6 +559,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\HolyBomb_Missle.mdx',
   `area_effect_size` = 0,
   `scale` = 0.1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 5950 spells\rshoulder_robe_plague_a_01_spell.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 5950;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 5950,
+  `name` = 'Quest - Fire Extinguisher Backpack',
+  `file_name` = 'spells\\rshoulder_robe_plague_a_01_spell.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.8,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -573,6 +606,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6093 interface\buttons\talktomegreen.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6093;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6093,
+  `name` = 'TalkToMeGreen',
+  `file_name` = 'interface\\buttons\\talktomegreen.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6094 world\generic\goblin\passivedoodads\kezan\items\goblin_can_02.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6094;
 INSERT INTO `spellvisualeffectname` SET
@@ -594,6 +638,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 1,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 6113 world\generic\orc\passive doodads\hordebanners\hordebanner03.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6113;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6113,
+  `name` = 'Cosmetic - Flying a Horde Banner',
+  `file_name` = 'world\\generic\\orc\\passive doodads\\hordebanners\\hordebanner03.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.35,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 6129 world\critter\flies\flies01.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6129;
@@ -647,6 +702,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\levelup_red.mdx',
   `area_effect_size` = 4,
   `scale` = 4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6279 spells\Missle_Rocket.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6279;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6279,
+  `name` = 'Missile: Rocket',
+  `file_name` = 'spells\\Missle_Rocket.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1.25,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6305 world\generic\goblin\passivedoodads\kezan\poolpony\goblin_kezan_poolpony_floating_orange_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6305;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6305,
+  `name` = 'Floating Orange Pool Pony',
+  `file_name` = 'world\\generic\\goblin\\passivedoodads\\kezan\\poolpony\\goblin_kezan_poolpony_floating_orange_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.7,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -738,6 +815,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6419 spells\DragonBreath_Fire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6419;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6419,
+  `name` = 'Dragon Breath Fire (New)',
+  `file_name` = 'spells\\DragonBreath_Fire.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.75,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6433 world\expansion01\doodads\shadowmoon\rune\shadowmoon_rune1.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6433;
 INSERT INTO `spellvisualeffectname` SET
@@ -781,6 +869,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 3,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 6447 spells\levelup_blue.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6447;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6447,
+  `name` = 'Level Up: Blue',
+  `file_name` = 'spells\\levelup_blue.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 6452 world\generic\human\passive doodads\weapons&armor\wallsword01.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6452;
@@ -903,6 +1002,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6489 world\expansion02\doodads\wintertauren\wt_sled_02packed.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6489;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6489,
+  `name` = 'Pack Sled',
+  `file_name` = 'world\\expansion02\\doodads\\wintertauren\\wt_sled_02packed.mdx',
+  `area_effect_size` = 0.4,
+  `scale` = 0.4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6494 spells\xplosion_lightning_impact.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6494;
 INSERT INTO `spellvisualeffectname` SET
@@ -911,6 +1021,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\xplosion_lightning_impact.mdx',
   `area_effect_size` = 0,
   `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6504 spells\fireforceshield_blue.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6504;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6504,
+  `name` = 'Fire Force Shield Blue State',
+  `file_name` = 'spells\\fireforceshield_blue.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6509 world\expansion03\doodads\twilighthammer\magicaldevices\twilightshammer_magicaldevice_04fire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6509;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6509,
+  `name` = 'Twilight Hammer Device: Fire',
+  `file_name` = 'world\\expansion03\\doodads\\twilighthammer\\magicaldevices\\twilightshammer_magicaldevice_04fire.mdx',
+  `area_effect_size` = 1.4,
+  `scale` = 1.4,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -925,6 +1057,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6513 world\blackrockv2\passivedoodads\blackrockv2_chains04.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6513;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6513,
+  `name` = 'Blackrock Hook',
+  `file_name` = 'world\\blackrockv2\\passivedoodads\\blackrockv2_chains04.mdx',
+  `area_effect_size` = 1.1,
+  `scale` = 1.1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6526 Spells\EnslaveDemon_Impact_Chest.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6526;
 INSERT INTO `spellvisualeffectname` SET
@@ -935,6 +1078,50 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.2,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 6529 world\generic\nightelf\passive doodads\lanterns\nightelflantern01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6529;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6529,
+  `name` = 'Night Elf Lantern',
+  `file_name` = 'world\\generic\\nightelf\\passive doodads\\lanterns\\nightelflantern01.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6530 spells\challengingshout_cast_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6530;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6530,
+  `name` = 'ChallengingShout Cast Base (Medium)',
+  `file_name` = 'spells\\challengingshout_cast_base.mdx',
+  `area_effect_size` = 4,
+  `scale` = 4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6545 Spells\EnslaveDemon_Impact_Chest.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6545;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6545,
+  `name` = 'Enslave Demon Impact Chest',
+  `file_name` = 'Spells\\EnslaveDemon_Impact_Chest.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6548 world\expansion03\doodads\worgen\items\worgen_bedladder.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6548;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6548,
+  `name` = 'Wooden Ladder (Max Scale 1.0)',
+  `file_name` = 'world\\expansion03\\doodads\\worgen\\items\\worgen_bedladder.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 1;
 
 -- 6564 spells\burrowearth_brown_missile_v2.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6564;
@@ -1024,6 +1211,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6599 Spells\Fire_Cast_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6599;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6599,
+  `name` = 'Fire Cast Hand',
+  `file_name` = 'Spells\\Fire_Cast_Hand.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6600 spells\shaman_lavaburst_missile.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6600;
 INSERT INTO `spellvisualeffectname` SET
@@ -1043,6 +1241,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\shaman_lavaburst_missile.mdx',
   `area_effect_size` = 1,
   `scale` = 0.8,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6603 spells\Warrior_ShockWave_NoPulse.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6603;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6603,
+  `name` = 'Shockwave Area No Pulse',
+  `file_name` = 'spells\\Warrior_ShockWave_NoPulse.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 10;
+
+-- 6622 spells\SandVortex_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6622;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6622,
+  `name` = 'Sand Vortex Base',
+  `file_name` = 'spells\\SandVortex_State_Base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.3,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -1068,6 +1288,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
 
+-- 6642 Spells\Twilight_Immolate_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6642;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6642,
+  `name` = 'Twilight Immolate State Base',
+  `file_name` = 'Spells\\Twilight_Immolate_State_Base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
 -- 6643 spells\banish_chest_blue.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6643;
 INSERT INTO `spellvisualeffectname` SET
@@ -1090,6 +1321,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6651 world\blackrockv2\passivedoodads\blackrockv2_chains03.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6651;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6651,
+  `name` = 'Blackrock Chain 03',
+  `file_name` = 'world\\blackrockv2\\passivedoodads\\blackrockv2_chains03.mdx',
+  `area_effect_size` = 4,
+  `scale` = 4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 5;
+
 -- 6652 spells\xplosion_twilight_impact.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6652;
 INSERT INTO `spellvisualeffectname` SET
@@ -1098,6 +1340,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\xplosion_twilight_impact.mdx',
   `area_effect_size` = 5,
   `scale` = 5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6657 world\generic\passivedoodads\particleemitters\bubblesb.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6657;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6657,
+  `name` = 'Air Bubbles (B) (2.0)',
+  `file_name` = 'world\\generic\\passivedoodads\\particleemitters\\bubblesb.mdx',
+  `area_effect_size` = 2,
+  `scale` = 2,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -1178,6 +1431,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6683 Spells\Bubble_Spell.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6683;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6683,
+  `name` = 'NEW Water Bubble Chest State (1.2)',
+  `file_name` = 'Spells\\Bubble_Spell.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1.2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6686 Spells\Bubble_Spell.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6686;
 INSERT INTO `spellvisualeffectname` SET
@@ -1186,6 +1450,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\Bubble_Spell.mdx',
   `area_effect_size` = 0,
   `scale` = 0.1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6697 spells\cleave_cast_base_purple.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6697;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6697,
+  `name` = 'Cleave Cast Base Purple',
+  `file_name` = 'spells\\cleave_cast_base_purple.mdx',
+  `area_effect_size` = 1,
+  `scale` = 6,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -1321,6 +1596,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6741 Spells\Bubble_Drunk.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6741;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6741,
+  `name` = 'Bubble Drunk',
+  `file_name` = 'Spells\\Bubble_Drunk.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6746 world\expansion02\doodads\ulduar\ul_pyritefuelcelllarge.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6746;
 INSERT INTO `spellvisualeffectname` SET
@@ -1354,6 +1640,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6754 spells\WaterLiquidBreath.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6754;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6754,
+  `name` = 'Water Breath',
+  `file_name` = 'spells\\WaterLiquidBreath.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.75,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6755 Spells\LightningStorm_Cloud_State_2.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6755;
 INSERT INTO `spellvisualeffectname` SET
@@ -1376,6 +1673,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6775 spells\LavaElemental_Impact_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6775;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6775,
+  `name` = 'Lava Elemental Impact Base',
+  `file_name` = 'spells\\LavaElemental_Impact_Base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6782 spells\ring_of_smoke.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6782;
 INSERT INTO `spellvisualeffectname` SET
@@ -1387,6 +1695,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6785 Spells\Twilight_Fire_Precast_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6785;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6785,
+  `name` = 'Twilight Precast Hand',
+  `file_name` = 'Spells\\Twilight_Fire_Precast_Hand.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6786 Spells\Twilight_Archimonde_Fire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6786;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6786,
+  `name` = 'Twilight Archimonde Fire',
+  `file_name` = 'Spells\\Twilight_Archimonde_Fire.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6788 Spells\Twilight_HellFire_FirePuff_Caster_Base.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6788;
 INSERT INTO `spellvisualeffectname` SET
@@ -1395,6 +1725,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\Twilight_HellFire_FirePuff_Caster_Base.mdx',
   `area_effect_size` = 0,
   `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6797 world\expansion03\doodads\vashjir\shells\vj_giant_shells01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6797;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6797,
+  `name` = 'Spiralung Shell',
+  `file_name` = 'world\\expansion03\\doodads\\vashjir\\shells\\vj_giant_shells01.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.1,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -1464,6 +1805,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
 
+-- 6827 spells\priest_divinehymn.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6827;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6827,
+  `name` = 'Divine Hymn Birth Impact Base',
+  `file_name` = 'spells\\priest_divinehymn.mdx',
+  `area_effect_size` = 1,
+  `scale` = 2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6835 Spells\SeepingGaseous_Twilight_Nova.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6835;
 INSERT INTO `spellvisualeffectname` SET
@@ -1508,6 +1860,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6863 Spells\Smoke_From_Fire_Fast.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6863;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6863,
+  `name` = 'Smoke From Fire Fast',
+  `file_name` = 'Spells\\Smoke_From_Fire_Fast.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6864 Spells\Smoke_From_Fire_Fast.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6864;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6864,
+  `name` = 'Smoke From Fire Fast',
+  `file_name` = 'Spells\\Smoke_From_Fire_Fast.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 6872 spells\burrowearth_brown_missile_v2.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6872;
 INSERT INTO `spellvisualeffectname` SET
@@ -1538,6 +1912,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\DruidMorph_Aqua_Impact_Base.mdx',
   `area_effect_size` = 0,
   `scale` = 5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6916 spells\fireforceshield_purple.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6916;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6916,
+  `name` = 'FireForceShield_Purple',
+  `file_name` = 'spells\\fireforceshield_purple.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6918 Spells\LightningBolt_Missile.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6918;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6918,
+  `name` = 'LightningBolt Missile (0.4)',
+  `file_name` = 'Spells\\LightningBolt_Missile.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.4,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -1574,6 +1970,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 6932 spells\twilight_firebeam_state_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6932;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6932,
+  `name` = 'Twilight Firebeam State (0.40)',
+  `file_name` = 'spells\\twilight_firebeam_state_base.mdx',
+  `area_effect_size` = 0.4,
+  `scale` = 0.4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6939 Spells\Cyclone_NoDebris.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6939;
 INSERT INTO `spellvisualeffectname` SET
@@ -1607,6 +2014,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6954 world\expansion03\doodads\lostisles\trees\lostisles_treefire_02.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6954;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6954,
+  `name` = 'Treefire_02',
+  `file_name` = 'world\\expansion03\\doodads\\lostisles\\trees\\lostisles_treefire_02.mdx',
+  `area_effect_size` = 0.35,
+  `scale` = 0.35,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6955 Spells\WindBlast.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6955;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6955,
+  `name` = 'Wind Blast',
+  `file_name` = 'Spells\\WindBlast.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 6957 world\expansion01\doodads\generic\naga\crates\na_crate02.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 6957;
 INSERT INTO `spellvisualeffectname` SET
@@ -1615,6 +2044,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'world\\expansion01\\doodads\\generic\\naga\\crates\\na_crate02.mdx',
   `area_effect_size` = 0,
   `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6960 spells\polearm_2h_trident_naga_b_01green.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6960;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6960,
+  `name` = 'Naga Battlemaiden Trident',
+  `file_name` = 'spells\\polearm_2h_trident_naga_b_01green.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6961 spells\moonbeamblue_impact_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6961;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6961,
+  `name` = 'MoonBeam State Base (Very Small Blue)',
+  `file_name` = 'spells\\moonbeamblue_impact_base.mdx',
+  `area_effect_size` = 0.1,
+  `scale` = 0.1,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -1629,6 +2080,50 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 6975 spells\Bubble_Spell.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6975;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6975,
+  `name` = 'Missile: Bubble (0.3)',
+  `file_name` = 'spells\\Bubble_Spell.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 6979 spells\fire_smoketrail.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6979;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6979,
+  `name` = 'Fire Smoke Trail (0.2)',
+  `file_name` = 'spells\\fire_smoketrail.mdx',
+  `area_effect_size` = 0.2,
+  `scale` = 0.2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6996 spells\dragonbreath_fire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6996;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6996,
+  `name` = 'Dragon Breath: Fire (0.50)',
+  `file_name` = 'spells\\dragonbreath_fire.mdx',
+  `area_effect_size` = 0.5,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 6998 spells\bloodyexplosionpurple.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 6998;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 6998,
+  `name` = 'Bloody Explosion Purple Impact (4.00)',
+  `file_name` = 'spells\\bloodyexplosionpurple.mdx',
+  `area_effect_size` = 4,
+  `scale` = 4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 7001 Spells\Shadowbolt_Missile.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7001;
 INSERT INTO `spellvisualeffectname` SET
@@ -1637,6 +2132,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\Shadowbolt_Missile.mdx',
   `area_effect_size` = 1,
   `scale` = 0.25,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7002 spells\vj_giantpearl_cage_spell.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7002;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7002,
+  `name` = 'Pearl Prison State (small)',
+  `file_name` = 'spells\\vj_giantpearl_cage_spell.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -1717,6 +2223,39 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7031 Spells\Ice_Precast_High_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7031;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7031,
+  `name` = 'Ice Precast High Hand',
+  `file_name` = 'Spells\\Ice_Precast_High_Hand.mdx',
+  `area_effect_size` = 1,
+  `scale` = 4,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7034 spells\archimonde_fire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7034;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7034,
+  `name` = 'Archimonde Fire',
+  `file_name` = 'spells\\archimonde_fire.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7036 spells\polearm_2h_trident_naga_b_01green.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7036;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7036,
+  `name` = 'Naga Battlemaiden Trident (Missile)',
+  `file_name` = 'spells\\polearm_2h_trident_naga_b_01green.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1.8,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7040 World\BlackrockV2\PassiveDoodads\BlackrockV2_DarkIronBomb_01.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7040;
 INSERT INTO `spellvisualeffectname` SET
@@ -1782,6 +2321,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 2,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 7100 spells\dragonbreath_shadow.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7100;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7100,
+  `name` = 'Twilight Breath',
+  `file_name` = 'spells\\dragonbreath_shadow.mdx',
+  `area_effect_size` = 3,
+  `scale` = 3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7102 Spells\ArcaneForceShield_Green.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7102;
@@ -1849,6 +2399,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7165 Spells\Orange_Gas_Plague_Cloud_L2.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7165;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7165,
+  `name` = 'Orange Gas Plague Cloud L2',
+  `file_name` = 'Spells\\Orange_Gas_Plague_Cloud_L2.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
+-- 7166 world\generic\orc\passive doodads\tailoring\clothes\orchangingshirt01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7166;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7166,
+  `name` = 'Orc Shirt',
+  `file_name` = 'world\\generic\\orc\\passive doodads\\tailoring\\clothes\\orchangingshirt01.mdx',
+  `area_effect_size` = 2,
+  `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 7175 Spells\Goo_Splash_StateBlue.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7175;
 INSERT INTO `spellvisualeffectname` SET
@@ -1882,6 +2454,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 20;
 
+-- 7198 World\Generic\Human\Passive Doodads\Anchor\DeadMineAnchor.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7198;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7198,
+  `name` = 'Anchor',
+  `file_name` = 'World\\Generic\\Human\\Passive Doodads\\Anchor\\DeadMineAnchor.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.1,
+  `min_allowed_scale` = 0.001,
+  `max_allowed_scale` = 100;
+
 -- 7204 spells\burrowearth_brown_missile_v2.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7204;
 INSERT INTO `spellvisualeffectname` SET
@@ -1904,6 +2487,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 7210 item\objectcomponents\ammo\arrowflight_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7210;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7210,
+  `name` = 'Arrow (Basic)',
+  `file_name` = 'item\\objectcomponents\\ammo\\arrowflight_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7212 world\generic\passivedoodads\particleemitters\bubblesb.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7212;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7212,
+  `name` = 'Air Bubbles (B) ',
+  `file_name` = 'world\\generic\\passivedoodads\\particleemitters\\bubblesb.mdx',
+  `area_effect_size` = 2,
+  `scale` = 10,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 7213 world\generic\passivedoodads\weapons\wand_jeweled_b_02.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7213;
 INSERT INTO `spellvisualeffectname` SET
@@ -1914,6 +2519,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 1,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
+
+-- 7214 spells\vj_giantpearl_cage_spell.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7214;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7214,
+  `name` = 'Pearl Prison State',
+  `file_name` = 'spells\\vj_giantpearl_cage_spell.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.4,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
 
 -- 7216 world\generic\goblin\passivedoodads\lostisles\goblin_crate_02.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7216;
@@ -2003,6 +2619,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7263 Spells\Shadow_Vortex_Precast.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7263;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7263,
+  `name` = 'Shadow Vortex Precast',
+  `file_name` = 'Spells\\Shadow_Vortex_Precast.mdx',
+  `area_effect_size` = 0,
+  `scale` = 4,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7266 spells\goo_splash_stateyellow.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7266;
 INSERT INTO `spellvisualeffectname` SET
@@ -2080,6 +2707,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7315 Spells\Goo_Flow_StateFire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7315;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7315,
+  `name` = 'Goo Flow State (Fire)',
+  `file_name` = 'Spells\\Goo_Flow_StateFire.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7324 World\Expansion02\Doodads\Icecrown\Lab Items\Icecrown_LabBottle_03.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7324;
 INSERT INTO `spellvisualeffectname` SET
@@ -2090,6 +2728,28 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.25,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
+
+-- 7326 world\kalimdor\stonetalon\passivedoodads\trees\stonetreelog01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7326;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7326,
+  `name` = 'Stonetree Log',
+  `file_name` = 'world\\kalimdor\\stonetalon\\passivedoodads\\trees\\stonetreelog01.mdx',
+  `area_effect_size` = 0.1,
+  `scale` = 0.1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7327 world\kalimdor\stonetalon\passivedoodads\trees\stonetreelog02.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7327;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7327,
+  `name` = 'Stonetree Log Small',
+  `file_name` = 'world\\kalimdor\\stonetalon\\passivedoodads\\trees\\stonetreelog02.mdx',
+  `area_effect_size` = 0.03,
+  `scale` = 0.03,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7330 spells\Meteor_Ball_Shadow_Missile.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7330;
@@ -2123,6 +2783,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.35,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
+
+-- 7343 spells\Xplosion_Dust_Impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7343;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7343,
+  `name` = 'Xplosion Dust',
+  `file_name` = 'spells\\Xplosion_Dust_Impact.mdx',
+  `area_effect_size` = 0.5,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
 
 -- 7349 Spells\Xplosion_Twilight_Impact.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7349;
@@ -2223,6 +2894,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 7397 spells\burrowearth_brown_missile_v2.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7397;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7397,
+  `name` = 'Earth Burrow Cast V2',
+  `file_name` = 'spells\\burrowearth_brown_missile_v2.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.15,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7402 Spells\Sunfire_Impact_Base.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7402;
 INSERT INTO `spellvisualeffectname` SET
@@ -2245,6 +2927,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7412 spells\OilLiquidBreath.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7412;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7412,
+  `name` = 'Oil Breath (Liquid)',
+  `file_name` = 'spells\\OilLiquidBreath.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7415 spells\OilLiquidBreath.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7415;
 INSERT INTO `spellvisualeffectname` SET
@@ -2255,6 +2948,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.75,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 7417 spells\cyclone_caster_state.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7417;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7417,
+  `name` = 'Cyclone Caster',
+  `file_name` = 'spells\\cyclone_caster_state.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7418 spells\cyclone_caster_state.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7418;
@@ -2267,6 +2971,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 7420 Spells\Water_Nova.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7420;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7420,
+  `name` = 'Water Nova',
+  `file_name` = 'Spells\\Water_Nova.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7425 Spells\Goo_Splash_StateBlack.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7425;
 INSERT INTO `spellvisualeffectname` SET
@@ -2277,6 +2992,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 1,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 7440 world\generic\activedoodads\spellportals\mageportal_ogrimmar.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7440;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7440,
+  `name` = 'MagePortal: Orgrimmar (2.00)',
+  `file_name` = 'world\\generic\\activedoodads\\spellportals\\mageportal_ogrimmar.mdx',
+  `area_effect_size` = 2,
+  `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7442 spells\shaman_healing_rain_proj.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7442;
@@ -2295,6 +3021,17 @@ INSERT INTO `spellvisualeffectname` SET
   `id` = 7448,
   `name` = 'Shaman Rock',
   `file_name` = 'spells\\enchantments\\shaman_rock.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7462 spells\burrowearth_brown_missile_v2.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7462;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7462,
+  `name` = 'Burrow Earth Brown V2',
+  `file_name` = 'spells\\burrowearth_brown_missile_v2.mdx',
   `area_effect_size` = 0,
   `scale` = 2,
   `min_allowed_scale` = 0.1,
@@ -2454,12 +3191,34 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7552 spells\shaman_unleash_frost_impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7552;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7552,
+  `name` = 'Unleash Frost Impact',
+  `file_name` = 'spells\\shaman_unleash_frost_impact.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7553 spells\shaman_unleash_frost.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7553;
 INSERT INTO `spellvisualeffectname` SET
   `id` = 7553,
   `name` = 'Unleash Frost Base State',
   `file_name` = 'spells\\shaman_unleash_frost.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7554 spells\shaman_unleash_flame_impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7554;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7554,
+  `name` = 'Unleash Flame Impact Chest',
+  `file_name` = 'spells\\shaman_unleash_flame_impact.mdx',
   `area_effect_size` = 1,
   `scale` = 1,
   `min_allowed_scale` = 0.01,
@@ -2553,6 +3312,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7609 spells\earthshield_state_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7609;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7609,
+  `name` = 'Earth Shield State',
+  `file_name` = 'spells\\earthshield_state_base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7612 Spells\ArcaneBreath.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7612;
 INSERT INTO `spellvisualeffectname` SET
@@ -2563,6 +3333,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 4,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 7613 spells\strike_impact_chest.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7613;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7613,
+  `name` = 'Strike Impact Chest',
+  `file_name` = 'spells\\strike_impact_chest.mdx',
+  `area_effect_size` = 0.6,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7618 spells\fel_archimonde_fire.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7618;
@@ -2586,6 +3367,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7631 world\expansion02\doodads\crystalsongforest\sparkles\crystalsong_glow01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7631;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7631,
+  `name` = 'Crystalsong Glow',
+  `file_name` = 'world\\expansion02\\doodads\\crystalsongforest\\sparkles\\crystalsong_glow01.mdx',
+  `area_effect_size` = 1.25,
+  `scale` = 1.25,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7641 Spells\Lightning_Cast_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7641;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7641,
+  `name` = 'Lightning Cast Hand',
+  `file_name` = 'Spells\\Lightning_Cast_Hand.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7644 Spells\Warrior_Gushing_Wound.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7644;
 INSERT INTO `spellvisualeffectname` SET
@@ -2605,6 +3408,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\Goo_Flow_StateRed.mdx',
   `area_effect_size` = 0,
   `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
+-- 7651 Spells\Shaman_Unleashedwind_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7651;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7651,
+  `name` = 'Unleash Wind',
+  `file_name` = 'Spells\\Shaman_Unleashedwind_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
 
@@ -2707,6 +3521,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 7707 Spells\Twilight_Archimonde_Fire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7707;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7707,
+  `name` = 'Twilight Archimonde Fire',
+  `file_name` = 'Spells\\Twilight_Archimonde_Fire.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 7716 spells\windblast.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7716;
 INSERT INTO `spellvisualeffectname` SET
@@ -2729,6 +3554,50 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7718 world\generic\goblin\passivedoodads\lostisles\goblinbottle_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7718;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7718,
+  `name` = 'Object: Goblin Bottle 01',
+  `file_name` = 'world\\generic\\goblin\\passivedoodads\\lostisles\\goblinbottle_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.8,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7719 world\generic\human\passive doodads\gunshop\gunshopbomb.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7719;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7719,
+  `name` = 'Object: Gun Shop Bomb',
+  `file_name` = 'world\\generic\\human\\passive doodads\\gunshop\\gunshopbomb.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7721 world\expansion02\doodads\generic\inscription\inscription_scroll_rolledblank.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7721;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7721,
+  `name` = 'Object: Inscription Scroll Rolled Blank',
+  `file_name` = 'world\\expansion02\\doodads\\generic\\inscription\\inscription_scroll_rolledblank.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7741 spells\missile_bomb.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7741;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7741,
+  `name` = 'Missile: Bomb',
+  `file_name` = 'spells\\missile_bomb.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.55,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7744 spells\burrowearth_brown_missile_v2.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7744;
 INSERT INTO `spellvisualeffectname` SET
@@ -2739,6 +3608,39 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.4,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 7761 Spells\Priest_PowerWardBarrier.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7761;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7761,
+  `name` = 'Power Word: Barrier Base',
+  `file_name` = 'Spells\\Priest_PowerWardBarrier.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7766 world\goober\g_fireworklauncher02.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7766;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7766,
+  `name` = 'Fireworks Launcher 02',
+  `file_name` = 'world\\goober\\g_fireworklauncher02.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7767 world\generic\goblin\passivedoodads\lostisles\goblin_crate_05.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7767;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7767,
+  `name` = 'Object: Goblin Crate 05',
+  `file_name` = 'world\\generic\\goblin\\passivedoodads\\lostisles\\goblin_crate_05.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.33,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7785 Spells\DragonBreath_Shadow.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7785;
@@ -2794,6 +3696,28 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 1,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
+
+-- 7827 world\expansion03\doodads\dragonmaw\banners\dragonmaw_banner01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7827;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7827,
+  `name` = 'Dragonmaw Banner',
+  `file_name` = 'world\\expansion03\\doodads\\dragonmaw\\banners\\dragonmaw_banner01.mdx',
+  `area_effect_size` = 0.3,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7833 world\expansion03\doodads\wildhammer\banner\wildhammer_banner_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7833;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7833,
+  `name` = 'Wildhammer Banner',
+  `file_name` = 'world\\expansion03\\doodads\\wildhammer\\banner\\wildhammer_banner_01.mdx',
+  `area_effect_size` = 0.75,
+  `scale` = 0.75,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7835 Spells\FrostyCircle_Fire.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7835;
@@ -2872,6 +3796,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 1,
   `max_allowed_scale` = 10;
 
+-- 7896 world\expansion03\doodads\worgen\items\worgen_wheelbarrow01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7896;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7896,
+  `name` = 'Wheelbarrow',
+  `file_name` = 'world\\expansion03\\doodads\\worgen\\items\\worgen_wheelbarrow01.mdx',
+  `area_effect_size` = 0.65,
+  `scale` = 0.65,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 7911 World\Generic\Human\Passive Doodads\Buckets\Bucket.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7911;
 INSERT INTO `spellvisualeffectname` SET
@@ -2883,6 +3818,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 7923 Spells\IntimidatingShout_Cast_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7923;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7923,
+  `name` = 'IntimidatingShout Cast Base',
+  `file_name` = 'Spells\\IntimidatingShout_Cast_Base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7925 Spells\Cleave_Impact_Chest.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7925;
 INSERT INTO `spellvisualeffectname` SET
@@ -2891,6 +3837,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'Spells\\Cleave_Impact_Chest.mdx',
   `area_effect_size` = 1,
   `scale` = 2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7928 spells\priest_chakra_blue.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7928;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7928,
+  `name` = 'Chakra - Prayer of Healing State Effect',
+  `file_name` = 'spells\\priest_chakra_blue.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -2913,6 +3870,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'world\\generic\\activedoodads\\spellportals\\mageportal_exodar.mdx',
   `area_effect_size` = 0,
   `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7936 spells\Meteor_Ball_Missile.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7936;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7936,
+  `name` = 'Missile: Meteor',
+  `file_name` = 'spells\\Meteor_Ball_Missile.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 7939 Spells\Priest_PowerInfusion.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7939;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7939,
+  `name` = 'Power Infusion',
+  `file_name` = 'Spells\\Priest_PowerInfusion.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.2,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -2949,6 +3928,39 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
 
+-- 7955 world\generic\human\passive doodads\spidereggsground\cavekoboldspidereggsground.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7955;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7955,
+  `name` = 'Cave Kobold Spider Egg [Min size 1]',
+  `file_name` = 'world\\generic\\human\\passive doodads\\spidereggsground\\cavekoboldspidereggsground.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 1,
+  `max_allowed_scale` = 10;
+
+-- 7962 Spells\Shaman_Unleashedwind_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7962;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7962,
+  `name` = 'Unleash Wind',
+  `file_name` = 'Spells\\Shaman_Unleashedwind_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
+-- 7964 Spells\DeathKnight_FrozenRuneWeapon_State.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7964;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7964,
+  `name` = 'Frozen Rune Weapon State',
+  `file_name` = 'Spells\\DeathKnight_FrozenRuneWeapon_State.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 7969 spells\webspin.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7969;
 INSERT INTO `spellvisualeffectname` SET
@@ -2959,6 +3971,28 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.65,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 7980 world\expansion03\doodads\uldum\blowingsand\uldum_blowing_sand_particle_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7980;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7980,
+  `name` = 'Uldum - Blowing Sand Particle',
+  `file_name` = 'world\\expansion03\\doodads\\uldum\\blowingsand\\uldum_blowing_sand_particle_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 7981 world\expansion03\doodads\uldum\blowingsand\uldum_blowing_sand_particle_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 7981;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 7981,
+  `name` = 'Uldum - Blowing Sand Particle (0.1)',
+  `file_name` = 'world\\expansion03\\doodads\\uldum\\blowingsand\\uldum_blowing_sand_particle_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.25,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 7984 world\goober\g_scourgerunecirclecrystal.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 7984;
@@ -3026,6 +4060,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
 
+-- 8012 creature\spells\goo_splash_statefire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8012;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8012,
+  `name` = 'Goo Splash State (Fire) ',
+  `file_name` = 'creature\\spells\\goo_splash_statefire.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
+-- 8015 Spells\MiningPick_SpellObject.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8015;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8015,
+  `name` = 'Mining Pick',
+  `file_name` = 'Spells\\MiningPick_SpellObject.mdx',
+  `area_effect_size` = 1.5,
+  `scale` = 1.25,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8017 spells\mage_curtainoffrost_impact.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8017;
 INSERT INTO `spellvisualeffectname` SET
@@ -3069,6 +4125,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.75,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 8034 world\kalimdor\dragoncave\passivedoodads\blackdragoneggs\blackdragonegg_large_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8034;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8034,
+  `name` = 'Black Dragon Egg',
+  `file_name` = 'world\\kalimdor\\dragoncave\\passivedoodads\\blackdragoneggs\\blackdragonegg_large_01.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 8038 spells\paladin_lightofdawn_coneimpact_01.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8038;
@@ -3114,6 +4181,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 8057 Spells\Priest_Shadowyapparition_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8057;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8057,
+  `name` = 'Priest Shadowy Apparition',
+  `file_name` = 'Spells\\Priest_Shadowyapparition_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8063 spells\frostycircle_nature.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8063;
 INSERT INTO `spellvisualeffectname` SET
@@ -3133,6 +4211,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'creature\\mage_flameorb\\mage_flameorb_02.mdx',
   `area_effect_size` = 1,
   `scale` = 1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8072 world\generic\passivedoodads\particleemitters\aurapurpleverytall.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8072;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8072,
+  `name` = 'Aura Purple Very Tall',
+  `file_name` = 'world\\generic\\passivedoodads\\particleemitters\\aurapurpleverytall.mdx',
+  `area_effect_size` = 0,
+  `scale` = 1.2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8079 World\Generic\Human\Passive Doodads\Fog\SFX_Fog_Nasty_Purple.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8079;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8079,
+  `name` = 'Fog Nasty Purple',
+  `file_name` = 'World\\Generic\\Human\\Passive Doodads\\Fog\\SFX_Fog_Nasty_Purple.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.075,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -3202,6 +4302,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 100;
 
+-- 8127 Spells\Smoke_From_Fire_Fast.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8127;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8127,
+  `name` = 'Smoke From Fire Fast',
+  `file_name` = 'Spells\\Smoke_From_Fire_Fast.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8130 spells\shaman_lavaburst_missile.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8130;
 INSERT INTO `spellvisualeffectname` SET
@@ -3223,6 +4334,28 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 1,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 8143 Spells\Lightning_PreCast_Low_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8143;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8143,
+  `name` = 'Lightning PreCast Low Hand',
+  `file_name` = 'Spells\\Lightning_PreCast_Low_Hand.mdx',
+  `area_effect_size` = 1,
+  `scale` = 8,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8145 world\expansion03\doodads\pygmy\items\pygmy_warriorhelm.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8145;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8145,
+  `name` = 'Pygmy Warrior Helm (Human Size)',
+  `file_name` = 'world\\expansion03\\doodads\\pygmy\\items\\pygmy_warriorhelm.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 8159 spells\goblin_lightbulb_state.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8159;
@@ -3257,6 +4390,50 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 8170 spells\smoke_dark_fast.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8170;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8170,
+  `name` = 'Smoke, Dark (Fast)',
+  `file_name` = 'spells\\smoke_dark_fast.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
+-- 8173 spells\lavaworm_ashenfire_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8173;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8173,
+  `name` = 'Lavaworm Lava Ash',
+  `file_name` = 'spells\\lavaworm_ashenfire_01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.4,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8176 Spells\Immolate_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8176;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8176,
+  `name` = 'Immolate State',
+  `file_name` = 'Spells\\Immolate_State_Base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 10;
+
+-- 8177 Spells\BloodLust_State_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8177;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8177,
+  `name` = 'BloodLust State Hand',
+  `file_name` = 'Spells\\BloodLust_State_Hand.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.03,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8186 spells\mage_curtainoffrost_impact.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8186;
 INSERT INTO `spellvisualeffectname` SET
@@ -3268,6 +4445,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 8189 World\Expansion03\Doodads\Vashjir\Sparkles\Vashjir_Sparkles01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8189;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8189,
+  `name` = 'Vashjir Sparkles',
+  `file_name` = 'World\\Expansion03\\Doodads\\Vashjir\\Sparkles\\Vashjir_Sparkles01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8191 world\expansion01\doodads\generic\bloodelf\instruments\be_lute01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8191;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8191,
+  `name` = 'Music Instrument - Lute',
+  `file_name` = 'world\\expansion01\\doodads\\generic\\bloodelf\\instruments\\be_lute01.mdx',
+  `area_effect_size` = 1.1,
+  `scale` = 1.1,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 8222 spells\frostycircle_nature.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8222;
 INSERT INTO `spellvisualeffectname` SET
@@ -3276,6 +4475,28 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\frostycircle_nature.mdx',
   `area_effect_size` = 0,
   `scale` = 0.2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8233 world\generic\ogre\passive doodads\ogrebackpacks\ogrebackpack01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8233;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8233,
+  `name` = 'Ogre Backpack 1',
+  `file_name` = 'world\\generic\\ogre\\passive doodads\\ogrebackpacks\\ogrebackpack01.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8234 world\generic\ogre\passive doodads\ogrebackpacks\ogrebackpack02.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8234;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8234,
+  `name` = 'Ogre Backpack 2',
+  `file_name` = 'world\\generic\\ogre\\passive doodads\\ogrebackpacks\\ogrebackpack02.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
@@ -3356,6 +4577,28 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 8265 creature\spells\goo_splash_statefire.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8265;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8265,
+  `name` = 'Goo Splash State (Fire)',
+  `file_name` = 'creature\\spells\\goo_splash_statefire.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 100;
+
+-- 8266 World\Generic\Dwarf\Passive Doodads\TavernStuff\AleKegSingle.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8266;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8266,
+  `name` = 'Keg',
+  `file_name` = 'World\\Generic\\Dwarf\\Passive Doodads\\TavernStuff\\AleKegSingle.mdx',
+  `area_effect_size` = 0.45,
+  `scale` = 0.45,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8289 Spells\Archimonde_Fire.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8289;
 INSERT INTO `spellvisualeffectname` SET
@@ -3367,6 +4610,39 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 8293 spells\onyxia_impact_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8293;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8293,
+  `name` = 'Onyxia Impact Base',
+  `file_name` = 'spells\\onyxia_impact_base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.4,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8308 Spells\Smoke_From_Fire_Slow.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8308;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8308,
+  `name` = 'Smoke From Fire Slow',
+  `file_name` = 'Spells\\Smoke_From_Fire_Slow.mdx',
+  `area_effect_size` = 0,
+  `scale` = 10,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8309 Spells\Boulder_Missile.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8309;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8309,
+  `name` = 'Missile: Boulder (0.3)',
+  `file_name` = 'Spells\\Boulder_Missile.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8317 spells\warlock_soulswap_missile_01.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8317;
 INSERT INTO `spellvisualeffectname` SET
@@ -3377,6 +4653,17 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 2,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
+
+-- 8339 world\generic\orc\passive doodads\barrelsandcrates\orccrate10.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8339;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8339,
+  `name` = 'Orc Crate',
+  `file_name` = 'world\\generic\\orc\\passive doodads\\barrelsandcrates\\orccrate10.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
 
 -- 8342 particles\lootfx.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8342;
@@ -3444,6 +4731,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 8409 World\Generic\Dwarf\Passive Doodads\TavernStuff\AleKegSingle.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8409;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8409,
+  `name` = 'Keg',
+  `file_name` = 'World\\Generic\\Dwarf\\Passive Doodads\\TavernStuff\\AleKegSingle.mdx',
+  `area_effect_size` = 0.45,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8437 spells\Banish_Chest_Dark.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8437;
 INSERT INTO `spellvisualeffectname` SET
@@ -3499,6 +4797,171 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 8492 world\environment\doodad\generaldoodads\steamclouds\generic_steam_cloud_purple.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8492;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8492,
+  `name` = 'Generic Steam Cloud (Purple)',
+  `file_name` = 'world\\environment\\doodad\\generaldoodads\\steamclouds\\generic_steam_cloud_purple.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.25,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8493 spells\shadow_rune_shield_impact_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8493;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8493,
+  `name` = 'Shadow Rune Shield Base',
+  `file_name` = 'spells\\shadow_rune_shield_impact_base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8496 spells\fire_rune_shield_impact_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8496;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8496,
+  `name` = 'Fire Rune Shield Impact Base',
+  `file_name` = 'spells\\fire_rune_shield_impact_base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8497 spells\earthshield_state_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8497;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8497,
+  `name` = 'Earth Shield State',
+  `file_name` = 'spells\\earthshield_state_base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8498 spells\ice_rune_shield_impact_base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8498;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8498,
+  `name` = 'Ice Rune Shield Impact Base',
+  `file_name` = 'spells\\ice_rune_shield_impact_base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8499 world\generic\human\passive doodads\mugs\mug02.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8499;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8499,
+  `name` = 'Mug 02',
+  `file_name` = 'world\\generic\\human\\passive doodads\\mugs\\mug02.mdx',
+  `area_effect_size` = 0,
+  `scale` = 2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8500 Spells\Xplosion_Frost_Impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8500;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8500,
+  `name` = 'Xplosion_Frost_Impact',
+  `file_name` = 'Spells\\Xplosion_Frost_Impact.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8501 spells\xplosion_lightning_impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8501;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8501,
+  `name` = 'Xplosion Lightning Impact',
+  `file_name` = 'spells\\xplosion_lightning_impact.mdx',
+  `area_effect_size` = 0,
+  `scale` = 3.5,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8502 spells\Xplosion_Fire_Impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8502;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8502,
+  `name` = 'Xplosion Fire Impact',
+  `file_name` = 'spells\\Xplosion_Fire_Impact.mdx',
+  `area_effect_size` = 2,
+  `scale` = 3.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8506 spells\shaman_unleash_flame.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8506;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8506,
+  `name` = 'Unleash Flame State Base',
+  `file_name` = 'spells\\shaman_unleash_flame.mdx',
+  `area_effect_size` = 1,
+  `scale` = 5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 10;
+
+-- 8507 spells\shaman_unleash_frost.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8507;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8507,
+  `name` = 'Unleash Frost Base State',
+  `file_name` = 'spells\\shaman_unleash_frost.mdx',
+  `area_effect_size` = 1,
+  `scale` = 5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8514 Spells\LightningShield_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8514;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8514,
+  `name` = 'LightningShield State Base',
+  `file_name` = 'Spells\\LightningShield_State_Base.mdx',
+  `area_effect_size` = 0,
+  `scale` = 5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8515 spells\shaman_unleashedearth_01.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8515;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8515,
+  `name` = 'Unleash Earth Base Cast',
+  `file_name` = 'spells\\shaman_unleashedearth_01.mdx',
+  `area_effect_size` = 1,
+  `scale` = 5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8516 Spells\Nature_PreCast_Low_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8516;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8516,
+  `name` = 'Nature Precast Hand',
+  `file_name` = 'Spells\\Nature_PreCast_Low_Hand.mdx',
+  `area_effect_size` = 1,
+  `scale` = 8,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8517 Spells\Nature_PreCast_Low_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8517;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8517,
+  `name` = 'Nature Precast Hand',
+  `file_name` = 'Spells\\Nature_PreCast_Low_Hand.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1.5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
 -- 8518 world\expansion03\doodads\uldum\crates\uldum_crate_03.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8518;
 INSERT INTO `spellvisualeffectname` SET
@@ -3508,6 +4971,50 @@ INSERT INTO `spellvisualeffectname` SET
   `area_effect_size` = 0,
   `scale` = 2.5,
   `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8526 Spells\FrostBeam_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8526;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8526,
+  `name` = 'Skybeam, Blue',
+  `file_name` = 'Spells\\FrostBeam_State_Base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8527 Spells\LightingBeam_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8527;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8527,
+  `name` = 'Skybeam, Lightning',
+  `file_name` = 'Spells\\LightingBeam_State_Base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8528 Spells\NatureBeam_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8528;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8528,
+  `name` = 'Skybeam, Green',
+  `file_name` = 'Spells\\NatureBeam_State_Base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8529 Spells\FireBeam_State_Base.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8529;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8529,
+  `name` = 'Skybeam, Red',
+  `file_name` = 'Spells\\FireBeam_State_Base.mdx',
+  `area_effect_size` = 1,
+  `scale` = 3,
+  `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 10;
 
 -- 8536 spells\warrior_shockwave_area.mdx
@@ -3543,6 +5050,39 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
+-- 8550 Spells\Missile_Wave_Water.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8550;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8550,
+  `name` = 'Crashing Wave: Water',
+  `file_name` = 'Spells\\Missile_Wave_Water.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.15,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8570 Spells\BloodyExplosionBlack.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8570;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8570,
+  `name` = 'Bloody Explosion Black',
+  `file_name` = 'Spells\\BloodyExplosionBlack.mdx',
+  `area_effect_size` = 0,
+  `scale` = 5,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8584 creature\bear\polarbearcub.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8584;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8584,
+  `name` = 'Polar Bear Cub Model',
+  `file_name` = 'creature\\bear\\polarbearcub.mdx',
+  `area_effect_size` = 0.25,
+  `scale` = 0.25,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
 -- 8586 spells\shaman_spiritwalkersgrace.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8586;
 INSERT INTO `spellvisualeffectname` SET
@@ -3551,6 +5091,61 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\shaman_spiritwalkersgrace.mdx',
   `area_effect_size` = 1,
   `scale` = 12,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8589 spells\ring_of_smoke.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8589;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8589,
+  `name` = 'Smoke Ring',
+  `file_name` = 'spells\\ring_of_smoke.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8590 spells\ring_of_smoke.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8590;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8590,
+  `name` = 'Smoke Ring',
+  `file_name` = 'spells\\ring_of_smoke.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.2,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8591 spells\ring_of_smoke.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8591;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8591,
+  `name` = 'Smoke Ring',
+  `file_name` = 'spells\\ring_of_smoke.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.15,
+  `min_allowed_scale` = 0.1,
+  `max_allowed_scale` = 10;
+
+-- 8601 spells\chaos_blast_proj_impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8601;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8601,
+  `name` = 'Chaos Burn Area',
+  `file_name` = 'spells\\chaos_blast_proj_impact.mdx',
+  `area_effect_size` = 1,
+  `scale` = 1.75,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8603 spells\shaman_unleash_flame_impact.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8603;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8603,
+  `name` = 'Unleash Flame Impact Chest',
+  `file_name` = 'spells\\shaman_unleash_flame_impact.mdx',
+  `area_effect_size` = 1,
+  `scale` = 5,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 
@@ -3564,6 +5159,39 @@ INSERT INTO `spellvisualeffectname` SET
   `scale` = 0.25,
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
+
+-- 8618 Spells\Frost_Nova_area.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8618;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8618,
+  `name` = 'Frost Nova Area',
+  `file_name` = 'Spells\\Frost_Nova_area.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.7,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8623 Spells\Fire_Precast_Hand.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8623;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8623,
+  `name` = 'Fire Precast Hand',
+  `file_name` = 'Spells\\Fire_Precast_Hand.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.3,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8626 Spells\FlameBreath.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8626;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8626,
+  `name` = 'Flame Breath',
+  `file_name` = 'Spells\\FlameBreath.mdx',
+  `area_effect_size` = 1,
+  `scale` = 0.2,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
 
 -- 8638 Spells\Fire_PreCast_Uber_Hand.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8638;
@@ -3587,6 +5215,17 @@ INSERT INTO `spellvisualeffectname` SET
   `min_allowed_scale` = 0.1,
   `max_allowed_scale` = 10;
 
+-- 8656 spells\frostycircle_nature.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8656;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8656,
+  `name` = 'Rotten Food Aura (Heroic)',
+  `file_name` = 'spells\\frostycircle_nature.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.7,
+  `min_allowed_scale` = 0.7,
+  `max_allowed_scale` = 0.7;
+
 -- 8719 spells\hunter_killcommand_impact_01.mdx
 DELETE FROM `spellvisualeffectname` WHERE `id` = 8719;
 INSERT INTO `spellvisualeffectname` SET
@@ -3595,6 +5234,17 @@ INSERT INTO `spellvisualeffectname` SET
   `file_name` = 'spells\\hunter_killcommand_impact_01.mdx',
   `area_effect_size` = 0,
   `scale` = 1,
+  `min_allowed_scale` = 0.01,
+  `max_allowed_scale` = 100;
+
+-- 8720 Spells\Smoke_From_Fire_Slow.mdx
+DELETE FROM `spellvisualeffectname` WHERE `id` = 8720;
+INSERT INTO `spellvisualeffectname` SET
+  `id` = 8720,
+  `name` = 'Smoke From Fire Slow',
+  `file_name` = 'Spells\\Smoke_From_Fire_Slow.mdx',
+  `area_effect_size` = 0,
+  `scale` = 0.3,
   `min_allowed_scale` = 0.01,
   `max_allowed_scale` = 100;
 

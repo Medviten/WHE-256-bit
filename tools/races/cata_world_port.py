@@ -10,8 +10,9 @@ queries), so Cataclysm's rows are compared with stock's *and* WHE's.
 
 Players with F-153's "Cataclysm World" aura (spell 153001, phase bit 0x40000000) see the Eastern Kingdoms and
 Kalimdor as the Cataclysm left them, NPCs and quests included; everyone else keeps WotLK's:
-- zones: every zone of maps 0 and 1 Cataclysm has spawns in, except its new 80-85 zones and the ones other modpaks own
-  (EXCLUDED_ZONES)
+- zones: every zone of maps 0 and 1 Cataclysm has spawns in, its new 80-85 zones included, except the ones other
+  modpaks own (EXCLUDED_ZONES). OPEN_ZONES (Vashj'ir) are for everyone, not only the phase: their spawns, quests and
+  quest phases, the quests that lead into them and those quests' givers
 - spawns: a Cataclysm spawn with an existing spawn of the same entry within MATCH_DIST yards (and MATCH_DZ in height) is
   the same NPC or object, and stays as it is, for everyone. Cataclysm's other spawns are added in the phase; the
   stock spawns of those zones Cataclysm has nothing at are hidden from players with the aura (object visibility
@@ -27,7 +28,7 @@ Kalimdor as the Cataclysm left them, NPCs and quests included; everyone else kee
 
 No C++ scripts come over: quests that need Neltharion's scripts are listed, not fixed.
 """
-import argparse, collections, copy, math, os, pickle, re, sys
+import argparse, collections, copy, math, os, pickle, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -43,8 +44,20 @@ TAG = "F-175"
 PHASE = 0x40000000                 # F-153's phase bit
 AURA = 153001                      # F-153's "Cataclysm World" aura
 MAPS = (0, 1)
-# Cataclysm's new zones on maps 0 and 1 (Mount Hyjal, Uldum, Twilight Highlands, Vashj'ir), Gilneas (F-130 on 654); GM Island
-EXCLUDED_ZONES = {616, 5034, 4922, 5144, 5145, 4815, 5146, 4714, 876}
+# Gilneas (F-130 on 654); GM Island
+EXCLUDED_ZONES = {4714, 876}
+# zones whose spawns and quests are for everyone, not only the phase: Vashj'ir (Kelp'thar Forest, the Shimmering
+# Expanse, the Abyssal Depths), whose story (the naga, Ozumat, Neptulon) never needs Deathwing. Mount Hyjal, Uldum and
+# the Twilight Highlands do (Deathwing's Twilight's Hammer and Ragnaros, the Neferset's master, the Worldbreaker), so
+# they stay in the phase. The quests that lead into an open zone's chains and their givers are open too
+OPEN_ZONES = {4815, 5144, 5145, 5146}
+# Cataclysm's new zones: their graveyards (Neltharion's game_graveyard_zone, places from 4.0.6a's WorldSafeLocs) come
+# over on GRAVEYARD_BASE + Cataclysm's id (WHE uses some of those ids for other graveyards), for everyone, and so do
+# their spirit healers' spawns; a graveyard Neltharion has no healer at (Vashj'ir's) gets one
+NEW_ZONES = {616, 5034, 4922} | OPEN_ZONES
+GRAVEYARD_BASE = 1750000
+SPIRIT_HEALER = 6491
+HEALER_REACH = 60.0                # a healer this close (2D) to a graveyard is its own
 MATCH_DIST, MATCH_DZ = 10.0, 4.0
 STOCK_GUID_MAX = 1500000           # stock AzerothCore's spawn guids are below this, WHE's above
 STOCK_QUEST_MAX = 30000            # likewise quest ids
@@ -324,6 +337,19 @@ class Plan:
                     want.add(n)
                     todo.append(n)
         return want
+
+    def open_quests(self, quests):
+        """Quests of OPEN_ZONES and those chained straight to them (the breadcrumbs that lead in): Cataclysm ids."""
+        qs = {r["Id"]: r for r in self.T["quest_template"] if r["Id"] in quests}
+        inside = {q for q, r in qs.items() if r["ZoneOrSort"] in OPEN_ZONES}
+        linked = set()
+        for q, r in qs.items():
+            for k in ("PrevQuestId", "NextQuestId", "NextQuestIdChain"):
+                n = abs(r[k] or 0)
+                if n in qs and (q in inside) != (n in inside):
+                    linked.add(n if q in inside else q)
+        self.report["quests: open to everyone (Vashj'ir)"] = len(inside | linked)
+        return inside | linked
 
     def decide_quests(self, quests):
         qs = {r["Id"]: r for r in self.T["quest_template"]}
@@ -684,7 +710,18 @@ class Port(G.Port):
     def spawns(self):
         c, a = [], []
         walkers = self.walkers()
-        phase = lambda m: (m & ~1) | (PHASE if m & 1 else 0)
+        # spawns of OPEN_ZONES and the givers / enders of their quests elsewhere keep their phase (seen by everyone)
+        givers = {k: {r["id"] for t in ("questrelation", "involvedrelation") for r in self.t["%s_%s" % (k, t)]
+                      if r["quest"] in self.plan.open_q} for k in ("creature", "gameobject")}
+        opened = collections.Counter()
+
+        def phase_of(kind, r):
+            m = r["phaseMask"]
+            if (r["zone"] in OPEN_ZONES or r["id"] in givers[kind]
+                    or (kind == "creature" and r["zone"] in NEW_ZONES and r["id"] == SPIRIT_HEALER)):
+                opened[kind] += 1
+                return m
+            return (m & ~1) | (PHASE if m & 1 else 0)
         for r in sorted(self.t["creature"], key=lambda r: r["guid"]):
             e = r["id"]
             if e not in self.known_creatures:
@@ -695,7 +732,7 @@ class Port(G.Port):
             mt = r["MovementType"]
             if mt == 2 and r["guid"] not in walkers[0] and e not in walkers[1]:
                 mt = 0
-            c.append([self.cguid[r["guid"]], e, r["map"], 0, 0, 1, phase(r["phaseMask"]), eq,
+            c.append([self.cguid[r["guid"]], e, r["map"], 0, 0, 1, phase_of("creature", r), eq,
                       r["position_x"], r["position_y"], r["position_z"], r["orientation"], r["spawntimesecs"],
                       r["spawndist"], 0, 1, 0, mt, 0, 0, 0, "", 0, 1, "[gen %s]" % TAG])
         for r in self.t["creature_addon"]:
@@ -703,12 +740,14 @@ class Port(G.Port):
             if g:
                 a.append([g, self.path(r["path_id"]), r["mount"], r["bytes1"], r["bytes2"], r["emote"], 0,
                           self.auras(r["auras"], "spawn %d" % r["guid"])])
-        g = [[self.gguid[r["guid"]], r["id"], r["map"], 0, 0, 1, phase(r["phaseMask"]),
+        g = [[self.gguid[r["guid"]], r["id"], r["map"], 0, 0, 1, phase_of("gameobject", r),
               r["position_x"], r["position_y"], r["position_z"], r["orientation"]]
              + G.go_rotation(r["orientation"], r["rotation0"], r["rotation1"], r["rotation2"], r["rotation3"])
              + [r["spawntimesecs"], r["animprogress"], r["state"], "", 0, "[gen %s]" % TAG]
              for r in sorted(self.t["gameobject"], key=lambda r: r["guid"]) if r["id"] in self.goentries
              or r["id"] in G.STOCK_GAMEOBJECTS]
+        for kind, n in opened.items():
+            self.plan.report["%s: open to everyone (Vashj'ir)" % kind] = n
         self.write("40_creature", G.insert(
             "creature", "guid id map zoneId areaId spawnMask phaseMask equipment_id position_x position_y position_z "
             "orientation spawntimesecs wander_distance currentwaypoint curhealth curmana MovementType npcflag "
@@ -750,7 +789,7 @@ class Port(G.Port):
         """The phase: Cataclysm's quests only there, stock's replaced ones not there, stock spawns hidden there."""
         S = self.plan.S
         cond = []
-        for q in sorted(self.quests):
+        for q in sorted(self.quests - self.plan.open_q):
             groups = S.cond.get((19, 0, q, 0), {0}) | {r["ElseGroup"] for r in self.t["conditions"]
                                                        if r["SourceTypeOrReferenceId"] == 19 and r["SourceEntry"] == q}
             for eg in sorted(groups):
@@ -769,6 +808,8 @@ class Port(G.Port):
                 phase_groups[(r["SourceGroup"], r["SourceEntry"])].add(r["ElseGroup"])
         pcond = []
         for r in self.t["phase_definitions"]:
+            if r["zoneId"] in OPEN_ZONES:
+                continue                                  # an open zone's quest phases are everyone's
             for eg in sorted(phase_groups.get((r["zoneId"], r["entry"]), {0})):
                 pcond.append([G.CONDITION_PHASE_SOURCE[1], r["zoneId"], r["entry"], 0, eg, 1, 0, AURA, 0, 0, 0, 0, 0,
                               "", "F-175: Cataclysm World phase only"])
@@ -794,13 +835,42 @@ class Port(G.Port):
             "`ConditionTypeOrReference` = 1 AND `ConditionValue1` = %d AND `Comment` LIKE 'F-175:%%';" % AURA))
         self.plan.report["quests: stock ones not offered in the phase"] = len(stock)
         self.plan.report["visibility conditions written"] = len(vis)
+        self.graveyards()
+
+    def graveyards(self):
+        """NEW_ZONES' graveyards, and a spirit healer at those no ported healer is near."""
+        links, locs = self.plan.graveyards
+        healers = [(r["map"], r["position_x"], r["position_y"]) for r in self.t["creature"] if r["id"] == SPIRIT_HEALER]
+        gy, gz, add = [], [], []
+        for i in sorted({i for i, _, _ in links}):
+            if i not in locs:
+                continue                                  # not in 4.0.6a (or on another map)
+            m, x, y, z, name = locs[i]
+            gy.append([GRAVEYARD_BASE + i, m, x, y, z, name + " (F-175)"])
+            for _, zone, faction in sorted(l for l in links if l[0] == i):
+                gz.append([GRAVEYARD_BASE + i, zone, faction, name + " (F-175)"])
+            if not any(hm == m and math.hypot(hx - x, hy - y) < HEALER_REACH for hm, hx, hy in healers):
+                add.append([CREATURE_GUID + 499000 + len(add), SPIRIT_HEALER, m, 0, 0, 1, 1, 0, x, y, z, 0.0, 60,
+                            0, 0, 1, 0, 0, 0, 0, 0, "", 0, 1, "[gen %s] spirit healer of graveyard %d" % (TAG, i)])
+        ids = "%d AND %d" % (GRAVEYARD_BASE, GRAVEYARD_BASE + 99999)
+        sql = (G.insert("game_graveyard", "ID Map x y z Comment".split(), gy,
+                        "DELETE FROM `game_graveyard` WHERE `ID` BETWEEN %s;" % ids)
+               + G.insert("graveyard_zone", "ID GhostZone Faction Comment".split(), gz,
+                          "DELETE FROM `graveyard_zone` WHERE `ID` BETWEEN %s;" % ids)
+               + G.insert("creature", "guid id map zoneId areaId spawnMask phaseMask equipment_id position_x position_y "
+                          "position_z orientation spawntimesecs wander_distance currentwaypoint curhealth curmana "
+                          "MovementType npcflag unit_flags dynamicflags ScriptName VerifiedBuild CreateObject "
+                          "Comment".split(), add))
+        self.write("74_graveyards", sql)
+        self.plan.report["graveyards of the new zones"] = len(gy)
+        self.plan.report["spirit healers added at graveyards without one"] = len(add)
 
     def run(self):
         super().run()
         self.extras()
         with open(os.path.join(self.dest, ASSET_LIST), "w", encoding="utf8", newline="\n") as f:
             f.writelines(p + "\n" for p in sorted(self.assets))
-        for name in ("71_phase_quests", "72_hidden_stock_spawns", "73_phase_definition_aura"):
+        for name in ("71_phase_quests", "72_hidden_stock_spawns", "73_phase_definition_aura", "74_graveyards"):
             sql = self.files.get(os.path.join(G.SQL_DIR, "zz_[AUTO,%s]_%s.sql" % (TAG, name)))
             if not sql:
                 continue
@@ -844,6 +914,39 @@ def load(world, cache):
     return t
 
 
+def cata_graveyards(world):
+    """([(Cataclysm graveyard id, zone, faction)] of NEW_ZONES from the dump's game_graveyard_zone,
+    {id: (map, x, y, z, name)} from 4.0.6a's WorldSafeLocs.dbc)."""
+    links, inside = [], False
+    with open(world, encoding="utf8", errors="replace") as f:
+        for line in f:
+            if line.startswith("REPLACE INTO `game_graveyard_zone`") or line.startswith("INSERT INTO `game_graveyard_zone`"):
+                inside = True
+                continue
+            if inside:
+                m = re.match(r"\s*\((\d+), (\d+), (\d+)\)([,;])", line)
+                if not m:
+                    break
+                if int(m.group(2)) in NEW_ZONES:
+                    links.append((int(m.group(1)), int(m.group(2)), int(m.group(3))))
+                if m.group(4) == ";":
+                    break
+    if not links:
+        sys.exit("%s: no game_graveyard_zone rows of the new zones" % world)
+    d = open(os.path.join(G.CATA_DBC, "WorldSafeLocs.dbc"), "rb").read()
+    _, n, _, size, _ = struct.unpack_from("<4s4I", d)
+    strings = 20 + n * size
+    locs = {}
+    for i in range(n):
+        o = 20 + i * size
+        gid, m = struct.unpack_from("<2I", d, o)
+        x, y, z = struct.unpack_from("<3f", d, o + 8)
+        s = strings + struct.unpack_from("<I", d, o + 20)[0]
+        if m in MAPS:
+            locs[gid] = (m, round(x, 3), round(y, 3), round(z, 3), d[s:d.index(b"\0", s)].decode("utf8", "replace"))
+    return links, locs
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("snapshot")
@@ -878,6 +981,8 @@ def main():
                         if r["quest"] in quests and r["id"] in in_zone_g}
                      | {g for s, gs in P.go_summons.items() if s in P.spells_used for g in gs})
     P.decide_quests(quests)
+    P.open_q = {P.qmap[q] for q in P.open_quests(quests)}
+    P.graveyards = cata_graveyards(a.world)
     print("zones (%d): %s" % (len(P.zones), " ".join(map(str, sorted(P.zones)))))
     for k, v in sorted(P.report.items()):
         print("  %s: %d" % (k, v))
