@@ -336,7 +336,7 @@ index cc1f42b1f..2d75a0a85 100644
      static bool BuildEnumData(PreparedQueryResult result, WorldPacket* data);
  
      [[nodiscard]] bool IsClass(Classes playerClass, ClassContext context = CLASS_CONTEXT_NONE) const override;
-+    // Custom: WHE F-100. Whether a Hero (class 10) counts as playerClass in this context; nullopt = it doesn't
++    // Custom: WHE F-100. Whether a Hero counts as playerClass in this context; nullopt = it doesn't
 +    [[nodiscard]] Optional<bool> IsClassAsHero(Classes playerClass, ClassContext context) const;
  
      void SetInWater(bool apply);
@@ -581,16 +581,17 @@ diff --git a/src/server/shared/SharedDefines.h b/src/server/shared/SharedDefines
 index a46e43824..e94e5f4d1 100644
 --- a/src/server/shared/SharedDefines.h
 +++ b/src/server/shared/SharedDefines.h
-@@ -134,7 +134,7 @@ enum Classes
-     CLASS_SHAMAN        = 7, // TITLE Shaman
-     CLASS_MAGE          = 8, // TITLE Mage
-     CLASS_WARLOCK       = 9, // TITLE Warlock
--    //CLASS_UNK           = 10,
-+    CLASS_HERO          = 10, // TITLE Hero
-     CLASS_DRUID         = 11 // TITLE Druid
- };
+@@ -143,6 +143,9 @@ enum Classes
+ // the int32 ones, where -1 means all classes
+ #define MAX_CLASSES       32
  
-@@ -145,7 +145,7 @@ enum Classes
++// Custom: WHE F-100, the class that can learn from any trainer (10 until the Monk took retail's id)
++constexpr uint8 CLASS_HERO = 15;
++
+ // Custom: WHE custom class support. A class modpak declares its class id here, outside the Classes enum, and extends the
+ // hooks below, so its core patch doesn't depend on other modpaks' edits to the enum or the per-class tables.
+ 
+@@ -145,7 +148,7 @@ enum Classes
      ((1<<(CLASS_WARRIOR-1))|(1<<(CLASS_PALADIN-1))|(1<<(CLASS_HUNTER-1))| \
      (1<<(CLASS_ROGUE-1))  |(1<<(CLASS_PRIEST-1)) |(1<<(CLASS_SHAMAN-1))| \
      (1<<(CLASS_MAGE-1))   |(1<<(CLASS_WARLOCK-1))|(1<<(CLASS_DRUID-1)) | \
@@ -599,43 +600,3 @@ index a46e43824..e94e5f4d1 100644
  
  // valid classes for creature_template.unit_class
  #define CLASSMASK_ALL_CREATURES ((1<<(CLASS_WARRIOR-1)) | (1<<(CLASS_PALADIN-1)) | (1<<(CLASS_ROGUE-1)) | (1<<(CLASS_MAGE-1)))
-diff --git a/src/server/shared/enuminfo_SharedDefines.cpp b/src/server/shared/enuminfo_SharedDefines.cpp
-index bb68abfb0..fa387e1f8 100644
---- a/src/server/shared/enuminfo_SharedDefines.cpp
-+++ b/src/server/shared/enuminfo_SharedDefines.cpp
-@@ -104,13 +104,14 @@ AC_API_EXPORT EnumText EnumUtils<Classes>::ToString(Classes value)
-         case CLASS_SHAMAN: return { "CLASS_SHAMAN", "Shaman", "" };
-         case CLASS_MAGE: return { "CLASS_MAGE", "Mage", "" };
-         case CLASS_WARLOCK: return { "CLASS_WARLOCK", "Warlock", "" };
-+        case CLASS_HERO: return { "CLASS_HERO", "Hero", "" };
-         case CLASS_DRUID: return { "CLASS_DRUID", "Druid", "" };
-         default: throw std::out_of_range("value");
-     }
- }
- 
- template <>
--AC_API_EXPORT std::size_t EnumUtils<Classes>::Count() { return 10; }
-+AC_API_EXPORT std::size_t EnumUtils<Classes>::Count() { return 11; }
- 
- template <>
- AC_API_EXPORT Classes EnumUtils<Classes>::FromIndex(std::size_t index)
-@@ -126,7 +127,8 @@ AC_API_EXPORT Classes EnumUtils<Classes>::FromIndex(std::size_t index)
-         case 6: return CLASS_SHAMAN;
-         case 7: return CLASS_MAGE;
-         case 8: return CLASS_WARLOCK;
--        case 9: return CLASS_DRUID;
-+        case 9: return CLASS_HERO;
-+        case 10: return CLASS_DRUID;
-         default: throw std::out_of_range("index");
-     }
- }
-@@ -145,7 +147,8 @@ AC_API_EXPORT std::size_t EnumUtils<Classes>::ToIndex(Classes value)
-         case CLASS_SHAMAN: return 6;
-         case CLASS_MAGE: return 7;
-         case CLASS_WARLOCK: return 8;
--        case CLASS_DRUID: return 9;
-+        case CLASS_HERO: return 9;
-+        case CLASS_DRUID: return 10;
-         default: throw std::out_of_range("value");
-     }
- }

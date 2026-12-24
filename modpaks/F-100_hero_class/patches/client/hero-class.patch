@@ -1,8 +1,8 @@
 diff --git a/WoW/Source/Glue/CharacterCreation.cpp b/WoW/Source/Glue/CharacterCreation.cpp
-index 3fe370ba..d540043c 100644
+index f5af90a8..bcf9405d 100644
 --- a/WoW/Source/Glue/CharacterCreation.cpp
 +++ b/WoW/Source/Glue/CharacterCreation.cpp
-@@ -643,15 +643,17 @@
+@@ -393,15 +393,17 @@ int32_t CCharacterCreation::GetExistingClassIndex() {
  
  // VERIFY: 6c4329fd manual
  // OFFSET: 0x004E0F50
@@ -23,16 +23,16 @@ index 3fe370ba..d540043c 100644
          }
      }
 diff --git a/WoW/Source/Magic/MagicClient/Spell_C.cpp b/WoW/Source/Magic/MagicClient/Spell_C.cpp
-index 6ae7065b..50f54f24 100644
+index 83258bb2..9e9a445b 100644
 --- a/WoW/Source/Magic/MagicClient/Spell_C.cpp
 +++ b/WoW/Source/Magic/MagicClient/Spell_C.cpp
-@@ -148,6 +148,14 @@ static int32_t s_spellPctModifiers[96][31];
+@@ -149,6 +149,14 @@ static int32_t s_spellPctModifiers[96][31];
  // STATIC: 0x00D3C658
  static int32_t s_spellFlatModifiers[96][31];
  
-+// Custom: WHE F-100. A Hero (class 10) holds modifiers from every class's talents, but a mask bit only means something
++// Custom: WHE F-100. A Hero (class 15) holds modifiers from every class's talents, but a mask bit only means something
 +// within one spell family, so its totals are kept per family. Its packets carry the family in a trailing field.
-+static const int32_t HERO_CLASS_ID = 10;
++static const int32_t HERO_CLASS_ID = 15;
 +static const uint32_t HERO_MOD_FAMILIES = 40;
 +static bool s_heroModifiers;
 +static int32_t s_heroPctModifiers[HERO_MOD_FAMILIES][96][31];
@@ -41,7 +41,7 @@ index 6ae7065b..50f54f24 100644
  // STATIC: 0x00AF524C
  static TSList<PendingSpellCast, TSGetLink<PendingSpellCast> > s_pendingSpellCasts;
  
-@@ -739,6 +747,10 @@ void Spell_C_Initialize() {
+@@ -740,6 +748,10 @@ void Spell_C_Initialize() {
      s_lastFailedSpellId = 0;
      s_feedPetSpell = 0;
      s_spellClassSet = 0;
@@ -52,7 +52,7 @@ index 6ae7065b..50f54f24 100644
      s_delayedTrajectoryCast = nullptr;
      s_enableErrorSpeechCVar = CVar::Lookup("Sound_EnableErrorSpeech");
  }
-@@ -1174,6 +1186,39 @@ void CGUnit_C::ReleaseMissiles() {
+@@ -1175,6 +1187,39 @@ void CGUnit_C::ReleaseMissiles() {
  // VERIFY: 936f6df8 manual
  // OFFSET: 0x007FD970
  bool Spell_C_GetSpellModifiers(const SpellRec* spell, int32_t modifier, int32_t& flat, int32_t& pct) {
@@ -92,7 +92,7 @@ index 6ae7065b..50f54f24 100644
      if (!spell->m_spellClassSet || spell->m_spellClassSet != s_spellClassSet) {
          flat = 0;
          pct = 100;
-@@ -2873,6 +2918,8 @@ void Spell_C_SetPlayerClass(int32_t classId) {
+@@ -2874,6 +2919,8 @@ void Spell_C_SetPlayerClass(int32_t classId) {
      if (rec) {
          s_spellClassSet = rec->m_spellClassSet;
      }
@@ -101,7 +101,7 @@ index 6ae7065b..50f54f24 100644
  }
  
  // VERIFY: 28235946 manual
-@@ -2899,6 +2946,22 @@ int32_t Packet_Group_32(void* param, NETMESSAGE msgId, uint32_t time, CDataStore
+@@ -2900,6 +2947,22 @@ int32_t Packet_Group_32(void* param, NETMESSAGE msgId, uint32_t time, CDataStore
      msg->Get(op);
      msg->Get(value);
  
@@ -124,7 +124,7 @@ index 6ae7065b..50f54f24 100644
      if (msgId == SMSG_SET_PCT_SPELL_MODIFIER) {
          s_spellPctModifiers[group][op] = value;
      } else {
-@@ -3776,7 +3839,8 @@ bool Spell_C_HasNoReagentCost(CGPlayer_C* player, const SpellRec* spell) {
+@@ -3777,7 +3840,8 @@ bool Spell_C_HasNoReagentCost(CGPlayer_C* player, const SpellRec* spell) {
          return true;
      }
  
@@ -134,7 +134,7 @@ index 6ae7065b..50f54f24 100644
          return false;
      }
  
-@@ -6885,6 +6949,11 @@ bool Spell_C_HaveSpellTokens(CGUnit_C* unit, const SpellRec* spell, bool report,
+@@ -6886,6 +6950,11 @@ bool Spell_C_HaveSpellTokens(CGUnit_C* unit, const SpellRec* spell, bool report,
      }
  
      for (uint32_t i = 0; i < sizeof(spell->m_requiredTotemCategoryID) / sizeof(spell->m_requiredTotemCategoryID[0]); i++) {
@@ -145,75 +145,75 @@ index 6ae7065b..50f54f24 100644
 +
          if (spell->m_requiredTotemCategoryID[i] && !player->m_bag.FindTotemCategory(spell->m_requiredTotemCategoryID[i], 0)) {
              if (report) {
-                 Spell_C_SpellFailed(cast, spell, 130, spell->m_requiredTotemCategoryID[i], -1, false);
+                 Spell_C_SpellFailed(cast, spell, SPELL_FAILED_TOTEM_CATEGORY, spell->m_requiredTotemCategoryID[i], -1, false);
 diff --git a/WoW/Source/Object/ObjectClient/Player_C.cpp b/WoW/Source/Object/ObjectClient/Player_C.cpp
-index 69cb1d11..46f4bcf4 100644
+index 5f60a8a2..30f36faf 100644
 --- a/WoW/Source/Object/ObjectClient/Player_C.cpp
 +++ b/WoW/Source/Object/ObjectClient/Player_C.cpp
-@@ -6890,7 +6890,7 @@ int32_t CGPlayer_C::CanUseItem(const ItemStats_C* stats, int32_t& error) {
+@@ -6891,7 +6891,7 @@ int32_t CGPlayer_C::CanUseItem(const ItemStats_C* stats, int32_t& error) {
  
      CGUnitData* unit = this->m_unit;
  
--    if (static_cast<int32_t>(stats->m_requiredLevel) > static_cast<int32_t>(unit->m_unitFieldLevel) || !((1 << (unit->m_unitFieldBytes0[1] - 1)) & stats->m_allowableClass) || !stats->m_allowableRace.HasRace(unit->m_unitFieldBytes0[0])) { // Custom: 256-bit race mask
-+    if (static_cast<int32_t>(stats->m_requiredLevel) > static_cast<int32_t>(unit->m_unitFieldLevel) || (unit->m_unitFieldBytes0[1] != 10 && !((1 << (unit->m_unitFieldBytes0[1] - 1)) & stats->m_allowableClass)) || !stats->m_allowableRace.HasRace(unit->m_unitFieldBytes0[0])) { // Custom: 256-bit race mask
+-    if (static_cast<int32_t>(stats->m_requiredLevel) > static_cast<int32_t>(unit->m_unitFieldLevel) || !((1 << (unit->m_unitFieldBytes0[1] - 1)) & stats->m_allowableClass) || !((1 << (unit->m_unitFieldBytes0[0] - 1)) & stats->m_allowableRace)) {
++    if (static_cast<int32_t>(stats->m_requiredLevel) > static_cast<int32_t>(unit->m_unitFieldLevel) || (unit->m_unitFieldBytes0[1] != 15 && !((1 << (unit->m_unitFieldBytes0[1] - 1)) & stats->m_allowableClass)) || !((1 << (unit->m_unitFieldBytes0[0] - 1)) & stats->m_allowableRace)) { // Custom: WHE F-100, a Hero uses any class's items
          error = ERR_CANT_USE_ITEM;
          return 0;
      }
 diff --git a/WoW/Source/Object/ObjectClient/Unit_C.cpp b/WoW/Source/Object/ObjectClient/Unit_C.cpp
-index 98a492ff..c43ef11d 100644
+index 9385297f..e8b60d31 100644
 --- a/WoW/Source/Object/ObjectClient/Unit_C.cpp
 +++ b/WoW/Source/Object/ObjectClient/Unit_C.cpp
-@@ -6752,7 +6752,7 @@ bool CGUnit_C::CanGainXP() const {
+@@ -6664,7 +6664,7 @@ bool CGUnit_C::CanGainXP() const {
      }
  
-     CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(unit->m_unitFieldCreatedby, TYPEMASK_PLAYER, __FILE__, __LINE__));
+     CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(unit->m_unitFieldCreatedby, TYPE_PLAYER, __FILE__, __LINE__));
 -    return owner && owner->m_unit->m_unitFieldBytes0[1] == 3;
-+    return owner && (owner->m_unit->m_unitFieldBytes0[1] == 3 || owner->m_unit->m_unitFieldBytes0[1] == 10); // Custom: WHE F-100, a Hero's tamed beast
++    return owner && (owner->m_unit->m_unitFieldBytes0[1] == 3 || owner->m_unit->m_unitFieldBytes0[1] == 15); // Custom: WHE F-100, a Hero's tamed beast
  }
  
  // VERIFY: 6c86f70b manual
-@@ -7238,7 +7238,7 @@ PetPersonalityRec* CGUnit_C::GetPetPersonality() const {
+@@ -7153,7 +7153,7 @@ PetPersonalityRec* CGUnit_C::GetPetPersonality() const {
  
-     CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(unit->m_unitFieldCreatedby, TYPEMASK_PLAYER, __FILE__, __LINE__));
+     CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(unit->m_unitFieldCreatedby, TYPE_PLAYER, __FILE__, __LINE__));
  
 -    if (!owner || owner->m_unit->m_unitFieldBytes0[1] != 3) {
-+    if (!owner || (owner->m_unit->m_unitFieldBytes0[1] != 3 && owner->m_unit->m_unitFieldBytes0[1] != 10)) { // Custom: WHE F-100, a Hero's tamed beast
++    if (!owner || (owner->m_unit->m_unitFieldBytes0[1] != 3 && owner->m_unit->m_unitFieldBytes0[1] != 15)) { // Custom: WHE F-100, a Hero's tamed beast
          return nullptr;
      }
  
-@@ -18578,7 +18578,8 @@ void CGUnit_C::DoPowerRegen(uint32_t elapsed) {
-     int32_t powerType = this->m_unit->m_unitFieldBytes0[3];
+@@ -17950,7 +17950,8 @@ void CGUnit_C::DoPowerRegen(uint32_t elapsed) {
+     POWER_TYPE powerType = static_cast<POWER_TYPE>(this->m_unit->m_unitFieldBytes0[3]);
      this->DoPowerRegen(powerType, elapsed);
  
 -    if (this->m_unit->m_unitFieldBytes0[1] == 11) {
-+    // Custom: WHE F-100, a Hero (class 10) has both pools like a druid
-+    if (this->m_unit->m_unitFieldBytes0[1] == 11 || this->m_unit->m_unitFieldBytes0[1] == 10) {
++    // Custom: WHE F-100, a Hero (class 15) has both pools like a druid
++    if (this->m_unit->m_unitFieldBytes0[1] == 11 || this->m_unit->m_unitFieldBytes0[1] == 15) {
          if (powerType) {
-             this->DoPowerRegen(0, elapsed);
+             this->DoPowerRegen(POWER_TYPE_MANA, elapsed);
          }
-@@ -20420,7 +20421,7 @@ double CGUnit_C::GetHealthModifier() {
+@@ -19787,7 +19788,7 @@ double CGUnit_C::GetHealthModifier() {
      if (this->m_unit->m_unitFieldPetnumber) {
-         CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(this->m_unit->m_unitFieldCreatedby, TYPEMASK_PLAYER, __FILE__, __LINE__));
+         CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(this->m_unit->m_unitFieldCreatedby, TYPE_PLAYER, __FILE__, __LINE__));
  
 -        if (owner && owner->m_unit->m_unitFieldBytes0[1] == 3) {
-+        if (owner && (owner->m_unit->m_unitFieldBytes0[1] == 3 || owner->m_unit->m_unitFieldBytes0[1] == 10)) { // Custom: WHE F-100, a Hero's tamed beast
++        if (owner && (owner->m_unit->m_unitFieldBytes0[1] == 3 || owner->m_unit->m_unitFieldBytes0[1] == 15)) { // Custom: WHE F-100, a Hero's tamed beast
              return 1.0;
          }
      }
-@@ -20441,7 +20442,7 @@ double CGUnit_C::GetPowerModifier() {
+@@ -19808,7 +19809,7 @@ double CGUnit_C::GetPowerModifier() {
      if (this->m_unit->m_unitFieldPetnumber) {
-         CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(this->m_unit->m_unitFieldCreatedby, TYPEMASK_PLAYER, __FILE__, __LINE__));
+         CGUnit_C* owner = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(this->m_unit->m_unitFieldCreatedby, TYPE_PLAYER, __FILE__, __LINE__));
  
 -        if (owner && owner->m_unit->m_unitFieldBytes0[1] == 3) {
-+        if (owner && (owner->m_unit->m_unitFieldBytes0[1] == 3 || owner->m_unit->m_unitFieldBytes0[1] == 10)) { // Custom: WHE F-100, a Hero's tamed beast
++        if (owner && (owner->m_unit->m_unitFieldBytes0[1] == 3 || owner->m_unit->m_unitFieldBytes0[1] == 15)) { // Custom: WHE F-100, a Hero's tamed beast
              return 1.0;
          }
      }
 diff --git a/WoW/Source/UIUtil/Tooltip_Scripts.cpp b/WoW/Source/UIUtil/Tooltip_Scripts.cpp
-index 1cc6fad3..28d8de33 100644
+index 17758c1e..7be596d6 100644
 --- a/WoW/Source/UIUtil/Tooltip_Scripts.cpp
 +++ b/WoW/Source/UIUtil/Tooltip_Scripts.cpp
-@@ -959,6 +959,7 @@ static int32_t Script_SetTalent(lua_State* L) {
+@@ -960,6 +960,7 @@ static int32_t Script_SetTalent(lua_State* L) {
      int32_t pet = StringToBOOL(L, 5, 0);
      uint32_t group = TalentInfoGetScriptGroupIndex(L, 6);
      int32_t preview = StringToBOOL(L, 7, 0);
@@ -222,93 +222,134 @@ index 1cc6fad3..28d8de33 100644
  
      if (tab && talentIndex < tab->m_numTalents) {
 diff --git a/WoW/Source/Ui/CGLookingForGroup.cpp b/WoW/Source/Ui/CGLookingForGroup.cpp
-index 33f1b5f5..0fe5e878 100644
+index 33f1b5f5..029bbfe4 100644
 --- a/WoW/Source/Ui/CGLookingForGroup.cpp
 +++ b/WoW/Source/Ui/CGLookingForGroup.cpp
-@@ -25,7 +25,8 @@
+@@ -25,7 +25,9 @@
  #include "Engine/Source/FrameXML/LoadXML.h"
  
  // STATIC: 0x00A394B0
 -static const uint8_t s_classRoles[11] = { 0x0B, 0x0F, 0x09, 0x09, 0x0D, 0x0B, 0x0D, 0x09, 0x09, 0x00, 0x0F };
-+// Custom: WHE F-100, class 10 (Hero) can take every role
-+static const uint8_t s_classRoles[11] = { 0x0B, 0x0F, 0x09, 0x09, 0x0D, 0x0B, 0x0D, 0x09, 0x09, 0x0F, 0x0F };
++// Custom: WHE F-100, class 15 (Hero) can take every role.
++// Room for class ids up to 31 (the server's MAX_CLASSES 32); classes without an entry take no role.
++static const uint8_t s_classRoles[31] = { 0x0B, 0x0F, 0x09, 0x09, 0x0D, 0x0B, 0x0D, 0x09, 0x09, 0x00, 0x0F, 0x00, 0x00, 0x00, 0x0F };
  
  // STATIC: 0x00ACDD6C
  static int32_t s_joinAttempts;
+@@ -36,7 +38,8 @@ static float s_lastJoinTime;
+ // VERIFY: 7da483d6 auto
+ // OFFSET: 0x00552940
+ uint8_t CGLookingForGroup::GetClassRoles(uint32_t classID) {
+-    return s_classRoles[classID - 1];
++    // Custom: bounds check, for class ids past the table
++    return classID >= 1 && classID <= 31 ? s_classRoles[classID - 1] : 0;
+ }
+ 
+ // VERIFY: 29999d79 manual
+@@ -122,7 +125,7 @@ int32_t PushDungeonEncounterInfo(lua_State* L, int32_t mapId, int32_t difficulty
+ // OFFSET: 0x00553B50
+ uint32_t FilterRolesByClass(uint8_t roles) {
+     ChrClassesRec* rec = g_chrClassesDB.GetRecord(ClientServices::GetCharacterClass());
+-    return roles & s_classRoles[rec->m_id - 1];
++    return roles & CGLookingForGroup::GetClassRoles(rec ? rec->m_id : 0); // Custom: bounds-checked lookup
+ }
+ 
+ // VERIFY: 49ccd8f7 manual
 diff --git a/WoW/Source/Ui/GameUI.cpp b/WoW/Source/Ui/GameUI.cpp
-index 287d6072..1755fd6d 100644
+index a0a81286..652ea3a7 100644
 --- a/WoW/Source/Ui/GameUI.cpp
 +++ b/WoW/Source/Ui/GameUI.cpp
-@@ -7127,7 +7127,7 @@ void CGGameUI::SetRaidDifficulty(uint32_t difficulty, uint32_t unk, uint32_t inG
+@@ -7131,7 +7131,7 @@ void CGGameUI::SetRaidDifficulty(uint32_t difficulty, uint32_t unk, uint32_t inG
  // OFFSET: 0x0057EA60
  void CGGameUI::LoadMinimapTrackingState(const char* state) {
-     CGUnit_C* player = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPEMASK_PLAYER, __FILE__, __LINE__));
+     CGUnit_C* player = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPE_PLAYER, __FILE__, __LINE__));
 -    uint32_t classMask = player ? 1 << player->m_unit->m_unitFieldBytes0[1] : 0;
-+    uint32_t classMask = player ? (player->m_unit->m_unitFieldBytes0[1] == 10 ? 0xFFFFFFFF : 1 << player->m_unit->m_unitFieldBytes0[1]) : 0; // Custom: WHE F-100, Hero
++    uint32_t classMask = player ? (player->m_unit->m_unitFieldBytes0[1] == 15 ? 0xFFFFFFFF : 1 << player->m_unit->m_unitFieldBytes0[1]) : 0; // Custom: WHE F-100, Hero
  
      for (uint32_t i = 0; i < 15; i++) {
          const TrackingTypeInfo& info = CGMinimapFrame::s_trackingTypes[i];
 diff --git a/WoW/Source/Ui/MinimapFrame.cpp b/WoW/Source/Ui/MinimapFrame.cpp
-index decaca2a..7397a8b2 100644
+index 0e1c0281..f1f093dc 100644
 --- a/WoW/Source/Ui/MinimapFrame.cpp
 +++ b/WoW/Source/Ui/MinimapFrame.cpp
-@@ -673,7 +673,7 @@ void CGMinimapFrame::InitializeGame() {
+@@ -706,7 +706,7 @@ void CGMinimapFrame::InitializeGame() {
  int32_t CGMinimapFrame::CountAvailableTrackingTypes() {
      int32_t count = 0;
-     CGPlayer_C* player = static_cast<CGPlayer_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPEMASK_PLAYER, __FILE__, __LINE__));
+     CGPlayer_C* player = static_cast<CGPlayer_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPE_PLAYER, __FILE__, __LINE__));
 -    uint32_t classMask = player ? 1 << player->m_unit->m_unitFieldBytes0[1] : 0;
-+    uint32_t classMask = player ? (player->m_unit->m_unitFieldBytes0[1] == 10 ? 0xFFFFFFFF : 1 << player->m_unit->m_unitFieldBytes0[1]) : 0; // Custom: WHE F-100, Hero
++    uint32_t classMask = player ? (player->m_unit->m_unitFieldBytes0[1] == 15 ? 0xFFFFFFFF : 1 << player->m_unit->m_unitFieldBytes0[1]) : 0; // Custom: WHE F-100, Hero
  
      for (uint32_t i = 0; i < sizeof(CGMinimapFrame::s_trackingTypes) / sizeof(CGMinimapFrame::s_trackingTypes[0]); i++) {
          uint32_t mask = CGMinimapFrame::s_trackingTypes[i].m_classMask;
-@@ -691,7 +691,7 @@ int32_t CGMinimapFrame::CountAvailableTrackingTypes() {
+@@ -724,7 +724,7 @@ int32_t CGMinimapFrame::CountAvailableTrackingTypes() {
  const TrackingTypeInfo* CGMinimapFrame::GetTrackingTypeByIndex(int32_t index) {
      int32_t count = 0;
-     CGPlayer_C* player = static_cast<CGPlayer_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPEMASK_PLAYER, __FILE__, __LINE__));
+     CGPlayer_C* player = static_cast<CGPlayer_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPE_PLAYER, __FILE__, __LINE__));
 -    uint32_t classMask = player ? 1 << player->m_unit->m_unitFieldBytes0[1] : 0;
-+    uint32_t classMask = player ? (player->m_unit->m_unitFieldBytes0[1] == 10 ? 0xFFFFFFFF : 1 << player->m_unit->m_unitFieldBytes0[1]) : 0; // Custom: WHE F-100, Hero
++    uint32_t classMask = player ? (player->m_unit->m_unitFieldBytes0[1] == 15 ? 0xFFFFFFFF : 1 << player->m_unit->m_unitFieldBytes0[1]) : 0; // Custom: WHE F-100, Hero
  
      for (uint32_t i = 0; i < sizeof(CGMinimapFrame::s_trackingTypes) / sizeof(CGMinimapFrame::s_trackingTypes[0]); i++) {
          uint32_t mask = CGMinimapFrame::s_trackingTypes[i].m_classMask;
 diff --git a/WoW/Source/Ui/NamePlateFrame.cpp b/WoW/Source/Ui/NamePlateFrame.cpp
-index cc7e3e90..ff752dfa 100644
+index 0dc111cb..a0b3628a 100644
 --- a/WoW/Source/Ui/NamePlateFrame.cpp
 +++ b/WoW/Source/Ui/NamePlateFrame.cpp
-@@ -51,7 +51,7 @@ static CImVector s_classColors[12] = {
-     CImVector(0xDD, 0x70, 0x00, 0xFF),
-     CImVector(0xEF, 0xCC, 0x68, 0xFF),
+@@ -40,7 +40,8 @@ static CImVector s_hostileColor = CImVector(0x00, 0x00, 0xFF, 0xFF);
+ static CImVector s_levelTextColor = CImVector(0xFF, 0xFF, 0xFF, 0xFF);
+ 
+ // STATIC: 0x00B2DA20
+-static CImVector s_classColors[12] = {
++// Custom: room for class ids up to 31 (the server's MAX_CLASSES 32); classes without an entry are black
++static CImVector s_classColors[32] = {
+     CImVector(0x00, 0x00, 0x00, 0xFF),
+     CImVector(0x6D, 0x9B, 0xC6, 0xFF),
+     CImVector(0xBA, 0x8C, 0xF4, 0xFF),
+@@ -53,6 +54,10 @@ static CImVector s_classColors[12] = {
      CImVector(0xC9, 0x82, 0x93, 0xFF),
--    CImVector(0x00, 0x00, 0x00, 0xFF),
-+    CImVector(0x80, 0xCC, 0xE6, 0xFF), // Custom: WHE F-100, class 10 (Hero)
+     CImVector(0x00, 0x00, 0x00, 0xFF),
      CImVector(0x0A, 0x7C, 0xFF, 0xFF),
++    CImVector(0x00, 0x00, 0x00, 0xFF),
++    CImVector(0x00, 0x00, 0x00, 0xFF),
++    CImVector(0x00, 0x00, 0x00, 0xFF),
++    CImVector(0x80, 0xCC, 0xE6, 0xFF), // Custom: WHE F-100, class 15 (Hero)
  };
  
+ // STATIC: 0x00B2DA70
+@@ -359,7 +364,7 @@ void CGNamePlateFrame::UpdateColorDisplay(CGUnit_C* unit) {
+     CGUnit_C* player = static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPE_PLAYER, __FILE__, __LINE__));
+ 
+     if (g_ShowClassColorInNameplateCVar->m_intValue && (unit->m_obj->m_type & TYPE_PLAYER) && unit->UnitReaction(player) <= UNIT_REACTION_HOSTILE) {
+-        this->m_healthBarColor = s_classColors[unit->m_unit->m_unitFieldBytes0[1]];
++        this->m_healthBarColor = s_classColors[unit->m_unit->m_unitFieldBytes0[1] & 31]; // Custom: masked to the table
+     } else if (unit->UnitReaction(player) <= UNIT_REACTION_HOSTILE) {
+         this->m_healthBarColor = s_hostileColor;
+     } else if (unit->m_obj->m_type & TYPE_PLAYER) {
 diff --git a/WoW/Source/Ui/PaperDollInfoFrame.cpp b/WoW/Source/Ui/PaperDollInfoFrame.cpp
-index 11a6350b..9f2fc68f 100644
+index 8b04aec1..b367d2f6 100644
 --- a/WoW/Source/Ui/PaperDollInfoFrame.cpp
 +++ b/WoW/Source/Ui/PaperDollInfoFrame.cpp
-@@ -617,7 +617,8 @@ bool CGCharacterInfo::CanEquipItemInSlot(const ItemStats_C* stats, uint32_t slot
+@@ -616,7 +616,8 @@ bool CGCharacterInfo::CanEquipItemInSlot(const ItemStats_C* stats, uint32_t slot
          for (int32_t i = 0; i < g_chrClassesDB.m_numRecords; i++) {
              ChrClassesRec* chrClass = g_chrClassesDB.GetRecordByIndex(i);
  
 -            if (chrClass && ((1 << (chrClass->m_id - 1)) & stats->m_allowableClass) && player->m_unit->m_unitFieldBytes0[1] != chrClass->m_id) {
-+            // Custom: WHE F-100, nothing is closed to a Hero (class 10)
-+            if (chrClass && player->m_unit->m_unitFieldBytes0[1] != 10 && ((1 << (chrClass->m_id - 1)) & stats->m_allowableClass) && player->m_unit->m_unitFieldBytes0[1] != chrClass->m_id) {
++            // Custom: WHE F-100, nothing is closed to a Hero (class 15)
++            if (chrClass && player->m_unit->m_unitFieldBytes0[1] != 15 && ((1 << (chrClass->m_id - 1)) & stats->m_allowableClass) && player->m_unit->m_unitFieldBytes0[1] != chrClass->m_id) {
                  return false;
              }
          }
-@@ -668,7 +669,8 @@ bool CGCharacterInfo::CanEquipItemInSlot(const ItemStats_C* stats, uint32_t slot
+@@ -667,7 +668,8 @@ bool CGCharacterInfo::CanEquipItemInSlot(const ItemStats_C* stats, uint32_t slot
          for (int32_t i = 0; i < g_chrClassesDB.m_numRecords; i++) {
              ChrClassesRec* chrClass = g_chrClassesDB.GetRecordByIndex(i);
  
 -            if (chrClass && ((1 << (chrClass->m_id - 1)) & stats->m_allowableClass) && player->m_unit->m_unitFieldBytes0[1] == chrClass->m_id) {
-+            // Custom: WHE F-100, nothing is closed to a Hero (class 10)
-+            if (chrClass && ((1 << (chrClass->m_id - 1)) & stats->m_allowableClass) && (player->m_unit->m_unitFieldBytes0[1] == chrClass->m_id || player->m_unit->m_unitFieldBytes0[1] == 10)) {
++            // Custom: WHE F-100, nothing is closed to a Hero (class 15)
++            if (chrClass && ((1 << (chrClass->m_id - 1)) & stats->m_allowableClass) && (player->m_unit->m_unitFieldBytes0[1] == chrClass->m_id || player->m_unit->m_unitFieldBytes0[1] == 15)) {
                  allowed = 1;
              }
          }
 diff --git a/WoW/Source/Ui/ReputationInfo.cpp b/WoW/Source/Ui/ReputationInfo.cpp
-index 0f3d5d25..b28b141e 100644
+index f7c7bf45..fa56507e 100644
 --- a/WoW/Source/Ui/ReputationInfo.cpp
 +++ b/WoW/Source/Ui/ReputationInfo.cpp
 @@ -361,7 +361,7 @@ static bool FactionHasReputationForPlayer(const FactionRec* faction) {
@@ -316,38 +357,38 @@ index 0f3d5d25..b28b141e 100644
      }
  
 -    uint8_t classId = player->m_unit->m_unitFieldBytes0[1];
-+    uint8_t classId = player->m_unit->m_unitFieldBytes0[1] == 10 ? 2 : player->m_unit->m_unitFieldBytes0[1]; // Custom: WHE F-100, as the server's ReputationMgr
++    uint8_t classId = player->m_unit->m_unitFieldBytes0[1] == 15 ? 2 : player->m_unit->m_unitFieldBytes0[1]; // Custom: WHE F-100, as the server's ReputationMgr
      uint8_t race = player->m_unit->m_unitFieldBytes0[0];
  
      for (uint32_t i = 0; i < 4; i++) {
-@@ -703,7 +703,7 @@ void CGReputationInfo::EnterWorld() {
+@@ -702,7 +702,7 @@ void CGReputationInfo::EnterWorld() {
  
      CGReputationInfo::m_factions.InternalClear(0);
      uint8_t race = player->m_unit->m_unitFieldBytes0[0];
 -    uint8_t classId = player->m_unit->m_unitFieldBytes0[1];
-+    uint8_t classId = player->m_unit->m_unitFieldBytes0[1] == 10 ? 2 : player->m_unit->m_unitFieldBytes0[1]; // Custom: WHE F-100, as the server's ReputationMgr
++    uint8_t classId = player->m_unit->m_unitFieldBytes0[1] == 15 ? 2 : player->m_unit->m_unitFieldBytes0[1]; // Custom: WHE F-100, as the server's ReputationMgr
      CGReputationInfo::m_collapsedHeaders = 0xFFFFFFFF;
      CGReputationInfo::m_numFactions = 0;
      CGReputationInfo::m_numShownFactions = 0;
 diff --git a/WoW/Source/Ui/ScriptEvents_Scripts.cpp b/WoW/Source/Ui/ScriptEvents_Scripts.cpp
-index bb445f9c..32d48126 100644
+index 7069d58f..fde931ee 100644
 --- a/WoW/Source/Ui/ScriptEvents_Scripts.cpp
 +++ b/WoW/Source/Ui/ScriptEvents_Scripts.cpp
-@@ -2887,7 +2887,8 @@ static int32_t Script_GetComboPoints(lua_State* L) {
-         CGPlayer_C* player = static_cast<CGPlayer_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPEMASK_PLAYER, __FILE__, __LINE__));
+@@ -2888,7 +2888,8 @@ static int32_t Script_GetComboPoints(lua_State* L) {
+         CGPlayer_C* player = static_cast<CGPlayer_C*>(ClntObjMgrObjectPtr(ClntObjMgrGetActivePlayer(), TYPE_PLAYER, __FILE__, __LINE__));
          uint8_t classId = player ? player->m_unit->m_unitFieldBytes0[1] : 0;
  
 -        if (!player || classId == 4 || classId == 11) {
-+        // Custom: WHE F-100, a Hero (class 10) can have combo points as well
-+        if (!player || classId == 4 || classId == 11 || classId == 10) {
++        // Custom: WHE F-100, a Hero (class 15) can have combo points as well
++        if (!player || classId == 4 || classId == 11 || classId == 15) {
              points = CGGameUI::GetComboPoints(target);
          }
      } else if (unit == CGPetInfo::GetPet(0)) {
 diff --git a/WoW/Source/Ui/SpellBookFrame.cpp b/WoW/Source/Ui/SpellBookFrame.cpp
-index e94fce48..25e94d77 100644
+index b073651b..0e3cc5fd 100644
 --- a/WoW/Source/Ui/SpellBookFrame.cpp
 +++ b/WoW/Source/Ui/SpellBookFrame.cpp
-@@ -109,6 +109,36 @@ uint32_t s_displayedSpellCount;
+@@ -110,6 +110,36 @@ uint32_t s_displayedSpellCount;
  // STATIC: 0x00BE8DA0
  uint32_t s_numSkillInfos;
  
@@ -401,10 +442,10 @@ index 3095ab6f..8f91d20f 100644
  extern int32_t s_spellList[1024];
  extern uint32_t s_numSpells;
 diff --git a/WoW/Source/Ui/SpellBookFrame_Scripts.cpp b/WoW/Source/Ui/SpellBookFrame_Scripts.cpp
-index 80eabfd5..e60d2300 100644
+index 547298a0..dd4cc54a 100644
 --- a/WoW/Source/Ui/SpellBookFrame_Scripts.cpp
 +++ b/WoW/Source/Ui/SpellBookFrame_Scripts.cpp
-@@ -47,10 +47,35 @@ static int32_t Script_UpdateSpells(lua_State* L) {
+@@ -48,10 +48,35 @@ static int32_t Script_UpdateSpells(lua_State* L) {
  // VERIFY: dd465bdc manual
  // OFFSET: 0x0053B5C0
  static int32_t Script_GetNumSpellTabs(lua_State* L) {
@@ -441,7 +482,7 @@ index 80eabfd5..e60d2300 100644
  // VERIFY: 0a46e79d manual
  // OFFSET: 0x0053B6C0
  static int32_t Script_FindSpellBookSlotByID(lua_State* L) {
-@@ -104,6 +129,11 @@ static int32_t Script_GetSpellTabInfo(lua_State* L) {
+@@ -105,6 +130,11 @@ static int32_t Script_GetSpellTabInfo(lua_State* L) {
      int32_t index = static_cast<int32_t>(lua_tonumber(L, 1)) - 1;
      SpellBookSkillInfo* info;
  
@@ -453,7 +494,7 @@ index 80eabfd5..e60d2300 100644
      if (static_cast<uint32_t>(index) >= s_numSkillInfos || !(info = s_skillInfos.m_data[index])) {
          lua_pushnil(L);
          lua_pushnil(L);
-@@ -1277,6 +1307,8 @@ static int32_t Script_GetSpellInfo(lua_State* L) {
+@@ -1278,6 +1308,8 @@ static int32_t Script_GetSpellInfo(lua_State* L) {
  // STATIC: 0x00ACCCE0
  static FrameScript_Method s_ScriptFunctions[] = {
      { "GetNumSpellTabs", &Script_GetNumSpellTabs },
@@ -463,7 +504,7 @@ index 80eabfd5..e60d2300 100644
      { "GetSpellName", &Script_GetSpellName },
      { "GetSpellLink", &Script_GetSpellLink },
 diff --git a/WoW/Source/Ui/TalentInfo.cpp b/WoW/Source/Ui/TalentInfo.cpp
-index aa713785..0819ef71 100644
+index 96419297..27094ba9 100644
 --- a/WoW/Source/Ui/TalentInfo.cpp
 +++ b/WoW/Source/Ui/TalentInfo.cpp
 @@ -303,6 +303,27 @@ TalentGroupTab_C* CGTalentGroup_C::GetTabFromTalentID(int32_t talentId) {
@@ -510,7 +551,7 @@ index d4dab8c5..54f48987 100644
      static void LeaveWorld();
      static void ShutdownGame();
 diff --git a/WoW/Source/Ui/TalentInfo_Scripts.cpp b/WoW/Source/Ui/TalentInfo_Scripts.cpp
-index 6106a49c..d7432e8f 100644
+index 9c6b6b53..2a39b9e1 100644
 --- a/WoW/Source/Ui/TalentInfo_Scripts.cpp
 +++ b/WoW/Source/Ui/TalentInfo_Scripts.cpp
 @@ -41,10 +41,36 @@ static int32_t Script_GetNumTalentTabs(lua_State* L) {
@@ -540,7 +581,7 @@ index 6106a49c..d7432e8f 100644
 +
 +    int32_t classId = lua_tointeger(L, 1);
 +
-+    if (classId >= 1 && classId <= 11 && classId != 10) {
++    if (classId >= 1 && classId <= 11) {
 +        CGTalentInfo::m_heroTalentClass = classId;
 +    }
 +
@@ -602,7 +643,7 @@ index 6106a49c..d7432e8f 100644
 @@ -507,6 +538,7 @@ static int32_t Script_LearnTalent(lua_State* L) {
      uint32_t talentIndex = static_cast<uint32_t>(lua_tonumber(L, 2)) - 1;
      int32_t pet = StringToBOOL(L, 3, 0);
-     CGUnit_C* unit = pet ? static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(CGPetInfo::GetPet(0), TYPEMASK_UNIT, __FILE__, __LINE__)) : ClntObjMgrGetActivePlayerObj();
+     CGUnit_C* unit = pet ? static_cast<CGUnit_C*>(ClntObjMgrObjectPtr(CGPetInfo::GetPet(0), TYPE_UNIT, __FILE__, __LINE__)) : ClntObjMgrGetActivePlayerObj();
 +    tabIndex = CGTalentInfo::MapHeroTab(tabIndex, 0, pet); // Custom: WHE F-100
      TalentTabInfo* tab = CGTalentInfo::GetTab(tabIndex, 0, pet);
  

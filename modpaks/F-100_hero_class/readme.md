@@ -2,7 +2,7 @@
 ## F-100_hero_class
 
 ### Features
-- A playable Hero class (class id 10, which stock leaves unused), for every race, that can learn any class's spells
+- A playable Hero class (class id 15; it was 10, which stock leaves unused, until F-004 gave that to the Monk, retail's id), for every race, that can learn any class's spells
 - Uses any class trainer. Spells are bought and level up as they do for the class itself
 - Spends talent points in any class's trees, with the usual 71 points and tier rules. The talent frame gets a class picker
 - Has mana, rage, energy and runic power at once. Each spell draws on its own, and extra bars appear below the player frame when they matter. Runes appear once a Death Knight spell is known
@@ -53,5 +53,5 @@ HeroClass_CharacterCreate.lua
 - Item scripts and boss mechanics that pick by class (e.g. Nefarian's class calls, class trinkets) treat a Hero as no class
 
 ### Considerations
-- Keep it after the race modpaks, F-002 and anything that moves a race's start in the manifest. It copies all of them
+- Keep it after F-171 (its core patch puts the class id after F-171's MAX_CLASSES), the race modpaks, F-002 and anything that moves a race's start in the manifest. It copies all of them
 - Modelled on `mod-classless-wildcard` by Dustin Hendrickson (Esteria's fork), which converts a whole realm to one class, and on CoA's class 10. This modpak keeps the other classes and uses none of its code
