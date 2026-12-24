@@ -10,7 +10,7 @@ Two kinds of race:
 - classic races (Alliance Orc .. Elune's Chosen): character models with CharSections rows of their own, which CoA's
   server DBCs carry in the stock 3.3.5 layout under the CoA race id
 
-Left out: the release's races whose files neither it, a CoA-based client (Kalibro's Esteria client) nor retail has.
+Left out: the release's races whose files neither it, a CoA-based client (Kalibros's Esteria client) nor retail has.
 Leper Troll and Troglodyte (no models), Drakkari Troll (no .skin, animations or textures), Undead Gnome (no textures)
 and Wretched (no textures: CoA's own, from the AllRaces v12 pack). Forgotten is WHE's Thin Human (F-041). The Titan's
 male textures are missing too, so Titans use the female model for both genders (ONE_BODY).

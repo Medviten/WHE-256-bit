@@ -57,14 +57,14 @@
     - `races/aetheria_racials.py <aetheria-client> <aetheria-server>`: adds Aetheria's Kyrian and Venthyr racials to
       F-068/F-069 at Aetheria's spell ids (their C++ scripts are in `src/`, two core hunks in each modpak's `patches/core/`)
 - `races/kalibro_races.py <Kalibros_Races folder> [modpaks] [WHE-common patch-A.MPQ] [more modpaks dirs]`: takes Lightforged
-  Draenei, Nightborne and Void Elf (F-033..F-035) from Kalibro's races package: rewrites their customization SQL from its
+  Draenei, Nightborne and Void Elf (F-033..F-035) from Kalibros's races package: rewrites their customization SQL from its
   DBCs and replaces their WHE-common folders with the model and texture files used
 - `models/m2_anim_split.py <model.m2> [output folder]`: moves a 3.3.5 model's animations into per-sequence .anim files,
   as Blizzard's character models keep them (a sequence loads the first time it plays); checks the result against the original
     - `races/dracthyr_modpaks.py <built DBFilesClient>`: generates F-073/F-074 (Dracthyr, races 52/70) with the same templates;
       the wowdecomp-256-bit client shows them with their Retail model. Rerun `coa_racials.py` afterwards for their racials
     - `races/haranir_modpaks.py <built DBFilesClient>`: generates F-098/F-099 (Haranir, races 86/91) the same way; no racials to add. It ends with `races/haranir_native.py <modpaks>`, which points them at the native look baked by `models/haranir_native_prep.py` (needs a `WOWDECOMP_RETAIL_ASSETS` build's probes and the Retail files)
-    - `races/skyborne_modpaks.py <built DBFilesClient>`: generates F-103/F-104 (Skyborne, Forever races 95/96) the same way; no racials. It ends with `races/skyborne_native.py`, which writes the native look's rows from Kalibro's races package and copies its files to WHE-common's `custom/skyborne`, then runs `models/skyborne_native_prep.py` (geosets the stock client can select). The wowdecomp-256-bit client shows the Forever look with `retailRaces` `race=forever:<id>` and `Data/Retail/ForeverCasc.ini`
+    - `races/skyborne_modpaks.py <built DBFilesClient>`: generates F-103/F-104 (Skyborne, Forever races 95/96) the same way; no racials. It ends with `races/skyborne_native.py`, which writes the native look's rows from Kalibros's races package and copies its files to WHE-common's `custom/skyborne`, then runs `models/skyborne_native_prep.py` (geosets the stock client can select). The wowdecomp-256-bit client shows the Forever look with `retailRaces` `race=forever:<id>` and `Data/Retail/ForeverCasc.ini`
     - `races/retail_voices.py download`, then `races/retail_voices.py write <modpaks>`: retail voices (emotes, error lines, combat sounds) for the races added after Cataclysm (Pandaren, the allied races, Dracthyr, Earthen, Haranir; Skyborne from the Forever build). Reads wago.tools DB2 CSVs and the community listfile from `--data` (default `D:\wow-scratch\retail-vo`), downloads the sound files by FileDataID (paced, resumable), writes each modpak's `soundentries`, `emotestextsound`, `vocaluisounds` and `creaturesounddata` files (the Kin's rows where retail has none), the CreatureSoundData ids in config.sql and the files to WHE-common's `Sound/character`
 
 - `races/mop_map_port.py <MoP dbc> <stock dbc> <AreaTable.csv> <ADT dir> <modpaks> <F-133 folder>`: generates F-133

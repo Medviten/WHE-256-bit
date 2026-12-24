@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Take Lightforged Draenei, Nightborne and Void Elf (F-033..F-035) from Kalibro's races package.
+"""Take Lightforged Draenei, Nightborne and Void Elf (F-033..F-035) from Kalibros's races package.
 
 The package (Kalibros_Races_<date>: Character, DBFilesClient, ...) has their complete retail-derived models (four skin
 profiles, .anim files) and texture sets, with customization rows for the stock 3.3.5 compositor in its DBFilesClient
@@ -21,13 +21,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import new_race_modpaks as nrm   # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# key, modpak, Kalibro's race id, race folders in Kalibro's Character folder and WHE-common's, barber shop file name
+# key, modpak, Kalibros's race id, race folders in Kalibros's Character folder and WHE-common's, barber shop file name
 RACES = [
     ('LightforgedDraenei', 'F-033_mod-lightforged-draenei', 21, 'LightForgedDraenei', 'lightforgeddraenei', 'barbershopstyle'),
     ('Nightborne', 'F-034_mod-nightborne', 17, 'nightborne', 'Nightborne', 'barbershopstyles'),
     ('VoidElf', 'F-035_mod-void-elf', 19, 'VoidElf', 'Voidelf', None),
 ]
-SOURCE = 'Kalibro\'s races package (Kalibros_Races_20261012, race %d)'
+SOURCE = 'Kalibros\'s races package (Kalibros_Races_20261012, race %d)'
 BS = '\\'
 
 

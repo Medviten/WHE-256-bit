@@ -6,7 +6,7 @@ per element and race (player_totem_model). Each race gets the models retail give
 (earth), Healing Stream (water) and Wind Rush (air) totems, the same element models the stock races' totems map to.
 Pandaren's earth totem uses the Pandaren set's own pandarentotem_earth.m2 (retail's row points at an unrelated model).
 
-The models come from retail (tools/models/retail_fetch.py, converted with Kalibro's wotlkconv): this tool copies the
+The models come from retail (tools/models/retail_fetch.py, converted with Kalibros's wotlkconv): this tool copies the
 converted files to WHE-common under their retail paths, writes dbc/[F-xxx]_retail_totems.sql into each race's modpak
 (model rows copied from the Orc totems' with the new paths, displays copied from the Orc totem displays) and its
 player_totem_model file, and adds the model and display slots to config.sql in a marked block.

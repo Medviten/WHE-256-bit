@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the Haranir modpaks (F-098 Alliance, race 86; F-099 Horde, race 91) with new_race_modpaks.py's templates,
-like dracthyr_modpaks.py: Home Night Elf for the Alliance, Troll for the Horde (Kalibro's choices). Kin and helmets are
+like dracthyr_modpaks.py: Home Night Elf for the Alliance, Troll for the Horde (Kalibros's choices). Kin and helmets are
 Night Elf on both sides: it is one model, and the client's RacePolicy.h already uses Night Elf helmet masks for it.
 
 The wowdecomp-256-bit client shows races mapped by its retailRaces setting with their Retail model and customization.

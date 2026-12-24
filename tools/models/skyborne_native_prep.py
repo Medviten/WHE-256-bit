@@ -2,7 +2,7 @@
 """Make the native Skyborne models (F-103/F-104, copied to WHE-common by tools/races/skyborne_native.py) selectable by the
 stock geoset rules.
 
-Kalibro's "expanded" models keep Forever's feathers as geoset groups 40-47: one group per Feather Color, with variant g
+Kalibros's "expanded" models keep Forever's feathers as geoset groups 40-47: one group per Feather Color, with variant g
 the feathers of the hair style whose geoset is g (Forever's Feathers choice names a skinned model of GeosetType 40 and
 GeosetID g for each hair style). The client only manages geosets up to 2000, so all eight groups would always be drawn.
 Here

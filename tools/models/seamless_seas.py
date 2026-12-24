@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Seamless continents (F-164): the sea maps and handoff rules for the atlas seamless_atlas.py lays out, for
-mod-seamless-ocean and the wowdecomp client's seamless ocean (after Kalibro's make_ocean_maps.py, generalised from
+mod-seamless-ocean and the wowdecomp client's seamless ocean (after Kalibros's make_ocean_maps.py, generalised from
 his three hand-placed frames to any atlas).
 
   python -I seamless_seas.py plan  ATLAS.json LANDTILES.json
@@ -44,7 +44,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mpq_extract import extract  # noqa: E402
 from adt_fill_ocean import fill  # noqa: E402
 
-OPEN_SEA_Z = -20.0   # as Kalibro's PURE_OCEAN_MAX_Z: a tile whose ground stays below this is open sea
+OPEN_SEA_Z = -20.0   # as Kalibros's PURE_OCEAN_MAX_Z: a tile whose ground stays below this is open sea
 # The atlas wraps both ways (a torus): columns repeat every WRAP[0], rows every WRAP[1], so the world has no edge.
 # Each wrap's sea is as wide as the gap the same coasts have the other way round: Kalimdor's east coast to EK's west
 # coast is 92 columns, so EK's east coast is 92 columns from Kalimdor's west coast across the wrap (200 + 92); north to
@@ -55,7 +55,7 @@ WRAP = (292, 217)
 SEA_BASE = 9000      # sea map ids (and their Light.dbc ids) from here: continents' seas first, then open-sea frames
 TILE = 1600.0 / 3.0
 CHUNK = TILE / 16.0
-HANDOFF_MARGIN = 50.0  # yards inside a foreign-owned tile before the handoff starts (Kalibro's MARGIN)
+HANDOFF_MARGIN = 50.0  # yards inside a foreign-owned tile before the handoff starts (Kalibros's MARGIN)
 ADOPT, STREAM = 1, 0
 DIRS = {0: "Azeroth", 1: "Kalimdor", 571: "Northrend", 870: "HawaiiMainland", 1220: "Troll Raid",
         1643: "KulTiras", 1642: "Zandalar", 2444: "DragonIsles", 2552: "KhazAlgar", 1469: "MaelstromShaman",
@@ -112,7 +112,7 @@ def ownership(atlas, tiles):
                         todo.append((nx, ny))
         dist[m] = d
     # a frame owns only its inner 62 x 62 tiles, so every seam lies a tile inside both frames it joins and each
-    # side has the other's tiles in its grid for the handoff strip (as Kalibro's owner())
+    # side has the other's tiles in its grid for the handoff strip (as Kalibros's owner())
     covers = lambda m, gx, gy: 1 <= gx - atlas[m][0] < 63 and 1 <= gy - atlas[m][1] < 63  # noqa: E731
     owner = {}
     for gx in range(x0, x1 + 1):
@@ -251,7 +251,7 @@ def boundary_rules(atlas, tiles, owner, land, frames, by_key, box):
 
 def rule_rect(rules, terrain, m, x, y):
     """World (minX, maxX, minY, maxY) of the tile, pulled in by HANDOFF_MARGIN on sides whose neighbour leads
-    elsewhere; no margin where map m has no terrain in the tile (Kalibro's rule_rect)."""
+    elsewhere; no margin where map m has no terrain in the tile (Kalibros's rule_rect)."""
     to = rules[(m, x, y)][0]
     min_x, max_x = (32 - y - 1) * TILE, (32 - y) * TILE
     min_y, max_y = (32 - x - 1) * TILE, (32 - x) * TILE
@@ -302,7 +302,7 @@ def chunks(b):
 
 
 def open_sea_adt(adt):
-    """No doodads or WMOs and liquid on all 256 chunks (Kalibro's is_open_sea, heights from the server grids)."""
+    """No doodads or WMOs and liquid on all 256 chunks (Kalibros's is_open_sea, heights from the server grids)."""
     sizes, mh2o, mcnk = {}, None, 0
     for tag, o, s in chunks(adt):
         sizes[tag] = s

@@ -1,7 +1,7 @@
 """Make the converted retail SlimeSkeleton (FileDataID 3490792) a 3.3.5 player model.
 
 Input: the 3.3.5 .m2 and 00.skin written by wotlkconv. Output: the same files, patched in place (no layout
-change) so the character code drives them, after Kalibro's SlimeGiant.h player adapter:
+change) so the character code drives them, after Kalibros's SlimeGiant.h player adapter:
 
 - texture 0 (retail type 11, the colour atlas) becomes type 1: the composited body texture, i.e. the
   CharSections skin row's first texture (creatureSkinRaces keeps it whole, alpha included)

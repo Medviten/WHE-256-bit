@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""The native Skyborne of F-103/F-104: rows from Kalibro's races package (Kalibros_Races_<date>, its races 52/53) and its
+"""The native Skyborne of F-103/F-104: rows from Kalibros's races package (Kalibros_Races_<date>, its races 52/53) and its
 files copied to WHE-common, for clients that don't draw the race from the Forever source.
 
-The package's own rows are an "expanded" encoding for Kalibro's client (beards folded into male face indices, feathers in
+The package's own rows are an "expanded" encoding for Kalibros's client (beards folded into male face indices, feathers in
 facial styles), which a stock client can't turn into geosets. The rows written here use its textures with stock sliders:
 - skin colour: 5 skins x 26 eye colours (index = eye * 5 + skin); the eye texture is the skin row's texture_2, which fills
   the models' type 8 eye slots. Faces and underwear have a row per skin colour, as the sliders need
@@ -45,7 +45,7 @@ FEATHERED = 50   # skyborne_native_prep.py: geoset of a hair style with its (Sea
 SUMMARY = ('5 skin colours x 26 eye colours, 10 faces, 25 (male) / 29 (female) hair styles each with or without feathers, '
            '32 hair colours, and beard x eyebrows (male) / eyebrows (female) as facial styles')
 LIMITS = ('one feather colour (Seafoam), Long ears, no horns, blindfolds, tattoos or jewelry, and only 26 of the 47 eye colours '
-          "(Kalibro's bake); the 130 skin colours make that slider long")
+          "(Kalibros's bake); the 130 skin colours make that slider long")
 
 
 def path(*parts):
@@ -116,7 +116,7 @@ def charsections(key, src, geosets):
         for c in range(colours):
             row(gender, 4, src[(gender, 4, 0, c)], 17, 0, c)
     return ("-- charsections: %d inserts, 0 updates, 0 deletes\n"
-            "-- The native Skyborne from Kalibro's races package (tools/races/skyborne_native.py); the Forever client only reads row 0\n\n"
+            "-- The native Skyborne from Kalibros's races package (tools/races/skyborne_native.py); the Forever client only reads row 0\n\n"
             "-- New entries\nDELETE FROM `charsections` WHERE `race` = @%s;\n"
             "SET @CharSectionsID = (SELECT COALESCE(MAX(id), 0) FROM `charsections`);\n"
             "INSERT INTO `charsections` (`id`, `race`, `gender`, `base_section`, `texture_1`, `texture_2`, `texture_3`, `flags`, `type`, `color_index`) VALUES\n"

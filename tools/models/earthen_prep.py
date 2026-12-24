@@ -12,7 +12,7 @@ The gems (those groups, 4105 and a small geoset 0 batch) are on texture type 9, 
 texture_3 (ReplaceExtraSkinTexture).
 
 Textures, copied as earthendwarf_*.blp and shared by both genders through F-038/F-039's rows:
-- hair colours from Kalibro's package (the male files)
+- hair colours from Kalibros's package (the male files)
 - gem colours from --gems: retail's file ids in GEMS order, from https://wago.tools/api/casc/<id>?download as gem_<id>.blp
 
 usage: earthen_prep.py [--common PATH] [--package PATH] [--gems PATH]"""

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download retail model files from wago.tools by FileDataID, ready for Kalibro's wotlkconv.
+"""Download retail model files from wago.tools by FileDataID, ready for Kalibros's wotlkconv.
 
 For each model: the .m2 and every file its chunks name (SFID skins, AFID animations, SKID skeleton, BFID bones, TXID
 textures, and the skeleton's own SKPD/AFID/BFID), plus any extra file ids given (texture variations the model doesn't

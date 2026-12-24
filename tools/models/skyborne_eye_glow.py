@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Give the native Skyborne models (F-103/F-104) the eye glows of Forever's Skyborne models.
 
-Kalibro's native models have no eye glow geometry. Forever's (FileDataIDs 7478487 male, 7478494 female, in a
+Kalibros's native models have no eye glow geometry. Forever's (FileDataIDs 7478487 male, 7478494 female, in a
 RetailPackBuild --forever pack) have retail's five: 1701 a smoke trail and 1702-1705 glowing orbs in yellow, orange,
 pale violet and blue (see m2_retail_combiners.py). This copies the smoke and the yellow and blue orbs, numbered for the
 3.3.5 client's group 17: yellow 1702 (the race's own glow, shown by facial styles whose CharFacialHairStyles geoset 5

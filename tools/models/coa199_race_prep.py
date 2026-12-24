@@ -14,7 +14,7 @@ reruns are safe.
 
 The release ships the player models but expects CoA's own client for much of what they use (the v12 races'
 textures, Orc2's and Drakkari Troll's .skin and .anim files): --extra takes those from a CoA-based client's Data
-folder (Kalibro's Esteria client has them).
+folder (Kalibros's Esteria client has them).
 
 usage: python -I coa199_race_prep.py <release client Work folder> <release client folder (catalogs)>
            <release server/dbc> <client Data folder (stock MPQs)> <output folder> [race key ...]

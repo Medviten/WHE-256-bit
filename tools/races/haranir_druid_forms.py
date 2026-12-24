@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Give the Haranir (F-098, F-099) retail's Haranir druid forms: cat, bear, travel, aquatic, moonkin and tree.
 
-The models come from retail (tools/models/retail_fetch.py, converted with Kalibro's wotlkconv, then
+The models come from retail (tools/models/retail_fetch.py, converted with Kalibros's wotlkconv, then
 m2_unshare_tracks.py), see FORMS for the file ids. Each form keeps retail's creature texture slots (types 11 and 12),
 which 3.3.5 fills from the display's texture variations, so every retail colour is one CreatureDisplayInfo row. The
 forms follow hair colour, as the race template says (shapeshift_skin_color 0): hair colour c gets the form's colour

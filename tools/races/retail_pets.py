@@ -2,7 +2,7 @@
 """Give every race's hunters the starting pet Petopia's chart lists (https://www.wow-petopia.com/guides/starterpetchart.php).
 
 Looks the stock client has use its displays. The rest come from retail (tools/models/retail_fetch.py, converted with
-Kalibro's wotlkconv, then m2_unshare_tracks.py; the file ids are in PETS). Each pet is its own tameable creature, copied
+Kalibros's wotlkconv, then m2_unshare_tracks.py; the file ids are in PETS). Each pet is its own tameable creature, copied
 from a stock beast of the family it behaves like: 3.3.5 has no Mechanical, Hound, Stag or Direhorn family.
 
 This tool:

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Bake a native Haranir (F-098/F-099) for clients that don't map the race in retailRaces, as RetroPorter's set did for Mechagnome.
 
-Kalibro's package has the models (custom/haranir/native) but no textures: his client composes them at run time. This script
+Kalibros's package has the models (custom/haranir/native) but no textures: his client composes them at run time. This script
 composes Retail's layers with RetailComposeProbe (from a WOWDECOMP_RETAIL_ASSETS build) and bakes the results.
 
 Textures (custom/haranir/native/<sex>, 8-bit palette + 8-bit alpha with full mip chains, as the compositor needs):
 - the Retail body sheet is 2048x1024: the left half is the body, the right half the whole head. The models' body UVs are
-  Kalibro's stock layout: the left half stretched to the whole texture, with the head squeezed into the face rectangles
+  Kalibros's stock layout: the left half stretched to the whole texture, with the head squeezed into the face rectangles
 - body<skin>: the body without its cloth (Loincloth/Underclothes Color "Transmog" draws none)
 - pelvis<skin>, torso<skin> (female): the same body with its cloth, cropped to the underwear rectangles
 - facelower<skin>_<face>, faceupper<skin>_<face>: the head. Faces after Retail's own use the Growth face paint
@@ -102,7 +102,7 @@ def crop(src, w, x, y, cw, ch):
 
 
 def body_sheet(src):
-    """The stock-layout texture Kalibro's UVs expect: the left half of the sheet, with the head in the face rectangles."""
+    """The stock-layout texture Kalibros's UVs expect: the left half of the sheet, with the head in the face rectangles."""
     out = bleed(crop_scale(src, SHEET_W, 0, 0, SHEET_W // 2, SHEET_H, 512, 512), 512, 512)
     head = bleed(crop_scale(src, SHEET_W, SHEET_W // 2, 0, SHEET_W // 2, SHEET_H, 256, 192), 256, 192)
     for row in range(192):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Risen Depths (F-170): Sirus's custom zone (its map 10001, tiles `Sirus2`) from Kalibro's extract, as map 10001
+"""The Risen Depths (F-170): Sirus's custom zone (its map 10001, tiles `Sirus2`) from Kalibros's extract, as map 10001
 `RisenDepths`. Its tiles are 3.3.5a already; Sirus's area ids (10004-10465) clash with retail's (Nazjatar is 10052),
 so areas become 30000 + (id - 10000) and explore bits 5938 + (bit - 2980), in the tiles' MCNK headers too.
 

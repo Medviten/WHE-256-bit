@@ -5,7 +5,7 @@ on the Horde. Helmets and model size are the Blood Elf's: the Skyborne bodies ar
 
 The wowdecomp-256-bit client draws races its retailRaces setting maps with "race=forever:<id>" (default
 "95=forever:95,96=forever:96") with the Forever model and customization, when a Forever configuration is installed
-(Data/Retail/ForeverCasc.ini). Everything else sees the native model with baked textures from Kalibro's races package
+(Data/Retail/ForeverCasc.ini). Everything else sees the native model with baked textures from Kalibros's races package
 (tools/races/skyborne_native.py writes their rows here and copies the files to WHE-common; tools/models/
 skyborne_native_prep.py, which it runs, fixes the models' geosets), and the Forever client points its stock selectors at row 0 of those
 rows. There are no racials.
@@ -42,7 +42,7 @@ def write_readme(out, key, name, plural, fnum, slug, side, home, kin, male_only,
              "- Playable %s (%s), race ID %d (Forever's) set in config.sql" % (plural, side, 95 if side == 'Alliance' else 96),
              '    - Forever model and full Forever customization in the wowdecomp-256-bit client (its `retailRaces` setting, '
              'default `...,95=forever:95,96=forever:96`), when `Data/Retail/ForeverCasc.ini` is installed',
-             "    - Any other client (and the Retail client without Forever data) shows the native model from Kalibro's races "
+             "    - Any other client (and the Retail client without Forever data) shows the native model from Kalibros's races "
              'package: ' + native,
              '    - Home: %s (classes, start position, start outfits, action bars, stats, totems, druid forms, race-restricted'
              % LABEL[home], '      quests and items)',
