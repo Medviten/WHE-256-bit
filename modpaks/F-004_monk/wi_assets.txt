@@ -1,4 +1,3 @@
-# icon BLPs the ported spells use (WHE-common needs them where the client lacks them)
 INTERFACE\ICONS\ability_deathknight_brittlebones
 INTERFACE\ICONS\inv_chest_cloth_05
 INTERFACE\ICONS\inv_chest_leather_06
@@ -79,3 +78,4 @@ Interface\Icons\spell_priest_finalprayer
 Interface\Icons\spell_sandstorm
 Interface\Icons\trade_alchemy_potionb3
 Interface\Icons\tradeskill_inscription_jadeserpent
+INTERFACE\ICONS\ClassIcon_Monk
