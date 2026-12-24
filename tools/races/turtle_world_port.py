@@ -12,7 +12,7 @@ Kingdoms' and Kalimdor's terrain for everyone. Here the terrain is a terrain swa
   822, 35) and in stock dungeons stay in phase 1. Turtle quests get a CONDITION_PHASEMASK availability condition, so
   stock NPCs Turtle made quest givers only offer them in the phase
 - Ids another modpak (or this one's DBCs) already uses are moved into F-161 blocks: creature entries 474 (MoP ids of
-  F-133/F-134), items, creature loot ids, area ids (Cataclysm ids of F-010/F-153), taxi nodes; WMOAreaTable rows,
+  F-133/F-134), items, creature loot ids, area ids (Cataclysm ids of F-010/F-153, and every retail id: the retail map ports keep theirs), taxi nodes; WMOAreaTable rows,
   taxi paths and path nodes are all renumbered. Everything else keeps Turtle's id. Every area gets a new exploration
   bit (16100 and up: everything below 4096 is taken, so exploring them needs F-135's extended field)
 - Turtle's *_dbc override tables become dbc/ SQL (WHE never uses AzerothCore's *_dbc tables); the client tables only
@@ -23,7 +23,7 @@ Kingdoms' and Kalimdor's terrain for everyone. Here the terrain is a terrain swa
 
 --remap writes the id moves the client tool (tools/models/turtle_client.py) needs: area ids for the tiles' MCNKs.
 """
-import argparse, collections, glob, json, os, re, shutil, sqlite3, struct, sys
+import argparse, collections, csv, glob, json, os, re, shutil, sqlite3, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -36,7 +36,8 @@ SPELL = 14999017
 SWAP_MAPS = {0: (3161, "AzerothTurtle", "Eastern Kingdoms (Turtle)"), 1: (3162, "KalimdorTurtle", "Kalimdor (Turtle)")}
 SKIP_MAPS = {36, 43, 209}
 CREATURE_BASE, LOOT_BASE, ITEM_BASE = 1610000, 1615000, 1610000
-AREA_BASE, AREA_BIT_BASE = 16100, 16100
+AREA_BASE, AREA_BIT_BASE = 61000, 16100   # areas above retail's ids (17798 in 12.1.5), below 65536 (server .map files)
+RETAIL_AREAS = "D:/wow-scratch/er/db2/AreaTable.csv"   # retail 12.1.5.70961's AreaTable (wago.tools)
 WMOAREA_BASE, PATHNODE_BASE, PATH_BASE = 1610000, 1610000, 16100
 WMA_BASE, OVERLAY_BASE = 16100, 161000   # + Turtle's WorldMapArea / WorldMapOverlay ids
 REP_INDEX_BASE = 189                   # WHE's race factions take 105-188 (config.sql)
@@ -261,7 +262,10 @@ class Port:
         self.I = plan(q("SELECT entry FROM item_template"), whe["item_template"] | whe["item"], ITEM_BASE, "items")
         self.Lt = plan(q("SELECT lootid FROM creature_template WHERE lootid > 0"), whe["creature_loot_template"], LOOT_BASE,
                        "creature loot ids")
-        self.A = plan(q("SELECT ID FROM areatable_dbc"), whe["areatable"] | set(stock_area.rows), AREA_BASE, "areas")
+        # retail's ids count as taken too: the retail map ports keep them (Voidstorm's 16213.. were Turtle areas)
+        retail_areas = {int(r["ID"]) for r in csv.DictReader(open(RETAIL_AREAS, encoding="utf-8"))}
+        self.A = plan(q("SELECT ID FROM areatable_dbc"), whe["areatable"] | set(stock_area.rows) | retail_areas,
+                      AREA_BASE, "areas")
         free_nodes = [n for n in range(1, 448) if n not in whe["taxinodes"] and n not in stock_nodes.rows]
         tw_nodes = q("SELECT ID FROM taxinodes_dbc")
         self.N, k = {}, 0
@@ -330,7 +334,7 @@ class Port:
                 r["flags"] |= FLYABLE
             return r
         self.write_dbc("areatable", self.dbc_rows("areatable_dbc", "areatable", area),
-                       "Turtle's areas (ids F-010/F-153 use moved to %d and up; exploration bits %d and up)" % (
+                       "Turtle's areas (ids retail or another modpak uses moved to %d and up; exploration bits %d and up)" % (
                            AREA_BASE, AREA_BIT_BASE))
 
         def wmoarea(r):
