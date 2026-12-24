@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: Monk Class
+## Notes: Class colour, icon cell and Chi display for the Monk (WHE F-004)
+## Author: Medviten
+MonkClass.lua

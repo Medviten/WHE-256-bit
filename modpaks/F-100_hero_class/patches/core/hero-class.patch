@@ -215,24 +215,6 @@ index 1ef7c39c7..08fd9cf0b 100644
  }
  
  void Player::SendInitialSpells()
-@@ -5311,7 +5390,7 @@ void Player::GetDodgeFromAgility(float& diminishing, float& nondiminishing)
-         0.021080f, // Shaman
-         0.036587f, // Mage
-         0.024211f, // Warlock
--        0.0f,      // ??
-+        0.034943f, // Custom: WHE F-100, Hero (Paladin's)
-         0.056097f  // Druid
-     };
-     // Crit/agility to dodge/agility coefficient multipliers; 3.2.0 increased required agility by 15%
-@@ -5326,7 +5405,7 @@ void Player::GetDodgeFromAgility(float& diminishing, float& nondiminishing)
-         1.60f / 1.15f,  // Shaman
-         1.00f / 1.15f,  // Mage
-         0.97f / 1.15f,  // Warlock (?)
--        0.0f,           // ??
-+        1.00f / 1.15f,  // Custom: WHE F-100, Hero (Paladin's)
-         2.00f / 1.15f   // Druid
-     };
- 
 @@ -10121,11 +10200,23 @@ template AC_GAME_API void Player::ApplySpellMod(uint32 spellId, SpellModOp op, i
  template AC_GAME_API void Player::ApplySpellMod(uint32 spellId, SpellModOp op, uint32& basevalue, Spell* spell, bool temporaryPet);
  template AC_GAME_API void Player::ApplySpellMod(uint32 spellId, SpellModOp op, float& basevalue, Spell* spell, bool temporaryPet);
@@ -403,42 +385,6 @@ index 24c025ac6..f38c0fdfc 100644
          }
          else if (IsClass(CLASS_HUNTER, CLASS_CONTEXT_STATS) || IsClass(CLASS_SHAMAN, CLASS_CONTEXT_STATS) || IsClass(CLASS_ROGUE, CLASS_CONTEXT_STATS))
          {
-@@ -719,7 +723,7 @@ const float m_diminishing_k[MAX_CLASSES] =
-     0.9880f,  // Shaman
-     0.9830f,  // Mage
-     0.9830f,  // Warlock
--    0.0f,     // ??
-+    0.9560f,  // Custom: WHE F-100, Hero (Paladin's)
-     0.9720f   // Druid
- };
- 
-@@ -736,7 +740,7 @@ float Player::GetMissPercentageFromDefence() const
-         16.00f,     // Shaman  //?
-         16.00f,     // Mage    //?
-         16.00f,     // Warlock //?
--        0.0f,       // ??
-+        16.00f,     // Custom: WHE F-100, Hero
-         16.00f      // Druid   //?
-     };
- 
-@@ -763,7 +767,7 @@ void Player::UpdateParryPercentage()
-         145.560408f,    // Shaman
-         0.0f,           // Mage
-         0.0f,           // Warlock
--        0.0f,           // ??
-+        47.003525f,     // Custom: WHE F-100, Hero (Paladin's)
-         0.0f            // Druid
-     };
- 
-@@ -809,7 +813,7 @@ void Player::UpdateDodgePercentage()
-         145.560408f,    // Shaman
-         150.375940f,    // Mage
-         150.375940f,    // Warlock
--        0.0f,           // ??
-+        88.129021f,     // Custom: WHE F-100, Hero (Paladin's)
-         116.890707f     // Druid
-     };
- 
 diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
 index fa73753f7..31701cb39 100644
 --- a/src/server/game/Globals/ObjectMgr.cpp

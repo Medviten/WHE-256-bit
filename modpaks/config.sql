@@ -7,6 +7,9 @@ SET @ActionbarItem                                           =      128;
 -- 14999100-14999499 are F-172_demon-hunter's (tools/races/dh_class_port.py writes them), as are SkillLine 9001-9003,
 -- SkillLineAbility 52001+, SkillRaceClassInfo 1300+, Talent 2300-2360, TalentTab 412-414, creature guids 17200001+
 -- and items 172001-172100 / item displays 172101-172200 (the start gear, tools/races/dh_start_gear.py)
+-- 14999600-14999899 are F-004_monk's (tools/races/monk_class_port.py), as are SkillLine 829 and 9011-9013,
+-- SkillLineAbility 52501+, SkillRaceClassInfo 1400+, Talent 2400+, TalentTab 415-417, trainer / creature 190160
+-- and creature guids 40040001+
 SET @SellAutoShot                                            =       75;
 SET @SpellHeroicStrike1                                      =       78;
 SET @SpellFireball1                                          =      133;

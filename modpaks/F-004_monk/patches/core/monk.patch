@@ -1,0 +1,137 @@
+diff --git a/src/server/game/Entities/Player/Player.cpp b/src/server/game/Entities/Player/Player.cpp
+index 9327cc8..9a15f26 100644
+--- a/src/server/game/Entities/Player/Player.cpp
++++ b/src/server/game/Entities/Player/Player.cpp
+@@ -5314,7 +5314,7 @@ void Player::GetDodgeFromAgility(float& diminishing, float& nondiminishing)
+         0.021080f, // Shaman
+         0.036587f, // Mage
+         0.024211f, // Warlock
+-        0.0f,      // ??
++        0.056097f, // Custom: WHE F-004, Monk (Druid's)
+         0.056097f  // Druid
+     };
+     // Crit/agility to dodge/agility coefficient multipliers; 3.2.0 increased required agility by 15%
+@@ -5329,7 +5329,7 @@ void Player::GetDodgeFromAgility(float& diminishing, float& nondiminishing)
+         1.60f / 1.15f,  // Shaman
+         1.00f / 1.15f,  // Mage
+         0.97f / 1.15f,  // Warlock (?)
+-        0.0f,           // ??
++        2.00f / 1.15f,  // Custom: WHE F-004, Monk (Druid's)
+         2.00f / 1.15f   // Druid
+     };
+ 
+diff --git a/src/server/game/Entities/Unit/StatSystem.cpp b/src/server/game/Entities/Unit/StatSystem.cpp
+index 3564735..157f026 100644
+--- a/src/server/game/Entities/Unit/StatSystem.cpp
++++ b/src/server/game/Entities/Unit/StatSystem.cpp
+@@ -719,7 +719,7 @@ const float m_diminishing_k[MAX_CLASSES] =
+     0.9880f,  // Shaman
+     0.9830f,  // Mage
+     0.9830f,  // Warlock
+-    0.0f,     // ??
++    0.9720f,  // Custom: WHE F-004, Monk (Druid's)
+     0.9720f   // Druid
+ };
+ 
+@@ -736,7 +736,7 @@ float Player::GetMissPercentageFromDefence() const
+         16.00f,     // Shaman  //?
+         16.00f,     // Mage    //?
+         16.00f,     // Warlock //?
+-        0.0f,       // ??
++        16.00f,     // Custom: WHE F-004, Monk (Druid's)
+         16.00f      // Druid   //?
+     };
+ 
+@@ -763,7 +763,7 @@ void Player::UpdateParryPercentage()
+         145.560408f,    // Shaman
+         0.0f,           // Mage
+         0.0f,           // Warlock
+-        0.0f,           // ??
++        0.0f,           // Custom: WHE F-004, Monk (Druid's)
+         0.0f            // Druid
+     };
+ 
+@@ -809,7 +809,7 @@ void Player::UpdateDodgePercentage()
+         145.560408f,    // Shaman
+         150.375940f,    // Mage
+         150.375940f,    // Warlock
+-        0.0f,           // ??
++        116.890707f,    // Custom: WHE F-004, Monk (Druid's)
+         116.890707f     // Druid
+     };
+ 
+diff --git a/src/server/game/Entities/Unit/Unit.cpp b/src/server/game/Entities/Unit/Unit.cpp
+index ce188c5..407d40d 100644
+--- a/src/server/game/Entities/Unit/Unit.cpp
++++ b/src/server/game/Entities/Unit/Unit.cpp
+@@ -12144,6 +12144,8 @@ uint32 Unit::GetCreatePowers(Powers power) const
+         case POWER_ENERGY:
+             return 100;
+         case POWER_HAPPINESS:
++            if (IsPlayer()) // Custom: WHE F-004, a Monk's Chi (4) in the player's unused Happiness slot, in thousandths as the client shows it
++                return getClass() == CLASS_MONK ? 4000 : 0;
+             return (IsPlayer() || !((Creature const*)this)->IsPet() || ((Pet const*)this)->getPetType() != HUNTER_PET ? 0 : 1050000);
+         case POWER_RUNIC_POWER:
+             return 1000;
+diff --git a/src/server/shared/SharedDefines.h b/src/server/shared/SharedDefines.h
+index 94568f8..d4f69ba 100644
+--- a/src/server/shared/SharedDefines.h
++++ b/src/server/shared/SharedDefines.h
+@@ -132,7 +132,7 @@ enum Classes
+     CLASS_SHAMAN        = 7, // TITLE Shaman
+     CLASS_MAGE          = 8, // TITLE Mage
+     CLASS_WARLOCK       = 9, // TITLE Warlock
+-    //CLASS_UNK           = 10,
++    CLASS_MONK          = 10, // TITLE Monk // Custom: WHE F-004, Mists of Pandaria's class id
+     CLASS_DRUID         = 11 // TITLE Druid
+ };
+ 
+@@ -162,7 +162,7 @@ inline uint8 GetStatTemplateClass(uint8 classId)
+ }
+ 
+ // Custom: WHE custom class support, the stock playable classes and CLASSMASK_CUSTOM_PLAYABLE
+-#define CLASSMASK_ALL_PLAYABLE (CLASSMASK_STOCK_PLAYABLE | CLASSMASK_CUSTOM_PLAYABLE)
++#define CLASSMASK_ALL_PLAYABLE (CLASSMASK_STOCK_PLAYABLE | CLASSMASK_CUSTOM_PLAYABLE | (1<<(CLASS_MONK-1))) // Custom: WHE F-004, the Monk
+ 
+ // Custom: WHE custom class support, was CLASSMASK_ALL_PLAYABLE
+ #define CLASSMASK_STOCK_PLAYABLE \
+diff --git a/src/server/shared/enuminfo_SharedDefines.cpp b/src/server/shared/enuminfo_SharedDefines.cpp
+index bb68abf..752346e 100644
+--- a/src/server/shared/enuminfo_SharedDefines.cpp
++++ b/src/server/shared/enuminfo_SharedDefines.cpp
+@@ -104,13 +104,14 @@ AC_API_EXPORT EnumText EnumUtils<Classes>::ToString(Classes value)
+         case CLASS_SHAMAN: return { "CLASS_SHAMAN", "Shaman", "" };
+         case CLASS_MAGE: return { "CLASS_MAGE", "Mage", "" };
+         case CLASS_WARLOCK: return { "CLASS_WARLOCK", "Warlock", "" };
++        case CLASS_MONK: return { "CLASS_MONK", "Monk", "" }; // Custom: WHE F-004
+         case CLASS_DRUID: return { "CLASS_DRUID", "Druid", "" };
+         default: throw std::out_of_range("value");
+     }
+ }
+ 
+ template <>
+-AC_API_EXPORT std::size_t EnumUtils<Classes>::Count() { return 10; }
++AC_API_EXPORT std::size_t EnumUtils<Classes>::Count() { return 11; } // Custom: WHE F-004, the Monk
+ 
+ template <>
+ AC_API_EXPORT Classes EnumUtils<Classes>::FromIndex(std::size_t index)
+@@ -126,7 +127,8 @@ AC_API_EXPORT Classes EnumUtils<Classes>::FromIndex(std::size_t index)
+         case 6: return CLASS_SHAMAN;
+         case 7: return CLASS_MAGE;
+         case 8: return CLASS_WARLOCK;
+-        case 9: return CLASS_DRUID;
++        case 9: return CLASS_MONK; // Custom: WHE F-004
++        case 10: return CLASS_DRUID;
+         default: throw std::out_of_range("index");
+     }
+ }
+@@ -145,7 +147,8 @@ AC_API_EXPORT std::size_t EnumUtils<Classes>::ToIndex(Classes value)
+         case CLASS_SHAMAN: return 6;
+         case CLASS_MAGE: return 7;
+         case CLASS_WARLOCK: return 8;
+-        case CLASS_DRUID: return 9;
++        case CLASS_MONK: return 9; // Custom: WHE F-004
++        case CLASS_DRUID: return 10;
+         default: throw std::out_of_range("value");
+     }
+ }

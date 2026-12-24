@@ -17,7 +17,7 @@ What a class starts with and what it gets from its quests are never on its train
 A Hero can take every class quest, each class's own chains included (the trainer rows above still teach the same spells, so the quests are optional). It doesn't need the shaman's four totems.
 
 ### Stats
-Base stats, mana, crit, regeneration, and dodge and parry limits are Paladin's. Attack power is Paladin's plus 1 per Agility, and ranged attack power is Hunter's.
+Base stats, mana, crit and regeneration are Paladin's; dodge and parry limits are the Warrior's (F-171's pick for a class past the stock ones). Attack power is Paladin's plus 1 per Agility, and ranged attack power is Hunter's.
 
 ### Core patch
 `patches/core/hero-class.patch` adds the class. build-patch.sh includes it in combined-core.patch while F-100 is in the manifest.

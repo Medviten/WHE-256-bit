@@ -144,6 +144,8 @@ class MopSpells:
             names = (("id", "base_duration", "per_level", "max_duration") if kind == "dur" else
                      ("id", "control", "faction", "title", "slot", "flags"))
             self.out[kind][out] = dict(zip(names, (out,) + tuple(r[1:6])))
+            if kind == "summon" and self.out[kind][out]["slot"] < 0:   # MoP's -1 is "no slot": 3.3.5's 0 (unsigned column)
+                self.out[kind][out]["slot"] = 0
         else:
             first = {"cast": 0, "rng": 2, "radius": 0}[kind]   # compare base cast time / max range / radius
             bigger = sorted((v[first], i) for i, v in stock.items() if v[first] >= want[first])
