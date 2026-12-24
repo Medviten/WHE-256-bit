@@ -48,7 +48,7 @@ MODPAK/sql/db-world/base/[TAG]_game_tele.sql.
 - game_tele: one ".tele" target per zone and subarea the tiles have chunks of (named as the area, without spaces
   or apostrophes: .tele TheSingingPools), on the land chunk nearest the middle of the area's chunks. --tele-only
   rewrites just this file.
-- Graveyards: MoP's WorldSafeLocs of the map (not its corpse catchers or starting locations) as game_graveyard rows
+- Graveyards: MoP's WorldSafeLocs of the map (not its corpse catchers, starting locations or exit targets) as game_graveyard rows
   (AC reads graveyards from the world database), each linked in graveyard_zone to every zone of the map for both
   factions, so the core picks the nearest. --graveyards-only rewrites just this file."""
 import argparse, collections, csv, glob, os, re, struct, sys
@@ -146,7 +146,8 @@ def uimap_placement(path):
 def write_graveyards(mop_dbc, modpaks_dir, sql_dir, MAP, TAG, NAME):
     zones = sorted(r[0] for r in Dbc(os.path.join(mop_dbc, "AreaTable.dbc")).records if r[1] == MAP and r[2] == 0)
     safe = Dbc(os.path.join(mop_dbc, "WorldSafeLocs.dbc"))
-    rows = [r for r in safe.records if r[1] == MAP and not re.search(r"Corpse Catcher|Starting Location", safe.s(r[6]))]
+    rows = [r for r in safe.records if r[1] == MAP and not re.search(r"Corpse Catcher|Starting Location|Exit|Target|Upgrade|Start Loc|"
+                                                                       r"цель|выход|Местоположение трупа", safe.s(r[6]))]
     taken = set()
     pat = re.compile(r"INSERT INTO `game_graveyard` \([^)]*\) VALUES\s*((?:\(\d+,[^)]*\),?\s*)+)")
     for f in glob.glob(os.path.join(modpaks_dir, "*", "sql", "db-world", "**", "*.sql"), recursive=True):
