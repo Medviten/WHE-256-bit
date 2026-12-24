@@ -82,4 +82,4 @@ Monk_CharacterCreate.lua
 
 ### Considerations
 - Keep it after F-171_custom-class-support, the race modpaks and F-002_mod-arac in the manifest
-- Off by default
+- On in the manifest since 2026-12-25, still untested
