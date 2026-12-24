@@ -179,12 +179,47 @@ class Smart:
         for r in out:
             if r[3] and (r[0], r[1], r[3]) not in have:
                 r[3] = 0
+        out += self.click_rows(out, our_c)
         self.smart_rows = sorted(out, key=lambda r: (r[1], r[0], r[2]))
         for r in self.smart_rows:
             if r[1] == 0:
                 self.smart_ai.add(r[0] if r[0] > 0 else self.guid_entry[-r[0]])
             elif r[1] == 1:
                 self.smart_go_ai.add(r[0] if r[0] > 0 else self.gguid_entry[-r[0]])
+
+    def click_rows(self, out, our_c):
+        """Stand-ins for credits C++ gave (world_extras' clicks): gossip hello on the NPC, for a player on the quest
+        (condition 22), gives the objective's kill credit and closes the gossip; for a kill objective the NPC then
+        despawns for 30 s, unless others need it (quests, menus, vendors, trainers). Rows from id 900 (above the source's), on the entry
+        and on each spawn with its own guid script (AzerothCore runs a spawn's guid script instead of its entry's)."""
+        self.click_sources = []
+        guid_keys, top = collections.defaultdict(set), collections.Counter()
+        for r in out:
+            if r[1] == 0:
+                top[r[0]] = max(top[r[0]], r[2])
+                if r[0] < 0:
+                    guid_keys[self.guid_entry[-r[0]]].add(r[0])
+        rows = []
+        for c, wants in sorted(getattr(self, "clicks", {}).items()):
+            here = our_c(c)
+            keeps = c in self.questgivers or c in self.creature_menu or self.vendor_role.get(c) or c in self.trainer_of
+            for key in sorted({here} | guid_keys[here]):
+                k = max(900, top[key] + 1)
+                for oid, q, rescue in sorted(wants):
+                    despawn = rescue and not keeps
+                    name = "Stand-in for a C++ credit: quest %d, credit %d" % (q, our_c(oid))
+                    base = [key, 0]
+                    tail = [0, 0, 0, 0, 0, 0, 0, 0, name]
+                    rows.append(base + [k, k + 1, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, KILL_CREDIT, our_c(oid), 0, 0, 0, 0, 0,
+                                        7] + tail)
+                    rows.append(base + [k + 1, k + 2 if despawn else 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0,
+                                        0, 0, 7] + tail)
+                    if despawn:
+                        rows.append(base + [k + 2, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1] + tail)
+                    self.conditions.append([22, k + 1, key, 0, 0, 9, 0, q, 0, 0, 0, 0, 0, "", name])
+                    self.click_sources.append(key)
+                    k += 3
+        return rows
 
     def smart_row(self, r, here, events, actions, targets, c_ok, g_ok, our_c, our_g, dx, dy):
         v = lambda c: n(r.get(c))
@@ -297,6 +332,7 @@ class Smart:
                     continue
                 r = r[:16] + [t] + r[17:]
             rows.append(r)
+        rows += getattr(self, "spot_rows", [])          # world_extras' stand-in area triggers
         keys = sorted({(r[0], r[1]) for r in rows})
         cols = ("entryorguid source_type id link event_type event_phase_mask event_chance event_flags event_param1 "
                 "event_param2 event_param3 event_param4 event_param5 event_param6 action_type action_param1 "

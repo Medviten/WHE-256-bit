@@ -777,6 +777,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.6468,
   `geo_box_max_z` = 1.1941;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 73228;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 73228,
+  `model_name` = 'world\\expansion09\\doodads\\dragon\\10dg_dragon_treasure_chest01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.9117,
+  `geo_box_min_y` = -1.5577,
+  `geo_box_min_z` = -0.003,
+  `geo_box_max_x` = 0.945,
+  `geo_box_max_y` = 1.5138,
+  `geo_box_max_z` = 2.1138;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 73324;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 73324,
@@ -1931,6 +1952,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0.1614,
   `geo_box_max_y` = 0.4194,
   `geo_box_max_z` = 0.6497;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76741;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76741,
+  `model_name` = 'world\\expansion09\\doodads\\dragon\\10dg_dragon_base02.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -15.5269,
+  `geo_box_min_y` = -14.3977,
+  `geo_box_min_z` = 0.0555,
+  `geo_box_max_x` = 15.6018,
+  `geo_box_max_y` = 14.4138,
+  `geo_box_max_z` = 20.3958;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76804;
 INSERT INTO `gameobjectdisplayinfo` SET

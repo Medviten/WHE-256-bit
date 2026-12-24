@@ -4,8 +4,10 @@
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 98219 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 120904 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 121241 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 121288 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 121296 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 121504 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 121572 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122159 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122229 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122231 AND `source_type` = 0;
@@ -23,22 +25,40 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 122729 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122741 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122762 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122764 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 122795 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 122817 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 123000 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 123113 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 123117 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 123178 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 123233 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 123243 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 123586 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 123811 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 124063 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 124468 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 124593 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 124756 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 124769 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 124774 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 124827 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 124933 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 124949 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 125312 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 125329 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 125507 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 125508 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 125862 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 125904 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 125996 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126005 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 126009 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126034 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126108 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126235 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 126376 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126549 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 126564 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126576 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126627 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126697 AND `source_type` = 0;
@@ -46,56 +66,106 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 126713 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126814 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126816 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126822 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 126876 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 126886 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127032 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127053 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127128 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127212 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127346 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127347 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127348 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127357 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127414 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127570 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127766 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127958 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 127961 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127980 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127989 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 127992 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128001 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128096 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128147 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128152 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128179 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128235 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128261 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128291 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128421 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128468 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128472 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128474 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128617 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128694 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128696 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128807 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 128889 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 128961 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129028 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129076 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129164 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129185 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129204 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129223 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129260 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129304 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129319 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129365 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129453 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129492 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129504 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129513 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129519 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129540 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129544 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129701 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129708 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129709 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129710 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129712 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129720 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129730 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129740 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129757 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 129907 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 129924 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130053 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130056 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130208 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130209 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130221 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130260 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130344 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130468 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130482 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130571 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130706 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130725 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130742 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130759 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130844 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130866 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130905 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130929 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 130930 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 130948 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131070 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131129 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131135 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131146 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 131241 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131253 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131299 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 131476 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131739 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131747 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 131814 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 131877 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 131878 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132155 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 132188 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 132189 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132213 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132413 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132637 AND `source_type` = 0;
@@ -104,24 +174,46 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 132706 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132708 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132709 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 132717 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133020 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133026 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133027 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133152 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133300 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133335 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133336 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133401 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 133404 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133475 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 133538 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 133960 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 134067 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 134089 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 134090 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 134162 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 134245 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 134346 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 134395 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 134532 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 134544 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135004 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135012 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 135084 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 135111 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135154 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135438 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135440 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135441 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 135739 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 135858 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 135864 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 135865 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 135886 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136309 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136310 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136434 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136435 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136441 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 136503 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136583 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136621 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136622 AND `source_type` = 0;
@@ -129,19 +221,171 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 136629 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136773 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136896 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 136951 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 137112 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 137113 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 137492 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 137771 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 137849 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 138107 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 138124 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 138382 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 138395 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 138399 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 138708 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 138721 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 138728 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 138749 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 138933 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 139633 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 139634 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 140463 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 140566 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 141521 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 143677 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 143678 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 144630 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 145412 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 146812 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 146851 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 146921 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 147055 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 147090 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 147275 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 147318 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 147354 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 147360 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 147595 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 147646 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 147707 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 276187 AND `source_type` = 1;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296000 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296001 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296002 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296003 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296004 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296005 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296006 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296007 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296008 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296009 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296010 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296011 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296012 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296013 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296014 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296015 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296016 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296017 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296018 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296019 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296020 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296021 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296022 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296023 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296024 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296025 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296026 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296027 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296028 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296029 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296030 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296031 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296032 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296033 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296034 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296035 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296036 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296037 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296038 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296039 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296040 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296041 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296042 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296043 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296044 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296045 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296046 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296047 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296048 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296049 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296050 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296051 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296052 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296053 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296054 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296055 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296056 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296057 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296058 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296059 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296060 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296061 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296062 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296063 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296064 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296065 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296066 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296067 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296068 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296069 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296070 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296071 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296072 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296073 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296074 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296075 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296076 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296077 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296078 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296079 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296080 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296081 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296082 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296083 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296084 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296085 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296086 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296087 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296088 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296089 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296090 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296091 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296092 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296093 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296094 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296095 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296096 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296097 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296098 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296099 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296100 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296101 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296102 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296103 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296104 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296105 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296106 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296107 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296108 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296109 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296110 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296111 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296112 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296113 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296114 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296115 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296116 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296117 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296118 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296119 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296120 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296121 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296122 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296123 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296124 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296125 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296126 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 296127 AND `source_type` = 2;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 12973000 AND `source_type` = 9;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 13070600 AND `source_type` = 9;
 INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_type`, `event_phase_mask`, `event_chance`, `event_flags`, `event_param1`, `event_param2`, `event_param3`, `event_param4`, `event_param5`, `event_param6`, `action_type`, `action_param1`, `action_param2`, `action_param3`, `action_param4`, `action_param5`, `action_param6`, `target_type`, `target_param1`, `target_param2`, `target_param3`, `target_param4`, `target_x`, `target_y`, `target_z`, `target_o`, `comment`) VALUES
@@ -149,10 +393,18 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (120904, 0, 0, 0, 10, 0, 100, 0, 1, 10, 0, 0, 0, 0, 33, 120904, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 120904 - Within 1-10 Range Out of Combat LoS - Quest Credit ''Princess Talanji 120904'''),
   (121241, 0, 2, 0, 109, 0, 100, 0, 19, 12124100, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 121241 - On Waypoint Finished - Despawn Instant'),
   (121241, 0, 3, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 121241 - On Quest Taken - Say Line 1'),
+  (121288, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 121288, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50076, credit 121288'),
+  (121288, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50076, credit 121288'),
   (121296, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Dead Zandalari 121296 - On Spellhit - Despawn In 2000 ms'),
+  (121296, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 121296, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47130, credit 121296'),
+  (121296, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47130, credit 121296'),
+  (121296, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47130, credit 121296'),
   (121504, 0, 2, 3, 2, 0, 100, 0, 0, 65, 1000, 1000, 0, 0, 33, 121504, 0, 0, 0, 0, 0, 18, 50, 0, 0, 0, 0, 0, 0, 0, 'Grand Ma''da Ateena 121504 - Between 0-65% Health - Quest Credit ''Grand Ma''da Ateena 121504'''),
   (121504, 0, 3, 4, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Grand Ma''da Ateena 121504 - Between 0-0% Health - Despawn Instant'),
   (121504, 0, 4, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 45, 0, 1, 0, 0, 0, 0, 19, 129730, 50, 0, 0, 0, 0, 0, 0, 'Grand Ma''da Ateena 121504 - Between 0-0% Health - Set Data 0 1'),
+  (121572, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 121572, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47188, credit 121572'),
+  (121572, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47188, credit 121572'),
+  (121572, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47188, credit 121572'),
   (122159, 0, 0, 0, 38, 0, 100, 0, 1, 0, 0, 0, 0, 0, 29, 0, 0, 0, 0, 0, 0, 11, 122347, 10, 0, 0, 0, 0, 0, 0, 'Pterrordax - On Spellclick - follow 122347'),
   (122159, 0, 1, 0, 108, 0, 100, 0, 7, 122347, 0, 0, 0, 0, 41, 1000, 1000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Pterrordax - On wp 7 reached - despawn'),
   (122229, 0, 2, 3, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Enforcer Sekal - On Gossip Option 0 Selected - Say Line 0 (No Repeat)'),
@@ -178,7 +430,7 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (122683, 0, 0, 2, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 138412, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (122683, 0, 1, 0, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 41, 1000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (122683, 0, 2, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 138199, 3, 60000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (122689, 0, 0, 1, 62, 0, 100, 0, 1480257, 1, 0, 0, 0, 0, 33, 122689, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Paku''ai Rokota 122689 - On Gossip Option 1 Selected - Quest Credit ''Paku''ai Rokota 122689'''),
+  (122689, 0, 0, 1, 62, 0, 100, 0, 1480258, 1, 0, 0, 0, 0, 33, 122689, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Paku''ai Rokota 122689 - On Gossip Option 1 Selected - Quest Credit ''Paku''ai Rokota 122689'''),
   (122689, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 52, 2043, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Paku''ai Rokota 122689 - On Gossip Option 0 Selected - Activate Taxi Path 2043'),
   (122723, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 8, 1000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (122723, 0, 2, 0, 109, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 9, 2000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -193,11 +445,27 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (122762, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (122764, 0, 0, 1, 64, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 122764, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (122764, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (122795, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 122795, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49082, credit 122795'),
+  (122795, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49082, credit 122795'),
+  (122795, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 122795, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49440, credit 122795'),
+  (122795, 0, 904, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49440, credit 122795'),
   (122817, 0, 1, 0, 10, 0, 100, 513, 1, 20, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Bladeguard Kaja - Within 1-20 Range Out of Combat LoS - Say Line 0 (No Repeat)'),
   (122817, 0, 2, 0, 19, 0, 100, 512, 47314, 0, 0, 0, 0, 0, 12, 122320, 8, 100, 0, 0, 0, 0, 8, 0, 0, 0, -859.701, 758.55, 339.885, 3.4034, 'Bladeguard Kaja - On Quest '''' Taken - Summon Creature ''Bladeguard Kaja'''),
   (122817, 0, 3, 0, 19, 0, 100, 512, 47314, 0, 0, 0, 0, 0, 41, 100, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Bladeguard Kaja - On Quest '''' Taken - Despawn Instant'),
+  (123000, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 123000, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51498, credit 123000'),
+  (123000, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51498, credit 123000'),
+  (123113, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 123113, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47585, credit 123113'),
+  (123113, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47585, credit 123113'),
+  (123117, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 123117, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47585, credit 123117'),
+  (123117, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47585, credit 123117'),
+  (123178, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 123178, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47631, credit 123178'),
+  (123178, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47631, credit 123178'),
+  (123233, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 123233, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47597, credit 123233'),
+  (123233, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47597, credit 123233'),
+  (123233, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47597, credit 123233'),
   (123243, 0, 2, 3, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Enforcer Gortok - On Gossip Option 0 Selected - Say Line 0 (No Repeat)'),
   (123243, 0, 3, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Enforcer Gortok - On Gossip Option 0 Selected - Close Gossip (No Repeat)'),
+  (123586, 0, 0, 0, 20, 0, 100, 0, 47321, 0, 0, 0, 0, 0, 1, 0, 8000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (123586, 0, 1, 0, 52, 0, 100, 0, 0, 123586, 0, 0, 0, 0, 1, 1, 5000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (123811, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (124063, 0, 0, 2, 62, 0, 100, 0, 1480101, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jol the Ancient - On Gossip Option 0 Selected - Say Line 0'),
@@ -206,7 +474,28 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (124468, 0, 3, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 1, 500, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (124468, 0, 4, 0, 109, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 2, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (124593, 0, 0, 0, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (124756, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 124756, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47963, credit 124756'),
+  (124756, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47963, credit 124756'),
+  (124769, 0, 0, 0, 10, 0, 100, 512, 1, 20, 0, 0, 0, 0, 33, 124769, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (124774, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 124774, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47925, credit 124774'),
+  (124774, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47925, credit 124774'),
+  (124827, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 124827, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47522, credit 124827'),
+  (124827, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47522, credit 124827'),
+  (124933, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 124933, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47924, credit 124933'),
+  (124933, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47924, credit 124933'),
+  (124949, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 124949, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47924, credit 124949'),
+  (124949, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47924, credit 124949'),
+  (124949, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47924, credit 124949'),
   (125312, 0, 0, 0, 19, 0, 100, 0, 48405, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'al aceptar la quest 48405 npc habla'),
+  (125329, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 125329, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125329'),
+  (125329, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125329'),
+  (125329, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125329'),
+  (125507, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 125507, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125507'),
+  (125507, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125507'),
+  (125507, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125507'),
+  (125508, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 125508, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125508'),
+  (125508, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125508'),
+  (125508, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48090, credit 125508'),
   (125862, 0, 0, 0, 10, 0, 100, 1, 1, 5, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (125862, 0, 1, 0, 62, 0, 100, 512, 1480119, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (125862, 0, 2, 0, 52, 0, 100, 512, 1, 125862, 0, 0, 0, 0, 1, 2, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -217,6 +506,7 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (125904, 0, 1, 0, 19, 0, 100, 512, 48324, 0, 0, 0, 0, 0, 1, 1, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (125996, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126005, 0, 3, 0, 109, 0, 100, 0, 5, 0, 0, 0, 0, 0, 33, 126003, 0, 0, 0, 6000, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'al completar su waypoint te da el killcredit'),
+  (126009, 0, 0, 0, 62, 0, 100, 0, 1480123, 0, 0, 0, 0, 0, 33, 126009, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Dockmaster Cobo - On Gossip Option 0 Selected - Quest Credit '''''),
   (126034, 0, 1, 0, 11, 0, 100, 0, 0, 0, 0, 0, 0, 0, 59, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Street Scamp - On Respawn - Set Run On'),
   (126108, 0, 0, 0, 20, 0, 100, 512, 48529, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126108, 0, 1, 0, 19, 0, 100, 512, 48531, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -224,7 +514,10 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (126108, 0, 3, 0, 19, 0, 100, 512, 48655, 0, 0, 0, 0, 0, 1, 3, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126235, 0, 0, 1, 62, 0, 100, 512, 1480130, 0, 0, 0, 0, 0, 33, 126235, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126235, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 127575, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (126376, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 126376, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49479, credit 126376'),
+  (126376, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49479, credit 126376'),
   (126549, 0, 0, 0, 10, 0, 100, 0, 1, 5, 0, 0, 0, 0, 15, 47103, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Npc - Event - Action (phase) (dungeon difficulty)'),
+  (126564, 0, 0, 0, 62, 0, 100, 0, 1480137, 0, 0, 0, 0, 0, 33, 126564, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Hexlord Raal 126564 - On Gossip Option 0 Selected - Quest Credit ''Hexlord Raal 126564'''),
   (126576, 0, 0, 0, 19, 0, 100, 512, 51573, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126576, 0, 1, 2, 62, 0, 100, 512, 1480133, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126576, 0, 2, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 126576, 5, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -250,20 +543,57 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (126713, 0, 7, 0, 19, 0, 100, 0, 48578, 0, 0, 0, 0, 0, 0, 1, 6, 1200, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, '0'),
   (126713, 0, 8, 0, 50, 0, 100, 0, 48590, 0, 0, 0, 0, 0, 0, 1, 2, 1244, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, '0'),
   (126713, 0, 9, 0, 19, 0, 100, 0, 48578, 0, 0, 0, 0, 0, 0, 1, 7, 1500, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, '0'),
+  (126713, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 126713, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48669, credit 126713'),
+  (126713, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48669, credit 126713'),
+  (126814, 0, 0, 0, 20, 0, 100, 512, 48554, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126814, 0, 2, 0, 109, 0, 100, 512, 0, 0, 0, 0, 0, 0, 41, 100, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126814, 0, 3, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 126814, 5, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126816, 0, 0, 1, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126816, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126816, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126822, 0, 0, 0, 11, 0, 100, 0, 0, 0, 0, 0, 0, 0, 81, 16777216, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Ata the Winglord - On Respawn - Set Npc Flag Spellclick'),
+  (126822, 0, 1, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126822, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Ata the Winglord - On Spellclick - Quest Credit '''''),
+  (126876, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Scouting Target 126876 - On Spellhit - Despawn Instant'),
   (126886, 0, 0, 1, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126886, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (126886, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127032, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127032, 0, 1, 0, 52, 0, 100, 512, 0, 127032, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127053, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (127128, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127128, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48699, credit 127128'),
+  (127128, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48699, credit 127128'),
+  (127212, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127212, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48857, credit 127212'),
+  (127212, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48857, credit 127212'),
+  (127346, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127316, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127346, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127346, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127346, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127346, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127346'),
+  (127346, 0, 904, 905, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127346'),
+  (127346, 0, 905, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127346'),
+  (127347, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127316, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127347, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127347, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127347, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127347, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127347'),
+  (127347, 0, 904, 905, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127347'),
+  (127347, 0, 905, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127347'),
+  (127348, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127316, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127348, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127348, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127348, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127348, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127348'),
+  (127348, 0, 904, 905, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127348'),
+  (127348, 0, 905, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127348'),
+  (127357, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127316, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127357, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
+  (127357, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48823, credit 127316'),
   (127414, 0, 0, 1, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 12, 127222, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, -453.423, 1014.97, 443.773, 0, 'Ata the Winglord - On Spellclick - Summon Creature ''Hexlord Raal'''),
   (127414, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 85, 46598, 0, 0, 0, 0, 0, 19, 127414, 20, 0, 0, 0, 0, 0, 0, 'Ata the Winglord - On Spellclick - Invoker Cast ''Ride Vehicle Hardcoded'''),
+  (127414, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127414, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47521, credit 127414'),
+  (127414, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47521, credit 127414'),
+  (127414, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47521, credit 127414'),
   (127570, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'On just summoned - Self: Talk 0 // '),
   (127766, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 45, 0, 1, 0, 0, 0, 0, 19, 143253, 50, 0, 0, 0, 0, 0, 0, 'Warlord Kao 127766 - On Aggro - Set Data 0 1'),
+  (127958, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127958, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49064, credit 127958'),
+  (127958, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49064, credit 127958'),
+  (127961, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 127961, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49067, credit 127961'),
+  (127961, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49067, credit 127961'),
   (127980, 0, 0, 0, 10, 0, 100, 0, 1, 10, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127989, 0, 0, 0, 19, 0, 100, 512, 48889, 0, 0, 0, 0, 0, 12, 127989, 3, 60000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127989, 0, 1, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -271,36 +601,70 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (127992, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 2, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127992, 0, 1, 0, 52, 0, 100, 512, 2, 127992, 0, 0, 0, 0, 1, 3, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127992, 0, 2, 0, 19, 0, 100, 512, 48991, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (127992, 0, 3, 6, 62, 0, 100, 512, 1480146, 0, 0, 0, 0, 0, 1, 4, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (127992, 0, 4, 7, 62, 0, 100, 512, 1480146, 1, 0, 0, 0, 0, 1, 5, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (127992, 0, 5, 0, 62, 0, 100, 512, 1480146, 2, 0, 0, 0, 0, 1, 6, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (127992, 0, 3, 6, 62, 0, 100, 512, 1480147, 0, 0, 0, 0, 0, 1, 4, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (127992, 0, 4, 7, 62, 0, 100, 512, 1480147, 1, 0, 0, 0, 0, 1, 5, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (127992, 0, 5, 0, 62, 0, 100, 512, 1480147, 2, 0, 0, 0, 0, 1, 6, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127992, 0, 6, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 127992, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (127992, 0, 7, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 127992, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128001, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128001, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49124, credit 128001'),
+  (128001, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49124, credit 128001'),
+  (128001, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49124, credit 128001'),
+  (128096, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128096, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49120, credit 128096'),
+  (128096, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49120, credit 128096'),
   (128147, 0, 0, 0, 4, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128152, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128152, 0, 1, 0, 20, 0, 100, 512, 50913, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128179, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128179, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49131, credit 128179'),
+  (128179, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49131, credit 128179'),
+  (128179, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49131, credit 128179'),
+  (128235, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128235, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49160, credit 128235'),
+  (128235, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49160, credit 128235'),
+  (128235, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49160, credit 128235'),
   (128261, 0, 0, 0, 10, 0, 100, 512, 1, 7, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128261, 0, 1, 0, 52, 0, 100, 512, 0, 128261, 0, 0, 0, 0, 1, 1, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128261, 0, 2, 0, 19, 0, 100, 512, 51053, 0, 0, 0, 0, 0, 1, 2, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128261, 0, 3, 0, 52, 0, 100, 512, 2, 128261, 0, 0, 0, 0, 1, 3, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128261, 0, 4, 0, 20, 0, 100, 512, 51053, 0, 0, 0, 0, 0, 1, 4, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128261, 0, 5, 0, 19, 0, 100, 512, 51054, 0, 0, 0, 0, 0, 41, 3000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128291, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128291, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49082, credit 128291'),
+  (128291, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49082, credit 128291'),
+  (128291, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49082, credit 128291'),
   (128421, 0, 0, 1, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 128506, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128421, 0, 1, 2, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128421, 0, 2, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 41, 3000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128468, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128468, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49149, credit 128468'),
+  (128468, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49149, credit 128468'),
+  (128468, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49149, credit 128468'),
   (128472, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Subjugator Zheng 128472 - On Aggro - Say Line 0'),
   (128472, 0, 3, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Subjugator Zheng 128472 - On Just Died - Say Line 1'),
   (128474, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jao-Ti the Thunderous 128474 - On Aggro - Say Line 0'),
   (128474, 0, 5, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jao-Ti the Thunderous 128474 - On Just Died - Say Line 1'),
-  (128617, 0, 0, 1, 62, 0, 100, 512, 1480370, 0, 0, 0, 0, 0, 33, 139228, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128617, 0, 0, 1, 62, 0, 100, 512, 1480372, 0, 0, 0, 0, 0, 33, 139228, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128617, 0, 1, 2, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128617, 0, 2, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 41, 3000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128694, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128694, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51395, credit 128694'),
+  (128694, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51395, credit 128694'),
   (128696, 0, 0, 1, 10, 0, 100, 512, 1, 15, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128696, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 134545, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128807, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (128889, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 128889, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49286, credit 128889'),
+  (128889, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49286, credit 128889'),
   (128961, 0, 0, 0, 38, 0, 100, 512, 4, 3, 0, 0, 0, 0, 12, 128961, 3, 10000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (128961, 0, 1, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (129028, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129028, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49185, credit 129028'),
+  (129028, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49185, credit 129028'),
+  (129028, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49185, credit 129028'),
   (129076, 0, 0, 0, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 129076, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (129076, 0, 1, 0, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (129164, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129164, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49370, credit 129164'),
+  (129164, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49370, credit 129164'),
+  (129185, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129185, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49366, credit 129185'),
+  (129185, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49366, credit 129185'),
+  (129185, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49366, credit 129185'),
   (129204, 0, 2, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Rastari Defender 129204 - On Spellhit - Despawn In 2000 ms'),
+  (129223, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129223, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49440, credit 129223'),
+  (129223, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49440, credit 129223'),
+  (129223, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49440, credit 129223'),
   (129260, 0, 0, 0, 10, 0, 100, 512, 1, 5, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (129304, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'en rango dice el texto 0'),
   (129304, 0, 1, 0, 52, 0, 100, 512, 0, 129304, 0, 0, 0, 0, 1, 1, 7000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ' dice el texto 1'),
@@ -311,39 +675,109 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (129365, 0, 0, 0, 19, 0, 100, 512, 48320, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (129453, 0, 0, 0, 38, 0, 100, 512, 4, 2, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (129453, 0, 1, 0, 52, 0, 100, 512, 0, 129453, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (129492, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129492, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49426, credit 129492'),
+  (129492, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49426, credit 129492'),
+  (129492, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49426, credit 129492'),
   (129504, 0, 2, 0, 2, 0, 100, 0, 0, 60, 15000, 20000, 0, 0, 11, 15586, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Disciple of Zul 129504 - Between 0-60% Health - Cast ''Heal 15586'''),
   (129513, 0, 3, 0, 6, 0, 10, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jambani Spirit Twister 129513 - On Just Died - Say Line 0'),
   (129513, 0, 4, 0, 6, 0, 10, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jambani Spirit Twister 129513 - On Just Died - Say Line 1'),
+  (129519, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129519, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49340, credit 129519'),
+  (129519, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49340, credit 129519'),
   (129540, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 51, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Skykiller Ballista - On Spellhit - Kill Target'),
   (129544, 0, 1, 0, 109, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (129544, 0, 2, 0, 52, 0, 100, 512, 1, 129544, 0, 0, 0, 0, 1, 2, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (129701, 0, 0, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129701, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Ata the Winglord 129701 - On Spellclick - Quest Credit ''Ata the Winglord 129701'''),
+  (129708, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129708, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129708'),
+  (129708, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129708'),
+  (129708, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129708'),
+  (129709, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129709, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129709'),
+  (129709, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129709'),
+  (129709, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129709'),
+  (129710, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129710, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129710'),
+  (129710, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129710'),
+  (129710, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129710'),
+  (129712, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129712, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129712'),
+  (129712, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129712'),
+  (129712, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49287, credit 129712'),
+  (129720, 0, 0, 0, 73, 0, 100, 1, 0, 0, 0, 0, 0, 0, 33, 130092, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On spellclick - Action invoker: Give kill credit [DNT] Kickable Witch Doctor Credit (130092) // '),
   (129730, 0, 1, 0, 38, 0, 100, 0, 0, 1, 0, 0, 0, 0, 80, 12973000, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 129730 - On Data Set 0 1 - Run Script'),
   (129730, 0, 2, 0, 11, 0, 100, 0, 0, 0, 0, 0, 0, 0, 59, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 129730 - On Respawn - Set Run On'),
   (129730, 0, 3, 0, 34, 0, 100, 0, 8, 1, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 129730 - On Reached Point 1 - Despawn Instant'),
+  (129740, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129740, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49965, credit 129740'),
+  (129740, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49965, credit 129740'),
+  (129757, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 129757, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49426, credit 129757'),
+  (129757, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49426, credit 129757'),
   (129907, 0, 1, 2, 10, 0, 100, 0, 1, 5, 30000, 30000, 0, 0, 1, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zul the Prophet 129907 - Within 1-5 Range Out of Combat LoS - Say Line 3'),
   (129907, 0, 2, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 45, 0, 1, 0, 0, 0, 0, 19, 130344, 10, 0, 0, 0, 0, 0, 0, 'Zul the Prophet 129907 - Within 0-0 Range Out of Combat LoS - Set Data 0 1'),
+  (129907, 0, 3, 4, 19, 0, 100, 0, 49905, 0, 0, 0, 0, 0, 12, 131241, 4, 15000, 0, 0, 0, 8, 0, 0, 0, 0, -372.61, 150.864, 257.285, 0, 'Zul the Prophet 129907 - On Quest '''' Taken - Summon Creature ''Vol''jamba 131241'''),
+  (129907, 0, 4, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130294, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Zul the Prophet 129907 - On Quest Taken - Quest Credit ''Vol''jamba 130294'''),
+  (129924, 0, 0, 0, 73, 0, 100, 1, 0, 0, 0, 0, 0, 0, 33, 130092, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On spellclick - Action invoker: Give kill credit [DNT] Kickable Witch Doctor Credit (130092) // '),
+  (130053, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130053, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49569, credit 130053'),
+  (130053, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49569, credit 130053'),
+  (130053, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49569, credit 130053'),
+  (130056, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130056, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49569, credit 130056'),
+  (130056, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49569, credit 130056'),
+  (130208, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130208, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49492, credit 130208'),
+  (130208, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49492, credit 130208'),
+  (130208, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49492, credit 130208'),
+  (130209, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130209, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49492, credit 130209'),
+  (130209, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49492, credit 130209'),
+  (130209, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49492, credit 130209'),
   (130221, 0, 1, 0, 6, 0, 10, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jambani Chosen 130221 - On Just Died - Say Line 0'),
   (130260, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zuvembi Brewer Zekal 130260 - On Aggro - Say Line 0'),
   (130260, 0, 1, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zuvembi Brewer Zekal 130260 - On Just Died - Say Line 2'),
   (130344, 0, 0, 0, 38, 0, 100, 0, 0, 1, 0, 0, 0, 0, 67, 1, 3000, 3000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Vol''jamba 130344 - On Data Set 0 1 - Create Timed Event'),
   (130344, 0, 1, 0, 59, 0, 100, 0, 1, 0, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Vol''jamba 130344 - On Timed Event 1 Triggered - Say Line 4'),
+  (130468, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130468, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49681, credit 130468'),
+  (130468, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49681, credit 130468'),
+  (130482, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130482, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49681, credit 130482'),
+  (130482, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49681, credit 130482'),
+  (130482, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49681, credit 130482'),
   (130571, 0, 0, 0, 0, 0, 100, 512, 1, 5, 0, 0, 0, 0, 1, 0, 4000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (130706, 0, 0, 0, 20, 0, 100, 0, 49491, 0, 0, 0, 0, 0, 80, 13070600, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Quest '''' Finished - Run Script'),
   (130725, 0, 0, 0, 10, 0, 100, 0, 1, 40, 0, 0, 0, 0, 33, 130830, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Npc - Event - Action (phase) (dungeon difficulty)'),
   (130742, 0, 2, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Warlord Xiar - On Aggro - Say Line 2'),
+  (130759, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130759, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49871, credit 130759'),
+  (130759, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49871, credit 130759'),
+  (130759, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49871, credit 130759'),
+  (130844, 0, 0, 0, 19, 0, 100, 0, 47263, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 130844 - On Quest '''' Taken - Say Line 0'),
   (130844, 0, 2, 3, 109, 0, 100, 0, 0, 130844, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 130844 - On Waypoint Finished - Say Line 1'),
   (130844, 0, 3, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Princess Talanji 130844 - On Waypoint Finished - Despawn Instant'),
   (130866, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Gurubashi Spirit 130866 - On Data Set 0 0 - Despawn In 2000 ms'),
-  (130905, 0, 0, 1, 62, 0, 100, 0, 1480210, 0, 0, 0, 0, 0, 33, 133060, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Cala Cruzpot - On Gossip Option 0 Selected - Quest Credit '''''),
+  (130905, 0, 0, 1, 62, 0, 100, 0, 1480211, 0, 0, 0, 0, 0, 33, 133060, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Cala Cruzpot - On Gossip Option 0 Selected - Quest Credit '''''),
   (130905, 0, 1, 2, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Cala Cruzpot - On Gossip Option 0 Selected - Say Line 0'),
   (130905, 0, 2, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Cala Cruzpot - On Gossip Option 0 Selected - Close Gossip'),
-  (130929, 0, 0, 0, 62, 0, 100, 0, 1480211, 0, 0, 0, 0, 0, 33, 133061, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Witch Doctor Jangalar - On Gossip Option 0 Selected - Quest Credit '''''),
+  (130905, 0, 3, 4, 19, 0, 100, 0, 49870, 0, 0, 0, 0, 0, 0, 0, 10000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'When player accepts quest Size Matters (49870) - Self: Talk 0 // '),
+  (130905, 0, 4, 0, 19, 0, 100, 0, 49870, 0, 0, 0, 0, 0, 12, 131832, 3, 600000, 0, 0, 0, 8, 0, 0, 0, 0, -715.316, 372.703, 153.157, 0.3908, 'When player accepts quest Size Matters (49870) - Self: invoquer 0 // '),
+  (130929, 0, 0, 0, 62, 0, 100, 0, 1480212, 0, 0, 0, 0, 0, 33, 133061, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Witch Doctor Jangalar - On Gossip Option 0 Selected - Quest Credit '''''),
+  (130930, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 130930, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49778, credit 130930'),
+  (130930, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49778, credit 130930'),
   (130948, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'King Da''ka 130948 - On Aggro - Say Line 0'),
+  (131070, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129491, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'King Rastakhan 131070 - On Gossip Option 0 Selected - Quest Credit ''King Rastakhan 129491'''),
+  (131129, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131129, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49777, credit 131129'),
+  (131129, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49777, credit 131129'),
+  (131135, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131135, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49777, credit 131135'),
+  (131135, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49777, credit 131135'),
+  (131146, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131146, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47263, credit 131146'),
+  (131146, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47263, credit 131146'),
   (131241, 0, 0, 0, 52, 0, 100, 0, 3, 129907, 0, 0, 0, 0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Vol''jamba - On Text 3 Over - Say Line 5'),
   (131241, 0, 2, 0, 52, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Vol''jamba - On Text 0 Over - Say Line 0'),
   (131241, 0, 3, 0, 52, 0, 100, 0, 5, 131241, 0, 0, 0, 0, 2, 128, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Vol''jamba - On Text 5 Over - Set Faction 128'),
+  (131253, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131253, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49980, credit 131253'),
+  (131253, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49980, credit 131253'),
+  (131299, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131299, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49932, credit 131299'),
+  (131299, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49932, credit 131299'),
+  (131299, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49932, credit 131299'),
   (131476, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zayoos 131476 - On Aggro - Say Line 0'),
+  (131739, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131739, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49932, credit 131739'),
+  (131739, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49932, credit 131739'),
+  (131739, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49932, credit 131739'),
+  (131747, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 131747, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49382, credit 131747'),
+  (131747, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49382, credit 131747'),
+  (131747, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49382, credit 131747'),
+  (131814, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 132188, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48399, credit 132188'),
+  (131814, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48399, credit 132188'),
+  (131814, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48399, credit 132188'),
   (131877, 0, 0, 0, 54, 0, 100, 0, 0, 0, 0, 0, 0, 0, 47, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Dark Iron Saboteur - On justsummoned - Set Visibility on'),
   (131878, 0, 1, 2, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 69, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, -2960.98, 2265.93, 44.61, 6.27, 'Move To Position'),
   (131878, 0, 2, 3, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 5, 16, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Apprentice Telemancer Astrandis kneels'),
@@ -354,12 +788,18 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (131878, 0, 7, 8, 38, 0, 100, 0, 0, 3, 0, 0, 0, 0, 69, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, -2938.47, 2322.1, 36.89, 0.7, 'Move To Position'),
   (131878, 0, 8, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 1000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'despawn'),
   (132155, 0, 0, 0, 11, 0, 100, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Conducting Rod 132155 - On Respawn - Set Reactstate Passive'),
+  (132188, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 132188, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48399, credit 132188'),
+  (132188, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48399, credit 132188'),
+  (132188, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48399, credit 132188'),
+  (132189, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 132189, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48400, credit 132189'),
+  (132189, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48400, credit 132189'),
+  (132189, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 48400, credit 132189'),
   (132213, 0, 1, 0, 31, 0, 100, 0, 0, 0, 1000, 1000, 0, 0, 51, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Weakened Sacrifice 132213 - On Target Spellhit - Kill Target'),
   (132213, 0, 3, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 1000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Weakened Sacrifice 132213 - MISSING LINK - Despawn In 1000 ms'),
   (132213, 0, 4, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Weakened Sacrifice 132213 - On Spellhit - Set Reactstate Passive'),
   (132413, 0, 0, 0, 11, 0, 100, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Feathered Viper Egg - On Respawn - Set Reactstate Passive'),
   (132413, 0, 1, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 12, 132412, 8, 3000, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Feathered Viper Egg - On Just Died - Summon Creature ''Feathered Viper Hatchling'''),
-  (132637, 0, 0, 2, 62, 0, 100, 0, 1480310, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jamil Abul''housin - On Gossip Option 0 Selected - Say Line 0'),
+  (132637, 0, 0, 2, 62, 0, 100, 0, 1480312, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Jamil Abul''housin - On Gossip Option 0 Selected - Say Line 0'),
   (132637, 0, 2, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 132637, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Jamil Abul''housin - On Gossip Option 0 Selected - Quest Credit '''''),
   (132681, 0, 0, 1, 8, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156824, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Laelani - On Spellhit - Add Item '''' 1 Time'),
   (132681, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 66, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Laelani - On Spellhit - Set Orientation Invoker'),
@@ -379,14 +819,50 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (132717, 0, 1, 2, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zeb''ahari Beastkeeper - On Spellhit - Say Line 0'),
   (132717, 0, 2, 3, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 81, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zeb''ahari Beastkeeper - On Spellhit - Set Npc Flag '),
   (132717, 0, 3, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 3000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Zeb''ahari Beastkeeper - On Spellhit - Despawn In 3000 ms'),
+  (133020, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133020, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133020'),
+  (133020, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133020'),
+  (133020, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133020'),
+  (133026, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133026, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133026'),
+  (133026, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133026'),
+  (133026, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133026'),
+  (133027, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133027, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133027'),
+  (133027, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133027'),
+  (133027, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50079, credit 133027'),
+  (133152, 0, 0, 0, 10, 0, 100, 0, 1, 10, 0, 0, 0, 0, 33, 131833, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Raging Ben''jin - Within 1-10 Range Out of Combat LoS - Quest Credit '''''),
+  (133152, 0, 1, 0, 26, 0, 100, 0, 1, 10, 0, 0, 0, 0, 33, 131833, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Raging Ben''jin - In Combat LoS - Quest Credit '''''),
+  (133300, 0, 0, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 133372, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Gloomtail''s Head - On Spellclick - Quest Credit '''''),
+  (133300, 0, 1, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 133397, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Gloomtail''s Head - On Spellclick - Quest Credit '''''),
+  (133335, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133335, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50085, credit 133335'),
+  (133335, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50085, credit 133335'),
+  (133335, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50085, credit 133335'),
+  (133336, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133336, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50085, credit 133336'),
+  (133336, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50085, credit 133336'),
+  (133336, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50085, credit 133336'),
+  (133401, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133401, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50082, credit 133401'),
+  (133401, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50082, credit 133401'),
+  (133401, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50082, credit 133401'),
   (133404, 0, 0, 0, 11, 0, 100, 0, 0, 0, 0, 0, 0, 0, 82, 16777216, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Gorilla Totem - On Respawn - Add Npc Flag Spellclick'),
+  (133475, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133475, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51244, credit 133475'),
+  (133475, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51244, credit 133475'),
+  (133538, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 133538, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51498, credit 133538'),
+  (133538, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51498, credit 133538'),
   (133960, 0, 1, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129417, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Scarbeak 133960 - On Spellclick - Quest Credit ''Scarbeak 129417'''),
+  (134067, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 134067, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50536, credit 134067'),
+  (134067, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50536, credit 134067'),
+  (134089, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 134089, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50536, credit 134089'),
+  (134089, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50536, credit 134089'),
+  (134090, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 134090, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50536, credit 134090'),
+  (134090, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50536, credit 134090'),
   (134162, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (134162, 0, 1, 0, 52, 0, 100, 512, 1, 134162, 0, 0, 0, 0, 1, 2, 7000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (134162, 0, 2, 0, 19, 0, 100, 512, 50794, 0, 0, 0, 0, 0, 12, 134162, 3, 20000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (134245, 0, 0, 0, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 134245, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (134346, 0, 1, 0, 52, 0, 100, 0, 0, 134346, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'say line 1'),
   (134346, 0, 2, 0, 52, 0, 100, 0, 1, 134346, 0, 0, 0, 0, 1, 2, 6000, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'say line 2'),
-  (134346, 0, 6, 0, 62, 0, 100, 0, 1480364, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ' On gossip option 1 select - Close gossip'),
+  (134346, 0, 6, 0, 62, 0, 100, 0, 1480366, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ' On gossip option 1 select - Close gossip'),
+  (134395, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 134395, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49781, credit 134395'),
+  (134395, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49781, credit 134395'),
+  (134395, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49781, credit 134395'),
   (134532, 0, 0, 1, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 134532, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (134532, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (134532, 0, 2, 0, 52, 0, 100, 512, 0, 134532, 0, 0, 0, 0, 41, 3000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -396,6 +872,11 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (135012, 0, 0, 0, 64, 0, 100, 513, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'a un player en un rango de 1-5 yardas va a decir el 1er texto'),
   (135012, 0, 1, 0, 52, 0, 100, 513, 0, 135012, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'cuando diga el primer texto va a decir el 2do texto'),
   (135012, 0, 2, 0, 20, 0, 100, 0, 50739, 0, 0, 0, 0, 0, 1, 2, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'y cuando el player obtenga la recompenza de la quest el npc va a decur el 3er texto'),
+  (135084, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135084, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50817, credit 135084'),
+  (135084, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50817, credit 135084'),
+  (135084, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50817, credit 135084'),
+  (135111, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135111, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50550, credit 135111'),
+  (135111, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50550, credit 135111'),
   (135154, 0, 0, 0, 10, 0, 100, 512, 1, 10, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (135438, 0, 0, 0, 10, 0, 100, 0, 1, 1, 0, 0, 0, 0, 33, 135438, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Npc_AI_BFA'),
   (135440, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135440, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'killcredit 135440'),
@@ -403,7 +884,20 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (135441, 0, 2, 0, 109, 0, 100, 1, 5, 0, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (135739, 0, 0, 1, 10, 0, 100, 512, 1, 15, 0, 0, 0, 0, 12, 128147, 3, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 195.907, 3066.37, 192.464, 3.1078, ''),
   (135739, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 41, 100, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (135858, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135858, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51246, credit 135858'),
+  (135858, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51246, credit 135858'),
+  (135858, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51246, credit 135858'),
+  (135864, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135864, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49427, credit 135864'),
+  (135864, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49427, credit 135864'),
+  (135864, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49427, credit 135864'),
+  (135865, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135864, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49427, credit 135864'),
+  (135865, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49427, credit 135864'),
+  (135865, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49427, credit 135864'),
+  (135886, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135886, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 135886'),
+  (135886, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 135886'),
+  (135886, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 135886'),
   (136309, 0, 0, 0, 19, 0, 100, 512, 51055, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (136309, 0, 1, 0, 19, 0, 100, 512, 51057, 0, 0, 0, 0, 0, 12, 136309, 3, 4000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136310, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 1000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136434, 0, 0, 1, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 136603, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136434, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 136621, 3, 8000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -411,6 +905,7 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (136435, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 136622, 3, 8000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136441, 0, 0, 1, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 136605, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136441, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 136629, 3, 8000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (136503, 0, 0, 0, 10, 0, 100, 0, 1, 8, 0, 0, 0, 0, 33, 136503, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136583, 0, 0, 1, 73, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 136571, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136583, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 136896, 3, 10000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136621, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -420,8 +915,25 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (136896, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 1000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136896, 0, 1, 0, 52, 0, 100, 512, 0, 136896, 0, 0, 0, 0, 1, 1, 1000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (136951, 0, 1, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 136953, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (137112, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 137112, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51244, credit 137112'),
+  (137112, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51244, credit 137112'),
+  (137113, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 137113, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50808, credit 137113'),
+  (137113, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 50808, credit 137113'),
+  (137492, 0, 0, 0, 10, 0, 100, 0, 1, 15, 0, 0, 0, 0, 33, 137796, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (137492, 0, 1, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137492, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (137492, 0, 2, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136720, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (137492, 0, 3, 0, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137503, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (137771, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135886, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 135886'),
+  (137771, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 135886'),
+  (137771, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 135886'),
+  (137849, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 135858, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51246, credit 135858'),
+  (137849, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51246, credit 135858'),
+  (137849, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51246, credit 135858'),
   (138107, 0, 0, 1, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160448, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'al tocar al npc te suelta el item'),
   (138107, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 100, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'y despues se despanea'),
+  (138107, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 138107, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51574, credit 138107'),
+  (138107, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51574, credit 138107'),
+  (138107, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51574, credit 138107'),
   (138124, 0, 0, 0, 38, 0, 100, 512, 4, 4, 0, 0, 0, 0, 1, 0, 3000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (138124, 0, 1, 0, 52, 0, 100, 1, 0, 138124, 0, 0, 0, 0, 1, 1, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (138124, 0, 2, 0, 52, 0, 100, 1, 1, 138124, 0, 0, 0, 0, 1, 2, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
@@ -429,27 +941,206 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (138124, 0, 4, 6, 52, 0, 100, 1, 3, 138124, 0, 0, 0, 0, 1, 4, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (138124, 0, 6, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 12, 138124, 5, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (138382, 0, 0, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (138395, 0, 0, 0, 62, 0, 100, 512, 1480309, 0, 0, 0, 0, 0, 33, 138390, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (138395, 0, 0, 0, 62, 0, 100, 512, 1480311, 0, 0, 0, 0, 0, 33, 138390, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+  (138399, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 138399, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51663, credit 138399'),
+  (138399, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51663, credit 138399'),
+  (138399, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51663, credit 138399'),
   (138708, 0, 0, 0, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 142858, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'On gossip select - killcredit 142858'),
+  (138721, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 138721, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51679, credit 138721'),
+  (138721, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51679, credit 138721'),
+  (138721, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51679, credit 138721'),
+  (138728, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 138728, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51679, credit 138728'),
+  (138728, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51679, credit 138728'),
+  (138728, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51679, credit 138728'),
   (138749, 0, 0, 0, 19, 0, 100, 512, 51717, 0, 0, 0, 0, 0, 1, 0, 6000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (138749, 0, 1, 0, 52, 0, 100, 512, 0, 138749, 0, 0, 0, 0, 12, 138749, 3, 10000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (138749, 0, 2, 0, 54, 0, 100, 512, 0, 0, 0, 0, 0, 0, 43, 0, 2609, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (139633, 0, 0, 0, 62, 0, 100, 0, 1480324, 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'King Rastakhan 139633 - On Gossip Option 0 Selected - Activate Gameobject'),
+  (138933, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 138933, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47741, credit 138933'),
+  (138933, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47741, credit 138933'),
+  (138933, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 47741, credit 138933'),
+  (139633, 0, 0, 0, 62, 0, 100, 0, 1480326, 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'King Rastakhan 139633 - On Gossip Option 0 Selected - Activate Gameobject'),
   (139633, 0, 1, 0, 10, 0, 100, 0, 1, 5, 60000, 60000, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'King Rastakhan 139633 - Within 1-5 Range Out of Combat LoS - Say Line 0'),
+  (139634, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 139634, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 52016, credit 139634'),
+  (139634, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 52016, credit 139634'),
   (140463, 0, 0, 0, 2, 0, 100, 1, 75, 80, 0, 0, 0, 0, 12, 138414, 3, 60000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (140463, 0, 1, 0, 2, 0, 100, 1, 45, 50, 0, 0, 0, 0, 12, 138414, 3, 60000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (140463, 0, 2, 0, 2, 0, 100, 1, 25, 30, 0, 0, 0, 0, 12, 138414, 3, 60000, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, ''),
   (140463, 0, 3, 4, 6, 0, 100, 1, 0, 0, 0, 0, 0, 0, 12, 138382, 3, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 708.521, 3132.4, 133.068, 5.1408, ''),
   (140463, 0, 4, 0, 61, 0, 100, 512, 0, 0, 0, 0, 0, 0, 33, 138413, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, ''),
-  (144630, 0, 0, 1, 62, 0, 100, 0, 1480365, 0, 0, 0, 0, 0, 33, 139104, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'on gossip select 1 - killcredit 139104'),
+  (140566, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 140566, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49758, credit 140566'),
+  (140566, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49758, credit 140566'),
+  (140566, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 49758, credit 140566'),
+  (141521, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 141521, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51286, credit 141521'),
+  (141521, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51286, credit 141521'),
+  (141521, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51286, credit 141521'),
+  (143677, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 143677, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 143677'),
+  (143677, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 143677'),
+  (143677, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 143677'),
+  (143678, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 143677, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 143677'),
+  (143678, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 143677'),
+  (143678, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 51190, credit 143677'),
+  (144630, 0, 0, 1, 62, 0, 100, 0, 1480367, 0, 0, 0, 0, 0, 33, 139104, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'on gossip select 1 - killcredit 139104'),
   (144630, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 146017, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'on gossip select 1 - killcredit 146017'),
+  (145412, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 145412, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54139, credit 145412'),
+  (145412, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54139, credit 145412'),
+  (145412, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54139, credit 145412'),
+  (146812, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 146812, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54140, credit 146812'),
+  (146812, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54140, credit 146812'),
+  (146851, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 146851, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54140, credit 146851'),
+  (146851, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54140, credit 146851'),
+  (146921, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 146921, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54213, credit 146921'),
+  (146921, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54213, credit 146921'),
+  (147055, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 147055, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54156, credit 147055'),
+  (147055, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54156, credit 147055'),
+  (147055, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54156, credit 147055'),
   (147090, 0, 2, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147090, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Rokhan rescued'),
+  (147275, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 147275, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54224, credit 147275'),
+  (147275, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54224, credit 147275'),
+  (147275, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54224, credit 147275'),
+  (147318, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 147318, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54244, credit 147318'),
+  (147318, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54244, credit 147318'),
+  (147318, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54244, credit 147318'),
+  (147354, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 147354, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54249, credit 147354'),
+  (147354, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54249, credit 147354'),
+  (147354, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54249, credit 147354'),
   (147360, 0, 0, 0, 0, 0, 100, 0, 1500, 2000, 10000, 15000, 0, 0, 11, 7978, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 'Throw Dynamite'),
+  (147595, 0, 0, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147595, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Aid Jo''chunga'),
   (147646, 0, 3, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147646, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Blademaster Telaamon slain'),
+  (147707, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 147707, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54280, credit 147707'),
+  (147707, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54280, credit 147707'),
+  (147707, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 54280, credit 147707'),
   (276187, 1, 0, 0, 20, 0, 100, 512, 48657, 0, 0, 0, 0, 0, 12, 127032, 3, 20000, 0, 0, 0, 8, 0, 0, 0, 0, 763.942, 3733.54, 15.9691, 1.91, ''),
   (12973000, 9, 1, 0, 0, 0, 100, 0, 5000, 5000, 1000, 1000, 0, 0, 69, 1, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 1039.1, 1071.56, 26.74, 0, 'Princess Talanji 129730 - On Script - Move To Position'),
-  (13070600, 9, 1, 0, 0, 0, 100, 0, 2000, 2000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801544, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
-  (13070600, 9, 2, 0, 0, 0, 100, 0, 2000, 2000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801545, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
-  (13070600, 9, 3, 0, 0, 0, 100, 0, 1000, 1000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801543, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
-  (13070600, 9, 4, 0, 0, 0, 100, 0, 1000, 1000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801541, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
-  (13070600, 9, 6, 0, 0, 0, 100, 0, 0, 0, 1000, 1000, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Despawn In 2000 ms');
+  (13070600, 9, 1, 0, 0, 0, 100, 0, 2000, 2000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801546, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
+  (13070600, 9, 2, 0, 0, 0, 100, 0, 2000, 2000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801547, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
+  (13070600, 9, 3, 0, 0, 0, 100, 0, 1000, 1000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801545, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
+  (13070600, 9, 4, 0, 0, 0, 100, 0, 1000, 1000, 1000, 1000, 0, 0, 45, 0, 1, 0, 0, 0, 0, 10, 14801543, 130866, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Set Data 0 1'),
+  (13070600, 9, 6, 0, 0, 0, 100, 0, 0, 0, 1000, 1000, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Izita''s Spirit 130706 - On Script - Despawn In 2000 ms'),
+  (296000, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 122710, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47249, credit 122710'),
+  (296001, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 123677, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47310, credit 123677'),
+  (296002, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 121851, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47311, credit 121851'),
+  (296003, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 151273, 6, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47321, item 151273'),
+  (296004, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 122268, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47418, credit 122268'),
+  (296005, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126876, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47433, credit 126876'),
+  (296006, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 127666, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47441, credit 127666'),
+  (296007, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 124380, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47525, credit 124380'),
+  (296008, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 134279, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47571, credit 134279'),
+  (296009, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137172, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47574, credit 137172'),
+  (296010, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136112, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47576, credit 136112'),
+  (296011, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138750, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47577, credit 138750'),
+  (296012, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138897, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47580, credit 138897'),
+  (296013, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 134322, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47581, credit 134322'),
+  (296014, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160657, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47581, item 160657'),
+  (296015, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 123234, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47597, credit 123234'),
+  (296016, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 123237, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47597, credit 123237'),
+  (296017, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 123121, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47622, credit 123121'),
+  (296018, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 123428, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47696, credit 123428'),
+  (296019, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 124628, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47696, credit 124628'),
+  (296020, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 124675, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47697, credit 124675'),
+  (296021, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 124769, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47716, credit 124769'),
+  (296022, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156809, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47735, item 156809'),
+  (296023, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156824, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47735, item 156824'),
+  (296024, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 94249, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47741, credit 94249'),
+  (296025, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 134501, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47928, credit 134501'),
+  (296026, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 124757, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 47943, credit 124757'),
+  (296027, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 151928, 5, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48023, item 151928'),
+  (296028, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138362, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48329, credit 138362'),
+  (296029, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129881, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48329, credit 129881'),
+  (296030, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129530, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48331, credit 129530'),
+  (296031, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126038, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48402, credit 126038'),
+  (296032, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126203, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48468, credit 126203'),
+  (296033, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126477, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48499, credit 126477'),
+  (296034, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126610, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48532, credit 126610'),
+  (296035, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138754, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48553, credit 138754'),
+  (296036, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138756, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48553, credit 138756'),
+  (296037, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 127167, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48554, credit 127167'),
+  (296038, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 126736, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48581, credit 126736'),
+  (296039, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156621, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48590, item 156621'),
+  (296040, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156620, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48590, item 156620'),
+  (296041, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156619, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48590, item 156619'),
+  (296042, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130570, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48715, credit 130570'),
+  (296043, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135491, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48790, credit 135491'),
+  (296044, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 152727, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48823, item 152727'),
+  (296045, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138292, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48887, credit 138292'),
+  (296046, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 152864, 8, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 48905, item 152864'),
+  (296047, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129848, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49002, credit 129848'),
+  (296048, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 128080, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49064, credit 128080'),
+  (296049, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 127967, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49073, credit 127967'),
+  (296050, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 128070, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49078, credit 128070'),
+  (296051, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129333, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49079, credit 129333'),
+  (296052, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 131613, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49126, credit 131613'),
+  (296053, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138337, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49141, credit 138337'),
+  (296054, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156869, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49285, item 156869'),
+  (296055, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129261, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49378, credit 129261'),
+  (296056, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130496, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49432, credit 130496'),
+  (296057, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130072, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49490, credit 130072'),
+  (296058, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130354, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49665, credit 130354'),
+  (296059, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135348, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49666, credit 135348'),
+  (296060, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 134564, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49668, credit 134564'),
+  (296061, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135453, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49668, credit 135453'),
+  (296062, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135454, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49668, credit 135454'),
+  (296063, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130459, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49676, credit 130459'),
+  (296064, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 130460, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49676, credit 130460'),
+  (296065, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 133166, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49870, credit 133166'),
+  (296066, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 131052, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49871, credit 131052'),
+  (296067, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 131083, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49884, credit 131083'),
+  (296068, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 131501, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 49985, credit 131501'),
+  (296069, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 131080, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50074, credit 131080'),
+  (296070, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 132028, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50076, credit 132028'),
+  (296071, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 156658, 15, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50117, item 156658'),
+  (296072, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 132131, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50138, credit 132131'),
+  (296073, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 132335, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50150, credit 132335'),
+  (296074, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 132336, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50150, credit 132336'),
+  (296075, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160752, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50268, item 160752'),
+  (296076, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 133295, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50297, credit 133295'),
+  (296077, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 133460, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50321, credit 133460'),
+  (296078, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 134422, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50596, credit 134422'),
+  (296079, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 129130, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50656, credit 129130'),
+  (296080, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 158722, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50752, item 158722'),
+  (296081, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135080, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50771, credit 135080'),
+  (296082, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135436, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50812, credit 135436'),
+  (296083, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135664, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50904, credit 135664'),
+  (296084, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135694, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50904, credit 135694'),
+  (296085, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 135737, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 50904, credit 135737'),
+  (296086, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136503, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51053, credit 136503'),
+  (296087, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136609, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51056, credit 136609'),
+  (296088, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136610, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51056, credit 136610'),
+  (296089, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136744, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51057, credit 136744'),
+  (296090, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 136792, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51061, credit 136792'),
+  (296091, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137869, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51061, credit 137869'),
+  (296092, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137941, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51230, credit 137941'),
+  (296093, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137503, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51364, credit 137503'),
+  (296094, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137492, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51364, credit 137492'),
+  (296095, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137796, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51364, credit 137796'),
+  (296096, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137559, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51395, credit 137559'),
+  (296097, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160108, 12, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51399, item 160108'),
+  (296098, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137166, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51448, credit 137166'),
+  (296099, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160266, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51465, item 160266'),
+  (296100, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137832, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51478, credit 137832'),
+  (296101, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 137674, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51478, credit 137674'),
+  (296102, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 138586, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51478, credit 138586'),
+  (296103, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160314, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51503, item 160314'),
+  (296104, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160448, 8, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51574, item 160448'),
+  (296105, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 161430, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51575, item 161430'),
+  (296106, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 139309, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51888, credit 139309'),
+  (296107, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 139310, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51888, credit 139310'),
+  (296108, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160941, 9, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 51962, item 160941'),
+  (296109, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160995, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 52043, item 160995'),
+  (296110, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160996, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 52043, item 160996'),
+  (296111, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160997, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 52043, item 160997'),
+  (296112, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 160998, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 52043, item 160998'),
+  (296113, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 141952, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 52857, credit 141952'),
+  (296114, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 149269, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 53851, credit 149269'),
+  (296115, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 146830, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54140, credit 146830'),
+  (296116, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147152, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54208, credit 147152'),
+  (296117, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147172, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54211, credit 147172'),
+  (296118, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147197, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54211, credit 147197'),
+  (296119, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147198, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54211, credit 147198'),
+  (296120, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147196, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54211, credit 147196'),
+  (296121, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147274, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54224, credit 147274'),
+  (296122, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147594, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54270, credit 147594'),
+  (296123, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147669, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54275, credit 147669'),
+  (296124, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 147686, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54275, credit 147686'),
+  (296125, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 148888, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 54275, credit 148888'),
+  (296126, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 154355, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 56205, credit 154355'),
+  (296127, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 154348, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 56205, credit 154348');

@@ -2,10 +2,16 @@
 
 DELETE FROM `gossip_menu_option` WHERE `MenuID` BETWEEN 1670000 AND 1769999;
 INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionText`, `OptionBroadcastTextID`, `OptionType`, `OptionNpcFlag`, `ActionMenuID`, `ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, `BoxBroadcastTextID`, `VerifiedBuild`) VALUES
-  (1670000, 0, 0, 'Tell me the rules.', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1670000, 1, 0, 'I understand. Begin the challenge!', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1670001, 0, 0, 'What are my options again?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1670004, 8, 0, 'Enter the Proving Grounds', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1670005, 0, 0, 'What are my options again?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1670005, 8, 0, 'Enter the Proving Grounds', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1670008, 0, 1, 'What do you have for sale?', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0);
+  (1670000, 0, 0, 'Yes. I will be your Farseer!', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670001, 0, 0, 'Tell me the rules.', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670001, 1, 0, 'I understand. Begin the challenge!', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670002, 0, 0, 'What are my options again?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670003, 0, 0, 'I am ready to commune with the Elemental Lords.', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670003, 1, 0, 'Send me to the Broken Shore!', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670008, 8, 0, 'Enter the Proving Grounds', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670009, 0, 0, 'What are my options again?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670009, 8, 0, 'Enter the Proving Grounds', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670013, 0, 1, 'What do you have for sale?', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
+  (1670015, 0, 0, 'I want to skip quest [Ravencrests legacy]', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670016, 0, 0, 'Send me to the Throne of the Four Winds.', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1670018, 0, 0, 'I am the farseer of the Earthen Ring. Who are you?', 0, 1, 1, 1670017, 0, 0, 0, NULL, 0, 0);

@@ -273,6 +273,48 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 61.12,
   `geo_box_max_z` = 90.49;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 118098;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 118098,
+  `model_name` = 'character\\bloodelf\\male\\bloodelfmale_hd.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -9.5536,
+  `geo_box_min_y` = -10.3824,
+  `geo_box_min_z` = -0.979,
+  `geo_box_max_x` = 9.9582,
+  `geo_box_max_y` = 10.3303,
+  `geo_box_max_z` = 8.8476;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 118100;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 118100,
+  `model_name` = 'character\\bloodelf\\male\\bloodelfmale_hd.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -9.5536,
+  `geo_box_min_y` = -10.3824,
+  `geo_box_min_z` = -0.979,
+  `geo_box_max_x` = 9.9582,
+  `geo_box_max_y` = 10.3303,
+  `geo_box_max_z` = 8.8476;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 118137;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 118137,

@@ -441,12 +441,13 @@ class Port:
         left, span_y, top, span_x = self.uimap
         return top - y / 100 * span_x, left - x / 100 * span_y
 
-    def terrain_z(self, x, y):
-        """Ground height of the converted tiles (--tiles) at (x, y): the nearest MCVT vertex."""
+    def terrain_z(self, x, y, tiles=None):
+        """Ground height of the converted tiles (--tiles, or the folder given) at (x, y): the nearest MCVT vertex."""
         tile, chunk = 533.3333333, 533.3333333 / 16
-        key = (int(32 - y / tile), int(32 - x / tile))
+        tiles = tiles or self.a.tiles
+        key = (tiles, int(32 - y / tile), int(32 - x / tile))
         if key not in self.adt:
-            path = glob.glob(os.path.join(self.a.tiles, "*_%d_%d.adt" % key))
+            path = glob.glob(os.path.join(tiles, "*_%d_%d.adt" % key[1:]))
             self.adt[key] = []
             for f in path[:1]:
                 d = open(f, "rb").read()

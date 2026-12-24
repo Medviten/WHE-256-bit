@@ -97,6 +97,37 @@ DELETE FROM `creaturemodeldata` WHERE `id` = 1670003;
 INSERT INTO `creaturemodeldata` SET
   `id` = 1670003,
   `flags` = 4096,
+  `model_path` = 'CREATURE\\BOUNDAIRELEMENTAL\\UNBOUNDAIRELEMENTALLORD.M2',
+  `size_class` = 0,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 18,
+  `footprint_texture_width` = 12,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 0,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -0.7406,
+  `geo_box_min_y` = -1.7775,
+  `geo_box_min_z` = 0.6424,
+  `geo_box_max_x` = 1.549,
+  `geo_box_max_y` = 1.7819,
+  `geo_box_max_z` = 3.8379,
+  `world_effect_scale` = 1,
+  `attached_effect_scale` = 1.5,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670004;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1670004,
+  `flags` = 4096,
   `model_path` = 'CREATURE\\WOLFDRAENOR\\WOLFDRAENOR.M2',
   `size_class` = 0,
   `model_scale` = 1,
@@ -124,9 +155,40 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1670004;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670005;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1670004,
+  `id` = 1670005,
+  `flags` = 0,
+  `model_path` = 'CREATURE\\WATERELEMENTALDRAENOR\\WATERELEMENTALDRAENOR.M2',
+  `size_class` = 0,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 18,
+  `footprint_texture_width` = 12,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 0,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -0.9997,
+  `geo_box_min_y` = -1.5079,
+  `geo_box_min_z` = 0.9417,
+  `geo_box_max_x` = 0.9307,
+  `geo_box_max_y` = 1.5024,
+  `geo_box_max_z` = 4.2714,
+  `world_effect_scale` = 1,
+  `attached_effect_scale` = 1.5,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670006;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1670006,
   `flags` = 0,
   `model_path` = 'CREATURE\\THRALLDOOMPLATE\\THRALLDOOMPLATE.M2',
   `size_class` = 0,
@@ -155,9 +217,102 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1670005;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670007;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1670005,
+  `id` = 1670007,
+  `flags` = 0,
+  `model_path` = 'CREATURE\\EARTHENFURY\\EARTHENFURY.M2',
+  `size_class` = 1,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 40,
+  `footprint_texture_width` = 25,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 0,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -2.7103,
+  `geo_box_min_y` = -3.068,
+  `geo_box_min_z` = -0.0801,
+  `geo_box_max_x` = 3.5766,
+  `geo_box_max_y` = 3.4811,
+  `geo_box_max_z` = 6.596,
+  `world_effect_scale` = 0.8,
+  `attached_effect_scale` = 1.2,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670008;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1670008,
+  `flags` = 0,
+  `model_path` = 'CREATURE\\NEPTULON\\NEPTULON.M2',
+  `size_class` = 0,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 18,
+  `footprint_texture_width` = 12,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 0,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -14.2153,
+  `geo_box_min_y` = -19.5947,
+  `geo_box_min_z` = -5.7806,
+  `geo_box_max_x` = 14.111,
+  `geo_box_max_y` = 19.4516,
+  `geo_box_max_z` = 45.4931,
+  `world_effect_scale` = 1,
+  `attached_effect_scale` = 1,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670009;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1670009,
+  `flags` = 12299,
+  `model_path` = 'CREATURE\\FIREELEMENTAL_KAR\\FIREELEMENTAL_KAR.M2',
+  `size_class` = 1,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 18,
+  `footprint_texture_width` = 12,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 158,
+  `collision_width` = 0.6111,
+  `collision_height` = 2.0313,
+  `mount_height` = 0,
+  `geo_box_min_x` = -0.9434,
+  `geo_box_min_y` = -1.5442,
+  `geo_box_min_z` = 0.0853,
+  `geo_box_max_x` = 1.0861,
+  `geo_box_max_y` = 1.4752,
+  `geo_box_max_z` = 2.9571,
+  `world_effect_scale` = 1,
+  `attached_effect_scale` = 1,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670010;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1670010,
   `flags` = 128,
   `model_path` = 'CREATURE\\MURLOC2\\MURLOC2.M2',
   `size_class` = 1,
@@ -186,9 +341,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1670006;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670011;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1670006,
+  `id` = 1670011,
   `flags` = 0,
   `model_path` = 'CREATURE\\KALECGOS2\\KALECGOS2.M2',
   `size_class` = 1,
@@ -217,9 +372,40 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1670007;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670012;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1670007,
+  `id` = 1670012,
+  `flags` = 18,
+  `model_path` = 'WORLD\\EXPANSION06\\DOODADS\\7XP_NAARU_HEARTWHITE.M2',
+  `size_class` = 0,
+  `model_scale` = 1,
+  `blood_id` = 0,
+  `footprint_texture_id` = 0,
+  `footprint_texture_length` = 18,
+  `footprint_texture_width` = 12,
+  `footprint_particle_scale` = 1,
+  `foley_material_id` = 0,
+  `footstep_shake_size` = 0,
+  `death_thud_shake_size` = 0,
+  `sound_data` = 0,
+  `collision_width` = 0,
+  `collision_height` = 0,
+  `mount_height` = 0,
+  `geo_box_min_x` = -0.1363,
+  `geo_box_min_y` = -0.3256,
+  `geo_box_min_z` = 0.1763,
+  `geo_box_max_x` = 0.1363,
+  `geo_box_max_y` = 0.3265,
+  `geo_box_max_z` = 1.7585,
+  `world_effect_scale` = 1,
+  `attached_effect_scale` = 1,
+  `missile_collision_radius` = 0,
+  `missile_collision_push` = 0,
+  `missile_collision_raise` = 0;
+
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670013;
+INSERT INTO `creaturemodeldata` SET
+  `id` = 1670013,
   `flags` = 4096,
   `model_path` = 'CREATURE\\FROSTWOLFPUP\\FROSTWOLFPUP.M2',
   `size_class` = 0,
@@ -248,9 +434,9 @@ INSERT INTO `creaturemodeldata` SET
   `missile_collision_push` = 0,
   `missile_collision_raise` = 0;
 
-DELETE FROM `creaturemodeldata` WHERE `id` = 1670008;
+DELETE FROM `creaturemodeldata` WHERE `id` = 1670014;
 INSERT INTO `creaturemodeldata` SET
-  `id` = 1670008,
+  `id` = 1670014,
   `flags` = 4096,
   `model_path` = 'CREATURE\\ELITEWYVERN\\ELITEWYVERNARMORED.M2',
   `size_class` = 1,

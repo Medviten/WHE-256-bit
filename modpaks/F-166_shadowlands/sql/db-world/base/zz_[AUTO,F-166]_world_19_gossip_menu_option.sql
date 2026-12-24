@@ -300,4 +300,7 @@ INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionTex
   (1660234, 1, 0, 'I found more relics we can use for our cataloged research.', 0, 0, 0, 0, 0, 0, 0, NULL, 0, 0),
   (1660235, 0, 0, 'Why is Cartel Xy here?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
   (1660236, 0, 1, 'What do you currently have in stock?', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
-  (1660237, 0, 0, 'Why is Cartel Ta here?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0);
+  (1660237, 0, 0, 'Why is Cartel Ta here?', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1660239, 0, 0, '<Seht das Richturteil des Richters.>', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1660240, 0, 0, '<Beobachtet Tyrandes Richturteil.>', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
+  (1660241, 0, 0, '<Geleitet Sylvanas zur Enklave.>', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0);

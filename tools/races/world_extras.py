@@ -5,7 +5,16 @@ Dekk-Cores' tables in Dekk-Core's columns) and TrinityCore's retail TDB (English
 - quests: the map's zones' (QuestSortID) and those its spawned NPCs give, normal and daily ones (QuestInfoID 0, 266;
   no world quests), whose every objective works with what's ported: kills of spawned creatures (or their KillCredit),
   kill and talk-to credits the ported SmartAI gives, spawned objects, items a spawned creature or chest drops, area
-  triggers retail places; given and taken by spawned NPCs or objects. Chains skip the quests left out. Texts from TDB
+  triggers retail places; given and taken by spawned NPCs or objects. Where C++ did the work there are stand-ins:
+  - the phased spawns (retail's quest-progress phases) of the givers, takers and targets with no unphased spawn come
+    in for everyone (one per spot)
+  - a quest nobody gives (scripts, scenes, auto-accepted after the last quest) is given by the previous quest's
+    taker, else by its own
+  - a kill or talk-to credit C++ gave (rescues, using an item on an NPC): talking to the friendly NPC (or one whose
+    KillCredit it is) gives it, for players on the quest; for kill credits the NPC then despawns for 30 seconds
+    unless it gives quests or gossip (world_smart.click_rows)
+  - targets C++ held unattackable (flags) can be fought
+  Chains skip the quests left out. Texts from TDB
   where it has them (Dekk-Core's are partly Spanish). Level: the top of the quest's zone's band (its QuestSortID's, or
   where its givers stand), min two below the band; money as stock's level-80 quests of the same XP difficulty, no
   retail reputation or currency.
@@ -22,10 +31,10 @@ Dekk-Cores' tables in Dekk-Core's columns) and TrinityCore's retail TDB (English
 - flight paths: retail's TaxiNodes / TaxiPath / TaxiPathNode on the map, under free ids below 2048 (the core's taxi
   masks), with stock mounts (wind rider, gryphon)
 - SmartAI and creature texts: world_smart.py
-Not ported: C++ scripts (Dekk-Core scripts most of its maps in C++), phased spawns (retail's quest-progress phases:
-their givers), skinning, pickpocketing.
+Not ported: C++ scripts (Dekk-Core scripts most of its maps in C++) beyond those stand-ins, phases (every ported spawn
+is everyone's), items only scripts give, skinning, pickpocketing.
 """
-import collections, glob, hashlib, os, re, sys
+import collections, glob, hashlib, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -57,7 +66,8 @@ QUEST_INFO = {0, 266}                   # normal and daily quests; world quests 
 ALLIANCE, HORDE = 469, 67
 HUMAN, ORC = 1 << 0, 1 << 1             # retail race mask bits that tell the factions' quests apart
 QUEST_MONEY = {0: 0, 1: 7400, 2: 19000, 3: 37000, 4: 58000, 5: 74000, 6: 148000, 7: 222000}   # stock level-80 quests
-QUEST_GO_TYPES = {2, 3, 5, 10}          # quest giver, chest, generic, goober
+QUEST_GO_TYPES = {2, 3, 5, 10}
+UNATTACKABLE = 0x2 | 0x100 | 0x200 | 0x2000000   # non attackable, immune to players / NPCs, not selectable          # quest giver, chest, generic, goober
 QUEST_CONDITIONS = {8, 9, 14, 28, 47}   # condition types whose first value is a quest
 # the stock level-80 loot every creature with retail loot gets (Ymirheim Defender's, Icecrown), and humanoids' cloth
 STOCK_LOOT = [(0, 1200180, 0, 5, 1, 1), (33445, 0, 2, 0, 1, 1), (33454, 0, 4.8, 0, 1, 1), (0, 1270001, 25, 0, 1, 1),
@@ -73,6 +83,16 @@ OPTION_NPC = {0: (0, 1, 1), 1: (1, 3, 0x80), 2: (2, 4, 0x2000), 3: (3, 5, 0x10),
               10: (0, 13, 0x200000), 12: (0, 14, 0x400000)}
 HORDE_MOUNT, ALLIANCE_MOUNT = 2224, 541       # stock wind rider, gryphon
 TAXI_LIMIT = 2048
+WOWHEAD_TODO = "D:/wow-scratch/wowhead-q/todo"   # select's lists of the quests only a missing giver or taker keeps out
+# words too common in names and quest texts to tell an NPC by
+GENERIC_WORDS = {"the", "and", "with", "from", "that", "this", "your", "have", "will", "they", "them", "their",
+                 "here", "there", "what", "when", "into", "about", "guard", "soldier", "scout", "worker", "citizen",
+                 "villager", "captain", "commander", "keeper", "master", "elder", "warden", "agent", "lord", "lady"}
+WHE_COMMON = os.path.normpath(os.path.join(HERE, "..", "..", "..", "WHE-common"))
+# map -> its tiles' folder in its WHE-common patch (World/Maps/<folder>), for the heights of the stand-in area triggers
+TILE_DIRS = {1220: "Troll Raid", 1669: "Argus", 1643: "KulTiras", 1642: "Zandalar", 1116: "Draenor", 2444: "DragonIsles",
+             1718: "Nazjatar", 2222: "Shadowlands", 2552: "KhazAlgar", 2601: "KhazAlgarUnderground", 2694: "Harandar",
+             2738: "Karesh"}
 VAL = re.compile(r"\s*('(?:[^'\\]|\\.)*'|NULL|[^,]+)\s*(?:,|$)")
 
 
@@ -126,11 +146,16 @@ class Extras(world_smart.Smart):
         self.csv_item = table(self.a.csv_dir, "Item")
         self.csv_sparse = table(self.a.csv_dir, "ItemSparse")
         S = {n(r["id"]) for r in self.spawns}
-        self.S = S
+        # phased spawns (retail's quest-progress phases) of NPCs nothing unphased spawns: those the quests need come in
+        phased = collections.defaultdict(list)
+        for r in getattr(self, "phased_spawns", ()):
+            if n(r["id"]) not in S:
+                phased[n(r["id"])].append(r)
+        P = set(phased)
         # NPCs and objects the realm already spawns there (F-178: quests of stock NPCs): givers, takers, kills
         present, present_g = ex.get("present", set()), ex.get("present_gos", set())
         credit = collections.defaultdict(set)
-        for e in S:
+        for e in S | P:
             for k in ("KillCredit1", "KillCredit2"):
                 if n(self.ct[e].get(k)):
                     credit[n(self.ct[e][k])].add(e)
@@ -138,7 +163,7 @@ class Extras(world_smart.Smart):
         G = {n(r["id"]) for r in self.t["gameobject"] if n(r["map"]) in maps and n(r["zoneId"]) not in m["skip_zones"]}
         G |= present_g
         diff = {n(r["Entry"]): r for r in self.t["creature_template_difficulty"] if r["DifficultyID"] == "0"}
-        self.lootid = {e: n(diff[e]["LootID"]) for e in S | present if e in diff and n(diff[e]["LootID"])}
+        self.lootid = {e: n(diff[e]["LootID"]) for e in S | P | present if e in diff and n(diff[e]["LootID"])}
         self.cloot = collections.defaultdict(list)
         for r in x["creature_loot_template"]:
             self.cloot[n(r["Entry"])].append(r)
@@ -165,92 +190,174 @@ class Extras(world_smart.Smart):
         for o in sorted(x["quest_objectives"], key=lambda o: (n(o["QuestID"]), n(o["StorageIndex"]), n(o["Order"]))):
             objs[n(o["QuestID"])].append(o)
         at = table(self.a.csv_dir, "AreaTrigger")
-        here_c = lambda ids: ids & (S | present)
-        # the core gives kill credit only for kills: scripted (unported) or unattackable NPCs give none
-        killable = lambda e: (e in S or e in present) and not self.ct[e]["ScriptName"] \
-            and not n(self.ct[e]["unit_flags"]) & (0x2 | 0x100 | 0x200 | 0x2000000)
-        smart = self.smart_credits(S | present, G)       # SmartAI kill credits (ported with the scripts)
+        attackable = lambda e: not n(self.ct[e]["unit_flags"]) & UNATTACKABLE
+
+        def friendly(e):
+            """friendly to players as ported: 35, or a stock faction friendly to a player group."""
+            ft = rwp.FACTIONS.get(n(self.ct[e]["faction"]), n(self.ct[e]["faction"]))
+            r = self.rft.get(str(ft))
+            if ft not in self.stock_ft:
+                return not (r and n(r["EnemyGroup"]) & 1)
+            return bool(r and n(r["FriendGroup"]) & 7)
+        smart = self.smart_credits(S | P | present, G)   # SmartAI kill credits (ported with the scripts)
         named = lambda g: world_smart.english(self.got[g]["name"])   # LegionCore's own objects: Russian names
         here_g = lambda ids: {g for g in ids & G if n(self.got[g]["type"]) in QUEST_GO_TYPES and named(g)} if ids else set()
         zones = set(m["zone_levels"]) | ({ex["zone"]} if ex.get("zone") else set())
-        cand = {q for q, r in qt.items() if n(r["QuestSortID"]) in zones}
-        cand |= {q for q in rel["creature_queststarter"] if rel["creature_queststarter"][q] & (S | present)}
-        cand -= ex.get("skip_quests", set())
-        self.quests, self.keep_gos, self.credits, self.objectives = {}, set(), set(), {}
-        self.extra_creatures = set()
-        for q in sorted(cand):
-            r = qt.get(q)
-            why = None
-            if not r:
-                why = "quests Dekk-Core has no template for"
-            elif n(r["QuestInfoID"]) not in QUEST_INFO:
-                why = "world quests and other retail-only kinds (QuestInfoID %s)" % r["QuestInfoID"]
-            elif n(r["QuestType"]) > 2:
-                why = "world quests (QuestType 3)"
-            elif n(self.qaddon.get(q, {}).get("AllowableClasses")) and \
-                    not n(self.qaddon[q]["AllowableClasses"]) & rwp.CLASS_MASK:
-                why = "quests only for classes 3.3.5a lacks"
-            gos, creatures = set(), set()
-            npc = items = 0
-            for o in objs[q] if not why else ():
-                t, oid = n(o["Type"]), n(o["ObjectID"])
-                if t == 0:
-                    npc += 1
-                    if oid in S and killable(oid):
-                        continue
-                    if any(killable(c) for c in credit.get(oid, ())) and oid in self.ct and oid in self.wdb:
-                        creatures.add(oid)
-                        continue
-                    if smart.get(oid) and (oid in S or (oid in self.ct and oid in self.wdb and any(
-                            n(self.wdb[oid]["Displayid%d" % i]) for i in range(1, 5)))):
-                        if oid not in S:
-                            creatures.add(oid)      # a credit-only creature: its template comes along
-                        continue
-                    why = "kill objectives nothing spawned and killable gives (scripted credits, rescues)"
-                elif t == 3:
-                    npc += 1
-                    if smart.get(oid) and (oid in S or (oid in self.ct and oid in self.wdb and any(
-                            n(self.wdb[oid]["Displayid%d" % i]) for i in range(1, 5)))):
-                        if oid not in S:
-                            creatures.add(oid)      # a credit-only creature: its template comes along
-                        continue
-                    why = "talk-to objectives without a SmartAI credit"
-                elif t == 2:
-                    npc += 1
-                    if oid in G and oid in self.got and named(oid):
-                        gos.add(oid)
-                        continue
-                    why = "object objectives of objects not spawned (or without an English name)"
-                elif t == 1:
-                    items += 1
-                    src = {(k, g) for k, g in drops.get(oid, set()) if k == "c" or named(g)}
-                    if src and (oid in self.stock_items or (str(oid) in self.csv_item and str(oid) in self.csv_sparse)):
-                        gos |= {g for k, g in src if k == "g"}
-                        continue
-                    why = "item objectives nothing spawned drops (scripted or given)"
-                elif t == 19:
-                    if str(oid) in at:
-                        continue
-                    why = "area triggers retail doesn't place"
-                else:
-                    why = "objective types 3.3.5a lacks (criteria trees, progress bars, pet battles, ...)"
+        shown = lambda e: e in self.ct and e in self.wdb and any(n(self.wdb[e]["Displayid%d" % i]) for i in range(1, 5))
+        self.spot_of = self.objective_spots(tdb, maps)
+        self.infer_takers(rel, qt, objs, zones, maps, tdb, phased)
+        self.spot_base, self.spot_ids, self.spot_rows = ex["trainer"] * 20, [], []   # the map's trigger block: tag x 2000
+        portable = lambda i: i in self.stock_items or (str(i) in self.csv_item and str(i) in self.csv_sparse)
+
+        def judge(S):
+            """quest -> (template, objects, credit-only creatures, click credits, givers, takers, NPCs it uses), and
+            quest -> why for the rest, with S the spawned creatures."""
+            here_c = lambda ids: ids & (S | present)
+            # the core gives kill credit only for kills: our NPCs that aren't friendly (their unattackable flags go,
+            # C++ held them), the realm's own that aren't scripted or unattackable
+            killable = lambda e: (e in S and not friendly(e)) or (
+                e in present and not self.ct[e]["ScriptName"] and attackable(e))
+            cand = {q for q, r in qt.items() if n(r["QuestSortID"]) in zones}
+            cand |= {q for q in rel["creature_queststarter"] if rel["creature_queststarter"][q] & (S | present)}
+            cand -= ex.get("skip_quests", set())
+            kept, why_of = {}, {}
+            for q in sorted(cand):
+                r = qt.get(q)
+                why = None
+                if not r:
+                    why = "quests Dekk-Core has no template for"
+                elif n(r["QuestInfoID"]) not in QUEST_INFO:
+                    why = "world quests and other retail-only kinds (QuestInfoID %s)" % r["QuestInfoID"]
+                elif n(r["QuestType"]) > 2:
+                    why = "world quests (QuestType 3)"
+                elif n(self.qaddon.get(q, {}).get("AllowableClasses")) and \
+                        not n(self.qaddon[q]["AllowableClasses"]) & rwp.CLASS_MASK:
+                    why = "quests only for classes 3.3.5a lacks"
+                gos, creatures, clicks, uses, spots = set(), set(), set(), set(), set()
+                npc = items = 0
+                for o in objs[q] if not why else ():
+                    t, oid = n(o["Type"]), n(o["ObjectID"])
+                    if t in (0, 3):
+                        npc += 1
+                        if t == 0 and oid in S | present and killable(oid):
+                            uses.add(oid)
+                            continue
+                        src = {c for c in credit.get(oid, ()) if killable(c)} if t == 0 else set()
+                        if src and shown(oid):
+                            creatures.add(oid)
+                            uses |= src
+                            continue
+                        if smart.get(oid) and (oid in S or shown(oid)):
+                            if oid not in S:
+                                creatures.add(oid)      # a credit-only creature: its template comes along
+                            uses |= smart[oid] & S
+                            continue
+                        # C++ gave the credit (rescues, talk-to, use an item on): talking to the NPC gives it here
+                        click = ({oid} if oid in S else set()) | (credit.get(oid, set()) & S)
+                        if click and (oid in S or shown(oid)):
+                            if oid not in S:
+                                creatures.add(oid)
+                            clicks |= {(c, oid, t == 0) for c in click}
+                            uses |= click
+                            continue
+                        if (q, oid) in self.spot_of and shown(oid):     # retail's map marks the spot: reach it
+                            if oid not in S:
+                                creatures.add(oid)
+                            spots.add(oid)
+                            continue
+                        why = "kill objectives nothing spawned gives (credit-only creatures)" if t == 0 else \
+                            "talk-to objectives of NPCs not spawned"
+                    elif t == 2:
+                        npc += 1
+                        if oid in G and oid in self.got and named(oid):
+                            gos.add(oid)
+                            continue
+                        why = "object objectives of objects not spawned (or without an English name)"
+                    elif t == 1:
+                        items += 1
+                        src = {(k, g) for k, g in drops.get(oid, set()) if (k == "c" and g in S | present) or
+                               (k == "g" and named(g))}
+                        if src and portable(oid):
+                            gos |= {g for k, g in src if k == "g"}
+                            uses |= {g for k, g in src if k == "c"}
+                            continue
+                        if (q, oid) in self.spot_of and portable(oid):  # a script gave it there: reaching it does
+                            spots.add(oid)
+                            continue
+                        why = "item objectives nothing spawned drops (scripted or given)"
+                    elif t == 19:
+                        if str(oid) in at:
+                            continue
+                        why = "area triggers retail doesn't place"
+                    else:
+                        why = "objective types 3.3.5a lacks (criteria trees, progress bars, pet battles, ...)"
+                    if why:
+                        break
+                if not why and (npc > 4 or items > 6):
+                    why = "quests with more objectives than 3.3.5a holds"
+                giver_c, giver_g = here_c(rel["creature_queststarter"][q]), here_g(rel["gameobject_queststarter"][q])
+                taker_c, taker_g = here_c(rel["creature_questender"][q]), here_g(rel["gameobject_questender"][q])
+                if not why and not giver_c | giver_g:
+                    # a script, scene or the last quest's completion gave it: the previous quest's taker gives it
+                    # here, else its own taker
+                    prev = n(self.qaddon.get(q, {}).get("PrevQuestID"))
+                    if prev > 0:
+                        giver_c = here_c(rel["creature_questender"][prev])
+                        giver_g = here_g(rel["gameobject_questender"][prev])
+                    if not giver_c | giver_g:
+                        giver_c, giver_g = set(taker_c), set(taker_g)
+                if not why and not giver_c | giver_g:
+                    why = "quests nobody spawned gives or takes"
+                elif not why and not taker_c | taker_g:
+                    why = "quests nobody spawned takes"
                 if why:
-                    break
-            if not why and (npc > 4 or items > 6):
-                why = "quests with more objectives than 3.3.5a holds"
-            givers = here_c(rel["creature_queststarter"][q]) | here_g(rel["gameobject_queststarter"][q])
-            takers = here_c(rel["creature_questender"][q]) | here_g(rel["gameobject_questender"][q])
-            if not why and not givers:
-                why = "quests nobody spawned gives (scripts, scenes, followers)"
-            elif not why and not takers:
-                why = "quests nobody spawned takes"
-            if why:
-                self.dropped["quests: " + why].append(q)
-                continue
+                    why_of[q] = why
+                else:
+                    kept[q] = (r, gos, creatures, clicks, (giver_c, giver_g), (taker_c, taker_g),
+                               uses | giver_c | taker_c, spots)
+            return kept, why_of
+        # first with every phased NPC, then only with those the quests it keeps use
+        kept, _ = judge(S | P)
+        need = set().union(*(k[6] for k in kept.values())) & P if kept else set()
+        for e in sorted(need):
+            here = []
+            for r in phased[e]:                 # one spawn per spot: retail repeats NPCs per quest phase
+                xy = (n(r["position_x"]), n(r["position_y"]))
+                if all((xy[0] - a) ** 2 + (xy[1] - b) ** 2 > 15 ** 2 for a, b in here):
+                    here.append(xy)
+                    self.spawns.append(r)
+        if need:
+            self.dropped["phased spawns brought in for the quests (entries)"] += sorted(need)
+        S |= need
+        self.S = S
+        kept, why_of = judge(S)
+        for q, why in why_of.items():
+            self.dropped["quests: " + why].append(q)
+        # the quests only a giver or taker keeps out: Wowhead links, for saving the pages by hand
+        os.makedirs(WOWHEAD_TODO, exist_ok=True)
+        with open(os.path.join(WOWHEAD_TODO, "%s.txt" % self.m["tag"]), "w", encoding="utf8") as f:
+            f.writelines("https://www.wowhead.com/quest=%d\n" % q for q, why in sorted(why_of.items())
+                         if why.startswith("quests nobody spawned"))
+        self.quests, self.keep_gos, self.credits, self.objectives = {}, set(), set(), {}
+        self.extra_creatures, self.clicks, self.unflag, self.spots = set(), collections.defaultdict(set), set(), {}
+        for q, (r, gos, creatures, clicks, (gc, gg), (tc, tg), uses, spots) in kept.items():
+            if spots:
+                self.spots[q] = spots
             self.quests[q] = r
             self.objectives[q] = objs[q]
-            self.keep_gos |= gos | here_g(rel["gameobject_queststarter"][q]) | here_g(rel["gameobject_questender"][q])
+            self.keep_gos |= gos | gg | tg
             self.extra_creatures |= creatures
+            rel["creature_queststarter"][q] |= gc     # the stand-in givers too
+            rel["gameobject_queststarter"][q] |= gg
+            for c, oid, rescue in clicks:
+                self.clicks[c].add((oid, q, rescue))
+            self.unflag |= {e for e in uses if e in S and not friendly(e) and not attackable(e)}
+        if self.clicks:
+            self.dropped["NPCs that give a C++ script's credit when talked to here"] += sorted(self.clicks)
+        if self.unflag:
+            self.dropped["quest NPCs C++ held unattackable, attackable here"] += sorted(self.unflag)
+        if self.spots:
+            self.dropped["quests with objectives done by reaching retail's map marker (area trigger)"] += sorted(self.spots)
         self.rel = {k: {q: v for q, v in d.items() if q in self.quests} for k, d in rel.items()}
         # each quest's zone: its own QuestSortID when that's one of the map's zones, else where most of its givers stand
         spawn_zone = collections.defaultdict(collections.Counter)
@@ -279,6 +386,100 @@ class Extras(world_smart.Smart):
         self.extra_creatures -= S
         self.prepare_npcs()
         return self.keep_gos
+
+    def objective_spots(self, tq, maps):
+        """(quest, objective's creature or item) -> (map, x, y, z, length, width): a box around retail's quest POI blob
+        for it (30-150 yards a side), z the terrain's at its middle (TILE_DIRS), else the nearest source spawn's within 150 yards (none: no
+        spot)."""
+        pts = collections.defaultdict(list)
+        for r in tq.get("quest_poi_points", []):
+            pts[(n(r["QuestID"]), n(r["Idx1"]))].append((n(r["X"]), n(r["Y"])))
+        grid = collections.defaultdict(list)
+        for r in self.t["creature"] + self.t["gameobject"]:
+            if n(r["map"]) in maps:
+                x, y = n(r["position_x"]), n(r["position_y"])
+                grid[(n(r["map"]), int(x // 150), int(y // 150))].append((x, y, n(r["position_z"])))
+        side = lambda d: min(max(d + 20, 30), 150)
+        out = {}
+        for r in sorted(tq.get("quest_poi", []), key=lambda r: (n(r["QuestID"]), n(r["Idx1"]))):
+            mp, key = n(r["MapID"]), (n(r["QuestID"]), n(r["QuestObjectID"]))
+            p = pts.get((key[0], n(r["Idx1"])))
+            if mp not in maps or not key[1] or key in out or not p:
+                continue
+            xs, ys = [a for a, _ in p], [b for _, b in p]
+            cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+            near = [((x - cx) ** 2 + (y - cy) ** 2, z) for i in (-1, 0, 1) for j in (-1, 0, 1)
+                    for x, y, z in grid[(mp, int(cx // 150) + i, int(cy // 150) + j)]]
+            d, z = min(near) if near else (None, None)
+            ground = self.ground_at(mp, cx, cy)
+            z = ground if ground is not None else z if d is not None and d <= 150 ** 2 else None
+            if z is not None:
+                out[key] = (mp, cx, cy, z, side(max(xs) - min(xs)), side(max(ys) - min(ys)))
+        return out
+
+    def infer_takers(self, rel, qt, objs, zones, maps, tq, phased):
+        """Takers for the map's quests the source names none for (TDB's Khaz Algar, Harandar, ...): the NPC standing
+        within 40 yards of the middle of retail's turn-in marker (quest POI, objective -1) whose name the quest's texts
+        name, else the nearest quest giver (npcflag 2) within 15 yards. Added to rel; the givers then follow from the
+        chain (select's stand-in givers)."""
+        pts = collections.defaultdict(list)
+        for r in tq.get("quest_poi_points", []):
+            pts[(n(r["QuestID"]), n(r["Idx1"]))].append((n(r["X"]), n(r["Y"])))
+        turn_in = {}
+        for r in sorted(tq.get("quest_poi", []), key=lambda r: (n(r["QuestID"]), n(r["Idx1"]))):
+            k = (n(r["QuestID"]), n(r["Idx1"]))
+            if n(r["ObjectiveIndex"]) == -1 and n(r["MapID"]) in maps and k in pts and k[0] not in turn_in:
+                xs, ys = [a for a, _ in pts[k]], [b for _, b in pts[k]]
+                turn_in[k[0]] = (n(r["MapID"]), (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2)
+        grid = collections.defaultdict(list)
+        for r in self.spawns + [r for rs in phased.values() for r in rs]:
+            e = n(r["id"])
+            grid[(n(r["map"]), int(n(r["position_x"]) // 40), int(n(r["position_y"]) // 40))].append(
+                (n(r["position_x"]), n(r["position_y"]), e))
+        texts = collections.defaultdict(str)
+        for k, cols in (("quest_template", ("LogTitle", "LogDescription", "QuestDescription", "QuestCompletionLog",
+                                            "AreaDescription")),
+                        ("quest_offer_reward", ("RewardText",)), ("quest_request_items", ("CompletionText",))):
+            for r in list(self.x.get(k, [])) + list(tq.get(k, [])):
+                texts[n(r["ID"])] += " " + " ".join(r.get(c) or "" for c in cols)
+        for q, o in objs.items():
+            texts[q] += " " + " ".join(x["Description"] or "" for x in o)
+        words = lambda s: {w for w in re.findall(r"[A-Za-z'-]{4,}", s.lower())} - GENERIC_WORDS
+        inferred = []
+        for q, r in sorted(qt.items()):
+            if n(r["QuestSortID"]) not in zones or n(r["QuestInfoID"]) not in QUEST_INFO or n(r["QuestType"]) > 2:
+                continue
+            if not rel["creature_questender"][q] and not rel["gameobject_questender"][q] and q in turn_in:
+                mp, cx, cy = turn_in[q]
+                said = texts[q].lower()
+                best = None
+                for i in (-1, 0, 1):
+                    for j in (-1, 0, 1):
+                        for x, y, e in grid[(mp, int(cx // 40) + i, int(cy // 40) + j)]:
+                            d = math.hypot(x - cx, y - cy)
+                            name = (self.wdb.get(e) or {}).get("Name1") or ""
+                            named = bool(name) and (name.lower() in said or words(name) & words(said))
+                            if d <= 40 and (named or (d <= 15 and n(self.ct[e]["npcflag"]) & 2)):
+                                rank = (not named, d)
+                                if best is None or rank < best[0]:
+                                    best = (rank, e)
+                if best:
+                    rel["creature_questender"][q].add(best[1])
+                    inferred.append(q)
+        if inferred:
+            self.dropped["quest takers inferred from retail's turn-in marker and the quest's texts"] += inferred
+
+    def ground_at(self, mp, x, y):
+        """The tiles' ground height at (x, y) on map mp, or on the map a moved island went to (Siren Isle), or None."""
+        if not hasattr(self, "adt"):
+            self.adt = {}
+        to, dx, dy = self.m.get("move") or (mp, 0.0, 0.0)
+        for m, px, py in ((mp, x, y), (to, x + dx, y + dy)):
+            for d in glob.glob(os.path.join(WHE_COMMON, "patch-*.MPQ", "World", "Maps", TILE_DIRS.get(m, "-"))):
+                z = self.terrain_z(px, py, d)
+                if z is not None:
+                    return z
+        return None
 
     def portable(self, i):
         """Items that work without retail's systems: stock ones, trade goods, reagents, quest items, grey junk."""
@@ -390,6 +591,11 @@ class Extras(world_smart.Smart):
             flags |= 0x2000
         if not self.vendor_role.get(src):
             flags &= ~0x80
+        if src in self.clicks:
+            flags |= 0x1                                # gossip: talking to it gives the credit (world_smart)
+            row[28] &= ~0x2000000
+        if src in self.unflag:
+            row[28] &= ~UNATTACKABLE
         row[14] = flags
         if src in self.lootid:
             row[34] = e
@@ -421,9 +627,14 @@ class Extras(world_smart.Smart):
         self.conditions = [r for r in self.conditions if tuple(r[:10]) not in seen and not seen.add(tuple(r[:10]))]
         self.write("60_conditions", insert("conditions", cols, self.conditions,
                                            "DELETE FROM `conditions` WHERE (`SourceTypeOrReferenceId` = 19 AND `SourceEntry` IN %s)"
-                                           " OR (`SourceTypeOrReferenceId` IN (14, 15) AND `SourceGroup` BETWEEN %d AND %d);"
-                                           % (in_list(self.quests or [0]), ex["menu"], ex["menu"] + 99999),
-                                           "The quests' availability (19, team and retail's) and the gossip's (14, 15)"))
+                                           " OR (`SourceTypeOrReferenceId` IN (14, 15) AND `SourceGroup` BETWEEN %d AND %d)"
+                                           " OR (`SourceTypeOrReferenceId` = 22 AND `SourceId` = 0 AND `SourceGroup` > 900"
+                                           " AND `SourceEntry` IN %s)"
+                                           " OR (`SourceTypeOrReferenceId` = 22 AND `SourceId` = 2 AND `SourceEntry` BETWEEN %d AND %d);"
+                                           % (in_list(self.quests or [0]), ex["menu"], ex["menu"] + 99999,
+                                              in_list(sorted(set(getattr(self, "click_sources", ()))) or [0]),
+                                              self.spot_base, self.spot_base + 1999),
+                                           "The quests' availability (19, team and retail's), the gossip's (14, 15) and the stand-in credits' (22)"))
 
     def prepare_equipment(self):
         """retail equipment -> stock "Monster -" items of the same class, subclass and slot."""
@@ -682,14 +893,15 @@ class Extras(world_smart.Smart):
                 desc = self.text("quest_objectives", n(o["ID"]), "Description", o["Description"])
                 if t in (0, 3):
                     self.objective_slot[n(o["ID"])] = (q, len(npc))
-                    npc.append((self.our("creature_template", oid), n(o["Amount"]) or 1))
+                    one = oid in self.spots.get(q, ())             # an area trigger credits once
+                    npc.append((self.our("creature_template", oid), 1 if one else min(n(o["Amount"]) or 1, 65535)))   # smallint columns
                     texts.append(desc)
                 elif t == 2:
                     self.objective_slot[n(o["ID"])] = (q, len(npc))
-                    npc.append((-self.our("gameobject_template", oid), n(o["Amount"]) or 1))
+                    npc.append((-self.our("gameobject_template", oid), min(n(o["Amount"]) or 1, 65535)))
                     texts.append(desc)
                 elif t == 1:
-                    items.append((self.item(oid), n(o["Amount"]) or 1))
+                    items.append((self.item(oid), min(n(o["Amount"]) or 1, 65535)))
                 elif t == 19:
                     r = at[str(oid)]
                     if oid in taken_at:
@@ -795,10 +1007,15 @@ class Extras(world_smart.Smart):
             "quest_details", "ID Emote1 Emote2 Emote3 Emote4 EmoteDelay1 EmoteDelay2 EmoteDelay3 EmoteDelay4 "
             "VerifiedBuild".split(), det, "DELETE FROM `quest_details` WHERE `ID` IN %s;" % qs))
         self.write_poi(qs)
+        triggers += self.spot_triggers(taken_at)
         self.write("37_areatrigger_involvedrelation", insert(
             "areatrigger_involvedrelation", "id quest".split(), involved,
             "DELETE FROM `areatrigger_involvedrelation` WHERE `quest` IN %s;" % qs))
-        self.write_dbc("areatrigger", triggers, "Retail's area triggers of the quests' exploration objectives")
+        self.write_dbc("areatrigger", triggers, "Retail's area triggers of the quests' exploration objectives, and the "
+                       "stand-ins at retail's map markers from %d" % self.spot_base)
+        self.write("38_areatrigger_scripts", insert(
+            "areatrigger_scripts", "entry ScriptName".split(), [[k, "SmartTrigger"] for k in self.spot_ids],
+            "DELETE FROM `areatrigger_scripts` WHERE `entry` BETWEEN %d AND %d;" % (self.spot_base, self.spot_base + 1999)))
         for k, (t, kind) in enumerate((("creature_queststarter", "creature_template"),
                                        ("creature_questender", "creature_template"),
                                        ("gameobject_queststarter", "gameobject_template"),
@@ -807,6 +1024,34 @@ class Extras(world_smart.Smart):
             rows = sorted({(self.our(kind, e), q) for q, es in self.rel[t].items() for e in es if e in have})
             self.write("%d_%s" % (45 + k, t), insert(t, ["id", "quest"], [list(r) for r in rows],
                                                     "DELETE FROM `%s` WHERE `quest` IN %s;" % (t, qs)))
+
+    def spot_triggers(self, taken_at):
+        """Box area triggers (AreaTrigger.dbc) at the spots of select()'s spot objectives, from the map's own block
+        (spot_base); their SmartAI (SmartTrigger, written by write_smart) gives the kill credit or the items to a
+        player on the quest."""
+        out = []
+        dx, dy = (self.m["move"][1], self.m["move"][2]) if self.m.get("move") else (0.0, 0.0)
+        k = self.spot_base
+        for q in sorted(self.spots):
+            for o in self.objectives[q]:
+                oid = n(o["ObjectID"])
+                if oid not in self.spots[q] or (q, oid) not in self.spot_of:
+                    continue
+                if k in taken_at or k >= self.spot_base + 2000:
+                    sys.exit("area trigger %d is another modpak's (or the block is full)" % k)
+                mp, x, y, z, length, width = self.spot_of[(q, oid)]
+                out.append(dict(id=k, map_id=self.m["move"][0] if self.m.get("move") else mp, x=x + dx, y=y + dy, z=z,
+                                radius=0.0, box_length=length, box_width=width, box_height=120.0, box_yaw=0.0))
+                item = n(o["Type"]) == 1
+                act = [56, self.item(oid), n(o["Amount"]) or 1] if item else [world_smart.KILL_CREDIT,
+                                                                             self.our("creature_template", oid), 0]
+                name = "Stand-in at retail's map marker: quest %d, %s %d" % (q, "item" if item else "credit", act[1])
+                self.spot_rows.append([k, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0] + act + [0, 0, 0, 0, 7, 0, 0, 0, 0,
+                                                                                            0, 0, 0, 0, name])
+                self.conditions.append([22, 1, k, 2, 0, 9, 0, q, 0, 0, 0, 0, 0, "", name])
+                self.spot_ids.append(k)
+                k += 1
+        return out
 
     def write_poi(self, qs):
         ex = self.m["extras"]

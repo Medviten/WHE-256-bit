@@ -294,6 +294,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.624,
   `geo_box_max_z` = 1.2123;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 18306;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 18306,
+  `model_name` = 'world\\expansion05\\doodads\\draenei\\6dr_draenei_book3open.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.2425,
+  `geo_box_min_y` = -0.3622,
+  `geo_box_min_z` = -0.0177,
+  `geo_box_max_x` = 0.2424,
+  `geo_box_max_y` = 0.387,
+  `geo_box_max_z` = 0.1103;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 18988;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 18988,
@@ -903,6 +924,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.6097,
   `geo_box_max_z` = 2.607;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 42733;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 42733,
+  `model_name` = 'world\\expansion06\\doodads\\lightforged\\7lf_lightforged_pyloncrystal01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.246,
+  `geo_box_min_y` = -1.246,
+  `geo_box_min_z` = -1.0883,
+  `geo_box_max_x` = 1.246,
+  `geo_box_max_y` = 1.246,
+  `geo_box_max_z` = 5.0207;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 43094;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 43094,
@@ -1343,6 +1385,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 1.0263,
   `geo_box_max_y` = 0.8087,
   `geo_box_max_z` = 0.7662;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 44174;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 44174,
+  `model_name` = 'world\\expansion06\\doodads\\eredar\\7er_ancient_statue01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -6.1806,
+  `geo_box_min_y` = -7.2738,
+  `geo_box_min_z` = 0,
+  `geo_box_max_x` = 8.0519,
+  `geo_box_max_y` = 7.2738,
+  `geo_box_max_z` = 28.255;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 44213;
 INSERT INTO `gameobjectdisplayinfo` SET

@@ -6,8 +6,8 @@ INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionTex
   (1690001, 0, 3, 'Train me.', 0, 5, 16, 0, 0, 0, 0, NULL, 0, 0),
   (1690001, 1, 1, 'Let me browse your goods.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
   (1690002, 1, 1, 'I would like to buy from you.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
-  (1690003, 1, 0, '<Carefully reach out to the slateback alpha.>', 0, 1, 1, 1690006, 0, 0, 0, NULL, 0, 0),
+  (1690003, 1, 0, '<Carefully reach out to the slateback alpha.>', 0, 1, 1, 1690008, 0, 0, 0, NULL, 0, 0),
   (1690004, 2, 0, '<Carefully reach out to the thorntail matriarch.>', 0, 1, 1, 0, 0, 0, 0, NULL, 0, 0),
-  (1690005, 0, 1, 'Show me your wares.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
-  (1690007, 0, 5, 'Bind your hearthstone to this inn.', 0, 8, 65536, 0, 0, 0, 0, NULL, 0, 0),
-  (1690007, 1, 1, 'I''d like to browse your goods.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0);
+  (1690006, 0, 1, 'Show me your wares.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0),
+  (1690009, 0, 5, 'Bind your hearthstone to this inn.', 0, 8, 65536, 0, 0, 0, 0, NULL, 0, 0),
+  (1690009, 1, 1, 'I''d like to browse your goods.', 0, 3, 128, 0, 0, 0, 0, NULL, 0, 0);

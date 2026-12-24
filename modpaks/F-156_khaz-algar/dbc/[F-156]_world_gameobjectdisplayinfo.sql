@@ -336,6 +336,48 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_y` = 0.6337,
   `geo_box_max_z` = 0.5993;
 
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76166;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76166,
+  `model_name` = 'world\\expansion09\\doodads\\profession\\10pr_engineeringtable01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.9848,
+  `geo_box_min_y` = -3.3467,
+  `geo_box_min_z` = -0.0857,
+  `geo_box_max_x` = 2.5549,
+  `geo_box_max_y` = 3.1689,
+  `geo_box_max_z` = 5.5812;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76167;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76167,
+  `model_name` = 'world\\expansion09\\doodads\\profession\\10pr_tailoringtable01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -2.0817,
+  `geo_box_min_y` = -3.5923,
+  `geo_box_min_z` = -0.0848,
+  `geo_box_max_x` = 2.7411,
+  `geo_box_max_y` = 3.3078,
+  `geo_box_max_z` = 5.5275;
+
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76168;
 INSERT INTO `gameobjectdisplayinfo` SET
   `id` = 76168,
@@ -356,6 +398,90 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 2.5549,
   `geo_box_max_y` = 3.9687,
   `geo_box_max_z` = 6.0192;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76170;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76170,
+  `model_name` = 'world\\expansion09\\doodads\\profession\\10xp_profession_jewelcrafting_table01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -2.0191,
+  `geo_box_min_y` = -3.6814,
+  `geo_box_min_z` = -0.0841,
+  `geo_box_max_x` = 2.0002,
+  `geo_box_max_y` = 3.1688,
+  `geo_box_max_z` = 8.2014;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76512;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76512,
+  `model_name` = 'world\\expansion09\\doodads\\profession\\10pr_alchemytable03.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.682,
+  `geo_box_min_y` = -1.5472,
+  `geo_box_min_z` = -0.1241,
+  `geo_box_max_x` = 1.4978,
+  `geo_box_max_y` = 1.7462,
+  `geo_box_max_z` = 3.5942;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76631;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76631,
+  `model_name` = 'world\\expansion09\\doodads\\profession\\10pr_leatherworkingtable01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -1.8381,
+  `geo_box_min_y` = -3.3629,
+  `geo_box_min_z` = -0.0856,
+  `geo_box_max_x` = 2.5543,
+  `geo_box_max_y` = 3.3928,
+  `geo_box_max_z` = 6.5142;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 76640;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 76640,
+  `model_name` = 'world\\expansion09\\doodads\\profession\\10xp_profession_inscription_table01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -2.0191,
+  `geo_box_min_y` = -5.7281,
+  `geo_box_min_z` = -0.0855,
+  `geo_box_max_x` = 2.0537,
+  `geo_box_max_y` = 5.702,
+  `geo_box_max_z` = 7.0861;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 83859;
 INSERT INTO `gameobjectdisplayinfo` SET
@@ -398,6 +524,27 @@ INSERT INTO `gameobjectdisplayinfo` SET
   `geo_box_max_x` = 0.7677,
   `geo_box_max_y` = 0.8212,
   `geo_box_max_z` = 0.9644;
+
+DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 86178;
+INSERT INTO `gameobjectdisplayinfo` SET
+  `id` = 86178,
+  `model_name` = 'world\\expansion10\\doodads\\earthen\\11ea_earthen_scroll01.mdx',
+  `sound_1` = 0,
+  `sound_2` = 0,
+  `sound_3` = 0,
+  `sound_4` = 0,
+  `sound_5` = 0,
+  `sound_6` = 0,
+  `sound_7` = 0,
+  `sound_8` = 0,
+  `sound_9` = 0,
+  `sound_10` = 0,
+  `geo_box_min_x` = -0.1252,
+  `geo_box_min_y` = -0.4528,
+  `geo_box_min_z` = -1.0465,
+  `geo_box_max_x` = 0.122,
+  `geo_box_max_y` = 0.447,
+  `geo_box_max_z` = 0.2531;
 
 DELETE FROM `gameobjectdisplayinfo` WHERE `id` = 86479;
 INSERT INTO `gameobjectdisplayinfo` SET

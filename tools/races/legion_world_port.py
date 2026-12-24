@@ -22,7 +22,8 @@ its own files. Built on retail_world_port.py (Exile's Reach): its displays, fact
 TrinityCore's retail TDB tables (retail_world_port.py's cache): LegionCore's names of 7.3's creatures (Argus) are
 machine translations, so names and titles come from TDB's creature_template and gameobject_template where it has them.
 
-- spawns: those retail shows everyone (no PhaseId), outside the order halls (Acherus, the Dreamgrove); trigger and
+- spawns: those retail shows everyone (no PhaseId), outside the order halls (Acherus, the Dreamgrove), plus the phased
+  spawns of the NPCs the ported quests need that have no unphased one (world_extras.py); trigger and
   helper creatures (flags_extra 0x80, bunnies, stalkers, credits, effects, targets) left out. C++ scripts (ScriptName)
   are not ported. SmartAI, gossip, quests, trainers, vendors' wares, flight masters, equipment and creature loot for maps
   whose MAPS entry has `extras` (all: world_extras.py and world_smart.py, from the source's own tables, load_extras;
@@ -561,8 +562,15 @@ class LegionPort(world_extras.Extras, rwp.Port):
         # quest phases, not the map's own; LegionCore lists several phases space-separated
         phased = lambda r: any(int(p) not in m.get("phases", ()) for p in str(r["PhaseId"] or "").split())
         maps = m.get("maps", (a.map,))                 # Khaz Algar: surface and underground in one modpak
+        self.phased_spawns = []                         # world_extras.select() brings in the quests' NPCs among them
         for r in t["creature"]:
-            if n(r["map"]) not in maps or phased(r) or n(r["zoneId"]) in m["skip_zones"]:
+            if n(r["map"]) not in maps or n(r["zoneId"]) in m["skip_zones"]:
+                continue
+            if phased(r):
+                e = n(r["id"])
+                c, w = self.ct.get(e), self.wdb.get(e)
+                if c and w and not n(c["flags_extra"]) & TRIGGER and not HELPER.search(w["Name1"] or "") and any(n(w["Displayid%d" % i]) for i in range(1, 5)):
+                    self.phased_spawns.append(r)
                 continue
             e = n(r["id"])
             c, w = self.ct.get(e), self.wdb.get(e)
@@ -578,7 +586,9 @@ class LegionPort(world_extras.Extras, rwp.Port):
         if m.get("extras"):                             # world_extras.py: quests and the rest (their objects come in)
             self.stock_locks, self.stock_qinfo = dbc_ids("Lock"), dbc_ids("QuestInfo")
             x = load_extras(a, m, t)
-            tq = rwp.tdb_tables(None, a.tdb, world_extras.TDB_TABLES) if a.tdb else {}
+            # without --tdb the source is TDB (or Forever's) itself: its own POIs and texts
+            tq = rwp.tdb_tables(None, a.tdb, world_extras.TDB_TABLES) if a.tdb else \
+                {k: t[k] for k in world_extras.TDB_TABLES if k in t}
             self.prepare_taxi()
             self.select(x, tq)
             self.prepare_equipment()
@@ -631,7 +641,15 @@ class LegionPort(world_extras.Extras, rwp.Port):
                 elif e in same:
                     self.reused[kind].append(e)
             if kind == "creature_template":
-                extra = getattr(self, "extra_creatures", set()) - other   # quests' kill-credit creatures
+                tables, extra = extra, getattr(self, "extra_creatures", set())   # quests' kill-credit creatures
+                for e in sorted(extra & other - same):                    # renumbered like the spawned ones
+                    remap.setdefault(e, m["remap"] + len(remap))
+                    self.renamed[kind][e] = remap[e]
+                    self.orig[remap[e]] = e
+                    tmpl[remap[e]] = tmpl[e]
+                    for t2 in tables:
+                        t2[remap[e]] = t2[e]
+                extra = {self.renamed[kind].get(e, e) for e in extra}
                 self.entries = sorted(({n(r["id"]) for r in self.spawns} | extra) - self.stock_creatures - same)
             else:
                 self.goentries = sorted({n(r["id"]) for r in self.gspawns} - self.stock_gos - same)

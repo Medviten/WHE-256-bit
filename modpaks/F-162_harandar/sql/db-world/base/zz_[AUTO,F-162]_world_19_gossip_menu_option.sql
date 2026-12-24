@@ -3,4 +3,5 @@
 DELETE FROM `gossip_menu_option` WHERE `MenuID` BETWEEN 1620000 AND 1719999;
 INSERT INTO `gossip_menu_option` (`MenuID`, `OptionID`, `OptionIcon`, `OptionText`, `OptionBroadcastTextID`, `OptionType`, `OptionNpcFlag`, `ActionMenuID`, `ActionPoiID`, `BoxCoded`, `BoxMoney`, `BoxText`, `BoxBroadcastTextID`, `VerifiedBuild`) VALUES
   (1620000, 0, 0, 'Return me to life.', 0, 6, 16384, 0, 0, 0, 0, NULL, 0, 0),
-  (1620001, 0, 0, 'What is this place?', 0, 1, 1, 1620002, 0, 0, 0, NULL, 0, 0);
+  (1620001, 0, 0, 'Why do we value tradition first?', 0, 1, 1, 1620003, 0, 0, 0, NULL, 0, 0),
+  (1620002, 0, 0, 'What is this place?', 0, 1, 1, 1620004, 0, 0, 0, NULL, 0, 0);

@@ -14,7 +14,7 @@
   `dbc/[F-160]_world_*.sql`): the ~6,400
   creature spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs,
   mailboxes and anvils/forges. NPCs in retail's dressed (HD) looks show as a stock NPC of their race; the expansion's own
-  factions are hostile (14) or friendly to all (35). No scripts (SmartAI, ScriptName)
+  factions are hostile (14) or friendly to all (35). Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts
 - From the same database (`tools/races/world_extras.py`, the port's extras for maps with `extras` in MAPS):
   - 78 quests that work without scripts: Dekk-Core's quests whose objectives are kills of spawned, unscripted NPCs,
     items they or chests drop, spawned objects or retail-placed area triggers, given and taken by spawned NPCs/objects.
@@ -42,6 +42,21 @@
 - `[F-160]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 7: the core refuses expansion 5+ to a 3.3.5
   account) and retail's loading screen
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-160]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
+
+### Quests and scripts
+- `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from Dekk-Core: 205 quests whose
+  objectives work here (level the top of the zone's band, min two below; POIs on the zone's WorldMapArea), and their
+  givers' gossip, vendor wares, trainers, flight masters, equipment and loot where the source has them
+- Stand-ins where the source lacks a giver or a script: a missing quest taker is the NPC at retail's turn-in marker
+  that the quest text names (or the only quest NPC there), a missing giver the previous quest's taker; quest NPCs the
+  source only spawns in a phase are spawned unphased; talk-to and rescue objectives that need a C++ script credit on
+  the NPC's gossip (a rescued NPC then despawns); event and explore objectives credit on entering a box over retail's
+  objective marker (69 area triggers, `38_areatrigger_scripts`)
+- SmartAI: 99 rows, translated to AzerothCore's event/action/target ids. Rows needing retail-only spells, events,
+  actions or targets, or action lists that weren't ported, are dropped. 9 creature texts, English only (BroadcastText,
+  then TDB's creature_text, then the source's own)
+- Not ported: 60 quests with no giver or taker found (no spawn, no turn-in marker match), C++ boss and vehicle
+  scripts, phasing and world quests. Untested in game
 
 ### Setup
 - Client: WHE-common's `patch-Nazjatar.MPQ` (the creatures' and objects' models, tiles in `World/Maps/Nazjatar`, minimap in `Textures/Minimap/Nazjatar`, art,

@@ -2,4 +2,4 @@
 
 DELETE FROM `creature_addon` WHERE `guid` BETWEEN 16700001 AND 16799999;
 INSERT INTO `creature_addon` (`guid`, `path_id`, `mount`, `bytes1`, `bytes2`, `emote`, `visibilityDistanceType`, `auras`, `Comment`) VALUES
-  (16700041, 16700001, 0, 0, 0, 0, 0, NULL, '');
+  (16700044, 16700001, 0, 0, 0, 0, 0, NULL, '');

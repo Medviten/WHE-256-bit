@@ -15,7 +15,11 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 251707 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 251902 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 251903 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 251968 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 252155 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 252383 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 252448 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252475 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 252476 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252481 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252664 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252665 AND `source_type` = 0;
@@ -23,6 +27,7 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 252762 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252763 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252764 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252765 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 252800 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252802 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 252820 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 253002 AND `source_type` = 0;
@@ -30,7 +35,9 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 253195 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 253283 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 253284 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 253511 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 253576 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 253782 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 253844 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 253847 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 254089 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 254128 AND `source_type` = 0;
@@ -39,6 +46,7 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 254626 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 255940 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 256083 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 256092 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 256247 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 256617 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 256618 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 256619 AND `source_type` = 0;
@@ -50,8 +58,28 @@ DELETE FROM `smart_scripts` WHERE `entryorguid` = 257532 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 257554 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 258130 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 259013 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 267304 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 267305 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 267306 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 268602 AND `source_type` = 0;
 DELETE FROM `smart_scripts` WHERE `entryorguid` = 276416 AND `source_type` = 0;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314000 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314001 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314002 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314003 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314004 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314005 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314006 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314007 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314008 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314009 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314010 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314011 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314012 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314013 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314014 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314015 AND `source_type` = 2;
+DELETE FROM `smart_scripts` WHERE `entryorguid` = 314016 AND `source_type` = 2;
 INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_type`, `event_phase_mask`, `event_chance`, `event_flags`, `event_param1`, `event_param2`, `event_param3`, `event_param4`, `event_param5`, `event_param6`, `action_type`, `action_param1`, `action_param2`, `action_param3`, `action_param4`, `action_param5`, `action_param6`, `target_type`, `target_param1`, `target_param2`, `target_param3`, `target_param4`, `target_x`, `target_y`, `target_z`, `target_o`, `comment`) VALUES
   (250874, 0, 0, 0, 0, 0, 100, 0, 3000, 5000, 27500, 45900, 0, 0, 11, 3151, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Vuldren Alpha - In Combat - Cast ''''3151'''' on Victim'''),
   (250874, 0, 1, 0, 0, 0, 100, 0, 10300, 17100, 8000, 12000, 0, 0, 11, 8599, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, '''Vuldren Alpha - In Combat - Cast ''''8599'''' on Self'''),
@@ -69,8 +97,22 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (251903, 0, 50, 0, 62, 0, 100, 0, 1570028, 0, 0, 0, 0, 0, 33, 251903, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Rathiril Sunlance - On Gossip Select <Remain Silent> - Quest Credit Listen to Rathiril (92596)'),
   (251968, 0, 50, 0, 19, 0, 100, 0, 92708, 0, 0, 0, 0, 0, 33, 273972, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Ayessa Dawnsinger - On Quest Accept - Quest Credit Listen to Ayessa (92708)'),
   (251968, 0, 51, 0, 64, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 273972, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Ayessa Dawnsinger - On Gossip Hello - Quest Credit Listen to Ayessa (92708)'),
+  (251968, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 251968, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92640, credit 251968'),
+  (251968, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92640, credit 251968'),
+  (252155, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252155, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93926, credit 252155'),
+  (252155, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93926, credit 252155'),
+  (252383, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252383, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92640, credit 252383'),
+  (252383, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92640, credit 252383'),
+  (252448, 0, 50, 0, 19, 0, 100, 0, 92679, 0, 0, 0, 0, 0, 33, 252448, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Alvarion Windfield - On Quest Accept - Quest Credit Listen to Alvarion (92679)'),
+  (252448, 0, 51, 0, 64, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 252448, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Alvarion Windfield - On Gossip Hello - Quest Credit Listen to Alvarion (92679)'),
   (252475, 0, 50, 0, 19, 0, 100, 0, 92709, 0, 0, 0, 0, 0, 33, 273972, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Elaadrin Evengale - On Quest Accept - Quest Credit Listen to Elaadrin (92709)'),
   (252475, 0, 51, 0, 64, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 273972, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Elaadrin Evengale - On Gossip Hello - Quest Credit Listen to Elaadrin (92709)'),
+  (252475, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252475, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92640, credit 252475'),
+  (252475, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92640, credit 252475'),
+  (252476, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252476, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93836, credit 252476'),
+  (252476, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93836, credit 252476'),
+  (252476, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252476, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94369, credit 252476'),
+  (252476, 0, 904, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94369, credit 252476'),
   (252481, 0, 0, 0, 4, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Wind Sprite - On Aggro - Say Line 0'),
   (252664, 0, 0, 0, 0, 0, 100, 0, 6800, 11300, 15500, 25800, 0, 0, 11, 11986, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Stormchaser - In Combat - Cast ''''11986'''' on Victim'''),
   (252664, 0, 1, 0, 0, 0, 100, 0, 2900, 4900, 8500, 14100, 0, 0, 11, 20802, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Stormchaser - In Combat - Cast ''''20802'''' on Victim'''),
@@ -81,6 +123,10 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (252764, 0, 0, 0, 25, 0, 100, 0, 0, 0, 0, 0, 0, 0, 11, 11986, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Skypriest - On Reset - Cast ''''11986'''' on Self'''),
   (252764, 0, 1, 0, 0, 0, 100, 0, 6500, 10900, 8000, 12000, 0, 0, 11, 20802, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Skypriest - In Combat - Cast ''''20802'''' on Victim'''),
   (252765, 0, 0, 0, 0, 0, 100, 0, 3000, 5000, 6000, 10000, 0, 0, 11, 9080, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Blademaster - In Combat - Cast ''''9080'''' on Victim'''),
+  (252800, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252800, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92679, credit 252800'),
+  (252800, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92679, credit 252800'),
+  (252800, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 252800, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92693, credit 252800'),
+  (252800, 0, 904, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92693, credit 252800'),
   (252802, 0, 1, 0, 0, 0, 100, 0, 19700, 32900, 29100, 48600, 0, 0, 11, 22766, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, '''Hungry Bandit - In Combat - Cast ''''22766'''' on Self'''),
   (252820, 0, 0, 0, 0, 0, 100, 0, 2700, 4600, 8000, 12000, 0, 0, 11, 7357, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Bandit Highwayman - In Combat - Cast ''''7357'''' on Victim'''),
   (253002, 0, 0, 1, 62, 0, 100, 0, 1570037, 0, 0, 0, 0, 0, 64, 1, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Fillion Flamebreeze - On Gossip Option 0 Selected - Store Invoker'),
@@ -89,16 +135,27 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (253002, 0, 3, 4, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 29, 2, 0, 253284, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Fillion Flamebreeze - Linked - Follow Invoker Until Fillion Flamebreeze (253284)'),
   (253002, 0, 4, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 22, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Fillion Flamebreeze - Linked - Set Event Phase 1'),
   (253002, 0, 5, 0, 1, 1, 100, 0, 600000, 600000, 0, 0, 0, 0, 41, 0, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Fillion Flamebreeze - Phase 1 Out Of Combat 10 Minutes - Despawn (Respawn 30 s), player gave up'),
+  (253002, 0, 6, 0, 65, 0, 100, 0, 0, 0, 0, 0, 0, 0, 33, 253281, 0, 0, 0, 0, 0, 12, 1, 0, 0, 0, 0, 0, 0, 0, 'Fillion Flamebreeze - On Follow Completed - Kill Credit Stored Player (he then despawns, respawn 120 s)'),
+  (253002, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 253002, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92849, credit 253002'),
+  (253002, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92849, credit 253002'),
   (253195, 0, 0, 0, 0, 0, 100, 0, 7700, 12900, 8000, 12000, 0, 0, 11, 11986, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Preacher - In Combat - Cast ''''11986'''' on Self'''),
   (253283, 0, 0, 0, 0, 0, 100, 0, 3300, 5500, 8000, 12000, 0, 0, 11, 5422, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Shriekling Matriarch - In Combat - Cast ''''5422'''' on Victim'''),
   (253284, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 2000, 0, 0, 0, 0, 0, 11, 253281, 30, 0, 0, 0, 0, 0, 0, 'Fillion Flamebreeze (safe) - Linked - Despawn Carried Fillion'),
   (253511, 0, 0, 0, 0, 0, 100, 0, 1800, 3000, 8200, 13700, 0, 0, 11, 11430, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Pillager - In Combat - Cast ''''11430'''' on Victim'''),
   (253511, 0, 1, 0, 0, 0, 100, 0, 900, 1500, 8000, 12000, 0, 0, 11, 14873, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Pillager - In Combat - Cast ''''14873'''' on Victim'''),
+  (253576, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 253576, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92947, credit 253576'),
+  (253576, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92947, credit 253576'),
   (253782, 0, 1, 0, 1, 0, 100, 0, 2000, 4000, 3000, 5000, 0, 0, 49, 0, 0, 0, 0, 0, 0, 19, 253781, 120, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Attacker - Out of Combat - Attack the nearest Peacekeeper of the hill'''),
+  (253844, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 253844, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93065, credit 253844'),
+  (253844, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93065, credit 253844'),
   (253847, 0, 0, 0, 25, 0, 100, 0, 0, 0, 0, 0, 0, 0, 11, 12544, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, '''Elaadrin Evengale - On Reset - Cast ''''12544'''' on Self'''),
   (253847, 0, 1, 0, 0, 0, 100, 0, 2300, 3800, 8000, 12000, 0, 0, 11, 20792, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Elaadrin Evengale - In Combat - Cast ''''20792'''' on Victim'''),
   (254089, 0, 0, 1, 62, 0, 100, 0, 1570058, 2, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Coriella Calmbreeze - On Gossip Option 2 Selected - Close Gossip'),
   (254089, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 11, 24751, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Coriella Calmbreeze - Linked - Cast Trick or Treat at the player'),
+  (254089, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 254089, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92514, credit 254089'),
+  (254089, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 92514, credit 254089'),
+  (254089, 0, 903, 904, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 254089, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93461, credit 254089'),
+  (254089, 0, 904, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93461, credit 254089'),
   (254128, 0, 0, 1, 73, 0, 100, 0, 0, 0, 0, 0, 0, 0, 64, 1, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Wardrobe - On Spellclick - Store Clicker'),
   (254128, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 67, 1, 8000, 8000, 0, 0, 100, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Wardrobe - On Link - Create Timed Event 1 (listen)'),
   (254596, 0, 0, 0, 0, 0, 100, 0, 10100, 16800, 8000, 12000, 0, 0, 11, 11986, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Al''''Aketh Healer - In Combat - Cast ''''11986'''' on Victim'''),
@@ -109,6 +166,8 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (256083, 0, 50, 51, 62, 0, 100, 0, 1570108, 0, 0, 0, 0, 0, 33, 256083, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Riaani Nightwind - On Gossip Select - Quest Credit Listen to Riaani (93737)'),
   (256083, 0, 51, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Riaani Nightwind - Linked - Close Gossip'),
   (256092, 0, 0, 0, 0, 0, 100, 0, 4500, 7500, 21000, 35000, 0, 0, 11, 5422, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Shadowgale Shriekling - In Combat - Cast ''''5422'''' on Victim'''),
+  (256247, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 256247, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93746, credit 256247'),
+  (256247, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 93746, credit 256247'),
   (256617, 0, 0, 0, 0, 0, 100, 0, 800, 1300, 8000, 12000, 0, 0, 11, 23103, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, '''Baron Anvillaxx - In Combat - Cast ''''23103'''' on Self'''),
   (256618, 0, 0, 0, 0, 0, 100, 0, 2300, 3800, 4900, 8100, 0, 0, 11, 9532, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Windshaper Shaman - In Combat - Cast ''''9532'''' on Victim'''),
   (256619, 0, 0, 0, 0, 0, 100, 0, 2300, 3800, 3600, 6100, 0, 0, 11, 9672, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''High Order Mage - In Combat - Cast ''''9672'''' on Victim'''),
@@ -116,10 +175,39 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
   (256966, 0, 0, 0, 0, 0, 100, 0, 2300, 3800, 7200, 12000, 0, 0, 11, 20802, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Skypriest Aanders - In Combat - Cast ''''20802'''' on Victim'''),
   (257065, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Missionary Jasaan - Linked - Close Gossip'),
   (257521, 0, 0, 0, 0, 0, 100, 0, 2200, 3700, 2800, 4700, 0, 0, 11, 9672, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''High Order Apprentice - In Combat - Cast ''''9672'''' on Victim'''),
+  (257521, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 257521, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94411, credit 257521'),
+  (257521, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94411, credit 257521'),
+  (257521, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94411, credit 257521'),
   (257532, 0, 0, 0, 0, 0, 100, 0, 4100, 6800, 8000, 12000, 0, 0, 11, 9532, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Windshaper Novice Seer - In Combat - Cast ''''9532'''' on Victim'''),
+  (257532, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 257532, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94413, credit 257532'),
+  (257532, 0, 901, 902, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94413, credit 257532'),
+  (257532, 0, 902, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 41, 500, 30, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 94413, credit 257532'),
   (257554, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Halaan Hawk-Eye - Linked - Close Gossip'),
   (258130, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Jorel Windsinger - Linked - Close Gossip'),
   (259013, 0, 0, 1, 62, 0, 100, 0, 1570106, 0, 0, 0, 0, 0, 56, 266434, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, '''Resaan Nimbuswalker - On Gossip Option 0 Selected - Add Item Resaan''''s Heirloom'''),
   (259013, 0, 1, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Resaan Nimbuswalker - Linked - Close Gossip'),
+  (267304, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 267304, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 96996, credit 267304'),
+  (267304, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 96996, credit 267304'),
+  (267305, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 267305, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 96996, credit 267305'),
+  (267305, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 96996, credit 267305'),
+  (267306, 0, 900, 901, 64, 0, 100, 0, 1, 0, 0, 0, 0, 0, 33, 267306, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 96996, credit 267306'),
+  (267306, 0, 901, 0, 61, 0, 100, 0, 0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in for a C++ credit: quest 96996, credit 267306'),
   (268602, 0, 0, 0, 0, 0, 100, 0, 0, 0, 8000, 12000, 0, 0, 11, 15039, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Skypriest Faladiel - In Combat - Cast ''''15039'''' on Victim'''),
-  (276416, 0, 0, 0, 0, 0, 100, 0, 2300, 3800, 8000, 12000, 0, 0, 11, 9532, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Windshaper Elementalist - In Combat - Cast ''''9532'''' on Victim''');
+  (276416, 0, 0, 0, 0, 0, 100, 0, 2300, 3800, 8000, 12000, 0, 0, 11, 9532, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, '''Windshaper Elementalist - In Combat - Cast ''''9532'''' on Victim'''),
+  (314000, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 252665, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92470, item 252665'),
+  (314001, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 252670, 10, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92515, item 252670'),
+  (314002, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 252661, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92550, item 252661'),
+  (314003, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 0, 8, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92553, item 0'),
+  (314004, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 253597, 7, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92684, item 253597'),
+  (314005, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 253596, 7, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92685, item 253596'),
+  (314006, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 254378, 8, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92741, item 254378'),
+  (314007, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 255658, 10, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92834, item 255658'),
+  (314008, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 257107, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 92850, item 257107'),
+  (314009, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 257941, 6, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 93317, item 257941'),
+  (314010, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 257945, 10, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 93319, item 257945'),
+  (314011, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 255658, 10, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 93740, item 255658'),
+  (314012, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 254871, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 93927, item 254871'),
+  (314013, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 265140, 20, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 94486, item 265140'),
+  (314014, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 265141, 10, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 94487, item 265141'),
+  (314015, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 265475, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 94488, item 265475'),
+  (314016, 2, 0, 0, 46, 0, 100, 0, 0, 0, 0, 0, 0, 0, 56, 266434, 1, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 'Stand-in at retail''s map marker: quest 94897, item 266434');
