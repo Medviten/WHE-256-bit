@@ -108,6 +108,12 @@ Monk_CharacterCreate.lua
 - The heal/damage calibration is two factors from three WotLK spells, not per-spell tuning; Stagger's DoT is
   physical, so armor and Sturdy Ox's 25% reduce it again
 - The core with the scripts has not been compiled yet (no local Boost for a syntax check)
+- The stance forms (20 Wise Serpent, 23 Sturdy Ox, 24 Fierce Tiger) are made stances in SpellShapeshiftForm (flags
+  7, as MoP's); with the stock rows, the attacks' "not while shapeshifted" attribute blocked them in a stance
+- Tooltips: MoP's weapon range (\$<low>..\$<high>, unknown to 3.3.5a) reads "N% weapon damage" for the
+  weapon-scripted attacks; Jab and Tiger Palm show their level-80 amount (the script scales it down by level)
+- Chi shows as four orbs under the player frame (WHE-common's FrameXML `MonkChi.lua`); the bar under energy is
+  mana, the stock alternate bar
 - Not enough Chi says "Not enough energy": the client names the player's bar, not the spell's power
 - Spell descriptions that quote a Chi amount from an effect show it in thousandths
 - Two trees together fit in 71 points, so a level 80 Monk can fill two of them

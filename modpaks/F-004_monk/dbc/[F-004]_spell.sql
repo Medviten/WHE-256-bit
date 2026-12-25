@@ -23,7 +23,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Jab',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'You Jab the target, dealing ${1.5*$<low>} to ${1.5*$<high>} damage and generating $s2 Chi.$?a121278[
+  `spell_desc_enus` = 'You Jab the target, dealing $s1 damage and generating $s2 Chi.$?a121278[
 
 Caster weapons deal increased damage.][]',
   `spell_tooltip_enus` = '',
@@ -117,7 +117,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Blackout Kick',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'Kick with a blast of Chi energy, dealing ${7.12*$<low>} to ${7.12*$<high>} Physical damage$?s116645&a115070[ to your target and ${3.56*$<low>} to ${3.56*$<high>} to up to $116645s4 additional nearby targets][].$?s128595[
+  `spell_desc_enus` = 'Kick with a blast of Chi energy, dealing 712% weapon damage$?s116645&a115070[ to your target and 356% weapon damage to up to $116645s4 additional nearby targets][].$?s128595[
 
 If behind the target, you deal an additional $m2% damage over $128531d. If in front of the target, you are instantly healed for $m2% of the damage done.][] $?s117967[
 
@@ -242,7 +242,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Tiger Palm',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'Attack with the palm of your hand, dealing $?a116645[${6*$<low>} to ${6*$<high>}][${3*$<low>} to ${3*$<high>}] damage.
+  `spell_desc_enus` = 'Attack with the palm of your hand, dealing $?a116645[$s1][$s1] damage.
 
 Also grants you Tiger Power, causing your attacks to ignore $125359m1% of enemies'' armor for $125359d.$?a121278[
 
@@ -461,7 +461,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Spinning Crane Kick',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'You spin while kicking in the air, dealing ${1.59*$<low>} to ${1.59*$<high>} damage to all nearby enemies $?s118672[and ${$117640m1+($sp*0.1152)} healing to nearby allies ][]every ${$101546t1}.2 sec, within $107270A1 yards. $?s120479[][Movement speed is reduced by $101546s2%. ]Generates $129881m1 Chi, if it hits at least $129881m2 targets. Lasts $101546d.
+  `spell_desc_enus` = 'You spin while kicking in the air, dealing 159% weapon damage to all nearby enemies $?s118672[and ${$117640m1+($sp*0.1152)} healing to nearby allies ][]every ${$101546t1}.2 sec, within $107270A1 yards. $?s120479[][Movement speed is reduced by $101546s2%. ]Generates $129881m1 Chi, if it hits at least $129881m2 targets. Lasts $101546d.
 
 During Spinning Crane Kick, you can continue to dodge and parry.$?a121278[
 
@@ -878,7 +878,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Rising Sun Kick',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'You kick upwards, dealing ${14.4*$<low>} to ${14.4*$<high>} damage and applying Mortal Wounds to the target.
+  `spell_desc_enus` = 'You kick upwards, dealing 1440% weapon damage and applying Mortal Wounds to the target.
 
 Also causes all targets within $130320A1 yards to take an increased $130320m1% damage from your abilities for $130320d.
 
@@ -1267,10 +1267,10 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Fists of Fury',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'Pummel all targets in front of you with rapid hand strikes, stunning them and dealing ${7.5*$<low>} to ${7.5*$<high>} damage immediately and every ${$113656d/4}.2 sec for $113656d.  Damage is spread evenly over all targets.$?s125671[
+  `spell_desc_enus` = 'Pummel all targets in front of you with rapid hand strikes, stunning them and dealing 750% weapon damage immediately and every ${$113656d/4}.2 sec for $113656d.  Damage is spread evenly over all targets.$?s125671[
 
 Your parry chance is increased by 100% while channeling.][]',
-  `spell_tooltip_enus` = 'Enemies in front of you take ${7.5*$<low>} to ${7.5*$<high>} damage every ${$113656d/4}.2 sec. $?s125671[Parrying all attacks.][]',
+  `spell_tooltip_enus` = 'Enemies in front of you take 750% weapon damage every ${$113656d/4}.2 sec. $?s125671[Parrying all attacks.][]',
   `proc_chance` = 101,
   `equipped_item_class` = -1,
   `damage_class` = 2,
@@ -1682,7 +1682,7 @@ INSERT INTO `spell` SET
   `school_mask` = 8,
   `spell_name_enus` = 'Expel Harm',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'Instantly heals yourself for ${7*$<low>} to ${7*$<high>}, and causes $115129s2% of the amount healed to instantly be dealt to a nearby enemy as Nature damage within $115129A1 yards. Generates $m2 Chi.$?a121278[
+  `spell_desc_enus` = 'Instantly heals yourself for 700% weapon damage, and causes $115129s2% of the amount healed to instantly be dealt to a nearby enemy as Nature damage within $115129A1 yards. Generates $m2 Chi.$?a121278[
 
 Caster weapons deal increased healing and damage.][]
 ',
@@ -6056,7 +6056,7 @@ INSERT INTO `spell` SET
   `school_mask` = 8,
   `spell_name_enus` = 'Rushing Jade Wind',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'You summon a whirling tornado around you which deals ${1.59*$<low>} to ${1.59*$<high>} damage to all nearby enemies $?s118672[and ${$117640m1*0.8+($sp*0.8*0.1152)} healing to nearby allies ][]every ${$116847t1}.2 sec, within $107270A1 yards. Generates $129881m1 Chi, if it hits at least $129881m2 targets. Lasts $116847d.
+  `spell_desc_enus` = 'You summon a whirling tornado around you which deals 159% weapon damage to all nearby enemies $?s118672[and ${$117640m1*0.8+($sp*0.8*0.1152)} healing to nearby allies ][]every ${$116847t1}.2 sec, within $107270A1 yards. Generates $129881m1 Chi, if it hits at least $129881m2 targets. Lasts $116847d.
 
 Replaces Spinning Crane Kick.',
   `spell_tooltip_enus` = 'Attacking all nearby enemies for physical damage every ${$116847t1}.2 sec.',
@@ -8097,7 +8097,7 @@ INSERT INTO `spell` SET
   `spell_name_enus` = 'Fists of Fury',
   `spell_subtext_enus` = '',
   `spell_desc_enus` = '$@spelldesc113656',
-  `spell_tooltip_enus` = 'Stunned and taking ${7.5*$<low>} to ${7.5*$<high>} damage every ${$113656d/4}.2 sec.',
+  `spell_tooltip_enus` = 'Stunned and taking 750% weapon damage every ${$113656d/4}.2 sec.',
   `proc_chance` = 101,
   `equipped_item_class` = -1,
   `damage_class` = 2,
@@ -8853,7 +8853,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Keg Smash',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'You smash a keg of brew on the target, dealing ${10.00*$<low>} to ${10.00*$<high>} damage to all nearby enemies within $A1 yards. Also drenches targets in your Dizzying Haze and applies the Weakened Blows effect. Generates $127796m1 Chi.
+  `spell_desc_enus` = 'You smash a keg of brew on the target, dealing 1000% weapon damage to all nearby enemies within $A1 yards. Also drenches targets in your Dizzying Haze and applies the Weakened Blows effect. Generates $127796m1 Chi.
 
 |Tinterface\\icons\\ability_monk_drunkenhaze.blp:18|t |cFFFFFFFFDizzying Haze|r|r
 $@spelldesc123727
@@ -11221,7 +11221,7 @@ INSERT INTO `spell` SET
   `spell_subtext_enus` = 'Passive',
   `spell_desc_enus` = 'Increases your chance to parry by $s2%.
 
-Whenever you parry an attack, you reflexively strike back at the enemy for ${4.5*$<low>} to ${4.5*$<high>} damage. This effect has a 1 sec cooldown.',
+Whenever you parry an attack, you reflexively strike back at the enemy for 450% weapon damage. This effect has a 1 sec cooldown.',
   `spell_tooltip_enus` = '',
   `proc_chance` = 100,
   `equipped_item_class` = -1,
@@ -11304,7 +11304,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Swift Reflexes',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'Whenever you parry an attack, you reflexively strike back at the enemy for ${0.3*$<low>} to ${0.3*$<high>} damage. This strike has a 1 sec cooldown.',
+  `spell_desc_enus` = 'Whenever you parry an attack, you reflexively strike back at the enemy for 30% weapon damage. This strike has a 1 sec cooldown.',
   `spell_tooltip_enus` = '',
   `proc_chance` = 101,
   `equipped_item_class` = -1,
@@ -16121,7 +16121,7 @@ INSERT INTO `spell` SET
   `school_mask` = 1,
   `spell_name_enus` = 'Keg Smash',
   `spell_subtext_enus` = '',
-  `spell_desc_enus` = 'You smash a keg of brew on the target, dealing ${10.00*$<low>} to ${10.00*$<high>} damage to all nearby enemies within $A1 yards. Also drenches targets in your Dizzying Haze and applies the Weakened Blows effect. Generates $127796m1 Chi.
+  `spell_desc_enus` = 'You smash a keg of brew on the target, dealing 1000% weapon damage to all nearby enemies within $A1 yards. Also drenches targets in your Dizzying Haze and applies the Weakened Blows effect. Generates $127796m1 Chi.
 
 |Tinterface\\icons\\ability_monk_drunkenhaze.blp:18|t |cFFFFFFFFDizzying Haze|r|r
 $@spelldesc123727

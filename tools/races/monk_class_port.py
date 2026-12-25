@@ -90,6 +90,14 @@ SCRIPTS = [(115072, "spell_monk_expel_harm"), (119582, "spell_monk_purifying_bre
            (116841, "spell_monk_tigers_lust"), (126892, "spell_monk_zen_pilgrimage")]
 # Zen Pilgrimage's destination, the Peak of Serenity (F-133's Pandaria): spell -> (map, x, y, z, o)
 TARGET_POSITIONS = {126892: (870, 3818.55, 1793.18, 950.35, 0.0)}
+# MoP's $<low>..$<high> weapon range, which 3.3.5 shows as 0: spells whose effect carries the real (scaled) amount show
+# $s1, the weapon-scripted ones "N% weapon damage"
+DBC_AMOUNT_TOOLTIPS = {100780, 100787}      # Jab, Tiger Palm
+WEAPON_RANGE = re.compile(r"\$\{([\d.]+)\*\$<low>\} to \$\{\1\*\$<high>\}( Physical)?( damage)?")
+CLASS_ICON = 6340                           # MoP's SpellIcon Interface\Icons\classicon_monk (in WHE-common's F-004 icons)
+# the stances' forms (aura 36): stock 3.3.5 rows are real shapeshifts (flags 0), so Jab's "not while shapeshifted"
+# attribute blocked it; MoP's are stances like the warrior's (flags 7, no creature type)
+STANCE_FORMS = {20: "Wise Serpent", 23: "Sturdy Ox", 24: "Fierce Tiger"}
 STAGGER_STANCE = 115069        # its second part (a split helper) carries the absorb spell_monk_stagger turns into Stagger
 # attack power coefficients MoP only gives in the tooltip ($m1 + AP x c): spell -> (ap_bonus, ap_dot_bonus)
 AP_BONUS = {132463: (0.45, 0), 132467: (0.45, 0), 130654: (1.0, 0), 124081: (0, 0.104), 124040: (0.385, 0),
@@ -182,6 +190,8 @@ class Port:
                  + tuple(TARGET_POSITIONS) if self.map.get(s) != s]
         if moved:
             sys.exit("spells the core scripts name by MoP id got other ids or were left out: %s" % moved)
+        self.class_icon = self.sp.icon(CLASS_ICON)
+        self.weapon_tooltips()
         for mop, here in self.map.items():
             row = self.sp.rows.get(here)
             if row is None:
@@ -214,6 +224,19 @@ class Port:
         d["base_points"] = max(0, int(round(value * (1 - var / 2))) - 1)
         d["real_points_per_level"] = 0.0
         self.scaled.add(sid)
+
+    def weapon_tooltips(self):
+        for sid, row in self.sp.rows.items():
+            for k in ("spell_desc_enus", "spell_tooltip_enus"):
+                text = row.get(k)
+                if not text:
+                    continue
+                if sid in DBC_AMOUNT_TOOLTIPS:
+                    text = WEAPON_RANGE.sub(lambda m: "$s1" + (m.group(2) or "") + (m.group(3) or ""), text)
+                else:
+                    text = WEAPON_RANGE.sub(lambda m: "%g%% weapon damage" % round(float(m.group(1)) * 100, 1), text)
+                assert "$<low>" not in text and "$<high>" not in text, (sid, text)
+                row[k] = text
 
     def cost(self, mop, row):
         rows = self.power.get(mop)
@@ -379,7 +402,7 @@ class Port:
             r = {"id": sid, "category": 7, "cost": 0}
             r.update(self.named("name", label))
             r.update(self.named("desc", ""))
-            r["icon_id"] = 0
+            r["icon_id"] = self.class_icon      # spec icons aren't fetched yet: the class icon on every tab
             r.update(self.named("verb", ""))
             r["can_link"] = 0
             out.append(r)
@@ -424,7 +447,7 @@ class Port:
         for order, (label, skill, tab) in enumerate(SPECS.values()):
             r = {"id": tab}
             r.update(self.named("name", label))
-            r.update(spell_icon=0, race_mask=0, class_mask=MASK, creature_family=0, order_index=order,
+            r.update(spell_icon=self.class_icon, race_mask=0, class_mask=MASK, creature_family=0, order_index=order,
                      background_file="Monk" + label)
             out.append(r)
         return out
@@ -464,6 +487,9 @@ class Port:
                  "skillraceclassinfo": insert("skillraceclassinfo", self.srci_rows()),
                  "talenttab": insert("talenttab", self.tab_rows()),
                  "talent": insert("talent", talents)}
+        files["spellshapeshiftform"] = "".join(
+            "UPDATE `spellshapeshiftform` SET `name_enus` = '%s', `creature_type_1` = 7, `creature_type_2` = -1 WHERE `id` = %d;\n"
+            % (name, form) for form, name in sorted(STANCE_FORMS.items()))
         if self.sp.next_id > SPELL_END:
             sys.exit("more spells than F-004's block holds (%d)" % self.sp.next_id)
         head = ("-- [F-004] monk: {t}, generated from MoP 5.4.8's client data by tools/races/monk_class_port.py.\n"

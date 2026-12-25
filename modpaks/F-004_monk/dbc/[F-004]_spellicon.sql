@@ -354,6 +354,12 @@ INSERT INTO `spellicon` SET
   `id` = 6335,
   `name` = 'Interface\\Icons\\tradeskill_inscription_jadeserpent';
 
+-- Interface\Icons\classicon_monk
+DELETE FROM `spellicon` WHERE `id` = 6340;
+INSERT INTO `spellicon` SET
+  `id` = 6340,
+  `name` = 'Interface\\Icons\\classicon_monk';
+
 -- Interface\Icons\monk_ability_summonoxstatue
 DELETE FROM `spellicon` WHERE `id` = 6349;
 INSERT INTO `spellicon` SET

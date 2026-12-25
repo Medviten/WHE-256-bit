@@ -60,6 +60,7 @@ Interface\Icons\ability_monk_uplift
 Interface\Icons\ability_monk_zenmeditation
 Interface\Icons\ability_shaman_repulsiontotem
 Interface\Icons\achievement_brewery_2
+Interface\Icons\classicon_monk
 Interface\Icons\inv_misc_herb_jadetealeaf
 Interface\Icons\mail_gmicon
 Interface\Icons\mail_gmicon
