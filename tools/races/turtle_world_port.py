@@ -12,7 +12,7 @@ Kingdoms' and Kalimdor's terrain for everyone. Here the terrain is a terrain swa
   822, 35) and in stock dungeons stay in phase 1. Turtle quests get a CONDITION_PHASEMASK availability condition, so
   stock NPCs Turtle made quest givers only offer them in the phase
 - Ids another modpak (or this one's DBCs) already uses are moved into F-161 blocks: creature entries 474 (MoP ids of
-  F-133/F-134), items, creature loot ids, area ids (Cataclysm ids of F-010/F-153, and every retail id: the retail map ports keep theirs), taxi nodes; WMOAreaTable rows,
+  F-133/F-134), items, creature loot ids, quest ids (retail's: the retail map ports keep theirs), area ids (Cataclysm ids of F-010/F-153, and every retail id: the retail map ports keep theirs), taxi nodes; WMOAreaTable rows,
   taxi paths and path nodes are all renumbered. Everything else keeps Turtle's id. Every area gets a new exploration
   bit (16100 and up: everything below 4096 is taken, so exploring them needs F-135's extended field)
 - Turtle's *_dbc override tables become dbc/ SQL (WHE never uses AzerothCore's *_dbc tables); the client tables only
@@ -35,7 +35,7 @@ PHASE = 0x20000000
 SPELL = 14999017
 SWAP_MAPS = {0: (3161, "AzerothTurtle", "Eastern Kingdoms (Turtle)"), 1: (3162, "KalimdorTurtle", "Kalimdor (Turtle)")}
 SKIP_MAPS = {36, 43, 209}
-CREATURE_BASE, LOOT_BASE, ITEM_BASE = 1610000, 1615000, 1610000
+CREATURE_BASE, LOOT_BASE, ITEM_BASE, QUEST_BASE = 1610000, 1615000, 1610000, 1610000
 AREA_BASE, AREA_BIT_BASE = 30000, 16100   # areas above retail's ids (17798 in 12.1.5), below 32768 (quest_template.QuestSortID is a smallint)
 RETAIL_AREAS = "D:/wow-scratch/er/db2/AreaTable.csv"   # retail 12.1.5.70961's AreaTable (wago.tools)
 WMOAREA_BASE, PATHNODE_BASE, PATH_BASE = 1610000, 1610000, 16100
@@ -237,9 +237,9 @@ class Port:
         self.files = {}
         whe = modpak_ids(os.path.dirname(os.path.abspath(modpak)), modpak, {
             "creature_template", "item_template", "item", "creature_loot_template", "areatable", "taxinodes",
-            "taxipath", "map", "spell"})
+            "taxipath", "map", "spell", "quest_template"})
         # AzerothCore's own rows count as taken too: Turtle reuses a few stock entries (19, 67, 82, 108)
-        ac = modpak_ids(AC_WORLD, None, {"creature_template", "item_template", "creature_loot_template"})
+        ac = modpak_ids(AC_WORLD, None, {"creature_template", "item_template", "creature_loot_template", "quest_template"})
         for t in ac:
             whe[t] |= ac[t]
         stock_area = Dbc(os.path.join(STOCK_DBC, "AreaTable.dbc"))
@@ -262,6 +262,8 @@ class Port:
         self.I = plan(q("SELECT entry FROM item_template"), whe["item_template"] | whe["item"], ITEM_BASE, "items")
         self.Lt = plan(q("SELECT lootid FROM creature_template WHERE lootid > 0"), whe["creature_loot_template"], LOOT_BASE,
                        "creature loot ids")
+        # Turtle reuses retail quest ids (Broken Isles' 39991.., Nazjatar's 55032): those stay the retail port's
+        self.Q = plan(q("SELECT ID FROM quest_template"), whe["quest_template"], QUEST_BASE, "quests")
         # retail's ids count as taken too: the retail map ports keep them (Voidstorm's 16213.. were Turtle areas)
         retail_areas = {int(r["ID"]) for r in csv.DictReader(open(RETAIL_AREAS, encoding="utf-8"))}
         self.A = plan(q("SELECT ID FROM areatable_dbc"), whe["areatable"] | set(stock_area.rows) | retail_areas,
@@ -282,7 +284,7 @@ class Port:
         assert SPELL not in whe["spell"], "spell id taken"
         # every Turtle area gets its own exploration bit
         self.bits = {a: AREA_BIT_BASE + i for i, a in enumerate(sorted(q("SELECT ID FROM areatable_dbc")))}
-        self.quests = q("SELECT ID FROM quest_template")
+        self.quests = {self.Q.get(i, i) for i in q("SELECT ID FROM quest_template")}
         self.turtle_c = q("SELECT entry FROM creature_template")
         self.own_c = {self.C.get(e, e) for e in self.turtle_c}
         self.own_go = q("SELECT entry FROM gameobject_template")
@@ -300,6 +302,12 @@ class Port:
 
     def a(self, v):
         return self.A.get(v, v) if isinstance(v, int) and v > 0 else v
+
+    def qid(self, v):
+        """A quest id; negative ones (PrevQuestID, NextQuestID, ExclusiveGroup, breadcrumbs) keep their sign."""
+        if not isinstance(v, int) or not v:
+            return v
+        return self.Q.get(abs(v), abs(v)) * (1 if v > 0 else -1)
 
     def remap(self, r, cols, fn):
         for col in cols:
@@ -535,7 +543,13 @@ INSERT INTO `spell` SET
         out["pool_template"] = (rows(db, "pool_template"), "entry")
         out["pool_pool"] = (rows(db, "pool_pool"), "pool_id")
         out["pool_gameobject"] = ([r for r in rows(db, "pool_gameobject") if r["guid"] in gguids], "guid")
-        for t, key in (("gameobject_template", "entry"), ("gameobject_template_addon", "entry"), ("npc_text", "ID"),
+        got = rows(db, "gameobject_template")
+        for r in got:
+            k = {3: "Data8", 10: "Data1"}.get(r["type"])
+            if k:
+                r[k] = self.qid(r[k])
+        out["gameobject_template"] = (got, "entry")
+        for t, key in (("gameobject_template_addon", "entry"), ("npc_text", "ID"),
                        ("gossip_menu", "MenuID"), ("gossip_menu_option", "MenuID"), ("page_text", "ID"),
                        ("trainer", "Id"), ("trainer_spell", "TrainerId"), ("areatrigger", "entry"),
                        ("areatrigger_teleport", "ID"), ("areatrigger_tavern", "id"), ("instance_template", "map"),
@@ -549,6 +563,7 @@ INSERT INTO `spell` SET
             r["entry"] = I(r["entry"])
             r["AllowableRace"] = self.race_mask(r["AllowableRace"], item=True)
             r["AllowableRace_2"] = self.race_mask2(r["AllowableRace"])
+            r["startquest"] = self.qid(r["startquest"])
         out["item_template"] = (it, "entry")
 
         for t in ("creature_loot_template", "gameobject_loot_template", "reference_loot_template", "item_loot_template",
@@ -564,7 +579,9 @@ INSERT INTO `spell` SET
             out[t] = (data, "Entry")
 
         qt = rows(db, "quest_template")
+        Q = self.qid
         for r in qt:
+            r["ID"], r["RewardNextQuest"] = Q(r["ID"]), Q(r["RewardNextQuest"])
             for n in range(1, 5):
                 k = "RequiredNpcOrGo%d" % n
                 if (r[k] or 0) > 0:
@@ -579,12 +596,14 @@ INSERT INTO `spell` SET
             r["AllowableRaces"] = self.race_mask(mask)
             r["AllowableRaces_2"] = self.race_mask2(mask)
         out["quest_template"] = (qt, "ID")
-        for t in ("quest_template_addon", "quest_offer_reward", "quest_request_items"):
-            out[t] = (rows(db, t), "ID")
+        out["quest_template_addon"] = ([self.remap(r, ["ID", "PrevQuestID", "NextQuestID", "ExclusiveGroup",
+                                                       "BreadcrumbForQuestId"], Q) for r in rows(db, "quest_template_addon")], "ID")
+        for t in ("quest_offer_reward", "quest_request_items"):
+            out[t] = ([self.remap(r, ["ID"], Q) for r in rows(db, t)], "ID")
         for t in ("creature_queststarter", "creature_questender"):
-            out[t] = ([self.remap(r, ["id"], C) for r in rows(db, t)], "quest")
+            out[t] = ([self.remap(r, ["id"], C) and self.remap(r, ["quest"], Q) for r in rows(db, t)], "quest")
         for t in ("gameobject_queststarter", "gameobject_questender"):
-            out[t] = (rows(db, t), "quest")
+            out[t] = ([self.remap(r, ["quest"], Q) for r in rows(db, t)], "quest")
 
         out["smart_scripts"] = (self.smart(rows(db, "smart_scripts")), None)
         out["conditions"] = (self.conditions(rows(db, "conditions")), None)
@@ -607,6 +626,8 @@ INSERT INTO `spell` SET
     SMART_ACTION_ITEM = {56, 57}                     # add / remove item
     SMART_TARGET_CREATURE_P1 = {9, 11, 19}           # creature range / distance / closest creature
     SMART_EVENT_CREATURE_P1 = {17}                   # summoned unit
+    SMART_EVENT_QUEST_P1 = {19, 20}                  # quest accepted / rewarded
+    SMART_ACTION_QUEST = {6, 7, 15, 26}              # fail / add quest, area explored or event happens (single, group)
 
     def smart(self, data):
         C, I = self.c, self.i
@@ -629,6 +650,10 @@ INSERT INTO `spell` SET
                 r["target_param2"] = C(r["target_param2"])
             if r["event_type"] in self.SMART_EVENT_CREATURE_P1:
                 r["event_param1"] = C(r["event_param1"])
+            if r["event_type"] in self.SMART_EVENT_QUEST_P1:
+                r["event_param1"] = self.qid(r["event_param1"])
+            if r["action_type"] in self.SMART_ACTION_QUEST:
+                r["action_param1"] = self.qid(r["action_param1"])
         return data
 
     def conditions(self, data):
@@ -651,6 +676,10 @@ INSERT INTO `spell` SET
                 r["ConditionValue1"] = C(r["ConditionValue1"])
             if ct == 31 and r["ConditionValue1"] == 3:
                 r["ConditionValue2"] = C(r["ConditionValue2"])
+            if st in (19, 20):                           # quest available / show mark: SourceEntry the quest
+                r["SourceEntry"] = self.qid(r["SourceEntry"])
+            if ct in (8, 9, 14, 28, 43, 47):             # quest rewarded / taken / none / complete / daily / state
+                r["ConditionValue1"] = self.qid(r["ConditionValue1"])
         # Turtle's quests: only in the phase (stock NPCs Turtle made quest givers would offer them to everyone)
         for qid in sorted(self.quests):
             data.append({"SourceTypeOrReferenceId": 19, "SourceGroup": 0, "SourceEntry": qid, "SourceId": 0,
