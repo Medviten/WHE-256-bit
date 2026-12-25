@@ -85,6 +85,21 @@ index 004a5a481..2c7770d31 100644
              break;
          default:
              LOG_ERROR("entities.player", "Invalid gender {} for player", gender);
+diff --git a/src/server/game/Entities/Player/Player.h b/src/server/game/Entities/Player/Player.h
+index 6131bf204..4d576a9aa 100644
+--- a/src/server/game/Entities/Player/Player.h
++++ b/src/server/game/Entities/Player/Player.h
+@@ -329,8 +329,8 @@ struct PlayerInfo
+     float positionY{0.0f};
+     float positionZ{0.0f};
+     float orientation{0.0f};
+-    uint16 displayId_m{0};
+-    uint16 displayId_f{0};
++    uint32 displayId_m{0};
++    uint32 displayId_f{0};
+     PlayerCreateInfoItems item;
+     PlayerCreateInfoSpells customSpells;
+     PlayerCreateInfoSpells  castSpells;
 diff --git a/src/server/game/Entities/Player/PlayerTaxi.cpp b/src/server/game/Entities/Player/PlayerTaxi.cpp
 index 6cf62c95d..27af1d152 100644
 --- a/src/server/game/Entities/Player/PlayerTaxi.cpp
