@@ -10,6 +10,8 @@
 - Flying mounts usable in dungeons and raids (their areas are flagged as flyable, including dungeon entrances on the continents)
 - Dynamic riding speed
     - Journeyman Riding (Riding skill 150) grants a hidden passive that makes every mount at least 100% speed
+    - Artisan Riding (Riding skill 300) grants a hidden passive that makes every flying mount at least 280% flight speed
+      (150% flyers become 280%; 310% mounts stay 310%)
 
 ### Known Issues
 - None

@@ -139,6 +139,7 @@ F-046_mod-playable-slime-giant
 #F-086_travel_form # Off by default (Mists of Pandaria / Battle for Azeroth travel forms instead of the cheetah; keep after the race modpaks and F-011/F-084)
 #F-012_mod-extra-models # Off by default
 #F-015_mod-instamount # Off by default
+#F-190_master-riding # Off by default (untested; Master Riding 375 / 310% and Legendary Riding 450 / 420% flying at the riding trainers; keep after F-015 and before F-174)
 F-026_custom-race-support # required for any custom race to function correctly
 F-171_custom-class-support # Classes past the stock ones (core patch in patches/core); required by F-172 and has to come before it
 #F-002_mod-arac # Off by default

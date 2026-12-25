@@ -1,5 +1,6 @@
 -- Spells
 SET @RidingSkill100                          = 48439; -- vacant spell slot
+SET @RidingSkill280                          = 48448; -- vacant spell slot
 
 -- Localization Strings
 SET @RidingSkill100NameenUS                  = 'Riding Skill 100%';
@@ -36,3 +37,35 @@ SET @RidingSkill100DescriptionUnk2           = '';
 SET @RidingSkill100DescriptionUnk3           = '';
 SET @RidingSkill100DescriptionUnk4           = '';
 
+SET @RidingSkill280NameenUS                  = 'Riding Skill 280%';
+SET @RidingSkill280NamekoKR                  = '';
+SET @RidingSkill280NamefrFR                  = '';
+SET @RidingSkill280NamedeDE                  = '';
+SET @RidingSkill280NamezhCN                  = '';
+SET @RidingSkill280NamezhTW                  = '';
+SET @RidingSkill280NameesES                  = '';
+SET @RidingSkill280NameesMX                  = '';
+SET @RidingSkill280NameruRU                  = '';
+SET @RidingSkill280NamejaJP                  = '';
+SET @RidingSkill280NameptPT                  = '';
+SET @RidingSkill280NameitIT                  = '';
+SET @RidingSkill280NameUnk1                  = '';
+SET @RidingSkill280NameUnk2                  = '';
+SET @RidingSkill280NameUnk3                  = '';
+SET @RidingSkill280NameUnk4                  = '';
+SET @RidingSkill280DescriptionenUS           = 'Increases flying speed while mounted by $s1%.';
+SET @RidingSkill280DescriptionkoKR           = '';
+SET @RidingSkill280DescriptionfrFR           = '';
+SET @RidingSkill280DescriptiondeDE           = '';
+SET @RidingSkill280DescriptionzhCN           = '';
+SET @RidingSkill280DescriptionzhTW           = '';
+SET @RidingSkill280DescriptionesES           = '';
+SET @RidingSkill280DescriptionesMX           = '';
+SET @RidingSkill280DescriptionruRU           = '';
+SET @RidingSkill280DescriptionjaJP           = '';
+SET @RidingSkill280DescriptionptPT           = '';
+SET @RidingSkill280DescriptionitIT           = '';
+SET @RidingSkill280DescriptionUnk1           = '';
+SET @RidingSkill280DescriptionUnk2           = '';
+SET @RidingSkill280DescriptionUnk3           = '';
+SET @RidingSkill280DescriptionUnk4           = '';
