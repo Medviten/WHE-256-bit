@@ -69,6 +69,8 @@ EFFECT_MEANING_DIFFERS = {45}
 
 
 class MopSpells:
+    adjust = None      # optional callback (spell id, MoP SpellEffect row, effect dict) that may change the effect
+
     def __init__(self, mop, stock, data, have, taken, phase_bit=None, entry=None, vehicle=None):
         self.m = lambda n: c406.Dbc(os.path.join(mop, n + ".dbc"))
         self.s = lambda n: c406.Dbc(os.path.join(stock, n + ".dbc"))
@@ -285,6 +287,8 @@ class MopSpells:
                 "spell_class_mask_c": c406.u32(E("mask_c")), "damage_multiplier": c406.f32(E("damage_multiplier")),
                 "bonus_multiplier": c406.f32(E("bonus_multiplier")),
             })
+            if self.adjust:                              # e.g. F-004's SpellEffectScaling values
+                self.adjust(sid, e, effs[-1])
         new = sid if sid not in self.taken else self._new_id()
         name = self.names.get(sid, "")
         sub, desc, tip = self.text.get(sid, ("", "", ""))

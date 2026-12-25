@@ -30,11 +30,23 @@ INSERT INTO `spellicon` SET
   `id` = 5135,
   `name` = 'INTERFACE\\ICONS\\inv_emberweavebandage2';
 
+-- INTERFACE\ICONS\priest_icon_chakra
+DELETE FROM `spellicon` WHERE `id` = 5177;
+INSERT INTO `spellicon` SET
+  `id` = 5177,
+  `name` = 'INTERFACE\\ICONS\\priest_icon_chakra';
+
 -- INTERFACE\ICONS\priest_icon_chakra_green
 DELETE FROM `spellicon` WHERE `id` = 5209;
 INSERT INTO `spellicon` SET
   `id` = 5209,
   `name` = 'INTERFACE\\ICONS\\priest_icon_chakra_green';
+
+-- INTERFACE\ICONS\priest_icon_chakra_red
+DELETE FROM `spellicon` WHERE `id` = 5210;
+INSERT INTO `spellicon` SET
+  `id` = 5210,
+  `name` = 'INTERFACE\\ICONS\\priest_icon_chakra_red';
 
 -- Interface\Icons\ability_shaman_repulsiontotem
 DELETE FROM `spellicon` WHERE `id` = 5757;
@@ -246,6 +258,12 @@ INSERT INTO `spellicon` SET
   `id` = 6198,
   `name` = 'Interface\\Icons\\ability_monk_guard';
 
+-- Interface\Icons\ability_monk_fortifyingale
+DELETE FROM `spellicon` WHERE `id` = 6199;
+INSERT INTO `spellicon` SET
+  `id` = 6199,
+  `name` = 'Interface\\Icons\\ability_monk_fortifyingale';
+
 -- Interface\Icons\ability_monk_elusiveale
 DELETE FROM `spellicon` WHERE `id` = 6200;
 INSERT INTO `spellicon` SET
@@ -311,6 +329,12 @@ DELETE FROM `spellicon` WHERE `id` = 6276;
 INSERT INTO `spellicon` SET
   `id` = 6276,
   `name` = 'Interface\\Icons\\ability_monk_summontigerstatue';
+
+-- Interface\Icons\spell_brew_wheat
+DELETE FROM `spellicon` WHERE `id` = 6288;
+INSERT INTO `spellicon` SET
+  `id` = 6288,
+  `name` = 'Interface\\Icons\\spell_brew_wheat';
 
 -- Interface\Icons\spell_brew_dark
 DELETE FROM `spellicon` WHERE `id` = 6289;

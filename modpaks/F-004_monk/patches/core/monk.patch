@@ -135,3 +135,596 @@ index bb68abf..752346e 100644
          default: throw std::out_of_range("value");
      }
  }
+diff --git a/src/server/scripts/Custom/custom_script_loader.cpp b/src/server/scripts/Custom/custom_script_loader.cpp
+--- a/src/server/scripts/Custom/custom_script_loader.cpp
++++ b/src/server/scripts/Custom/custom_script_loader.cpp
+@@ -20,3 +20,4 @@
++void AddSC_monk_spell_scripts(); // Custom: WHE F-004, the Monk's spell scripts
+ 
+ // The name of this function should match:
+ // void Add${NameOfDirectory}Scripts()
+@@ -26,1 +26,2 @@
++    AddSC_monk_spell_scripts();
+ }
+diff --git a/src/server/scripts/Custom/spell_monk.cpp b/src/server/scripts/Custom/spell_monk.cpp
+new file mode 100644
+--- /dev/null
++++ b/src/server/scripts/Custom/spell_monk.cpp
+@@ -0,0 +1,577 @@
++/*
++ * This file is part of the AzerothCore Project. See AUTHORS file for Copyright information
++ *
++ * This program is free software; you can redistribute it and/or modify it
++ * under the terms of the GNU Affero General Public License as published by the
++ * Free Software Foundation; either version 3 of the License, or (at your
++ * option) any later version.
++ *
++ * This program is distributed in the hope that it will be useful, but WITHOUT
++ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
++ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for
++ * more details.
++ *
++ * You should have received a copy of the GNU General Public License along
++ * with this program. If not, see <http://www.gnu.org/licenses/>.
++ */
++
++/*
++ * Custom: WHE F-004, the Monk's spell scripts (class 10, MoP 5.4.8 spells on their MoP ids).
++ * Damage formulas from TrinityCore MoP Classic's spell_monk.cpp (5.5.4 tooltip formulas), mechanics after
++ * DynastyCore's spell_monk.cpp and Unit::CalcStaggerDamage. Bindings: F-004's [F-004]_monk_spell_scripts.sql.
++ */
++
++#include "CellImpl.h"
++#include "GridNotifiersImpl.h"
++#include "Player.h"
++#include "Random.h"
++#include "ScriptMgr.h"
++#include "SpellAuraEffects.h"
++#include "SpellInfo.h"
++#include "SpellMgr.h"
++#include "SpellScript.h"
++#include "SpellScriptLoader.h"
++
++enum MonkSpells
++{
++    SPELL_MONK_DUAL_WIELD           = 124146,
++    SPELL_MONK_MANA_MEDITATION      = 121278,   // Mistweaver passive: $mist in the damage formula
++    SPELL_MONK_STAGGER              = 124255,   // the periodic damage (effect 1)
++    SPELL_MONK_LIGHT_STAGGER        = 124275,   // indicators of how much is left
++    SPELL_MONK_MODERATE_STAGGER     = 124274,
++    SPELL_MONK_HEAVY_STAGGER        = 124273,
++    SPELL_MONK_FORTIFYING_BREW_BUFF = 120954,
++    SPELL_MONK_ELUSIVE_BREW_STACKS  = 128939,
++    SPELL_MONK_ELUSIVE_BREW         = 115308,
++    SPELL_MONK_RENEWING_MIST_HOT    = 119611,
++    SPELL_MONK_PROVOKE_TAUNT        = 116189,
++    SPELL_MONK_PROVOKE_AOE          = 118635,
++    SPELL_MONK_CHI_TORPEDO_DAMAGE   = 117993,
++    SPELL_MONK_CHI_TORPEDO_HEAL     = 124040
++};
++
++enum MonkCreatures
++{
++    NPC_MONK_BLACK_OX_STATUE        = 61146
++};
++
++// The Monk row (class 10) of MoP's gtSpellScaling, levels 1-80. F-004's data holds an effect's level-80 value.
++static constexpr float MonkSpellScaling[80] =
++{
++    16.296f, 18.970f, 21.644f, 24.318f, 26.992f, 27.143f, 27.265f, 27.380f, 28.597f, 29.269f,
++    29.869f, 30.396f, 30.850f, 32.152f, 33.463f, 34.773f, 36.068f, 37.337f, 38.567f, 39.745f,
++    41.294f, 42.835f, 44.363f, 45.870f, 47.352f, 48.802f, 50.216f, 51.587f, 52.911f, 54.182f,
++    56.527f, 58.906f, 61.316f, 63.754f, 66.219f, 68.707f, 71.217f, 73.746f, 76.292f, 78.851f,
++    81.422f, 84.002f, 86.589f, 89.180f, 91.774f, 94.366f, 96.956f, 99.540f, 102.116f, 104.683f,
++    107.236f, 109.775f, 112.296f, 114.797f, 117.276f, 119.730f, 122.157f, 249.109f, 277.898f, 282.633f,
++    303.650f, 325.525f, 348.274f, 371.914f, 396.460f, 421.927f, 448.333f, 475.691f, 504.019f, 533.332f,
++    563.645f, 594.974f, 627.334f, 660.742f, 695.212f, 730.760f, 767.402f, 805.152f, 844.027f, 884.040f
++};
++
++static float MonkLevelScale(Unit const* caster)
++{
++    uint8 level = std::clamp<uint8>(caster->GetLevel(), 1, 80);
++    return MonkSpellScaling[level - 1] / MonkSpellScaling[79];
++}
++
++// How a 5.5.4 SpellDescriptionVariables formula treats the off-hand (TrinityCore MoP's docs/mop-port/monk-damage.md)
++enum class MonkFormula
++{
++    MainOnly,   // off-hand term only with Dual Wield (124146)
++    WithOffHand // off-hand term from the main hand without Dual Wield, none with a two-hander
++};
++
++// The tooltip's $<low>/$<high>: weapon damage per second plus AP / 14. A two-hander stands in for MoP's 2H override auras.
++static std::pair<float, float> MonkWeaponRange(Unit const* caster, MonkFormula formula, float scale)
++{
++    Player const* player = caster->ToPlayer();
++    bool twoHanded = player && player->IsTwoHandUsed();
++    bool mistweaver = caster->HasAura(SPELL_MONK_MANA_MEDITATION);
++    bool dualWield = player && player->HasSpell(SPELL_MONK_DUAL_WIELD);
++    float dw = twoHanded ? 1.0f : 0.898882275f;
++    float ap = caster->GetTotalAttackPowerValue(BASE_ATTACK) / 14.0f;
++    auto speed = [caster, player](WeaponAttackType type)
++    {
++        Item const* weapon = player ? player->GetWeaponForAttack(type, true) : nullptr;
++        return std::max<uint32>(weapon ? weapon->GetTemplate()->Delay : caster->GetAttackTime(type), 1) / 1000.0f;
++    };
++    auto weapon = [caster](WeaponAttackType type, WeaponDamageRange range) { return caster->GetWeaponDamageRange(type, range); };
++    float mist = 1.0f;
++    float offLow = 0.0f, offHigh = 0.0f;
++    if (formula == MonkFormula::MainOnly)
++    {
++        if (mistweaver)
++            mist = twoHanded ? 0.5f : 0.75f;
++        if (dualWield)
++        {
++            offLow = weapon(OFF_ATTACK, MINDAMAGE) / 2.0f / speed(OFF_ATTACK);
++            offHigh = weapon(OFF_ATTACK, MAXDAMAGE) / 2.0f / speed(OFF_ATTACK);
++        }
++    }
++    else
++    {
++        if (mistweaver)
++            mist = 0.5f;
++        if (!twoHanded)
++        {
++            WeaponAttackType type = dualWield ? OFF_ATTACK : BASE_ATTACK;
++            offLow = weapon(type, MINDAMAGE) / 2.0f / speed(type);
++            offHigh = weapon(type, MAXDAMAGE) / 2.0f / speed(type);
++        }
++    }
++    float mainSpeed = speed(BASE_ATTACK);
++    float low = scale * (dw * (weapon(BASE_ATTACK, MINDAMAGE) / mainSpeed * mist + offLow) + ap - 1.0f);
++    float high = scale * (dw * (weapon(BASE_ATTACK, MAXDAMAGE) / mainSpeed * mist + offHigh) + ap + 1.0f);
++    return { std::max(low, 0.0f), std::max(high, 0.0f) };
++}
++
++// Damage the spell deals itself, outside its own effects (Expel Harm's splash, Touch of Death)
++static void MonkDealDamage(Unit* caster, Unit* target, SpellInfo const* spellInfo, uint32 damage, uint32 schoolMask)
++{
++    SpellNonMeleeDamage log(caster, target, spellInfo, schoolMask);
++    log.damage = damage;
++    caster->SetInCombatWith(target);
++    target->SetInCombatWith(caster);
++    caster->SendSpellNonMeleeDamageLog(&log);
++    caster->DealSpellDamage(&log, true);
++}
++
++// Every spell with a SpellEffectScaling value: its level-80 amount follows the Monk scaling row down to the caster's level
++class spell_monk_scaling : public SpellScript
++{
++    PrepareSpellScript(spell_monk_scaling);
++
++    void Scale(SpellEffIndex /*effIndex*/)
++    {
++        if (Unit* caster = GetCaster())
++            SetEffectValue(int32(GetEffectValue() * MonkLevelScale(caster)));
++    }
++
++    void Register() override
++    {
++        SpellInfo const* spellInfo = sSpellMgr->GetSpellInfo(m_scriptSpellId);
++        if (spellInfo->HasEffect(SPELL_EFFECT_SCHOOL_DAMAGE))
++            OnEffectLaunchTarget += SpellEffectFn(spell_monk_scaling::Scale, EFFECT_ALL, SPELL_EFFECT_SCHOOL_DAMAGE);
++        if (spellInfo->HasEffect(SPELL_EFFECT_HEAL))
++            OnEffectHitTarget += SpellEffectFn(spell_monk_scaling::Scale, EFFECT_ALL, SPELL_EFFECT_HEAL);
++    }
++};
++
++class spell_monk_scaling_aura : public AuraScript
++{
++    PrepareAuraScript(spell_monk_scaling_aura);
++
++    void Scale(AuraEffect const* /*aurEff*/, int32& amount, bool& /*canBeRecalculated*/)
++    {
++        if (Unit* caster = GetCaster())
++            amount = int32(amount * MonkLevelScale(caster));
++    }
++
++    void Register() override
++    {
++        SpellInfo const* spellInfo = sSpellMgr->GetSpellInfo(m_scriptSpellId);
++        for (AuraType type : { SPELL_AURA_PERIODIC_DAMAGE, SPELL_AURA_PERIODIC_HEAL, SPELL_AURA_SCHOOL_ABSORB })
++            if (spellInfo->HasAura(type))
++                DoEffectCalcAmount += AuraEffectCalcAmountFn(spell_monk_scaling_aura::Scale, EFFECT_ALL, type);
++    }
++};
++
++// 100784 Blackout Kick, 107428 Rising Sun Kick, 117418 Fists of Fury, 121253 Keg Smash, 107270 Spinning Crane Kick,
++// 148187 Rushing Jade Wind: the effect carries a placeholder of 1, the damage is multiplier x <low>..<high>
++class spell_monk_weapon_damage : public SpellScript
++{
++    PrepareSpellScript(spell_monk_weapon_damage);
++
++public:
++    spell_monk_weapon_damage(float multiplier, MonkFormula formula, float scale, bool split)
++        : _multiplier(multiplier), _formula(formula), _scale(scale), _split(split) { }
++
++private:
++    void CountTargets(std::list<WorldObject*>& targets)
++    {
++        _targets = targets.size();
++    }
++
++    void HandleDamage(SpellEffIndex /*effIndex*/)
++    {
++        auto [low, high] = MonkWeaponRange(GetCaster(), _formula, _scale);
++        float value = _multiplier * frand(low, high);
++        if (_split) // Fists of Fury: "damage is spread evenly over all targets"
++            value /= std::max<size_t>(_targets, 1);
++        SetEffectValue(int32(value));
++    }
++
++    void Register() override
++    {
++        SpellInfo const* spellInfo = sSpellMgr->GetSpellInfo(m_scriptSpellId);
++        if (_split)
++            OnObjectAreaTargetSelect += SpellObjectAreaTargetSelectFn(spell_monk_weapon_damage::CountTargets, EFFECT_0,
++                Targets(spellInfo->Effects[EFFECT_0].TargetB.GetTarget()));
++        OnEffectLaunchTarget += SpellEffectFn(spell_monk_weapon_damage::HandleDamage, EFFECT_0, SPELL_EFFECT_SCHOOL_DAMAGE);
++    }
++
++    float _multiplier;
++    MonkFormula _formula;
++    float _scale;
++    bool _split;
++    size_t _targets = 1;
++};
++
++// 115072 - Expel Harm: heals 7 x <low>..<high>; half of it hits a nearby enemy as Nature damage (MoP's 115129, whose
++// target type 3.3.5a lacks, so the script deals it)
++class spell_monk_expel_harm : public SpellScript
++{
++    PrepareSpellScript(spell_monk_expel_harm);
++
++    void HandleHeal(SpellEffIndex /*effIndex*/)
++    {
++        auto [low, high] = MonkWeaponRange(GetCaster(), MonkFormula::MainOnly, 1.0f);
++        SetEffectValue(int32(7.0f * frand(low, high)));
++    }
++
++    void HandleDamage()
++    {
++        Unit* caster = GetCaster();
++        int32 healed = GetHitHeal();
++        if (healed <= 0)
++            return;
++        // shortcut: a random enemy within 10 yards, retail takes the closest
++        if (Unit* enemy = caster->SelectNearbyTarget(nullptr, 10.0f))
++            MonkDealDamage(caster, enemy, GetSpellInfo(), healed / 2, SPELL_SCHOOL_MASK_NATURE);
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_expel_harm::HandleHeal, EFFECT_0, SPELL_EFFECT_HEAL);
++        AfterHit += SpellHitFn(spell_monk_expel_harm::HandleDamage);
++    }
++};
++
++// 14999612 - Stance of the Sturdy Ox (part 2): its physical absorb is Stagger. 20% of physical damage taken is held
++// back and dealt over 10 seconds by 124255; Light/Moderate/Heavy Stagger show how much is left (under 3% / 6% / more of
++// maximum health). Shuffle, Brewmaster Training and the mastery are not ported.
++class spell_monk_stagger : public AuraScript
++{
++    PrepareAuraScript(spell_monk_stagger);
++
++    static constexpr int32 STAGGER_PCT = 20;
++    static constexpr int32 STAGGER_DURATION = 10 * IN_MILLISECONDS;
++
++    static bool IsStaggerSpell(SpellInfo const* spellInfo)
++    {
++        return spellInfo && (spellInfo->Id == SPELL_MONK_STAGGER || spellInfo->Id == SPELL_MONK_LIGHT_STAGGER ||
++                             spellInfo->Id == SPELL_MONK_MODERATE_STAGGER || spellInfo->Id == SPELL_MONK_HEAVY_STAGGER);
++    }
++
++    bool Validate(SpellInfo const* /*spellInfo*/) override
++    {
++        return ValidateSpellInfo({ SPELL_MONK_STAGGER, SPELL_MONK_LIGHT_STAGGER, SPELL_MONK_MODERATE_STAGGER, SPELL_MONK_HEAVY_STAGGER });
++    }
++
++    void CalculateAmount(AuraEffect const* /*aurEff*/, int32& amount, bool& /*canBeRecalculated*/)
++    {
++        amount = -1; // never used up: the data's 0 would remove the stance's second part on the first hit
++    }
++
++    void Absorb(AuraEffect* /*aurEff*/, DamageInfo& dmgInfo, uint32& absorbAmount)
++    {
++        absorbAmount = IsStaggerSpell(dmgInfo.GetSpellInfo()) ? 0 : CalculatePct(dmgInfo.GetDamage(), STAGGER_PCT);
++    }
++
++    void AfterAbsorb(AuraEffect* /*aurEff*/, DamageInfo& /*dmgInfo*/, uint32& absorbAmount)
++    {
++        if (!absorbAmount)
++            return;
++        Unit* target = GetTarget();
++        int32 pool = absorbAmount;
++        // what is left of the running Stagger: its ticks still to come
++        if (Aura const* running = target->GetAura(SPELL_MONK_STAGGER))
++            if (AuraEffect const* dot = running->GetEffect(EFFECT_0))
++                pool += dot->GetAmount() * (running->GetDuration() / std::max<int32>(dot->GetAmplitude(), 1));
++        for (uint32 spellId : { SPELL_MONK_STAGGER, SPELL_MONK_LIGHT_STAGGER, SPELL_MONK_MODERATE_STAGGER, SPELL_MONK_HEAVY_STAGGER })
++            target->RemoveAurasDueToSpell(spellId);
++
++        // 124255 lasts until MoP's server ends it: here it runs STAGGER_DURATION, one tick a second
++        int32 perTick = std::max(pool / (STAGGER_DURATION / IN_MILLISECONDS), 1);
++        target->CastCustomSpell(SPELL_MONK_STAGGER, SPELLVALUE_BASE_POINT0, perTick, target, true);
++        if (Aura* dot = target->GetAura(SPELL_MONK_STAGGER))
++        {
++            dot->SetMaxDuration(STAGGER_DURATION);
++            dot->SetDuration(STAGGER_DURATION);
++        }
++        uint32 level = pool < int32(target->CountPctFromMaxHealth(3)) ? SPELL_MONK_LIGHT_STAGGER
++            : pool < int32(target->CountPctFromMaxHealth(6)) ? SPELL_MONK_MODERATE_STAGGER : SPELL_MONK_HEAVY_STAGGER;
++        target->CastSpell(target, level, true);
++    }
++
++    void Register() override
++    {
++        DoEffectCalcAmount += AuraEffectCalcAmountFn(spell_monk_stagger::CalculateAmount, EFFECT_0, SPELL_AURA_SCHOOL_ABSORB);
++        OnEffectAbsorb += AuraEffectAbsorbFn(spell_monk_stagger::Absorb, EFFECT_0);
++        AfterEffectAbsorb += AuraEffectAbsorbFn(spell_monk_stagger::AfterAbsorb, EFFECT_0);
++    }
++};
++
++// 119582 - Purifying Brew: clears all staggered damage
++class spell_monk_purifying_brew : public SpellScript
++{
++    PrepareSpellScript(spell_monk_purifying_brew);
++
++    void HandleHit()
++    {
++        for (uint32 spellId : { SPELL_MONK_STAGGER, SPELL_MONK_LIGHT_STAGGER, SPELL_MONK_MODERATE_STAGGER, SPELL_MONK_HEAVY_STAGGER })
++            GetCaster()->RemoveAurasDueToSpell(spellId);
++    }
++
++    void Register() override
++    {
++        OnHit += SpellHitFn(spell_monk_purifying_brew::HandleHit);
++    }
++};
++
++// 109132 - Roll, 115008 - Chi Torpedo: MoP's rolls are movement auras the 3.3.5a client lacks, so the caster charges
++// forward (backward when walking backward) to the first obstacle. Chi Torpedo also hits enemies and heals allies on the way.
++class spell_monk_roll : public SpellScript
++{
++    PrepareSpellScript(spell_monk_roll);
++
++public:
++    explicit spell_monk_roll(float distance) : _distance(distance) { }
++
++private:
++    static constexpr float ROLL_SPEED = 24.0f;
++    static constexpr float PATH_WIDTH = 3.0f;
++
++    SpellCastResult CheckCast()
++    {
++        if (GetCaster()->HasUnitState(UNIT_STATE_ROOT))
++            return SPELL_FAILED_ROOTED;
++        return SPELL_CAST_OK;
++    }
++
++    void HandleRoll()
++    {
++        Unit* caster = GetCaster();
++        Position start = caster->GetPosition();
++        Position end = start;
++        caster->MovePositionToFirstCollision(end, _distance, caster->HasUnitMovementFlag(MOVEMENTFLAG_BACKWARD) ? float(M_PI) : 0.0f);
++        if (m_scriptSpellId == 115008)
++            HitPath(caster, start, end);
++        caster->GetMotionMaster()->MoveCharge(end.GetPositionX(), end.GetPositionY(), end.GetPositionZ(), ROLL_SPEED);
++    }
++
++    static void HitPath(Unit* caster, Position const& start, Position const& end)
++    {
++        std::list<Unit*> units;
++        Acore::AnyUnitInObjectRangeCheck check(caster, start.GetExactDist2d(&end) + PATH_WIDTH);
++        Acore::UnitListSearcher<Acore::AnyUnitInObjectRangeCheck> searcher(caster, units, check);
++        Cell::VisitObjects(caster, searcher, start.GetExactDist2d(&end) + PATH_WIDTH);
++        float dx = end.GetPositionX() - start.GetPositionX(), dy = end.GetPositionY() - start.GetPositionY();
++        float length2 = std::max(dx * dx + dy * dy, 0.01f);
++        for (Unit* unit : units)
++        {
++            // distance from the unit to the start-end segment
++            float t = std::clamp(((unit->GetPositionX() - start.GetPositionX()) * dx + (unit->GetPositionY() - start.GetPositionY()) * dy) / length2, 0.0f, 1.0f);
++            float px = start.GetPositionX() + t * dx - unit->GetPositionX(), py = start.GetPositionY() + t * dy - unit->GetPositionY();
++            if (px * px + py * py > PATH_WIDTH * PATH_WIDTH)
++                continue;
++            if (caster->IsValidAttackTarget(unit))
++                caster->CastSpell(unit, SPELL_MONK_CHI_TORPEDO_DAMAGE, true);
++            else if (unit != caster && unit->IsAlive() && caster->IsFriendlyTo(unit))
++                caster->CastSpell(unit, SPELL_MONK_CHI_TORPEDO_HEAL, true);
++        }
++    }
++
++    void Register() override
++    {
++        OnCheckCast += SpellCheckCastFn(spell_monk_roll::CheckCast);
++        AfterCast += SpellCastFn(spell_monk_roll::HandleRoll);
++    }
++
++    float _distance;
++};
++
++// 115080 - Touch of Death: only on a target with no more health than the Monk's maximum (players and their pets: 10%),
++// dealing its remaining health
++class spell_monk_touch_of_death : public SpellScript
++{
++    PrepareSpellScript(spell_monk_touch_of_death);
++
++    SpellCastResult CheckCast()
++    {
++        Unit* target = GetExplTargetUnit();
++        if (!target)
++            return SPELL_FAILED_NO_VALID_TARGETS;
++        if (target->IsControlledByPlayer() ? target->GetHealthPct() > 10.0f : target->GetHealth() > GetCaster()->GetMaxHealth())
++            return SPELL_FAILED_BAD_TARGETS;
++        return SPELL_CAST_OK;
++    }
++
++    void PreventDamage(SpellEffIndex effIndex)
++    {
++        PreventHitDefaultEffect(effIndex);
++    }
++
++    void HandleKill(SpellEffIndex /*effIndex*/)
++    {
++        if (Unit* target = GetHitUnit())
++            MonkDealDamage(GetCaster(), target, GetSpellInfo(), target->GetHealth(), GetSpellInfo()->GetSchoolMask());
++    }
++
++    void Register() override
++    {
++        OnCheckCast += SpellCheckCastFn(spell_monk_touch_of_death::CheckCast);
++        OnEffectLaunchTarget += SpellEffectFn(spell_monk_touch_of_death::PreventDamage, EFFECT_0, SPELL_EFFECT_SCHOOL_DAMAGE);
++        OnEffectHitTarget += SpellEffectFn(spell_monk_touch_of_death::HandleKill, EFFECT_0, SPELL_EFFECT_SCHOOL_DAMAGE);
++    }
++};
++
++// 115546 - Provoke: taunts the target, or every enemy near the Monk's Black Ox Statue
++class spell_monk_provoke : public SpellScript
++{
++    PrepareSpellScript(spell_monk_provoke);
++
++    bool Validate(SpellInfo const* /*spellInfo*/) override
++    {
++        return ValidateSpellInfo({ SPELL_MONK_PROVOKE_TAUNT, SPELL_MONK_PROVOKE_AOE });
++    }
++
++    void HandleDummy(SpellEffIndex /*effIndex*/)
++    {
++        if (Unit* target = GetHitUnit())
++            GetCaster()->CastSpell(target, target->GetEntry() == NPC_MONK_BLACK_OX_STATUE ? SPELL_MONK_PROVOKE_AOE : SPELL_MONK_PROVOKE_TAUNT, true);
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_provoke::HandleDummy, EFFECT_0, SPELL_EFFECT_DUMMY);
++    }
++};
++
++// 115203 - Fortifying Brew: the buff is 120954
++class spell_monk_fortifying_brew : public SpellScript
++{
++    PrepareSpellScript(spell_monk_fortifying_brew);
++
++    bool Validate(SpellInfo const* /*spellInfo*/) override
++    {
++        return ValidateSpellInfo({ SPELL_MONK_FORTIFYING_BREW_BUFF });
++    }
++
++    void HandleDummy(SpellEffIndex /*effIndex*/)
++    {
++        GetCaster()->CastSpell(GetCaster(), SPELL_MONK_FORTIFYING_BREW_BUFF, true);
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_fortifying_brew::HandleDummy, EFFECT_0, SPELL_EFFECT_DUMMY);
++    }
++};
++
++// 128938 - Brewing: Elusive Brew: auto-attack crits give Elusive Brew charges, 2-3 with a two-hander, else 1-2
++class spell_monk_brewing_elusive_brew : public AuraScript
++{
++    PrepareAuraScript(spell_monk_brewing_elusive_brew);
++
++    bool Validate(SpellInfo const* /*spellInfo*/) override
++    {
++        return ValidateSpellInfo({ SPELL_MONK_ELUSIVE_BREW_STACKS });
++    }
++
++    bool CheckProc(ProcEventInfo& eventInfo)
++    {
++        return (eventInfo.GetHitMask() & PROC_HIT_CRITICAL) && (eventInfo.GetTypeMask() & PROC_FLAG_DONE_MELEE_AUTO_ATTACK);
++    }
++
++    void HandleProc(AuraEffect const* /*aurEff*/, ProcEventInfo& /*eventInfo*/)
++    {
++        PreventDefaultAction();
++        Unit* target = GetTarget();
++        Player* player = target->ToPlayer();
++        uint8 charges = player && player->IsTwoHandUsed() ? (roll_chance_i(75) ? 3 : 2) : (roll_chance_i(50) ? 2 : 1);
++        for (uint8 i = 0; i < charges; ++i)
++            target->CastSpell(target, SPELL_MONK_ELUSIVE_BREW_STACKS, true);
++    }
++
++    void Register() override
++    {
++        DoCheckProc += AuraCheckProcFn(spell_monk_brewing_elusive_brew::CheckProc);
++        OnEffectProc += AuraEffectProcFn(spell_monk_brewing_elusive_brew::HandleProc, EFFECT_0, SPELL_AURA_DUMMY);
++    }
++};
++
++// 115308 - Elusive Brew: lasts a second per charge, using them up
++class spell_monk_elusive_brew : public SpellScript
++{
++    PrepareSpellScript(spell_monk_elusive_brew);
++
++    SpellCastResult CheckCast()
++    {
++        return GetCaster()->HasAura(SPELL_MONK_ELUSIVE_BREW_STACKS) ? SPELL_CAST_OK : SPELL_FAILED_CASTER_AURASTATE;
++    }
++
++    void HandleHit()
++    {
++        Unit* caster = GetCaster();
++        Aura* stacks = caster->GetAura(SPELL_MONK_ELUSIVE_BREW_STACKS);
++        if (!stacks)
++            return;
++        int32 duration = stacks->GetStackAmount() * IN_MILLISECONDS;
++        stacks->Remove();
++        if (Aura* brew = caster->GetAura(SPELL_MONK_ELUSIVE_BREW))
++        {
++            brew->SetMaxDuration(duration);
++            brew->SetDuration(duration);
++        }
++    }
++
++    void Register() override
++    {
++        OnCheckCast += SpellCheckCastFn(spell_monk_elusive_brew::CheckCast);
++        AfterHit += SpellHitFn(spell_monk_elusive_brew::HandleHit);
++    }
++};
++
++// 116670 - Uplift: heals only those with the Monk's Renewing Mist
++class spell_monk_uplift : public SpellScript
++{
++    PrepareSpellScript(spell_monk_uplift);
++
++    void FilterTargets(std::list<WorldObject*>& targets)
++    {
++        ObjectGuid casterGuid = GetCaster()->GetGUID();
++        targets.remove_if([casterGuid](WorldObject* object)
++        {
++            Unit* unit = object->ToUnit();
++            return !unit || !unit->HasAura(SPELL_MONK_RENEWING_MIST_HOT, casterGuid);
++        });
++    }
++
++    void Register() override
++    {
++        OnObjectAreaTargetSelect += SpellObjectAreaTargetSelectFn(spell_monk_uplift::FilterTargets, EFFECT_ALL, TARGET_UNIT_SRC_AREA_ALLY);
++    }
++};
++
++void AddSC_monk_spell_scripts()
++{
++    RegisterSpellAndAuraScriptPair(spell_monk_scaling, spell_monk_scaling_aura);
++    RegisterSpellScriptWithArgs(spell_monk_weapon_damage, "spell_monk_blackout_kick", 7.12f, MonkFormula::MainOnly, 1.0f, false);
++    RegisterSpellScriptWithArgs(spell_monk_weapon_damage, "spell_monk_rising_sun_kick", 14.4f, MonkFormula::WithOffHand, 0.89f, false);
++    RegisterSpellScriptWithArgs(spell_monk_weapon_damage, "spell_monk_fists_of_fury_damage", 7.5f, MonkFormula::WithOffHand, 0.89f, true);
++    RegisterSpellScriptWithArgs(spell_monk_weapon_damage, "spell_monk_keg_smash", 10.0f, MonkFormula::WithOffHand, 1.0f, false);
++    RegisterSpellScriptWithArgs(spell_monk_weapon_damage, "spell_monk_spinning_crane_kick_damage", 1.59f, MonkFormula::MainOnly, 1.75f / 1.59f, false);
++    RegisterSpellScriptWithArgs(spell_monk_weapon_damage, "spell_monk_rushing_jade_wind_damage", 1.59f, MonkFormula::WithOffHand, 1.4f / 1.59f, false);
++    RegisterSpellScript(spell_monk_expel_harm);
++    RegisterSpellScript(spell_monk_stagger);
++    RegisterSpellScript(spell_monk_purifying_brew);
++    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_roll", 15.0f);
++    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_chi_torpedo", 20.0f);
++    RegisterSpellScript(spell_monk_touch_of_death);
++    RegisterSpellScript(spell_monk_provoke);
++    RegisterSpellScript(spell_monk_fortifying_brew);
++    RegisterSpellScript(spell_monk_brewing_elusive_brew);
++    RegisterSpellScript(spell_monk_elusive_brew);
++    RegisterSpellScript(spell_monk_uplift);
++}

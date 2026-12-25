@@ -25,10 +25,12 @@ Worgoblin modpak's id (now in `legacy/`).
 
 ### Data
 - `monk_class_port.py` writes the `[F-004]_` files of `dbc/` other than charbaseinfo, charstartoutfit, class_masks and
-  game_tables, and `sql/db-world/base/[F-004]_monk_spells.sql` (the trainer's list). Regenerate rather than edit them.
+  game_tables, `sql/db-world/base/[F-004]_monk_spells.sql` (the trainer's list) and
+  `sql/db-world/base/[F-004]_monk_spell_scripts.sql` (script bindings, attack power coefficients in spell_bonus_data).
+  Regenerate rather than edit them.
   It reads `References/MoP/MoP_data/dbc` and wago.tools' MoP CSVs (`--data`, default `D:/wow-scratch/wi/db2`)
 - Spells keep their MoP ids where 3.3.5 lacks them; rank copies, split helpers and talent wrappers take
-  14999600-14999899. Class skill line: retail's 829. Tree skill lines 9011-9013, TalentTab 415-417, Talent 2400+,
+  14999600-14999899 (the script-only helpers' split parts from 14999850). Class skill line: retail's 829. Tree skill lines 9011-9013, TalentTab 415-417, Talent 2400+,
   SkillLineAbility 52501+, SkillRaceClassInfo 1400+, trainer and trainer NPC 190160, creature guids 40040001+
   (`config.sql` lists the blocks)
 - A talent whose ability has hidden helpers (Elusive Brew's "Brewing:" stacks, Mana Tea's driver, ...) is a wrapper
@@ -36,6 +38,11 @@ Worgoblin modpak's id (now in `legacy/`).
   with the talent. Drivers of trainer abilities are known from the start
 - `[F-004]_class_masks.sql` opens the shared skills to the class as F-172's does (languages, racials, professions,
   Defense, Unarmed, Cloth) and its weapons: wherever a Rogue has access, plus the Druid's Staves and Polearms
+- Amounts MoP keeps in SpellEffectScaling (most heals, HoTs, DoTs, absorbs and some damage) get their level-80 value:
+  heals and absorbs x0.2, damage x0.8 and spell power coefficients x0.67, measured against WotLK's level-80 Flash
+  Heal, Greater Heal and Fireball. `spell_monk_scaling` scales them down by the caster's level along MoP's Monk scaling
+  row. Attack power coefficients MoP only states in tooltips (Chi Wave, Chi Burst, Zen Sphere, Chi Torpedo's heal) are
+  spell_bonus_data rows
 
 ### Core patch
 `patches/core/monk.patch` needs F-171_custom-class-support's patch before it, and applies with or without F-100's
@@ -43,6 +50,18 @@ and F-172's (tested in all four orders the manifest allows):
 - `CLASS_MONK = 10` in the Classes enum (and its enum info), in `CLASSMASK_ALL_PLAYABLE`
 - The per-class stat tables' class 10 slots (dodge, parry and miss limits, agility to dodge) get the Druid's values
 - `GetCreatePowers(POWER_HAPPINESS)` gives a Monk 4000 Chi
+- `scripts/Custom/spell_monk.cpp` (registered in `custom_script_loader.cpp`), damage formulas from TrinityCore MoP
+  Classic's spell_monk.cpp, mechanics after DynastyCore's:
+  - level scaling (above); weapon damage (multiplier x MoP's weapon-plus-AP/14 range) for Blackout Kick, Rising Sun
+    Kick, Fists of Fury (split over its targets), Keg Smash, Spinning Crane Kick and Rushing Jade Wind; Expel Harm's
+    heal and its half as Nature damage to an enemy within 10 yards
+  - Stagger: Sturdy Ox's physical absorb holds back 20% of physical damage, dealt by 124255 over 10 seconds, with
+    Light/Moderate/Heavy Stagger by what is left (3% / 6% of maximum health); Purifying Brew clears it
+  - Roll (15 yards) and Chi Torpedo (20, hitting enemies and healing allies on the path): a charge to the first
+    obstacle, backward when walking backward
+  - Touch of Death (targets with no more health than the Monk's maximum, players at 10%), Provoke (taunt, or every
+    enemy at the Black Ox Statue), Fortifying Brew's buff, Elusive Brew's charges from auto-attack crits and its
+    second per charge, Uplift only on Renewing Mist targets
 
 The stock Hero hunks for those slots are gone from F-100's patch: the Hero (class 15) uses the Warrior's, through
 F-171's `GetStatTemplateClass`.
@@ -70,9 +89,12 @@ Monk_CharacterCreate.lua
 
 ### Known Issues
 - Untested in game
-- No spell scripts: Stagger, Roll's movement, Transcendence, statues, Zen Pilgrimage, Touch of Karma and other MoP
-  mechanics built on C++ scripts or effects 3.3.5 lacks do nothing or only their DBC part (the tool's report lists the
-  dummy auras, effects and targets)
+- Scripts not written yet: Tigereye Brew and Mana Tea charges, Soothing Mist's Chi, Keg Smash's debuffs, Breath of
+  Fire's DoT condition, Touch of Karma, Transcendence, statues, Zen Pilgrimage, Shuffle, Combo Breaker and the
+  other procs; those do nothing or only their DBC part (the tool's report lists the dummy auras, effects and targets)
+- The heal/damage calibration is two factors from three WotLK spells, not per-spell tuning; Stagger's DoT is
+  physical, so armor and Sturdy Ox's 25% reduce it again
+- The core with the scripts has not been compiled yet (no local Boost for a syntax check)
 - Not enough Chi says "Not enough energy": the client names the player's bar, not the spell's power
 - Spell descriptions that quote a Chi amount from an effect show it in thousandths
 - Two trees together fit in 71 points, so a level 80 Monk can fill two of them

@@ -55,6 +55,27 @@ CHI_SCALE = 1000       # Chi is stored in thousandths: the client divides slot 4
 POWER_EFFECTS = {8, 30, 62, 137}               # power drain, energize, power burn, energize %
 POWER_AURAS = {24, 35, 85, 110, 132, 162}      # periodic energize, max power, regen, regen %, max power %, power burn
 FLAT_POWER = {("effect", 8), ("effect", 30), ("effect", 62), ("aura", 24), ("aura", 35), ("aura", 85), ("aura", 162)}
+# helpers only the core's Custom/spell_monk.cpp casts (Stagger and its levels, Provoke's taunts, Fortifying Brew's buff,
+# Elusive Brew's charges): ported after the rest so the helper ids above stay put, and they must keep their MoP ids
+SCRIPT_HELPER_BASE = 14999850
+SCRIPT_SPELLS = (124255, 124273, 124274, 124275, 116189, 118635, 120954, 128939)
+# MoP keeps many amounts in SpellEffectScaling (coefficient x gtSpellScaling's class row at the caster's level). The data
+# gets the level-80 value; spell_monk_scaling scales it down by level. Measured against WotLK at 80, MoP's heals and
+# absorbs run 4-5x high (Flash Heal 11002 vs 1886-2203, Greater Heal 18329 vs 3949-4590), damage about right (Fireball
+# 1258 vs 898-1143) and spell power coefficients 1.4x (Flash Heal 1.314 vs 0.8057, Greater Heal 2.19 vs 1.611)
+SCALE_LEVEL = 80
+HEAL_SCALE, DAMAGE_SCALE, SP_SCALE = 0.2, 0.8, 0.67
+# scripts that set the damage from the weapon themselves (no level scaling): MoP id -> script name
+WEAPON_SCRIPTS = {100784: "spell_monk_blackout_kick", 107428: "spell_monk_rising_sun_kick",
+                  117418: "spell_monk_fists_of_fury_damage", 121253: "spell_monk_keg_smash",
+                  107270: "spell_monk_spinning_crane_kick_damage", 148187: "spell_monk_rushing_jade_wind_damage"}
+SCRIPTS = {115072: "spell_monk_expel_harm", 119582: "spell_monk_purifying_brew", 109132: "spell_monk_roll",
+           115008: "spell_monk_chi_torpedo", 115080: "spell_monk_touch_of_death", 115546: "spell_monk_provoke",
+           115203: "spell_monk_fortifying_brew", 128938: "spell_monk_brewing_elusive_brew",
+           115308: "spell_monk_elusive_brew", 116670: "spell_monk_uplift"}
+STAGGER_STANCE = 115069        # its second part (a split helper) carries the absorb spell_monk_stagger turns into Stagger
+# attack power coefficients MoP only gives in the tooltip ($m1 + AP x c): spell -> (ap_bonus, ap_dot_bonus)
+AP_BONUS = {132463: (0.45, 0), 132467: (0.45, 0), 130654: (1.0, 0), 124081: (0, 0.104), 124040: (0.385, 0)}
 
 
 def squash(level):
@@ -104,6 +125,13 @@ class Port:
         levels = {r[0]: r for r in self.m("SpellLevels").records}    # id, spell, difficulty, base level, max, spell level
         misc = {r[0]: r for r in self.m("SpellMisc").records}
         self.level = {s: (levels[r[18]][3] if r[18] in levels else 0) for s, r in spell.items()}
+        scaling = {r[0]: r[4] for r in self.m("SpellScaling").records}          # id, cast times, ..., class
+        self.scaling_class = {s: scaling.get(r[9], 0) for s, r in spell.items()}
+        gt = {r[0]: f32(r[1]) for r in self.m("gtSpellScaling").records}        # (class - 1) * 100 + level - 1
+        self.gt_row = {c: gt[(c - 1) * 100 + SCALE_LEVEL - 1] for c in range(1, 18) if (c - 1) * 100 + SCALE_LEVEL - 1 in gt}
+        # id, coefficient, variance, resource coefficient, ?, SpellEffect id
+        self.effect_scaling = {r[5]: (f32(r[1]), f32(r[2])) for r in self.m("SpellEffectScaling").records}
+        self.scaled = set()
         self.passive = {s: bool(misc.get(r[24], (0,) * 4)[3] & 0x40) for s, r in spell.items()}
         self.power = collections.defaultdict(list)
         for r in self.m("SpellPower").records:    # id, spell, difficulty, power, cost, ..., cost % (float), ..., aura
@@ -124,8 +152,17 @@ class Port:
         self.sp = ms.MopSpells(MOP_DBC, STOCK_DBC, self.data, stock, taken_spells() - stock)
         self.sp.next_id = SPELL_BASE
         self.sp.taken_icons = set()
+        self.sp.adjust = self.scale_effect
         wanted = {r[2] for r in self.sla} | {s for v in self.spec.values() for s in v} | set(self.talents)
         self.map = self.sp.port(sorted(wanted))
+        main_next, self.sp.next_id = self.sp.next_id, SCRIPT_HELPER_BASE    # their helpers apart: the ids below stay put
+        self.map = self.sp.port(SCRIPT_SPELLS)
+        if self.sp.next_id > SPELL_END:
+            sys.exit("the script helpers overran F-004's block (%d)" % self.sp.next_id)
+        self.sp.next_id = main_next
+        moved = [s for s in SCRIPT_SPELLS + tuple(WEAPON_SCRIPTS) + tuple(SCRIPTS) + tuple(AP_BONUS) if self.map.get(s) != s]
+        if moved:
+            sys.exit("spells the core scripts name by MoP id got other ids or were left out: %s" % moved)
         for mop, here in self.map.items():
             row = self.sp.rows.get(here)
             if row is None:
@@ -141,6 +178,23 @@ class Port:
                         row[f"effect_base_points_{i}"] = row.get(f"effect_base_points_{i}", 0) * CHI_SCALE
         for k, v in self.sp.dropped.items():
             self.dropped[k].extend(v)
+
+    def scale_effect(self, sid, e, d):
+        """mop_spells' hook: SpellEffectScaling amounts at level 80, heals and damage brought to WotLK's size."""
+        heal = d["effect"] == 10 or (d["effect"] == 6 and d["apply_aura_name"] in (8, 69))
+        if not heal and not (d["effect"] == 2 or (d["effect"] == 6 and d["apply_aura_name"] == 3)):
+            return
+        d["bonus_multiplier"] = round(d["bonus_multiplier"] * SP_SCALE, 4)
+        coef, var = self.effect_scaling.get(e[0], (0.0, 0.0))
+        row = self.gt_row.get(self.scaling_class.get(sid, 0))
+        if not coef or not row:
+            return
+        value = coef * row * (HEAL_SCALE if heal else DAMAGE_SCALE)
+        # 3.3.5a rolls base + 1..die sides: centred on the value, MoP's variance wide
+        d["die_sides"] = max(1, int(round(value * var)))
+        d["base_points"] = max(0, int(round(value * (1 - var / 2))) - 1)
+        d["real_points_per_level"] = 0.0
+        self.scaled.add(sid)
 
     def cost(self, mop, row):
         rows = self.power.get(mop)
@@ -404,6 +458,10 @@ class Port:
                    head.format(t="the Monk trainer's list (class abilities MoP gives at a level; tree abilities are "
                                  "talents)")
                    + self.trainer_sql())
+        self.write(out_dir, os.path.join("sql", "db-world", "base", f"[{TAG}]_monk_spell_scripts.sql"),
+                   head.format(t="spell script bindings for the core's Custom/spell_monk.cpp and attack power "
+                                 "coefficients")
+                   + self.script_sql())
         with open(os.path.join(out_dir, "talents.txt"), "w", encoding="utf8", newline="\n") as f:
             f.write("# tree, tier, column: talent (ranks), generated by monk_class_port.py\n" + "\n".join(self.layout) + "\n")
         with open(os.path.join(out_dir, "wi_assets.txt"), "w", encoding="utf8", newline="\n") as f:
@@ -412,11 +470,26 @@ class Port:
         for k, v in sorted(self.dropped.items()):
             print("%d %s: %s" % (len(v), k, " ".join(map(str, v[:15]))))
 
+    def script_sql(self):
+        part = self.sp.rows[self.map[STAGGER_STANCE]]["effect_trigger_spell_3"]
+        assert self.sp.rows[part]["effect_apply_aura_name_1"] == 69, part      # the stance's physical absorb
+        names = [(self.map[s], "spell_monk_scaling") for s in self.scaled - set(WEAPON_SCRIPTS)]
+        names += list({**WEAPON_SCRIPTS, **SCRIPTS}.items()) + [(part, "spell_monk_stagger")]
+        names.sort()
+        out = ["DELETE FROM `spell_script_names` WHERE `spell_id` IN (%s);" % ", ".join(str(s) for s in sorted({s for s, _ in names})),
+               "INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES"]
+        out += ["(%d, '%s')%s" % (s, n, ";" if i == len(names) - 1 else ",") for i, (s, n) in enumerate(names)]
+        bonus = [{"entry": s, "direct_bonus": self.sp.rows[s].get("effect_bonus_multiplier_1", 0.0),
+                  "dot_bonus": self.sp.rows[s].get("effect_bonus_multiplier_1", 0.0), "ap_bonus": ap,
+                  "ap_dot_bonus": ap_dot, "comments": "Monk - " + self.sp.rows[s]["spell_name_enus"]}
+                 for s, (ap, ap_dot) in sorted(AP_BONUS.items())]
+        return "\n".join(out) + "\n\n" + insert("spell_bonus_data", bonus, key="entry")
+
     @staticmethod
     def write(out_dir, rel, text):
         path = os.path.join(out_dir, rel)
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        open(path, "w", encoding="utf8", newline="\n").write(text)
+        open(path, "w", encoding="utf8", newline="\n").write(text.replace("\r\n", "\n"))   # wago text has CRLFs
         print(path, text.count("INSERT INTO"), "inserts")
 
 

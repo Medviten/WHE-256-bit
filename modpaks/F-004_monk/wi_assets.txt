@@ -3,7 +3,9 @@ INTERFACE\ICONS\inv_chest_cloth_05
 INTERFACE\ICONS\inv_chest_leather_06
 INTERFACE\ICONS\inv_emberweavebandage2
 INTERFACE\ICONS\inv_jewelcrafting_jadeserpent
+INTERFACE\ICONS\priest_icon_chakra
 INTERFACE\ICONS\priest_icon_chakra_green
+INTERFACE\ICONS\priest_icon_chakra_red
 Interface\Icons\ability_monk_ascension
 Interface\Icons\ability_monk_breathoffire
 Interface\Icons\ability_monk_chibrew
@@ -20,6 +22,7 @@ Interface\Icons\ability_monk_energizingwine
 Interface\Icons\ability_monk_expelharm
 Interface\Icons\ability_monk_flyingdragonkick
 Interface\Icons\ability_monk_forcesphere
+Interface\Icons\ability_monk_fortifyingale
 Interface\Icons\ability_monk_fortifyingale_new
 Interface\Icons\ability_monk_guard
 Interface\Icons\ability_monk_healthsphere
@@ -69,6 +72,7 @@ Interface\Icons\monk_stance_wiseserpent
 Interface\Icons\pandarenracial_bouncy
 Interface\Icons\passive_monk_teachingsofmonastery
 Interface\Icons\spell_brew_dark
+Interface\Icons\spell_brew_wheat
 Interface\Icons\spell_monk_brewmastertraining
 Interface\Icons\spell_monk_diffusemagic
 Interface\Icons\spell_monk_envelopingmist
