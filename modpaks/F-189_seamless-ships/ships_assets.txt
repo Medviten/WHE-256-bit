@@ -1,0 +1,23 @@
+world\generic\troll\passive doodads\canoe\troll_canoe_02.m2
+creature\goblin_riverboat_creature\goblin_riverboat_creature.m2
+world\expansion03\doodads\generic\alliance_ship01.m2
+world\expansion03\doodads\generic\horde_ship01.m2
+creature\rowboat_vehicle\troll_rowboat_vehicle.m2
+creature\troll_canoe_02_creature\troll_canoe_02_creature.m2
+world\expansion06\doodads\nightelf\7ne_nightelf_boat01.m2
+world\expansion05\doodads\human\doodads\6hu_transport_cargoship_doodad.m2
+world\expansion06\doodads\vrykul\7vr_vrykul_ghostboat02.m2
+world\expansion06\doodads\nightelf\7ne_nightborn_boatgondola02.m2
+world\expansion06\doodads\artifact\pirateship_doodad.m2
+world\expansion06\doodads\nightelf\7ne_nightborn_shipsloop_doodad.m2
+world\expansion06\doodads\human\7hu_transport_alliance_battleship01_doodad.m2
+world\expansion06\doodads\forsaken\7fk_forsaken_ship03_doodad.m2
+world\expansion07\doodads\human\8hu_kultiras_battleship01_doodad.m2
+world\expansion07\doodads\human\8hu_kultiras_sloop01_doodad.m2
+world\expansion07\doodads\human\8hu_kultiras_rowboat01.m2
+world\expansion07\doodads\human\8hu_kultiras_shipbarge01.m2
+world\expansion08\doodads\fairy\9fa_fae_boat01.m2
+world\expansion09\doodads\tuskarr\10ts_tuskarr_boat03.m2
+world\expansion06\doodads\vrykul\11xp_vrykulboat01.m2
+world\wmo\zuldazar\troll\8tr_zandalari_shipmedtransport01.wmo
+world\wmo\zuldazar\troll\8tr_zandalari_shiplarge01.wmo

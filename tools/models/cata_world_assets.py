@@ -2,6 +2,7 @@
 """Copy or convert the Cataclysm client files F-175's displays name into WHE-common's patch-CataWorld.MPQ.
 
   python -I cata_world_assets.py [--modpak DIR] [--stage DIR] [--client DATA] [--copy] [--convert]
+                                 [--assets LIST] [--dest DIR]   (F-189's hulls: ships_assets.txt, patch-A.MPQ)
 
 The wanted files are MODPAK/cata_assets.txt, which tools/races/cata_world_port.py writes: models stock lacks, texture
 variations and NPC bakes of the new creature displays, and the new object displays' models (M2 or WMO). The
@@ -139,8 +140,12 @@ def main():
     ap.add_argument("--client", default="C:/Users/Medviten/Desktop/WowSquished-256-bit/Data")
     ap.add_argument("--copy", action="store_true")
     ap.add_argument("--convert", action="store_true")
+    ap.add_argument("--assets", default="cata_assets.txt", help="the wanted files' list, in MODPAK")
+    ap.add_argument("--dest", help="the WHE-common folder the files go to (patch-CataWorld.MPQ)")
     a = ap.parse_args()
-    want = [line.strip() for line in open(os.path.join(a.modpak, "cata_assets.txt"), encoding="utf8") if line.strip()]
+    global DEST
+    DEST = a.dest or DEST
+    want = [line.strip() for line in open(os.path.join(a.modpak, a.assets), encoding="utf8") if line.strip()]
     start = time.time()
     src = Sources(a.client)
     print("indexed the sources in %d s" % (time.time() - start), flush=True)
