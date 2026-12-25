@@ -150,7 +150,7 @@ diff --git a/src/server/scripts/Custom/spell_monk.cpp b/src/server/scripts/Custo
 new file mode 100644
 --- /dev/null
 +++ b/src/server/scripts/Custom/spell_monk.cpp
-@@ -0,0 +1,577 @@
+@@ -0,0 +1,1263 @@
 +/*
 + * This file is part of the AzerothCore Project. See AUTHORS file for Copyright information
 + *
@@ -176,6 +176,7 @@ new file mode 100644
 +
 +#include "CellImpl.h"
 +#include "GridNotifiersImpl.h"
++#include "Group.h"
 +#include "Player.h"
 +#include "Random.h"
 +#include "ScriptMgr.h"
@@ -200,8 +201,69 @@ new file mode 100644
 +    SPELL_MONK_PROVOKE_TAUNT        = 116189,
 +    SPELL_MONK_PROVOKE_AOE          = 118635,
 +    SPELL_MONK_CHI_TORPEDO_DAMAGE   = 117993,
-+    SPELL_MONK_CHI_TORPEDO_HEAL     = 124040
++    SPELL_MONK_CHI_TORPEDO_HEAL     = 124040,
++    SPELL_MONK_SHUFFLE              = 115307,
++    SPELL_MONK_BREWMASTER_TRAINING  = 117967,
++    SPELL_MONK_COMBAT_CONDITIONING  = 128595,   // talent, ranks chained from Talent.dbc: any rank's amount is the %
++    SPELL_MONK_BLACKOUT_KICK_DOT    = 128531,
++    SPELL_MONK_BLACKOUT_KICK_HEAL   = 128591,
++    SPELL_MONK_BREWING_TIGEREYE     = 123980,
++    SPELL_MONK_TIGEREYE_BREW_STACKS = 125195,
++    SPELL_MONK_TIGEREYE_BREW        = 116740,
++    SPELL_MONK_BREWING_MANA_TEA     = 123766,
++    SPELL_MONK_MANA_TEA_STACKS      = 115867,
++    SPELL_MONK_BREWING_ELUSIVE      = 128938,
++    SPELL_MONK_COMBO_BREAKER        = 137384,   // talent, ranked: the amount is the chance
++    SPELL_MONK_COMBO_BREAKER_KICK   = 116768,
++    SPELL_MONK_COMBO_BREAKER_PALM   = 118864,
++    SPELL_MONK_POWER_STRIKES_READY  = 129914,
++    SPELL_MONK_SURGING_MIST_HEAL    = 116995,
++    SPELL_MONK_ENVELOPING_MIST_HOT  = 132120,
++    SPELL_MONK_THUNDER_FOCUS_TEA    = 116680,
++    SPELL_MONK_CHI_WAVE_HEAL        = 132463,
++    SPELL_MONK_CHI_WAVE_DAMAGE      = 132467,
++    SPELL_MONK_CHI_BURST_HEAL       = 130654,
++    SPELL_MONK_CHI_BURST_DAMAGE     = 148135,
++    SPELL_MONK_DIZZYING_HAZE        = 116330,
++    SPELL_MONK_BREATH_OF_FIRE_DOT   = 123725,
++    SPELL_MONK_TOUCH_OF_KARMA       = 122470,
++    SPELL_MONK_TOUCH_OF_KARMA_DOT   = 124280,
++    SPELL_MONK_ZEN_PILGRIMAGE_BACK  = 126896,   // MoP's "you can return" aura
++    SPELL_MONK_FLYING_SERPENT_LAND  = 123586
 +};
++
++static constexpr int32 CHI = 1000;          // Chi is stored in thousandths (F-004's power slot 4)
++
++static void MonkGiveChi(Unit* caster, uint32 spellId, int32 chi)
++{
++    caster->EnergizeBySpell(caster, spellId, chi * CHI, POWER_HAPPINESS);
++}
++
++static void MonkAddStacks(Unit* caster, uint32 spellId, uint32 count)
++{
++    for (uint32 i = 0; i < count; ++i)
++        caster->CastSpell(caster, spellId, true);
++}
++
++// Units on the segment start-end, PATH_WIDTH wide: Chi Torpedo and Chi Burst
++static std::list<Unit*> MonkUnitsOnPath(Unit* caster, Position const& start, Position const& end, float width)
++{
++    std::list<Unit*> units, out;
++    float range = start.GetExactDist2d(&end) + width;
++    Acore::AnyUnitInObjectRangeCheck check(caster, range);
++    Acore::UnitListSearcher<Acore::AnyUnitInObjectRangeCheck> searcher(caster, units, check);
++    Cell::VisitObjects(caster, searcher, range);
++    float dx = end.GetPositionX() - start.GetPositionX(), dy = end.GetPositionY() - start.GetPositionY();
++    float length2 = std::max(dx * dx + dy * dy, 0.01f);
++    for (Unit* unit : units)
++    {
++        float t = std::clamp(((unit->GetPositionX() - start.GetPositionX()) * dx + (unit->GetPositionY() - start.GetPositionY()) * dy) / length2, 0.0f, 1.0f);
++        float px = start.GetPositionX() + t * dx - unit->GetPositionX(), py = start.GetPositionY() + t * dy - unit->GetPositionY();
++        if (px * px + py * py <= width * width)
++            out.push_back(unit);
++    }
++    return out;
++}
 +
 +enum MonkCreatures
 +{
@@ -402,7 +464,7 @@ new file mode 100644
 +
 +// 14999612 - Stance of the Sturdy Ox (part 2): its physical absorb is Stagger. 20% of physical damage taken is held
 +// back and dealt over 10 seconds by 124255; Light/Moderate/Heavy Stagger show how much is left (under 3% / 6% / more of
-+// maximum health). Shuffle, Brewmaster Training and the mastery are not ported.
++// maximum health). Shuffle and Fortifying Brew with Brewmaster Training add 20% each; the mastery is not ported.
 +class spell_monk_stagger : public AuraScript
 +{
 +    PrepareAuraScript(spell_monk_stagger);
@@ -428,7 +490,18 @@ new file mode 100644
 +
 +    void Absorb(AuraEffect* /*aurEff*/, DamageInfo& dmgInfo, uint32& absorbAmount)
 +    {
-+        absorbAmount = IsStaggerSpell(dmgInfo.GetSpellInfo()) ? 0 : CalculatePct(dmgInfo.GetDamage(), STAGGER_PCT);
++        if (IsStaggerSpell(dmgInfo.GetSpellInfo()))
++        {
++            absorbAmount = 0;
++            return;
++        }
++        Unit* target = GetTarget();
++        int32 pct = STAGGER_PCT;
++        if (target->HasAura(SPELL_MONK_SHUFFLE))
++            pct += 20;
++        if (target->HasAura(SPELL_MONK_FORTIFYING_BREW_BUFF) && target->HasAura(SPELL_MONK_BREWMASTER_TRAINING))
++            pct += 20;
++        absorbAmount = CalculatePct(dmgInfo.GetDamage(), std::min(pct, 100));
 +    }
 +
 +    void AfterAbsorb(AuraEffect* /*aurEff*/, DamageInfo& /*dmgInfo*/, uint32& absorbAmount)
@@ -482,17 +555,17 @@ new file mode 100644
 +    }
 +};
 +
-+// 109132 - Roll, 115008 - Chi Torpedo: MoP's rolls are movement auras the 3.3.5a client lacks, so the caster charges
-+// forward (backward when walking backward) to the first obstacle. Chi Torpedo also hits enemies and heals allies on the way.
++// 109132 - Roll, 115008 - Chi Torpedo, 101545 - Flying Serpent Kick: MoP's rolls and flight are movement auras the
++// 3.3.5a client lacks, so the caster charges forward (backward when walking backward) to the first obstacle. Chi Torpedo
++// also hits enemies and heals allies on the way; Flying Serpent Kick strikes around the Monk where it lands.
 +class spell_monk_roll : public SpellScript
 +{
 +    PrepareSpellScript(spell_monk_roll);
 +
 +public:
-+    explicit spell_monk_roll(float distance) : _distance(distance) { }
++    spell_monk_roll(float distance, float speed) : _distance(distance), _speed(speed) { }
 +
 +private:
-+    static constexpr float ROLL_SPEED = 24.0f;
 +    static constexpr float PATH_WIDTH = 3.0f;
 +
 +    SpellCastResult CheckCast()
@@ -509,30 +582,17 @@ new file mode 100644
 +        Position end = start;
 +        caster->MovePositionToFirstCollision(end, _distance, caster->HasUnitMovementFlag(MOVEMENTFLAG_BACKWARD) ? float(M_PI) : 0.0f);
 +        if (m_scriptSpellId == 115008)
-+            HitPath(caster, start, end);
-+        caster->GetMotionMaster()->MoveCharge(end.GetPositionX(), end.GetPositionY(), end.GetPositionZ(), ROLL_SPEED);
-+    }
-+
-+    static void HitPath(Unit* caster, Position const& start, Position const& end)
-+    {
-+        std::list<Unit*> units;
-+        Acore::AnyUnitInObjectRangeCheck check(caster, start.GetExactDist2d(&end) + PATH_WIDTH);
-+        Acore::UnitListSearcher<Acore::AnyUnitInObjectRangeCheck> searcher(caster, units, check);
-+        Cell::VisitObjects(caster, searcher, start.GetExactDist2d(&end) + PATH_WIDTH);
-+        float dx = end.GetPositionX() - start.GetPositionX(), dy = end.GetPositionY() - start.GetPositionY();
-+        float length2 = std::max(dx * dx + dy * dy, 0.01f);
-+        for (Unit* unit : units)
-+        {
-+            // distance from the unit to the start-end segment
-+            float t = std::clamp(((unit->GetPositionX() - start.GetPositionX()) * dx + (unit->GetPositionY() - start.GetPositionY()) * dy) / length2, 0.0f, 1.0f);
-+            float px = start.GetPositionX() + t * dx - unit->GetPositionX(), py = start.GetPositionY() + t * dy - unit->GetPositionY();
-+            if (px * px + py * py > PATH_WIDTH * PATH_WIDTH)
-+                continue;
-+            if (caster->IsValidAttackTarget(unit))
-+                caster->CastSpell(unit, SPELL_MONK_CHI_TORPEDO_DAMAGE, true);
-+            else if (unit != caster && unit->IsAlive() && caster->IsFriendlyTo(unit))
-+                caster->CastSpell(unit, SPELL_MONK_CHI_TORPEDO_HEAL, true);
-+        }
++            for (Unit* unit : MonkUnitsOnPath(caster, start, end, PATH_WIDTH))
++            {
++                if (caster->IsValidAttackTarget(unit))
++                    caster->CastSpell(unit, SPELL_MONK_CHI_TORPEDO_DAMAGE, true);
++                else if (unit != caster && caster->IsFriendlyTo(unit))
++                    caster->CastSpell(unit, SPELL_MONK_CHI_TORPEDO_HEAL, true);
++            }
++        caster->GetMotionMaster()->MoveCharge(end.GetPositionX(), end.GetPositionY(), end.GetPositionZ(), _speed);
++        if (m_scriptSpellId == 101545) // the event dies with the caster, so the pointer stays good
++            caster->m_Events.AddEventAtOffset([caster]() { caster->CastSpell(caster, SPELL_MONK_FLYING_SERPENT_LAND, true); },
++                Milliseconds(uint32(start.GetExactDist(&end) / _speed * IN_MILLISECONDS)));
 +    }
 +
 +    void Register() override
@@ -542,6 +602,7 @@ new file mode 100644
 +    }
 +
 +    float _distance;
++    float _speed;
 +};
 +
 +// 115080 - Touch of Death: only on a target with no more health than the Monk's maximum (players and their pets: 10%),
@@ -701,10 +762,613 @@ new file mode 100644
 +        });
 +    }
 +
++    // Thunder Focus Tea: this Uplift also refreshes every Renewing Mist it heals
++    void HandleHit()
++    {
++        Unit* caster = GetCaster();
++        if (!caster->HasAura(SPELL_MONK_THUNDER_FOCUS_TEA))
++            return;
++        if (Unit* target = GetHitUnit())
++            if (Aura* mist = target->GetAura(SPELL_MONK_RENEWING_MIST_HOT, caster->GetGUID()))
++                mist->RefreshDuration();
++    }
++
++    void HandleAfterCast()
++    {
++        GetCaster()->RemoveAurasDueToSpell(SPELL_MONK_THUNDER_FOCUS_TEA);
++    }
++
 +    void Register() override
 +    {
 +        OnObjectAreaTargetSelect += SpellObjectAreaTargetSelectFn(spell_monk_uplift::FilterTargets, EFFECT_ALL, TARGET_UNIT_SRC_AREA_ALLY);
++        OnHit += SpellHitFn(spell_monk_uplift::HandleHit);
++        AfterCast += SpellCastFn(spell_monk_uplift::HandleAfterCast);
 +    }
++};
++
++// Every Chi spender (F-004 binds each spell with a Chi cost): each 4 Chi spent gives a Tigereye Brew or Mana Tea charge,
++// with Brewing: Tigereye Brew / Brewing: Mana Tea
++class spell_monk_chi_spender : public SpellScript
++{
++    PrepareSpellScript(spell_monk_chi_spender);
++
++    // shortcut: the remainder below 4 Chi is kept per player in memory and lost on a restart; MoP keeps it on the aura
++    static std::unordered_map<ObjectGuid, int32>& Spent()
++    {
++        static std::unordered_map<ObjectGuid, int32> spent;
++        return spent;
++    }
++
++    void HandleAfterCast()
++    {
++        Unit* caster = GetCaster();
++        int32 cost = GetSpell()->GetPowerCost();
++        if (GetSpellInfo()->PowerType != POWER_HAPPINESS || cost <= 0)
++            return;
++        uint32 stacks = caster->HasAura(SPELL_MONK_BREWING_TIGEREYE) ? SPELL_MONK_TIGEREYE_BREW_STACKS
++            : caster->HasAura(SPELL_MONK_BREWING_MANA_TEA) ? SPELL_MONK_MANA_TEA_STACKS : 0;
++        if (!stacks)
++            return;
++        int32& spent = Spent()[caster->GetGUID()];
++        spent += cost;
++        MonkAddStacks(caster, stacks, spent / (4 * CHI));
++        spent %= 4 * CHI;
++    }
++
++    void Register() override
++    {
++        AfterCast += SpellCastFn(spell_monk_chi_spender::HandleAfterCast);
++    }
++};
++
++// 116740 - Tigereye Brew: uses up to 10 charges, each worth the effects' value
++class spell_monk_tigereye_brew : public SpellScript
++{
++    PrepareSpellScript(spell_monk_tigereye_brew);
++
++    SpellCastResult CheckCast()
++    {
++        return GetCaster()->HasAura(SPELL_MONK_TIGEREYE_BREW_STACKS) ? SPELL_CAST_OK : SPELL_FAILED_CASTER_AURASTATE;
++    }
++
++    void HandleHit()
++    {
++        Unit* caster = GetCaster();
++        Aura* stacks = caster->GetAura(SPELL_MONK_TIGEREYE_BREW_STACKS);
++        if (!stacks)
++            return;
++        uint8 used = std::min<uint8>(stacks->GetStackAmount(), 10);
++        if (Aura* brew = caster->GetAura(SPELL_MONK_TIGEREYE_BREW))
++            for (uint8 i = EFFECT_0; i <= EFFECT_1; ++i)
++                if (AuraEffect* effect = brew->GetEffect(i))
++                    effect->ChangeAmount(GetSpellInfo()->Effects[i].CalcValue(caster) * used);
++        stacks->ModStackAmount(-int32(used));
++    }
++
++    void Register() override
++    {
++        OnCheckCast += SpellCheckCastFn(spell_monk_tigereye_brew::CheckCast);
++        AfterHit += SpellHitFn(spell_monk_tigereye_brew::HandleHit);
++    }
++};
++
++// 115294 - Mana Tea: a tick per charge, each using one up
++class spell_monk_mana_tea : public SpellScript
++{
++    PrepareSpellScript(spell_monk_mana_tea);
++
++    SpellCastResult CheckCast()
++    {
++        return GetCaster()->HasAura(SPELL_MONK_MANA_TEA_STACKS) ? SPELL_CAST_OK : SPELL_FAILED_CASTER_AURASTATE;
++    }
++
++    void Register() override
++    {
++        OnCheckCast += SpellCheckCastFn(spell_monk_mana_tea::CheckCast);
++    }
++};
++
++class spell_monk_mana_tea_aura : public AuraScript
++{
++    PrepareAuraScript(spell_monk_mana_tea_aura);
++
++    void HandleApply(AuraEffect const* aurEff, AuraEffectHandleModes /*mode*/)
++    {
++        Unit* caster = GetCaster();
++        Aura* stacks = caster ? caster->GetAura(SPELL_MONK_MANA_TEA_STACKS) : nullptr;
++        int32 duration = (stacks ? stacks->GetStackAmount() : 0) * aurEff->GetAmplitude();
++        GetAura()->SetMaxDuration(duration);
++        GetAura()->SetDuration(duration);
++    }
++
++    void HandleTick(AuraEffect const* /*aurEff*/)
++    {
++        if (Unit* caster = GetCaster())
++            if (Aura* stacks = caster->GetAura(SPELL_MONK_MANA_TEA_STACKS))
++                stacks->ModStackAmount(-1);
++    }
++
++    void Register() override
++    {
++        AfterEffectApply += AuraEffectApplyFn(spell_monk_mana_tea_aura::HandleApply, EFFECT_0, SPELL_AURA_OBS_MOD_POWER, AURA_EFFECT_HANDLE_REAL);
++        OnEffectPeriodic += AuraEffectPeriodicFn(spell_monk_mana_tea_aura::HandleTick, EFFECT_0, SPELL_AURA_OBS_MOD_POWER);
++    }
++};
++
++// 145640 - Chi Brew (charges): brew charges for whichever brew the Monk has, the first effect's for Tigereye Brew and
++// Mana Tea, the second's for Elusive Brew
++class spell_monk_chi_brew : public SpellScript
++{
++    PrepareSpellScript(spell_monk_chi_brew);
++
++    void HandleDummy(SpellEffIndex /*effIndex*/)
++    {
++        Unit* caster = GetCaster();
++        uint32 brews = GetSpellInfo()->Effects[EFFECT_0].CalcValue(caster);
++        uint32 elusive = GetSpellInfo()->Effects[EFFECT_1].CalcValue(caster);
++        if (caster->HasAura(SPELL_MONK_BREWING_TIGEREYE))
++            MonkAddStacks(caster, SPELL_MONK_TIGEREYE_BREW_STACKS, brews);
++        if (caster->HasAura(SPELL_MONK_BREWING_MANA_TEA))
++            MonkAddStacks(caster, SPELL_MONK_MANA_TEA_STACKS, brews);
++        if (caster->HasAura(SPELL_MONK_BREWING_ELUSIVE))
++            MonkAddStacks(caster, SPELL_MONK_ELUSIVE_BREW_STACKS, elusive);
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_chi_brew::HandleDummy, EFFECT_0, SPELL_EFFECT_DUMMY);
++    }
++};
++
++// 100780 - Jab: Combo Breaker (any rank: the amount is the chance) makes the next Tiger Palm or Blackout Kick free
++class spell_monk_combo_breaker : public SpellScript
++{
++    PrepareSpellScript(spell_monk_combo_breaker);
++
++    void HandleHit()
++    {
++        Unit* caster = GetCaster();
++        if (AuraEffect const* comboBreaker = caster->GetAuraEffectOfRankedSpell(SPELL_MONK_COMBO_BREAKER, EFFECT_0))
++            if (roll_chance_i(comboBreaker->GetAmount()))
++                caster->CastSpell(caster, urand(0, 1) ? SPELL_MONK_COMBO_BREAKER_PALM : SPELL_MONK_COMBO_BREAKER_KICK, true);
++    }
++
++    void Register() override
++    {
++        AfterHit += SpellHitFn(spell_monk_combo_breaker::HandleHit);
++    }
++};
++
++// 100780 Jab, 115072 Expel Harm, 117952 Crackling Jade Lightning: Power Strikes' ready marker gives 1 more Chi
++class spell_monk_power_strikes : public SpellScript
++{
++    PrepareSpellScript(spell_monk_power_strikes);
++
++    void HandleAfterCast()
++    {
++        Unit* caster = GetCaster();
++        if (!caster->HasAura(SPELL_MONK_POWER_STRIKES_READY))
++            return;
++        caster->RemoveAurasDueToSpell(SPELL_MONK_POWER_STRIKES_READY);
++        MonkGiveChi(caster, GetSpellInfo()->Id, 1);
++    }
++
++    void Register() override
++    {
++        AfterCast += SpellCastFn(spell_monk_power_strikes::HandleAfterCast);
++    }
++};
++
++// 115175 - Soothing Mist: each tick may give the Monk 1 Chi (MoP's 30%)
++class spell_monk_soothing_mist : public AuraScript
++{
++    PrepareAuraScript(spell_monk_soothing_mist);
++
++    void HandleTick(AuraEffect const* /*aurEff*/)
++    {
++        if (Unit* caster = GetCaster())
++            if (roll_chance_i(30))
++                MonkGiveChi(caster, GetId(), 1);
++    }
++
++    void Register() override
++    {
++        OnEffectPeriodic += AuraEffectPeriodicFn(spell_monk_soothing_mist::HandleTick, EFFECT_0, SPELL_AURA_PERIODIC_HEAL);
++    }
++};
++
++// MoP abilities whose effect is a dummy its server turns into the real spell: 115151 Renewing Mist -> 119611,
++// 116694 Surging Mist -> 116995, 124682 Enveloping Mist -> 132120
++class spell_monk_cast_on_target : public SpellScript
++{
++    PrepareSpellScript(spell_monk_cast_on_target);
++
++public:
++    explicit spell_monk_cast_on_target(uint32 spellId) : _spellId(spellId) { }
++
++private:
++    bool Validate(SpellInfo const* /*spellInfo*/) override
++    {
++        return ValidateSpellInfo({ _spellId });
++    }
++
++    void HandleDummy(SpellEffIndex /*effIndex*/)
++    {
++        if (Unit* target = GetHitUnit())
++            GetCaster()->CastSpell(target, _spellId, true);
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_cast_on_target::HandleDummy, EFFECT_0, SPELL_EFFECT_DUMMY);
++    }
++
++    uint32 _spellId;
++};
++
++// 119611 - Renewing Mist: each tick it jumps to the most hurt ally within 20 yards without it, while jumps are left
++// (effect 1)
++class spell_monk_renewing_mist_hot : public AuraScript
++{
++    PrepareAuraScript(spell_monk_renewing_mist_hot);
++
++    void HandleTick(AuraEffect const* /*aurEff*/)
++    {
++        Unit* caster = GetCaster();
++        Unit* target = GetTarget();
++        AuraEffect* jumps = GetAura()->GetEffect(EFFECT_1);
++        if (!caster || !jumps || jumps->GetAmount() <= 0)
++            return;
++        std::list<Unit*> allies;
++        Acore::AnyFriendlyUnitInObjectRangeCheck check(target, caster, 20.0f);
++        Acore::UnitListSearcher<Acore::AnyFriendlyUnitInObjectRangeCheck> searcher(target, allies, check);
++        Cell::VisitObjects(target, searcher, 20.0f);
++        ObjectGuid casterGuid = caster->GetGUID();
++        allies.remove_if([caster, casterGuid](Unit* unit)
++        {
++            return unit->HasAura(SPELL_MONK_RENEWING_MIST_HOT, casterGuid) || !caster->IsValidAssistTarget(unit);
++        });
++        if (allies.empty())
++            return;
++        allies.sort(Acore::HealthPctOrderPred());
++        Unit* next = allies.front();
++        int32 left = jumps->GetAmount() - 1;
++        jumps->SetAmount(0);
++        caster->CastSpell(next, SPELL_MONK_RENEWING_MIST_HOT, true);
++        if (AuraEffect* nextJumps = next->GetAuraEffect(SPELL_MONK_RENEWING_MIST_HOT, EFFECT_1, casterGuid))
++            nextJumps->SetAmount(left);
++    }
++
++    void Register() override
++    {
++        OnEffectPeriodic += AuraEffectPeriodicFn(spell_monk_renewing_mist_hot::HandleTick, EFFECT_0, SPELL_AURA_PERIODIC_HEAL);
++    }
++};
++
++// 115921 - Legacy of the Emperor: the buff (the effect's value, 117667) on the target and its group around the Monk
++class spell_monk_legacy_of_the_emperor : public SpellScript
++{
++    PrepareSpellScript(spell_monk_legacy_of_the_emperor);
++
++    void HandleDummy(SpellEffIndex /*effIndex*/)
++    {
++        Unit* caster = GetCaster();
++        Unit* target = GetHitUnit();
++        if (!target)
++            return;
++        uint32 buff = uint32(GetSpellInfo()->Effects[EFFECT_0].BasePoints);
++        Player* player = target->ToPlayer();
++        Group* group = player ? player->GetGroup() : nullptr;
++        if (!group)
++        {
++            caster->CastSpell(target, buff, true);
++            return;
++        }
++        for (GroupReference* itr = group->GetFirstMember(); itr; itr = itr->next())
++            if (Player* member = itr->GetSource())
++                if (member->IsInMap(caster) && member->IsWithinDistInMap(caster, 100.0f))
++                    caster->CastSpell(member, buff, true);
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_legacy_of_the_emperor::HandleDummy, EFFECT_0, SPELL_EFFECT_DUMMY);
++    }
++};
++
++// 115098 - Chi Wave: bounces (the effect's value, 7) between enemies and allies within 20 yards, damaging and healing
++// in turn. shortcut: every bounce lands at once, retail sends the bolts one after another
++class spell_monk_chi_wave : public SpellScript
++{
++    PrepareSpellScript(spell_monk_chi_wave);
++
++    static Unit* NextBounce(Unit* caster, Unit* from, Unit* previous, bool harm)
++    {
++        std::list<Unit*> units;
++        Acore::AnyUnitInObjectRangeCheck check(from, 20.0f);
++        Acore::UnitListSearcher<Acore::AnyUnitInObjectRangeCheck> searcher(from, units, check);
++        Cell::VisitObjects(from, searcher, 20.0f);
++        units.remove_if([caster, previous, harm](Unit* unit)
++        {
++            return unit == previous || (harm ? !caster->IsValidAttackTarget(unit) : !caster->IsValidAssistTarget(unit));
++        });
++        if (units.empty())
++            return nullptr;
++        if (harm)
++            units.sort(Acore::ObjectDistanceOrderPred(from));
++        else
++            units.sort(Acore::HealthPctOrderPred());
++        return units.front();
++    }
++
++    void HandleDummy(SpellEffIndex /*effIndex*/)
++    {
++        Unit* caster = GetCaster();
++        Unit* current = GetHitUnit();
++        bool harm = current && caster->IsValidAttackTarget(current);
++        Unit* previous = nullptr;
++        for (int32 i = 0; i < GetEffectValue() && current; ++i)
++        {
++            caster->CastSpell(current, harm ? SPELL_MONK_CHI_WAVE_DAMAGE : SPELL_MONK_CHI_WAVE_HEAL, true);
++            harm = !harm;
++            Unit* next = NextBounce(caster, current, previous, harm);
++            previous = current;
++            current = next;
++        }
++    }
++
++    void Register() override
++    {
++        OnEffectHitTarget += SpellEffectFn(spell_monk_chi_wave::HandleDummy, EFFECT_0, SPELL_EFFECT_DUMMY);
++    }
++};
++
++// 123986 - Chi Burst: a line to the Monk's target (or 40 yards ahead) hurting enemies and healing allies, the Monk too
++class spell_monk_chi_burst : public SpellScript
++{
++    PrepareSpellScript(spell_monk_chi_burst);
++
++    void HandleAfterCast()
++    {
++        Unit* caster = GetCaster();
++        Position start = caster->GetPosition();
++        Position end = start;
++        Unit* target = ObjectAccessor::GetUnit(*caster, caster->GetTarget());
++        if (target && target != caster && caster->IsWithinDistInMap(target, 40.0f))
++            end = target->GetPosition();
++        else
++            caster->MovePositionToFirstCollision(end, 40.0f, 0.0f);
++        for (Unit* unit : MonkUnitsOnPath(caster, start, end, 3.0f))
++        {
++            if (caster->IsValidAttackTarget(unit))
++                caster->CastSpell(unit, SPELL_MONK_CHI_BURST_DAMAGE, true);
++            else if (caster->IsValidAssistTarget(unit))
++                caster->CastSpell(unit, SPELL_MONK_CHI_BURST_HEAL, true);
++        }
++    }
++
++    void Register() override
++    {
++        AfterCast += SpellCastFn(spell_monk_chi_burst::HandleAfterCast);
++    }
++};
++
++// 121253 - Keg Smash: 2 Chi and Dizzying Haze on those hit (Weakened Blows comes from the data's 123192)
++class spell_monk_keg_smash_extras : public SpellScript
++{
++    PrepareSpellScript(spell_monk_keg_smash_extras);
++
++    void HandleHit()
++    {
++        if (Unit* target = GetHitUnit())
++            GetCaster()->CastSpell(target, SPELL_MONK_DIZZYING_HAZE, true);
++    }
++
++    void HandleAfterCast()
++    {
++        MonkGiveChi(GetCaster(), GetSpellInfo()->Id, 2);
++    }
++
++    void Register() override
++    {
++        OnHit += SpellHitFn(spell_monk_keg_smash_extras::HandleHit);
++        AfterCast += SpellCastFn(spell_monk_keg_smash_extras::HandleAfterCast);
++    }
++};
++
++// 115181 - Breath of Fire: burns (123725) targets under Dizzying Haze
++class spell_monk_breath_of_fire : public SpellScript
++{
++    PrepareSpellScript(spell_monk_breath_of_fire);
++
++    void HandleHit()
++    {
++        if (Unit* target = GetHitUnit())
++            if (target->HasAura(SPELL_MONK_DIZZYING_HAZE))
++                GetCaster()->CastSpell(target, SPELL_MONK_BREATH_OF_FIRE_DOT, true);
++    }
++
++    void Register() override
++    {
++        AfterHit += SpellHitFn(spell_monk_breath_of_fire::HandleHit);
++    }
++};
++
++// 100784 - Blackout Kick: Combat Conditioning (its amount % of the damage: over 4 seconds from behind, else healing
++// the Monk) and Brewmaster Training's Shuffle
++class spell_monk_blackout_kick_extras : public SpellScript
++{
++    PrepareSpellScript(spell_monk_blackout_kick_extras);
++
++    void HandleHit()
++    {
++        Unit* caster = GetCaster();
++        Unit* target = GetHitUnit();
++        int32 damage = GetHitDamage();
++        if (target && damage > 0)
++            if (AuraEffect const* conditioning = caster->GetAuraEffectOfRankedSpell(SPELL_MONK_COMBAT_CONDITIONING, EFFECT_0))
++            {
++                int32 amount = CalculatePct(damage, conditioning->GetAmount());
++                if (target->isInBack(caster))
++                {
++                    SpellInfo const* dot = sSpellMgr->AssertSpellInfo(SPELL_MONK_BLACKOUT_KICK_DOT);
++                    int32 ticks = std::max<int32>(dot->GetMaxDuration() / std::max<int32>(dot->Effects[EFFECT_0].Amplitude, 1), 1);
++                    caster->CastCustomSpell(SPELL_MONK_BLACKOUT_KICK_DOT, SPELLVALUE_BASE_POINT0, std::max(amount / ticks, 1), target, true);
++                }
++                else
++                    caster->CastCustomSpell(SPELL_MONK_BLACKOUT_KICK_HEAL, SPELLVALUE_BASE_POINT0, amount, caster, true);
++            }
++        if (caster->HasAura(SPELL_MONK_BREWMASTER_TRAINING))
++            caster->CastSpell(caster, SPELL_MONK_SHUFFLE, true);
++    }
++
++    void Register() override
++    {
++        AfterHit += SpellHitFn(spell_monk_blackout_kick_extras::HandleHit);
++    }
++};
++
++// 122470 - Touch of Karma: the Monk's absorb (half its maximum health) sends what it takes to the marked enemy over
++// 6 seconds (124280); it stops absorbing when the enemy is gone
++class spell_monk_touch_of_karma : public AuraScript
++{
++    PrepareAuraScript(spell_monk_touch_of_karma);
++
++    void CalculateAmount(AuraEffect const* /*aurEff*/, int32& amount, bool& /*canBeRecalculated*/)
++    {
++        if (Unit* caster = GetCaster())
++            amount = caster->CountPctFromMaxHealth(50);
++    }
++
++    Unit* MarkedEnemy(Unit* monk) const
++    {
++        std::list<Unit*> units;
++        Acore::AnyUnitInObjectRangeCheck check(monk, 40.0f);
++        Acore::UnitListSearcher<Acore::AnyUnitInObjectRangeCheck> searcher(monk, units, check);
++        Cell::VisitObjects(monk, searcher, 40.0f);
++        for (Unit* unit : units)
++            if (unit != monk && unit->HasAura(SPELL_MONK_TOUCH_OF_KARMA, monk->GetGUID()))
++                return unit;
++        return nullptr;
++    }
++
++    void Absorb(AuraEffect* /*aurEff*/, DamageInfo& dmgInfo, uint32& absorbAmount)
++    {
++        Unit* monk = GetTarget();
++        Unit* enemy = MarkedEnemy(monk);
++        if (!enemy)
++        {
++            absorbAmount = 0;
++            return;
++        }
++        int32 pool = std::min(dmgInfo.GetDamage(), absorbAmount);
++        if (Aura const* running = enemy->GetAura(SPELL_MONK_TOUCH_OF_KARMA_DOT, monk->GetGUID()))
++            if (AuraEffect const* dot = running->GetEffect(EFFECT_0))
++                pool += dot->GetAmount() * (running->GetDuration() / std::max<int32>(dot->GetAmplitude(), 1));
++        enemy->RemoveAurasDueToSpell(SPELL_MONK_TOUCH_OF_KARMA_DOT, monk->GetGUID());
++        SpellInfo const* dotInfo = sSpellMgr->AssertSpellInfo(SPELL_MONK_TOUCH_OF_KARMA_DOT);
++        int32 ticks = std::max<int32>(dotInfo->GetMaxDuration() / std::max<int32>(dotInfo->Effects[EFFECT_0].Amplitude, 1), 1);
++        monk->CastCustomSpell(SPELL_MONK_TOUCH_OF_KARMA_DOT, SPELLVALUE_BASE_POINT0, std::max(pool / ticks, 1), enemy, true);
++    }
++
++    void Register() override
++    {
++        DoEffectCalcAmount += AuraEffectCalcAmountFn(spell_monk_touch_of_karma::CalculateAmount, EFFECT_1, SPELL_AURA_SCHOOL_ABSORB);
++        OnEffectAbsorb += AuraEffectAbsorbFn(spell_monk_touch_of_karma::Absorb, EFFECT_1);
++    }
++};
++
++// 122278 - Dampen Harm: halves its charges' worth of hits of at least the effect's % of maximum health
++class spell_monk_dampen_harm : public AuraScript
++{
++    PrepareAuraScript(spell_monk_dampen_harm);
++
++    void CalculateAmount(AuraEffect const* /*aurEff*/, int32& amount, bool& /*canBeRecalculated*/)
++    {
++        amount = -1;
++    }
++
++    void Absorb(AuraEffect* /*aurEff*/, DamageInfo& dmgInfo, uint32& absorbAmount)
++    {
++        Unit* target = GetTarget();
++        if (dmgInfo.GetDamage() < target->CountPctFromMaxHealth(GetSpellInfo()->Effects[EFFECT_0].CalcValue(target)))
++        {
++            absorbAmount = 0;
++            return;
++        }
++        absorbAmount = dmgInfo.GetDamage() / 2;
++        GetAura()->DropCharge();
++    }
++
++    void Register() override
++    {
++        DoEffectCalcAmount += AuraEffectCalcAmountFn(spell_monk_dampen_harm::CalculateAmount, EFFECT_0, SPELL_AURA_SCHOOL_ABSORB);
++        OnEffectAbsorb += AuraEffectAbsorbFn(spell_monk_dampen_harm::Absorb, EFFECT_0);
++    }
++};
++
++// 116841 - Tiger's Lust: also frees the target from roots and snares
++class spell_monk_tigers_lust : public SpellScript
++{
++    PrepareSpellScript(spell_monk_tigers_lust);
++
++    void HandleHit()
++    {
++        if (Unit* target = GetHitUnit())
++            target->RemoveMovementImpairingAuras(true);
++    }
++
++    void Register() override
++    {
++        OnHit += SpellHitFn(spell_monk_tigers_lust::HandleHit);
++    }
++};
++
++// 126892 - Zen Pilgrimage: to the Peak of Serenity (spell_target_position) and, cast again while the return aura
++// (126896) is up, back where the Monk came from. MoP swaps in 126895 for the return, which 3.3.5a's spellbook can't
++class spell_monk_zen_pilgrimage : public SpellScript
++{
++    PrepareSpellScript(spell_monk_zen_pilgrimage);
++
++    void HandleBeforeCast()
++    {
++        Player* player = GetCaster()->ToPlayer();
++        if (!player)
++            return;
++        _back = player->HasAura(SPELL_MONK_ZEN_PILGRIMAGE_BACK);
++        if (!_back)
++            player->SaveRecallPosition();
++    }
++
++    void HandleTeleport(SpellEffIndex effIndex)
++    {
++        if (!_back)
++            return;
++        PreventHitDefaultEffect(effIndex);
++        Player* player = GetCaster()->ToPlayer();
++        if (!player)
++            return;
++        player->RemoveAurasDueToSpell(SPELL_MONK_ZEN_PILGRIMAGE_BACK);
++        if (player->m_recallX == 0.0f && player->m_recallY == 0.0f) // the recall point is not saved over a relog
++            player->TeleportTo(player->m_homebindMapId, player->m_homebindX, player->m_homebindY, player->m_homebindZ, player->GetOrientation());
++        else
++            player->TeleportTo(player->m_recallMap, player->m_recallX, player->m_recallY, player->m_recallZ, player->m_recallO);
++    }
++
++    void HandleReturnAura(SpellEffIndex effIndex)
++    {
++        if (_back)
++            PreventHitDefaultEffect(effIndex);
++    }
++
++    void Register() override
++    {
++        BeforeCast += SpellCastFn(spell_monk_zen_pilgrimage::HandleBeforeCast);
++        OnEffectHitTarget += SpellEffectFn(spell_monk_zen_pilgrimage::HandleTeleport, EFFECT_0, SPELL_EFFECT_TELEPORT_UNITS);
++        OnEffectLaunchTarget += SpellEffectFn(spell_monk_zen_pilgrimage::HandleReturnAura, EFFECT_1, SPELL_EFFECT_TRIGGER_SPELL);
++    }
++
++    bool _back = false;
 +};
 +
 +void AddSC_monk_spell_scripts()
@@ -719,12 +1383,34 @@ new file mode 100644
 +    RegisterSpellScript(spell_monk_expel_harm);
 +    RegisterSpellScript(spell_monk_stagger);
 +    RegisterSpellScript(spell_monk_purifying_brew);
-+    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_roll", 15.0f);
-+    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_chi_torpedo", 20.0f);
++    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_roll", 15.0f, 24.0f);
++    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_chi_torpedo", 20.0f, 24.0f);
++    RegisterSpellScriptWithArgs(spell_monk_roll, "spell_monk_flying_serpent_kick", 40.0f, 30.0f);
 +    RegisterSpellScript(spell_monk_touch_of_death);
 +    RegisterSpellScript(spell_monk_provoke);
 +    RegisterSpellScript(spell_monk_fortifying_brew);
 +    RegisterSpellScript(spell_monk_brewing_elusive_brew);
 +    RegisterSpellScript(spell_monk_elusive_brew);
 +    RegisterSpellScript(spell_monk_uplift);
++    RegisterSpellScript(spell_monk_chi_spender);
++    RegisterSpellScript(spell_monk_tigereye_brew);
++    RegisterSpellAndAuraScriptPair(spell_monk_mana_tea, spell_monk_mana_tea_aura);
++    RegisterSpellScript(spell_monk_chi_brew);
++    RegisterSpellScript(spell_monk_combo_breaker);
++    RegisterSpellScript(spell_monk_power_strikes);
++    RegisterSpellScript(spell_monk_soothing_mist);
++    RegisterSpellScriptWithArgs(spell_monk_cast_on_target, "spell_monk_renewing_mist", uint32(SPELL_MONK_RENEWING_MIST_HOT));
++    RegisterSpellScriptWithArgs(spell_monk_cast_on_target, "spell_monk_surging_mist", uint32(SPELL_MONK_SURGING_MIST_HEAL));
++    RegisterSpellScriptWithArgs(spell_monk_cast_on_target, "spell_monk_enveloping_mist", uint32(SPELL_MONK_ENVELOPING_MIST_HOT));
++    RegisterSpellScript(spell_monk_renewing_mist_hot);
++    RegisterSpellScript(spell_monk_legacy_of_the_emperor);
++    RegisterSpellScript(spell_monk_chi_wave);
++    RegisterSpellScript(spell_monk_chi_burst);
++    RegisterSpellScript(spell_monk_keg_smash_extras);
++    RegisterSpellScript(spell_monk_breath_of_fire);
++    RegisterSpellScript(spell_monk_blackout_kick_extras);
++    RegisterSpellScript(spell_monk_touch_of_karma);
++    RegisterSpellScript(spell_monk_dampen_harm);
++    RegisterSpellScript(spell_monk_tigers_lust);
++    RegisterSpellScript(spell_monk_zen_pilgrimage);
 +}

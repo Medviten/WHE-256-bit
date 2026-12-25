@@ -55,10 +55,13 @@ CHI_SCALE = 1000       # Chi is stored in thousandths: the client divides slot 4
 POWER_EFFECTS = {8, 30, 62, 137}               # power drain, energize, power burn, energize %
 POWER_AURAS = {24, 35, 85, 110, 132, 162}      # periodic energize, max power, regen, regen %, max power %, power burn
 FLAT_POWER = {("effect", 8), ("effect", 30), ("effect", 62), ("aura", 24), ("aura", 35), ("aura", 85), ("aura", 162)}
-# helpers only the core's Custom/spell_monk.cpp casts (Stagger and its levels, Provoke's taunts, Fortifying Brew's buff,
-# Elusive Brew's charges): ported after the rest so the helper ids above stay put, and they must keep their MoP ids
+# spells only the core's Custom/spell_monk.cpp casts or checks (Stagger and its levels, Provoke's taunts, brew buffs and
+# charges, the mists' heals, Chi Wave/Burst bolts, ...): ported after the rest so the helper ids above stay put, and they
+# must keep their MoP ids (already ported ones are only checked)
 SCRIPT_HELPER_BASE = 14999850
-SCRIPT_SPELLS = (124255, 124273, 124274, 124275, 116189, 118635, 120954, 128939)
+SCRIPT_SPELLS = (124255, 124273, 124274, 124275, 116189, 118635, 120954, 128939, 125195, 115867, 116768, 118864, 115307,
+                 148135, 117667, 116995, 132120, 119611, 132463, 132467, 130654, 116330, 123725, 128531, 128591, 124280,
+                 126896, 123586, 129914, 116680, 117967, 128595, 137384, 123980, 123766, 128938, 124040, 117993)
 # MoP keeps many amounts in SpellEffectScaling (coefficient x gtSpellScaling's class row at the caster's level). The data
 # gets the level-80 value; spell_monk_scaling scales it down by level. Measured against WotLK at 80, MoP's heals and
 # absorbs run 4-5x high (Flash Heal 11002 vs 1886-2203, Greater Heal 18329 vs 3949-4590), damage about right (Fireball
@@ -69,13 +72,28 @@ HEAL_SCALE, DAMAGE_SCALE, SP_SCALE = 0.2, 0.8, 0.67
 WEAPON_SCRIPTS = {100784: "spell_monk_blackout_kick", 107428: "spell_monk_rising_sun_kick",
                   117418: "spell_monk_fists_of_fury_damage", 121253: "spell_monk_keg_smash",
                   107270: "spell_monk_spinning_crane_kick_damage", 148187: "spell_monk_rushing_jade_wind_damage"}
-SCRIPTS = {115072: "spell_monk_expel_harm", 119582: "spell_monk_purifying_brew", 109132: "spell_monk_roll",
-           115008: "spell_monk_chi_torpedo", 115080: "spell_monk_touch_of_death", 115546: "spell_monk_provoke",
-           115203: "spell_monk_fortifying_brew", 128938: "spell_monk_brewing_elusive_brew",
-           115308: "spell_monk_elusive_brew", 116670: "spell_monk_uplift"}
+# (MoP id, script name): a spell can carry several
+SCRIPTS = [(115072, "spell_monk_expel_harm"), (119582, "spell_monk_purifying_brew"), (109132, "spell_monk_roll"),
+           (115008, "spell_monk_chi_torpedo"), (101545, "spell_monk_flying_serpent_kick"),
+           (115080, "spell_monk_touch_of_death"), (115546, "spell_monk_provoke"),
+           (115203, "spell_monk_fortifying_brew"), (128938, "spell_monk_brewing_elusive_brew"),
+           (115308, "spell_monk_elusive_brew"), (116670, "spell_monk_uplift"), (116740, "spell_monk_tigereye_brew"),
+           (115294, "spell_monk_mana_tea"), (145640, "spell_monk_chi_brew"), (100780, "spell_monk_combo_breaker"),
+           (100780, "spell_monk_power_strikes"), (115072, "spell_monk_power_strikes"),
+           (117952, "spell_monk_power_strikes"), (115175, "spell_monk_soothing_mist"),
+           (115151, "spell_monk_renewing_mist"), (116694, "spell_monk_surging_mist"),
+           (124682, "spell_monk_enveloping_mist"), (119611, "spell_monk_renewing_mist_hot"),
+           (115921, "spell_monk_legacy_of_the_emperor"), (115098, "spell_monk_chi_wave"),
+           (123986, "spell_monk_chi_burst"), (121253, "spell_monk_keg_smash_extras"),
+           (115181, "spell_monk_breath_of_fire"), (100784, "spell_monk_blackout_kick_extras"),
+           (122470, "spell_monk_touch_of_karma"), (122278, "spell_monk_dampen_harm"),
+           (116841, "spell_monk_tigers_lust"), (126892, "spell_monk_zen_pilgrimage")]
+# Zen Pilgrimage's destination, the Peak of Serenity (F-133's Pandaria): spell -> (map, x, y, z, o)
+TARGET_POSITIONS = {126892: (870, 3818.55, 1793.18, 950.35, 0.0)}
 STAGGER_STANCE = 115069        # its second part (a split helper) carries the absorb spell_monk_stagger turns into Stagger
 # attack power coefficients MoP only gives in the tooltip ($m1 + AP x c): spell -> (ap_bonus, ap_dot_bonus)
-AP_BONUS = {132463: (0.45, 0), 132467: (0.45, 0), 130654: (1.0, 0), 124081: (0, 0.104), 124040: (0.385, 0)}
+AP_BONUS = {132463: (0.45, 0), 132467: (0.45, 0), 130654: (1.0, 0), 124081: (0, 0.104), 124040: (0.385, 0),
+            148135: (1.21, 0)}
 
 
 def squash(level):
@@ -160,7 +178,8 @@ class Port:
         if self.sp.next_id > SPELL_END:
             sys.exit("the script helpers overran F-004's block (%d)" % self.sp.next_id)
         self.sp.next_id = main_next
-        moved = [s for s in SCRIPT_SPELLS + tuple(WEAPON_SCRIPTS) + tuple(SCRIPTS) + tuple(AP_BONUS) if self.map.get(s) != s]
+        moved = [s for s in SCRIPT_SPELLS + tuple(WEAPON_SCRIPTS) + tuple(s for s, _ in SCRIPTS) + tuple(AP_BONUS)
+                 + tuple(TARGET_POSITIONS) if self.map.get(s) != s]
         if moved:
             sys.exit("spells the core scripts name by MoP id got other ids or were left out: %s" % moved)
         for mop, here in self.map.items():
@@ -474,8 +493,9 @@ class Port:
         part = self.sp.rows[self.map[STAGGER_STANCE]]["effect_trigger_spell_3"]
         assert self.sp.rows[part]["effect_apply_aura_name_1"] == 69, part      # the stance's physical absorb
         names = [(self.map[s], "spell_monk_scaling") for s in self.scaled - set(WEAPON_SCRIPTS)]
-        names += list({**WEAPON_SCRIPTS, **SCRIPTS}.items()) + [(part, "spell_monk_stagger")]
-        names.sort()
+        names += list(WEAPON_SCRIPTS.items()) + SCRIPTS + [(part, "spell_monk_stagger")]
+        names += [(s, "spell_monk_chi_spender") for s, r in self.sp.rows.items() if r.get("power_type") == CHI and r.get("power_cost", 0) > 0]
+        names = sorted(set(names))
         out = ["DELETE FROM `spell_script_names` WHERE `spell_id` IN (%s);" % ", ".join(str(s) for s in sorted({s for s, _ in names})),
                "INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES"]
         out += ["(%d, '%s')%s" % (s, n, ";" if i == len(names) - 1 else ",") for i, (s, n) in enumerate(names)]
@@ -483,7 +503,10 @@ class Port:
                   "dot_bonus": self.sp.rows[s].get("effect_bonus_multiplier_1", 0.0), "ap_bonus": ap,
                   "ap_dot_bonus": ap_dot, "comments": "Monk - " + self.sp.rows[s]["spell_name_enus"]}
                  for s, (ap, ap_dot) in sorted(AP_BONUS.items())]
-        return "\n".join(out) + "\n\n" + insert("spell_bonus_data", bonus, key="entry")
+        pos = [{"ID": s, "EffectIndex": 0, "MapID": m, "PositionX": x, "PositionY": y, "PositionZ": z, "Orientation": o,
+                "VerifiedBuild": 0} for s, (m, x, y, z, o) in sorted(TARGET_POSITIONS.items())]
+        return ("\n".join(out) + "\n\n" + insert("spell_bonus_data", bonus, key="entry") + "\n"
+                + insert("spell_target_position", pos, key="ID"))
 
     @staticmethod
     def write(out_dir, rel, text):

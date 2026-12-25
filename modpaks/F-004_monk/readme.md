@@ -56,12 +56,21 @@ and F-172's (tested in all four orders the manifest allows):
     Kick, Fists of Fury (split over its targets), Keg Smash, Spinning Crane Kick and Rushing Jade Wind; Expel Harm's
     heal and its half as Nature damage to an enemy within 10 yards
   - Stagger: Sturdy Ox's physical absorb holds back 20% of physical damage, dealt by 124255 over 10 seconds, with
-    Light/Moderate/Heavy Stagger by what is left (3% / 6% of maximum health); Purifying Brew clears it
-  - Roll (15 yards) and Chi Torpedo (20, hitting enemies and healing allies on the path): a charge to the first
-    obstacle, backward when walking backward
+    Light/Moderate/Heavy Stagger by what is left (3% / 6% of maximum health), 20% more with Shuffle and with
+    Fortifying Brew under Brewmaster Training; Purifying Brew clears it
+  - Roll (15 yards), Chi Torpedo (20, hitting enemies and healing allies on the path) and Flying Serpent Kick (40,
+    landing with its area hit): a charge to the first obstacle, backward when walking backward
   - Touch of Death (targets with no more health than the Monk's maximum, players at 10%), Provoke (taunt, or every
     enemy at the Black Ox Statue), Fortifying Brew's buff, Elusive Brew's charges from auto-attack crits and its
-    second per charge, Uplift only on Renewing Mist targets
+    second per charge, Uplift only on Renewing Mist targets (refreshing them under Thunder Focus Tea)
+  - Chi: every Chi spender adds a Tigereye Brew or Mana Tea charge per 4 Chi spent (with the matching Brewing
+    passive); Tigereye Brew uses up to 10 charges, Mana Tea channels one tick per charge; Chi Brew's charges; Keg
+    Smash's 2 Chi, Power Strikes' extra Chi, Soothing Mist's 30% Chi per tick
+  - Combo Breaker from Jab; Keg Smash's Dizzying Haze and Breath of Fire's burn on hazed targets; Blackout Kick's
+    Combat Conditioning (DoT from behind, heal otherwise) and Shuffle
+  - Renewing Mist (jumping to the most hurt ally in 20 yards), Surging Mist, Enveloping Mist, Legacy of the Emperor
+    on the target's group, Chi Wave (bounces), Chi Burst (a line to the target), Touch of Karma, Dampen Harm,
+    Tiger's Lust's freedom, Zen Pilgrimage to the Peak of Serenity and back (cast it again)
 
 The stock Hero hunks for those slots are gone from F-100's patch: the Hero (class 15) uses the Warrior's, through
 F-171's `GetStatTemplateClass`.
@@ -89,9 +98,13 @@ Monk_CharacterCreate.lua
 
 ### Known Issues
 - Untested in game
-- Scripts not written yet: Tigereye Brew and Mana Tea charges, Soothing Mist's Chi, Keg Smash's debuffs, Breath of
-  Fire's DoT condition, Touch of Karma, Transcendence, statues, Zen Pilgrimage, Shuffle, Combo Breaker and the
-  other procs; those do nothing or only their DBC part (the tool's report lists the dummy auras, effects and targets)
+- Scripts not written yet: the statues, Transcendence (needs npc 54569), Invoke Xuen, Storm, Earth and Fire,
+  Healing and Chi spheres, Afterlife, Gift of the Ox, Spinning Crane Kick's Chi, Spear Hand Strike's silence,
+  Disable's root; those do nothing or only their DBC part (the tool's report lists the dummy auras, effects and
+  targets)
+- Shortcuts: Chi Wave's bounces all land at once; the Chi spent towards the next brew charge is kept in memory, lost
+  on a restart; Zen Pilgrimage's return point is lost on relog (it then takes the Monk home); Zen Pilgrimage needs
+  F-133's Pandaria (map 870)
 - The heal/damage calibration is two factors from three WotLK spells, not per-spell tuning; Stagger's DoT is
   physical, so armor and Sturdy Ox's 25% reduce it again
 - The core with the scripts has not been compiled yet (no local Boost for a syntax check)

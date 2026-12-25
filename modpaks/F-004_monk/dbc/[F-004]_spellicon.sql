@@ -72,6 +72,12 @@ INSERT INTO `spellicon` SET
   `id` = 5810,
   `name` = 'Interface\\Icons\\ability_monk_roll';
 
+-- Interface\Icons\ability_monk_palmstrike
+DELETE FROM `spellicon` WHERE `id` = 5813;
+INSERT INTO `spellicon` SET
+  `id` = 5813,
+  `name` = 'Interface\\Icons\\ability_monk_palmstrike';
+
 -- Interface\Icons\ability_monk_roundhousekick
 DELETE FROM `spellicon` WHERE `id` = 5815;
 INSERT INTO `spellicon` SET
@@ -443,6 +449,12 @@ DELETE FROM `spellicon` WHERE `id` = 6470;
 INSERT INTO `spellicon` SET
   `id` = 6470,
   `name` = 'Interface\\Icons\\ability_monk_zenmeditation';
+
+-- Interface\Icons\ability_monk_shuffle
+DELETE FROM `spellicon` WHERE `id` = 6471;
+INSERT INTO `spellicon` SET
+  `id` = 6471,
+  `name` = 'Interface\\Icons\\ability_monk_shuffle';
 
 -- Interface\Icons\ability_monk_risingsunkick
 DELETE FROM `spellicon` WHERE `id` = 6472;

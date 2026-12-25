@@ -31,6 +31,7 @@ Interface\Icons\ability_monk_jasmineforcetea
 Interface\Icons\ability_monk_leeroftheox
 Interface\Icons\ability_monk_legacyoftheemperor
 Interface\Icons\ability_monk_legsweep
+Interface\Icons\ability_monk_palmstrike
 Interface\Icons\ability_monk_paralysis
 Interface\Icons\ability_monk_powerstrikes
 Interface\Icons\ability_monk_provoke
@@ -41,6 +42,7 @@ Interface\Icons\ability_monk_risingsunkick
 Interface\Icons\ability_monk_roll
 Interface\Icons\ability_monk_roundhousekick
 Interface\Icons\ability_monk_rushingjadewind
+Interface\Icons\ability_monk_shuffle
 Interface\Icons\ability_monk_soothingmists
 Interface\Icons\ability_monk_sparring
 Interface\Icons\ability_monk_spearhand
