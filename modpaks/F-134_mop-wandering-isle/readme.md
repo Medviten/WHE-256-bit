@@ -2,6 +2,7 @@
 ## F-134_mop-wandering-isle
 
 ### Features
+- Retail's loading screen (289, `[F-134]_loadingscreens.sql`; `LoadScreen<name>.blp` and `LoadScreen<name>Wide.blp` for WanderingIsle in `patch-MoP.MPQ`, made by `tools/models/retail_loading_screens.py`), in place of Kalimdor's
 - The Wandering Isle (Mists of Pandaria's map 860, `NewRaceStartZone`, the Pandaren starting zone on Shen-zin Su) as a visitable map
 - Its 34 5.4.8 areas with English names from retail's AreaTable (zone text, exploration), every one flyable
 - MoP's map of the island and its explored-area overlays

@@ -2,6 +2,7 @@
 ## F-157_zephras-isle
 
 ### Features
+- Forever's zone music and ambience (`dbc/[F-157]_music_*.sql`, set on the areas in `[F-157]_areatable.sql`; the files in `patch-ZephrasIsle.MPQ`), made by `tools/races/retail_music.py <Forever 1.60.1.71139's CSVs> <modpak> --tags F-157 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-157]_music_soundentries.sql`
 - Zephras Isle (WoW Forever's map 2991, `ZephrasIsle`) as a visitable map: Forever 1.60.1.71139's 72 tiles,
   converted to 3.3.5a
 - Forever's zone and subzones (Forever's AreaTable rows and ids, as the tiles name them: Valanaar, Thendal Village,
@@ -27,7 +28,7 @@
     quest materials stay quest-bound items with no quest to use them
   - Forever's stock herbs and ores (Peacebloom, Silverleaf, Earthroot, Mageroyal, Copper Vein) with stock loot: Forever's
     extras on them (Frilled Lichen, Pyrite, herb seeds) would change every stock node, so they're left out
-- No flight paths, graveyards, lights or music
+- No flight paths, graveyards or lights
 
 ### Quests and scripts
 - `tools/races/legion_world_port.py`'s extras (`world_extras.py`, `world_smart.py`), from Forever's world DB: 97

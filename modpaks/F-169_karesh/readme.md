@@ -2,8 +2,8 @@
 ## F-169_karesh
 
 ### Features
-- K'aresh (The War Within's map 2738) as its own map, directory `Karesh` (`dbc/[F-169]_map.sql`: expansion 2, no
-  loading screen yet), `.tele Karesh`
+- Retail's loading screen (643, `[F-169]_loadingscreens.sql`; `LoadScreen<name>.blp` and `LoadScreen<name>Wide.blp` for Karesh in `patch-Karesh.MPQ`, made by `tools/models/retail_loading_screens.py`); it had none before
+- K'aresh (The War Within's map 2738) as its own map, directory `Karesh` (`dbc/[F-169]_map.sql`: expansion 2), `.tele Karesh`
 - Creatures from TrinityCore's retail TDB (1210), which has only a handful there, made by
   `tools/races/legion_world_port.py <tdb pickle> <retail CSVs> modpaks/F-169_karesh --map 2738 --tdb ""`
   (`zz_[AUTO,F-169]_world_*.sql`, `dbc/[F-169]_world_*.sql`): 15 creature spawns (the Tazavesh town services, Om,

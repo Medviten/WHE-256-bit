@@ -2,6 +2,7 @@
 ## F-145_draenor
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-145]_music_*.sql`, set on the areas in `[F-145]_areatable.sql`; the files in `patch-Draenor.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-145 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-145]_music_soundentries.sql`
 - Draenor (Warlords of Draenor's map 1116, `Draenor`) as a visitable continent, for the 1221 converted 3.3.5a tiles in `Patch-6.mpq` (from
   `D:\WoW\Continent Maps\3. Draenor (draenor) - Stable-ish`)
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
@@ -15,6 +16,7 @@
   creature spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs,
   mailboxes and anvils/forges. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts; NPCs in retail's dressed (HD) looks show as a stock NPC of their race; the expansion's own factions are
   hostile (14) or friendly to all (35)
+  - retail's holiday spawns (TrinityCore's retail TDB) appear only during their holidays: Hallow's End (188: Squashlings, Dread Fertilizers, Boneship Revelers, decorations). `zz_[AUTO,F-145]_world_43_game_event.sql`. With the holiday objects the port lacks (as decorations), their displays in `dbc/[F-145]_holidays_gameobjectdisplayinfo.sql` and models in `holiday_assets.txt` (fetched with the Art command), from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-145_draenor F-145 --art <retail CSVs>`
   - levels squashed to Northrend's: Frostfire Ridge and Shadowmoon Valley (and the garrisons) 68-72, Gorgrond 71-75,
     Talador 74-77, Spires of Arak 76-78, Nagrand 78-80, Tanaan Jungle and Ashran 80 (elites and bosses up to 83).
     `sql/db-world/extra/[F-145]_retail_levels.sql` puts LegionCore's levels back
@@ -22,7 +24,7 @@
     Blackrock) drop Draenor's materials at Northrend's skill levels, 350 (Frostweed, Starflower, True Iron) to 435
     (Fireweed), with Sorcerous Air (herbs) or Sorcerous Earth (ores) at 4%. `sql/db-world/extra/[F-145]_retail_skills.sql`
     puts retail's (any skill) back. Nothing crafts from them yet
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no lights, music, world map or minimap
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no lights, world map or minimap
 - Mage teleport and portal to Stormshield (Alliance) and Warspear (Horde): retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-145]_mage_*.sql`, `[F-145]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-145]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 

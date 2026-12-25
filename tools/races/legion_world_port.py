@@ -2,10 +2,11 @@
 """Populate a Legion or BfA map from a retail-era emulator's world database: the Broken Isles (F-146, map 1220) and
 Argus (F-159, map 1669) from LegionCore-Reforged, Kul Tiras (F-147, map 1643) and Zandalar (F-148, map 1642) from
 BfaCore-Reforged, Draenor (F-145, map 1116) from LegionCore-Reforged too, the Dragon Isles (F-155, map 2444) and
-Nazjatar (F-160, map 1718) from Dekk-Core, the Shadowlands (F-166, map 2222) from Shadowlands Dekk-Core, with their
+Nazjatar (F-160, map 1718) and Zaralek Cavern (F-184, map 2454) from Dekk-Core, the Shadowlands (F-166, map 2222) and
+Zereth Mortis (F-183, map 2374) from Shadowlands Dekk-Core, with their
 settings in MAPS; Zephras Isle (F-157, map 2991) from TrinityCore-Forever (WORLD = forever_world.py's pickle).
 
-  python -I -X utf8 legion_world_port.py WORLD CSV_DIR MODPAK [--cache PICKLE] [--map 1220|1669|1469|1643|1642|1116|2444|1718|2222|2991|2552|2694|2127|2738]
+  python -I -X utf8 legion_world_port.py WORLD CSV_DIR MODPAK [--cache PICKLE] [--map 1220|1669|1469|1643|1642|1116|2444|1718|2222|2991|2552|2694|2127|2738|2374|2454]
                                          [--tdb PICKLE]
 
 WORLD is LegionCore-Reforged's sql/base/world (world_database_0*.sql, Legion 7.3.5's full world: TrinityCore's
@@ -265,10 +266,20 @@ MAPS[1718] = dict(BFA, source="Dekk-Core", build="10.1", cap=70,
                   # world_extras.py: quests, loot, gossip, vendors, trainers, flight paths, equipment; menus and texts
                   # from 1600000, trainers from 16000, WorldMapArea 1355 (the quests' POIs)
                   extras=dict(zone=10052, world_map_area=1355, menu=1600000, trainer=16000))
+# Zereth Mortis (9.2, Shadowlands Dekk-Core: its 18,118 creatures, all unphased) and Zaralek Cavern (10.1, Dekk-Core;
+# TDB has the same 347): after the Shadowlands / the Dragon Isles, Northrend's top. Their guids take free blocks under
+# 0xFFFFFF (15100001, 15200001: 151-153 hold nothing); their other ids keep the tag's block
+MAPS[2374] = dict(MAPS[2222], tag="F-183", name="Zereth Mortis", patch="patch-ZerethMortis.MPQ",
+                  guid=15100001, path=18300000, display=1830000, go_display=183000, remap=18300000,
+                  zone_levels={13536: (80, 80)}, default_levels=(80, 80))
+MAPS[2454] = dict(MAPS[2444], tag="F-184", name="Zaralek Cavern", patch="patch-ZaralekCavern.MPQ",
+                  guid=15200001, path=18400000, display=1840000, go_display=184000, remap=18400000,
+                  zone_levels={14022: (80, 80)}, default_levels=(80, 80))
+MAPS[2454].pop("extras")
 # world_extras.py (quests, SmartAI, gossip, vendors, trainers, flight paths, loot, equipment) everywhere: the zone
 # of quests nobody spawned gives a zone to; gossip menus and texts from the tag x 10000, trainers from the tag x 100
 for _map, _zone in {1220: 7334, 1669: 8574, 1469: 7745, 1643: 8567, 1642: 8499, 1116: 6720, 2222: 10534, 2991: 16593,
-                    2552: 14717, 2694: 15355, 2127: 10416, 2738: 0}.items():
+                    2552: 14717, 2694: 15355, 2127: 10416, 2738: 0, 2374: 13536, 2454: 14022}.items():
     _tag = int(MAPS[_map]["tag"][2:])
     MAPS[_map].setdefault("extras", dict(zone=_zone or None, menu=_tag * 10000, trainer=_tag * 100))
 # whole words: "Invisible Stalker" is a helper, a Hillstalker Worg or a Voidstalker Runt isn't

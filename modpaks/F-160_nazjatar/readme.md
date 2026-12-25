@@ -2,6 +2,7 @@
 ## F-160_nazjatar
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-160]_music_*.sql`, set on the areas in `[F-160]_areatable.sql`; the files in `patch-Nazjatar.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-160 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-160]_music_soundentries.sql`
 - Nazjatar (Battle for Azeroth's map 1718, `Nazjatar`) as a visitable map: retail 12.1.5.70961's 220 tiles, converted to 3.3.5a
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
   flying (F-006's flags)
@@ -38,7 +39,7 @@
     creatures scale (no levels of their own), so `sql/db-world/extra/[F-160]_retail_levels.sql` only sets them to 70 / 73
   - Osmenite (450) and Zin'anthid (435) drop their materials, with Anchor Weed (herbs) or Platinum Ore (ores) at 4%.
     `sql/db-world/extra/[F-160]_retail_skills.sql` puts retail's (any skill) back. Nothing crafts from them yet
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no lights or music
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no lights
 - `[F-160]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 7: the core refuses expansion 5+ to a 3.3.5
   account) and retail's loading screen
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-160]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)

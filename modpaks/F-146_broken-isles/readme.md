@@ -2,6 +2,7 @@
 ## F-146_broken-isles
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-146]_music_*.sql`, set on the areas in `[F-146]_areatable.sql`; the files in `patch-BrokenIsles.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-146 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-146]_music_soundentries.sql`
 - Broken Isles (Legion's map 1220, `Troll Raid`) as a visitable continent, for the 729 converted 3.3.5a tiles in `Patch-7.mpq` (from
   `D:\WoW\Continent Maps\4. Broken Isles (troll raid) - Stable-ish`)
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
@@ -9,12 +10,13 @@
 - Retail's loading screen (`[F-146]_loadingscreens.sql`; `LoadScreenBrokenIsles.blp` and `LoadScreenBrokenIslesWide.blp` in `patch-BrokenIsles.MPQ`, made by
   `tools/models/retail_loading_screens.py`)
 - `.tele` targets from TrinityCore's retail TDB (8), e.g. `.tele Azsuna`, `.tele Highmountain`, `.tele Stormheim`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no lights, music, world map or minimap
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no lights, world map or minimap
 - Creatures, objects and gathering nodes from LegionCore-Reforged's world database (Legion 7.3.5), made by
   `tools/races/legion_world_port.py` (`zz_[AUTO,F-146]_world_*.sql`, `dbc/[F-146]_world_*.sql`): the ~30,600 creature
   spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest or invasion phases; not the order halls), with props, chairs, mailboxes and
   anvils/forges. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts;
   NPCs in retail's dressed (HD) looks show as a stock NPC of their race
+  - retail's holiday spawns (TrinityCore's retail TDB) appear only during their holidays: Hallow's End (330), Day of the Dead (51) and Love is in the Air (11) decorations and NPCs. `zz_[AUTO,F-146]_world_43_game_event.sql`. With the holiday objects the port lacks (as decorations), their displays in `dbc/[F-146]_holidays_gameobjectdisplayinfo.sql` and models in `holiday_assets.txt` (fetched with the Art command), from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-146_broken-isles F-146 --art <retail CSVs>`
   - levels squashed to Northrend's: Azsuna 68-72, Val'sharah 71-75, Highmountain 74-77, Stormheim 76-78,
     Suramar 78-80, Broken Shore and Dalaran 80 (elites and bosses up to 83). `sql/db-world/extra/[F-146]_retail_levels.sql`
     puts retail's levels back

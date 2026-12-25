@@ -9,7 +9,7 @@ ZoneIntroMusicTable, SoundKit, SoundKitEntry. For every area MODPAK's dbc/[TAG]_
 AmbienceID, ZoneMusic and IntroSound become SoundAmbience, ZoneMusic and ZoneIntroMusicTable rows at retail's ids, and
 the sound kits they play SoundEntries rows at the kit's id: the kit's files (SoundKitEntry, named through the
 community listfile; those in the first file's folder, up to 10) with the kit's volume, flags and distances. Ids stock
-has stay stock's rows (the same sounds), ids another modpak writes are left to it. Writes
+has stay stock's rows (the same sounds), ids another modpak writes are left to it (--standalone: written here too). Writes
 MODPAK/dbc/[TAG]_music_*.sql (the first tag) and sets the areatable SQLs' ambience, zone_music and zone_music_intro.
 Fetch the files into WHE-common afterwards: zep_goblin_sounds.py --sql MODPAK/dbc/[TAG]_music_soundentries.sql
 --common <WHE-common>/patch-ER.MPQ --build <retail build>.
@@ -96,6 +96,9 @@ def main():
     p.add_argument("modpak")
     p.add_argument("--tags", default="F-137,F-137,DC", help="the areatable files' tags; the first names the output")
     p.add_argument("--listfile", default=LISTFILE)
+    p.add_argument("--standalone", action="store_true",
+                   help="write every row the areas need, also those another modpak writes (the same rows), so the "
+                        "modpak works without it: for the map modpaks, each of which can be turned on alone")
     a = p.parse_args()
     tags = ["F-137", "F-137,DC"] if a.tags == "F-137,F-137,DC" else a.tags.split(";")
     tag, dbc_dir = "[%s]" % tags[0], os.path.join(a.modpak, "dbc")
@@ -109,7 +112,7 @@ def main():
     stock = {t: Dbc(os.path.join(STOCK_DBC, d + ".dbc")) for t, d in
              (("soundambience", "SoundAmbience"), ("zonemusic", "ZoneMusic"),
               ("zoneintromusictable", "ZoneIntroMusicTable"), ("soundentries", "SoundEntries"))}
-    taken = {t: taken_ids(modpaks_dir, t, tag) for t in stock}
+    taken = {t: set() if a.standalone else taken_ids(modpaks_dir, t, tag) for t in stock}
     kits = Kits(a.csv_dir, a.listfile, stock["soundentries"], taken["soundentries"])
     music, rows = collections.defaultdict(dict), collections.defaultdict(dict)
     for area in areas:

@@ -2,6 +2,7 @@
 ## F-155_dragon-isles
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-155]_music_*.sql`, set on the areas in `[F-155]_areatable.sql`; the files in `patch-DragonIsles.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-155 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-155]_music_soundentries.sql`
 - The Dragon Isles (Dragonflight's map 2444, `DragonIsles`) as a visitable continent: retail 12.1.5.70961's 1634
   tiles, converted to 3.3.5a
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
@@ -15,6 +16,7 @@
   creature spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest phases), with props, chairs,
   mailboxes and anvils/forges. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts; NPCs in retail's dressed (HD) looks show as a stock NPC of their race; Dragonflight's own factions are
   hostile (14) or friendly to all (35)
+  - retail's holiday spawns (TrinityCore's retail TDB) appear only during their holidays: Hallow's End decorations and candy buckets (473) and Noblegarden's (71). `zz_[AUTO,F-155]_world_43_game_event.sql` (with the 56 holiday objects Dekk-Core lacks, as decorations), `dbc/[F-155]_holidays_gameobjectdisplayinfo.sql` and `holiday_assets.txt` (their 14 retail models, converted and installed with the Art command below), from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-155_dragon-isles F-155 --art <retail CSVs>`
   - levels squashed to Northrend's: The Waking Shores 68-72, Ohn'ahran Plains 71-75, The Azure Span 74-77,
     Thaldraszus 76-78, the Forbidden Reach 78-80, Valdrakken 80 (bosses three above their zone). Dekk-Core's creatures
     scale (no levels of their own), so `sql/db-world/extra/[F-155]_retail_levels.sql` only sets them to 70 / 73
@@ -23,7 +25,7 @@
     Decay (herbs) or Rousing Earth (ores) at 4%. Only ~100 nodes: Dekk-Core has few and TDB none.
     `sql/db-world/extra/[F-155]_retail_skills.sql` puts retail's (any skill) back. Nothing crafts from them yet
 - Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no
-  quests, flight paths, lights, music, world map or minimap
+  quests, flight paths, lights, world map or minimap
 - Mage teleport and portal to Valdrakken: retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-155]_mage_*.sql`, `[F-155]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-155]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 

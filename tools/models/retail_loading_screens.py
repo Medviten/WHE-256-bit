@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retail's loading screens for the retail continents (F-145..F-148, F-155, F-156, F-158..F-160, F-162, F-166; F-157 from Forever), as 3.3.5a LoadingScreens rows and BLPs.
+"""Retail's loading screens for the retail continents (F-145..F-148, F-155, F-156, F-158..F-160, F-162, F-166, F-183..F-187; F-157 from Forever), as 3.3.5a LoadingScreens rows and BLPs.
 
   python -I retail_loading_screens.py MODPAKS_DIR WHE_COMMON [--build 12.1.5.70961] [--cache DIR] [--maps 2444,2552]
 
@@ -10,7 +10,7 @@ row has them; rows with only a 16:9 image get it centre-cropped to each aspect. 
 picture and a logo, no plain images) are composited (skin()) and fitted whole into each aspect, black-padded. Retail stores all of them
 stretched, as stock does (4:3 and 16:10 in 1024x1024, 16:9 in 2048x1024). Both become 1024x1024 DXT1 with mips,
 as the stock screens, in WHE_COMMON/<patch>/Interface/Glues/LoadingScreens. Writes [F-14x]_loadingscreens.sql into
-each modpak's dbc folder with retail's LoadingScreens id (360, 411, 551, 552, 603, 626, 346, 432, 571, 660, 576, Forever's 687: free in stock and F-010); the modpak's
+each modpak's dbc folder with retail's LoadingScreens id (360, 411, 551, 552, 603, 626, 346, 432, 571, 660, 576, 593, 612, 634, 676, Forever's 687, 289, 327, 378, 398, 584, 589, 643, Season of Discovery's 630-632, 637, 639-641: free in stock and F-010); the modpak's
 [F-14x]_map.sql points loading_screen_id at it."""
 import argparse, csv, io, os, struct, sys
 from multiprocessing import Pool
@@ -34,8 +34,31 @@ MAPS = {1116: ("F-145_draenor", "F-145", "patch-Draenor.MPQ", "Draenor"),
         1718: ("F-160_nazjatar", "F-160", "patch-Nazjatar.MPQ", "Nazjatar"),
         2694: ("F-162_harandar", "F-162", "patch-Harandar.MPQ", "Harandar"),
         2222: ("F-166_shadowlands", "F-166", "patch-Shadowlands.MPQ", "Shadowlands"),
+        2374: ("F-183_zereth-mortis", "F-183", "patch-ZerethMortis.MPQ", "ZerethMortis"),
+        # Zaralek Cavern shows Dragon Isles' screen 603 in retail too: its own copy of the row and images
+        2454: ("F-184_zaralek-cavern", "F-184", "patch-ZaralekCavern.MPQ", "ZaralekCavern"),
+        2548: ("F-185_emerald-dream", "F-185", "patch-EmeraldDreamDF.MPQ", "EmeraldDreamDF"),
+        2706: ("F-186_undermine", "F-186", "patch-Undermine.MPQ", "Undermine"),
+        2771: ("F-187_voidstorm", "F-187", "patch-Voidstorm.MPQ", "Voidstorm"),
+        # maps that showed Kalimdor's screen (3) or none; mop_map_port.py's LOADING_SCREENS points their map rows here
+        860: ("F-134_mop-wandering-isle", "F-134", "patch-MoP.MPQ", "WanderingIsle"),
+        870: ("F-133_mop-pandaria", "F-133", "patch-MoP.MPQ", "Pandaria"),
+        1468: ("F-179_mardum", "F-179", "patch-Mardum.MPQ", "VaultOfTheWardens"),
+        1481: ("F-179_mardum", "F-179", "patch-Mardum.MPQ", "Mardum"),
+        2175: ("F-137_exiles-reach", "F-137", "patch-ER.MPQ", "ExilesReach"),
+        2236: ("F-137_exiles-reach", "F-137", "patch-ER.MPQ", "DarkmaulCitadel"),
+        2738: ("F-169_karesh", "F-169", "patch-Karesh.MPQ", "Karesh"),
         # Forever's (wowf), not retail's: run with --build 1.60.1.71139 --maps 2991
-        2991: ("F-157_zephras-isle", "F-157", "patch-ZephrasIsle.MPQ", "ZephrasIsle")}
+        2991: ("F-157_zephras-isle", "F-157", "patch-ZephrasIsle.MPQ", "ZephrasIsle"),
+        # Season of Discovery's (wow_classic_era): run with --build 1.15.9.71313 --maps 2784,2789,2791,2804,2832,2856,2875.
+        # Its other maps show stock screens (3, 4, 42, 197) or none, which [F-188]_map.sql names directly
+        2784: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "DemonFallCanyon"),
+        2789: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "TaintedScar"),
+        2791: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "StormCliffs"),
+        2804: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "CrystalVale"),
+        2832: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "NightmareGrove"),
+        2856: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "ScarletEnclaveRaid"),
+        2875: ("F-188_season-of-discovery", "F-188", "patch-SeasonOfDiscovery.MPQ", "KarazhanCrypts")}
 SIZE = 1024
 BUILD = None  # --build: images are fetched at it (Forever's aren't in retail)
 NARROW, WIDE = 4 / 3, 1.6
@@ -177,7 +200,7 @@ def main():
     maps, screens = table(a.cache, "Map", a.build), table(a.cache, "LoadingScreens", a.build)
     wanted = {int(m) for m in a.maps.split(",")} if a.maps else set(MAPS)
 
-    jobs = {}
+    jobs, sqls = {}, {}
     for map_id, (modpak, tag, patch, stem) in MAPS.items():
         if map_id not in wanted:
             continue
@@ -200,13 +223,17 @@ def main():
             jobs[os.path.join(folder, f"LoadScreen{stem}.blp")] = fit(*narrow, NARROW)
             jobs[os.path.join(folder, f"LoadScreen{stem}Wide.blp")] = fit(*wide, WIDE)
         sql = os.path.join(a.modpaks, modpak, "dbc", f"[{tag}]_loadingscreens.sql")
-        with open(sql, "w", encoding="utf-8", newline="\n") as f:
-            f.write(f"-- Generated by tools/models/retail_loading_screens.py from retail {a.build}'s Map {map_id} and LoadingScreens"
-                    f" {sid}; images in WHE-common's {patch}\n")
-            f.write(f"DELETE FROM `loadingscreens` WHERE `id` = {sid};\n")
-            f.write("INSERT INTO `loadingscreens` (`id`, `name`, `file_name`, `has_wide_screen`) VALUES "
-                    f"({sid}, '{stem}', 'Interface\\\\Glues\\\\LoadingScreens\\\\LoadScreen{stem}.blp', 1);\n")
+        # a modpak with several maps (F-188) gets one row per screen; maps sharing one (Khaz Algar's) keep the last
+        sqls.setdefault(sql, {})[sid] = (
+            f"-- Generated by tools/models/retail_loading_screens.py from retail {a.build}'s Map {map_id} and LoadingScreens"
+            f" {sid}; images in WHE-common's {patch}\n"
+            f"DELETE FROM `loadingscreens` WHERE `id` = {sid};\n"
+            "INSERT INTO `loadingscreens` (`id`, `name`, `file_name`, `has_wide_screen`) VALUES "
+            f"({sid}, '{stem}', 'Interface\\\\Glues\\\\LoadingScreens\\\\LoadScreen{stem}.blp', 1);\n")
         print(map_id, stem, "screen", sid, "->", sql)
+    for sql, rows in sqls.items():
+        with open(sql, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(rows.values()))
     with Pool() as pool:
         for path in pool.imap_unordered(_job, jobs.items()):
             print("wrote", path)

@@ -2,6 +2,7 @@
 ## F-158_isle-of-thunder
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-158]_music_*.sql`, set on the areas in `[F-158]_areatable.sql`; the files in `patch-MoP.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-158 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-158]_music_soundentries.sql`
 - The Isle of Thunder (Mists of Pandaria's map 1064, `MoguIslandDailyArea`): retail 12.1.5.70961's 64 tiles, converted to 3.3.5a,
   placed on Pandaria (map 870) where they lie on retail's map 1064: they replace MoP's stand-in island off Townlong
   Steppes (a walled-off "South Seas" islet with a low-detail Mogu'shan Vaults building), so the island is reached by
@@ -19,8 +20,8 @@
   where it has some, else generated as F-133's), and the 104 quests they give and end (the island's other quests start
   in Pandaria and are F-133's). Levels 90 become 80 as F-133's; Kirin Tor Offensive / Sunreaver Onslaught reputation,
   currency rewards and vendor extended costs are dropped (3.3.5a has none of them)
-- No gameobjects (none of the three sources has the island's quest objects or chests), flight paths, graveyards,
-  lights or music; SmartAI (12 creatures) and C++ scripts (3, the world boss Nalak among them) are left out
+- No gameobjects (none of the three sources has the island's quest objects or chests), flight paths, graveyards
+  or lights; SmartAI (12 creatures) and C++ scripts (3, the world boss Nalak among them) are left out
 - `[F-158]_map.sql` replaces F-010's Map row with expansion 2 (F-010's says 4: the core refuses expansion 5+ to a 3.3.5
   account) and retail's loading screen
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-158]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)

@@ -2,6 +2,7 @@
 ## F-148_zandalar
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-148]_music_*.sql`, set on the areas in `[F-148]_areatable.sql`; the files in `patch-Zandalar.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-148 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-148]_music_soundentries.sql`
 - Zandalar (Battle for Azeroth's map 1642, `Zandalar`) as a visitable continent, for the 604 converted 3.3.5a tiles in `Patch-8.mpq` (from
   `D:\WoW\Continent Maps\5. Kul Tiras, Zandalar (kultiras, zandalar) - Stable-ish`)
 - Retail's zones and subzones (retail's AreaTable rows and ids, as the tiles name them): zone text, exploration and
@@ -14,13 +15,14 @@
   spawns retail shows everyone (retail's names, from TrinityCore's TDB) (no quest or war-campaign phases), with props, chairs, mailboxes and
   anvils/forges. Quests, gossip, vendor wares, trainers, flight masters, equipment, loot, SmartAI and creature texts: see Quests and scripts;
   NPCs in retail's dressed (HD) looks show as a stock NPC of their race; BfA's own factions are hostile (14) or friendly to all (35)
+  - retail's holiday spawns (TrinityCore's retail TDB) appear only during their holidays: Hallow's End decorations (85). `zz_[AUTO,F-148]_world_43_game_event.sql`. With the holiday objects the port lacks (as decorations), their displays in `dbc/[F-148]_holidays_gameobjectdisplayinfo.sql` and models in `holiday_assets.txt` (fetched with the Art command), from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-148_zandalar F-148 --art <retail CSVs>`
   - levels squashed to Northrend's: Zuldazar 68-72, Nazmir 72-76, Vol'dun 75-78, the rest 78-80 (elites and bosses up to 83).
     `sql/db-world/extra/[F-148]_retail_levels.sql` puts BfaCore's (110-120) levels back
   - herbs and ore (Riverbud, Sea Stalk, Star Moss, Akunda's Bite, Winter's Kiss, Siren's Pollen, Anchor Weed; Monelite,
     Storm Silver, Platinum) drop BfA's materials at Northrend's skill levels, 350 (Riverbud, Monelite) to 450 (Platinum),
     with Anchor Weed (herbs) or Platinum Ore (ores) at 4%. `sql/db-world/extra/[F-148]_retail_skills.sql` puts retail's
     (any skill) back. Nothing crafts from them yet
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no lights, music, world map or minimap
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no lights, world map or minimap
 - Mage teleport and portal to Dazar'alor (Horde): retail's spells, icons and ids, at Northrend Dalaran's levels (teleport 71, portal 74) from the portal trainers (Stormwind's for Alliance cities, Orgrimmar's for Horde ones, Dalaran's for neutral ones). Made by `tools/races/retail_mage_portals.py` (`dbc/[F-148]_mage_*.sql`, `[F-148]_mage_portals.sql`); the portal has stock Portal to Dalaran's look
 - Graveyards: retail's (TrinityCore's TDB `world_safe_locs`, field graveyards only) with retail's zone links and factions, every graveyard for a zone retail links none to (`[F-148]_graveyard.sql`, made by `tools/races/retail_graveyards.py <TDB world .sql> modpaks`)
 

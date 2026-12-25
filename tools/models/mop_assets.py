@@ -5,7 +5,8 @@
                           [--listfile CSV] [--fetch] [--convert] [--install] [--tiles DIR [--no-doodads]]
 
 What is wanted (each a list of candidate client paths, as in tools/checks/f013_item_assets.py):
-- MODPAK/wi_assets.txt (if any): the port's creature and object models, NPC bakes and spell icons
+- MODPAK/wi_assets.txt (if any): the port's creature and object models, NPC bakes and spell icons; and
+  MODPAK/holiday_assets.txt (if any): the holiday objects' models (tools/races/retail_event_spawns.py --art)
 - the item displays in MODPAK/dbc/*itemdisplayinfo*.sql (icons, models of any ObjectComponents folder, every race
   variant of a head model the listfile has, armour textures of any gender suffix)
 - the texture variations of MODPAK/dbc/*creaturedisplayinfo*.sql, in their model's folder
@@ -92,8 +93,10 @@ def stock_models():
 def wanted(modpak):
     """[(what, [candidate client paths])]; model candidates have no extension."""
     out = []
-    listed = os.path.join(modpak, "wi_assets.txt")
-    for line in open(listed, encoding="utf8") if os.path.exists(listed) else []:
+    lines = []
+    for listed in (os.path.join(modpak, "wi_assets.txt"), os.path.join(modpak, "holiday_assets.txt")):  # the port's, retail_event_spawns.py's
+        lines += open(listed, encoding="utf8").readlines() if os.path.exists(listed) else []
+    for line in lines:
         p = line.strip()
         if not p:
             continue

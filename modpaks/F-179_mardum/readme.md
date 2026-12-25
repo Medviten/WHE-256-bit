@@ -5,6 +5,7 @@ The Demon Hunter's retail opening (Legion): Mardum, the Shattered Abyss (map 148
 (map 1468), for F-172_demon-hunter's class. Work in progress, untested.
 
 ### Features
+- Retail's loading screen (378 (Mardum) and 398 (Vault of the Wardens), `[F-179]_loadingscreens.sql`; `LoadScreen<name>.blp` and `LoadScreen<name>Wide.blp` for Mardum, VaultOfTheWardens in `patch-Mardum.MPQ`, made by `tools/models/retail_loading_screens.py`), in place of Kalimdor's
 - New Demon Hunters start on Mardum among Kayn Sunfury's demon hunters (The Invasion Begins), levels 55-58: Mardum's
   quests up to Return to the Black Temple, then the Vault's from Breaking Out to Illidari, We Are Leaving, which ends
   in Shattrath (bound there), ready for Outland

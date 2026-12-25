@@ -2,6 +2,7 @@
 ## F-168_siren-isle
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-168]_music_*.sql`, set on the areas in `[F-168]_areatable.sql`; the files in `patch-KhazAlgar.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-168 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-168]_music_soundentries.sql`
 - Siren Isle (The War Within's map 2127, retail directory `AbandonedMines`), placed on Khaz Algar's map (2552, F-156)
   north of the Isle of Dorn, six tile rows north of its own spot (X + 3200; three rows put its land on Dorn's west
   coast), as the Isle of Thunder on Pandaria (F-158). `.tele SirenIsle`

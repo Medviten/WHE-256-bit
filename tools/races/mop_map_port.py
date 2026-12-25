@@ -57,7 +57,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cata406_dbc_port import Dbc, block, f32  # noqa: E402
 
 FLYABLE = 0x4400
-MAX_BITS = 512 * 32    # the explored-zone bits the client and core hold since 2026-11-23 (4096 before)
+# retail's LoadingScreens id of each map (rows and images from tools/models/retail_loading_screens.py); others Kalimdor's
+LOADING_SCREENS = {860: 289, 870: 327, 1468: 398, 1481: 378, 2175: 589, 2236: 584}
+MAX_BITS = 512 * 32   # the explored-zone bits the client and core hold since 2026-11-23 (4096 before)
 # LightData columns (5.4.8) for the 18 LightIntBand bands, in DayNight::LoadLightingBands' order: diffuse, ambient,
 # six sky colours, shadow, five sun and cloud colours, ocean close/far, river close/far (LiquidProcTextures: colours
 # 0-1 go with the ocean alphas, 2-3 with the water ones)
@@ -471,7 +473,7 @@ def main():
             "id": MAP, "directory": a.directory, "instance_type": 1 if a.dungeon else 0, "flags": 0, "pvp": 0,
             "name_enus": NAME, "name_flags": 16712190, "area_table_id": 0,
             "desc_0_enus": "", "desc_0_flags": 16712188, "desc_1_enus": "", "desc_1_flags": 16712188,
-            "loading_screen_id": 3, "minimap_icon_scale": 1.0,
+            "loading_screen_id": LOADING_SCREENS.get(MAP, 3), "minimap_icon_scale": 1.0,
             "corpse_map_id": int(a.dungeon[0]) if a.dungeon else -1, "corpse_x": a.dungeon[1] if a.dungeon else 0.0,
             "corpse_y": a.dungeon[2] if a.dungeon else 0.0, "time_override": mop_map[14], "expansion": 2,
             "raid_offset": 0, "max_players": 5 if a.dungeon else 0},

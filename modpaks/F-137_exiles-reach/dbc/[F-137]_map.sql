@@ -15,7 +15,7 @@ INSERT INTO `map` SET
   `desc_0_flags` = 16712188,
   `desc_1_enus` = '',
   `desc_1_flags` = 16712188,
-  `loading_screen_id` = 3,
+  `loading_screen_id` = 589,
   `minimap_icon_scale` = 1,
   `corpse_map_id` = -1,
   `corpse_x` = 0,

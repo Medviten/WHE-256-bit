@@ -2,6 +2,7 @@
 ## F-133_mop-pandaria
 
 ### Features
+- Retail's loading screen (327, `[F-133]_loadingscreens.sql`; `LoadScreen<name>.blp` and `LoadScreen<name>Wide.blp` for Pandaria in `patch-MoP.MPQ`, made by `tools/models/retail_loading_screens.py`), in place of Kalimdor's
 - Pandaria (Mists of Pandaria's map 870, `HawaiiMainLand`) as a visitable continent, for the terrain in the squished client's `Patch-5.mpq`
 - All 486 of its 5.4.8 areas (zones and subzones: zone text, `/who` locations, exploration), with English names from retail's AreaTable. Every area is flyable
 - `.tele` targets for its ten zones: `.tele TheJadeForest`, `ValleyoftheFourWinds`, `ValeofEternalBlossoms`, `Kun-LaiSummit`, `TownlongSteppes`, `TheVeiledStair`, `KrasarangWilds`, `DreadWastes`, `IsleofGiants`, `TimelessIsle`

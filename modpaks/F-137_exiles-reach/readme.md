@@ -2,6 +2,7 @@
 ## F-137_exiles-reach
 
 ### Features
+- Retail's loading screen (589 (Exile's Reach) and 584 (Darkmaul Citadel), `[F-137]_loadingscreens.sql`; `LoadScreen<name>.blp` and `LoadScreen<name>Wide.blp` for ExilesReach, DarkmaulCitadel in `patch-ER.MPQ`, made by `tools/models/retail_loading_screens.py`), in place of Kalimdor's
 - Exile's Reach (retail's map 2175, the Shadowlands new player island) as a visitable map
 - Its 16 areas with retail's English names (zone text, exploration), every one flyable
 - Retail's map of the island (world map, single zone map like the Wandering Isle) and its minimaps

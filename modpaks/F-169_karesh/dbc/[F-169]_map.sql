@@ -1,7 +1,7 @@
 -- Written by hand (2026-12-11), as F-160's.
 
 -- K'aresh (The War Within's map 2738, retail directory "2738", here `Karesh`): expansion 2, which a 3.3.5 account may
--- enter (the core refuses expansion 5+); no loading screen yet
+-- enter (the core refuses expansion 5+); retail's loading screen 643 ([F-169]_loadingscreens.sql)
 DELETE FROM `map` WHERE `id` = 2738;
 INSERT INTO `map` SET
   `id` = 2738,
@@ -16,7 +16,7 @@ INSERT INTO `map` SET
   `desc_0_flags` = 16712188,
   `desc_1_enus` = '',
   `desc_1_flags` = 16712188,
-  `loading_screen_id` = 0,
+  `loading_screen_id` = 643,
   `minimap_icon_scale` = 1,
   `corpse_map_id` = -1,
   `corpse_x` = 0,

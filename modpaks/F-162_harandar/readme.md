@@ -2,6 +2,7 @@
 ## F-162_harandar
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-162]_music_*.sql`, set on the areas in `[F-162]_areatable.sql`; the files in `patch-Harandar.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-162 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-162]_music_soundentries.sql`
 - Harandar (Midnight's map 2694) on the Eastern Kingdoms: the island of retail 12.1.5.70961's tiles, converted to
   3.3.5a, east of Eversong Woods (map 0, columns 50-63, rows 8-22; Harandar's columns 25-38, rows 23-37 moved 25 east
   and 15 north), in place of Open Azeroth's filler ocean there. Reached by flying or swimming from Quel'Thalas.
@@ -15,8 +16,7 @@
 - On the Eastern Kingdoms' continent map: Harandar's zone art painted where the island lies, hovered and clicked like
   the other zones (its highlight and `Azeroth.zmp` cells). The World map doesn't draw it (Open Azeroth's art)
 - `.tele Harandar` (TrinityCore's retail TDB's target for the map, moved with the island)
-- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no lights or
-  music
+- Terrain, its textures, the WMOs (buildings) and doodads in the tiles; no lights
 - Creatures from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle> <retail CSVs>
   modpaks/F-162_harandar --map 2694 --tdb ""`), moved with the island onto map 0 (X + 15 tiles, Y - 25 tiles): 151
   creature spawns of 28 creatures (Har'mara, the Haranir allied-race start hub, which retail shows Haranir until their

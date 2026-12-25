@@ -2,6 +2,7 @@
 ## F-166_shadowlands
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-166]_music_*.sql`, set on the areas in `[F-166]_areatable.sql`; the files in `patch-Shadowlands.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-166 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-166]_music_soundentries.sql`
 - The Shadowlands (Shadowlands' map 2222, retail directory "2222", here `Shadowlands`) as a visitable map: retail
   12.1.5.70961's 1,155 tiles, converted to 3.3.5a. Oribos, Bastion, Maldraxxus, Ardenweald, Revendreth, the Maw and
   Korthia (Zereth Mortis is map 2374, not included)

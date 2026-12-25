@@ -2,6 +2,7 @@
 ## F-156_khaz-algar
 
 ### Features
+- Retail's zone music and ambience (`dbc/[F-156]_music_*.sql`, set on the areas in `[F-156]_areatable.sql`; the files in `patch-KhazAlgar.MPQ`), made by `tools/races/retail_music.py <retail 12.1.5.70961's CSVs> <modpak> --tags F-156 --standalone` (every row it needs written here, so it works without the other map modpaks), the files fetched with `tools/races/zep_goblin_sounds.py --sql dbc/[F-156]_music_soundentries.sql`
 - Khaz Algar (The War Within) as two visitable maps: the surface, map 2552 (`KhazAlgar`: the Isle of Dorn), and the
   underground, map 2601 (`KhazAlgarUnderground`: the Ringing Deeps, Hallowfall, Azj-Kahet): retail 12.1.5.70961's
   1023 and 855 tiles, converted to 3.3.5a
@@ -12,12 +13,12 @@
   composites retail's picture and logo)
 - `.tele` targets from TrinityCore's retail TDB (41), e.g. `.tele Dornogal`, `.tele IsleOfDorn`, `.tele TheRingingDeeps`,
   `.tele Hallowfall`, `.tele AzjKahet`, `.tele CinderbrewMeadery`
-- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no music, world map or minimap. The two maps are joined in Dornogal's Coreway, with no loading screen, when F-164 is on (its `STACKED` rows in `seamless_ocean_boundary`, mod-seamless-ocean with `dz`, a client from 2026-12-17); otherwise use `.tele`
+- Terrain, its textures, the WMOs (buildings) and doodads (trees, rocks, props) in the tiles; no world map or minimap. The two maps are joined in Dornogal's Coreway, with no loading screen, when F-164 is on (its `STACKED` rows in `seamless_ocean_boundary`, mod-seamless-ocean with `dz`, a client from 2026-12-17); otherwise use `.tele`
 - Creatures and objects from TrinityCore's retail TDB 1210 (`tools/races/legion_world_port.py <TDB pickle>
   <retail CSVs> modpaks/F-156_khaz-algar --map 2552 --tdb ""`, both maps in one run): 2,821 creature spawns of 457
   creatures and 946 props, chairs and mailboxes, all TDB has: the Isle of Dorn and Dornogal (2,778), and 43 creatures
   underground (the Ringing Deeps, Hallowfall, Azj-Kahet). Quest phases (the Tranquil Strand's nerubian battle, the
-  story's visitors) are left out. Retail's Hallow's End decorations (395 pumpkins, witch hats, candles) appear only during Hallow's End: `zz_[AUTO,F-156]_world_43_game_event.sql`, from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-156_khaz-algar F-156`
+  story's visitors) are left out. Retail's Hallow's End decorations (431 pumpkins, witch hats, candles) appear only during Hallow's End: `zz_[AUTO,F-156]_world_43_game_event.sql`. With the holiday objects the port lacks (as decorations), their displays in `dbc/[F-156]_holidays_gameobjectdisplayinfo.sql` and models in `holiday_assets.txt` (fetched with the Art command), from `tools/races/retail_event_spawns.py <TDB world .sql> <TDB pickle> modpaks/F-156_khaz-algar F-156 --art <retail CSVs>`
   - levels: the Isle of Dorn 68-72, the Ringing Deeps 71-75, Hallowfall 74-77, Azj-Kahet 76-78, Dornogal and the City
     of Threads 80 (bosses three above). TDB's creatures scale (no levels of their own), so
     `sql/db-world/extra/[F-156]_retail_levels.sql` only sets them to 80 / 83
