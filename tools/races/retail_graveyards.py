@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Graveyards for the retail continents and islands (F-145..F-170): TrinityCore's retail TDB world_safe_locs on their
+"""Graveyards for the retail continents and islands (F-145..F-187): TrinityCore's retail TDB world_safe_locs on their
 maps, as game_graveyard rows (AC reads graveyards from the world database), at the places the modpaks put the maps
 (legion_world_port.py's MAPS moves: Harandar onto Eastern Kingdoms, Siren Isle onto Khaz Algar).
 
@@ -22,7 +22,9 @@ SOURCES = {1116: ("F-145", "Draenor"), 1220: ("F-146", "the Broken Isles"), 1643
            2601: ("F-156", "Khaz Algar"), 2991: ("F-157", "Zephras Isle"), 1064: ("F-158", "the Isle of Thunder"),
            1669: ("F-159", "Argus"), 1718: ("F-160", "Nazjatar"), 2694: ("F-162", "Harandar"),
            2222: ("F-166", "the Shadowlands"), 1469: ("F-167", "the Maelstrom"), 2127: ("F-168", "Siren Isle"),
-           2738: ("F-169", "K'aresh"), 1481: ("F-179", "Mardum"), 1468: ("F-179", "Mardum")}
+           2738: ("F-169", "K'aresh"), 1481: ("F-179", "Mardum"), 1468: ("F-179", "Mardum"),
+           2374: ("F-183", "Zereth Mortis"), 2454: ("F-184", "Zaralek Cavern"), 2548: ("F-185", "the Emerald Dream"),
+           2706: ("F-186", "Undermine"), 2771: ("F-187", "Voidstorm")}
 MOVES = {1064: (870, 0.0, 0.0)}   # F-158: the Isle of Thunder's tiles lie on Pandaria where they lie on map 1064
 MOVES.update({m: c["move"] for m, c in MAPS.items() if "move" in c})
 FACTIONS = (469, 67)              # team condition values = graveyard_zone's Faction (Alliance, Horde)
