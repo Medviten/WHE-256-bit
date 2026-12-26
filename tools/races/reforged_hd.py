@@ -15,7 +15,8 @@ A stock row the realm changed in any other way keeps the realm's version. New ro
 except new CreatureDisplayInfoExtra and HelmetGeosetVisData rows, which no table of Reforged's points at and are left
 out. HelmetGeosetVisData's 256-bit hide masks take Reforged's bits for races 1-11 (its bit 9 on --goblin-race) and keep
 the realm's others. CharacterFacialHairStyles has no ID: its rows replace the realm's row with the same race, sex and
-variation (needs wowdecomp 1debb8b7 or later).
+variation (needs wowdecomp 1debb8b7 or later). Races that copy a stock race's rows (MIRRORS: Gilneas' human form,
+race 23, wears the human model) get each change too, on every row still equal to that race's, so they fit its new model.
 
 shortcut: built against one realm's DBCs; rerun and republish when that realm's DBCs gain rows past the new IDs used
 here or change a stock row Reforged also changes (the script prints both counts)."""
@@ -29,7 +30,8 @@ TABLES = {  # name: (string columns, race column, sex column)
     'EmotesTextSound': ((), 2, 3),
     'HelmetGeosetVisData': ((), None, None),
 }
-NEW_ROWS_UNUSED = {'CreatureDisplayInfoExtra', 'HelmetGeosetVisData'}
+MIRRORS = {1: (23,)}  # stock race: realm races built from a copy of its rows and model
+NEW_ROWS_UNUSED ={'CreatureDisplayInfoExtra', 'HelmetGeosetVisData'}
 SUFFIX = '.dbc5-ReforgedHD'
 
 
@@ -73,10 +75,39 @@ def helmet_row(ref, realm, goblin):
         words = row[1 + 8 * m:9 + 8 * m]
         stock_races = 0b111111111110 & ~(1 << 9)  # races 1-11 except the goblin
         words[0] = (words[0] & ~stock_races) | (new & stock_races)
-        w, b = divmod(goblin, 32)
-        words[w] = (words[w] & ~(1 << b)) | (((new >> 9) & 1) << b)
+        moves = [(9, goblin)]
+        for src, copies in MIRRORS.items():  # only where the realm still hides the same as for the stock race
+            moves += [(src, c) for c in copies if (words[c // 32] >> (c % 32)) & 1 == (words[0] >> src) & 1]
+        for src, dst in moves:
+            w, b = divmod(dst, 32)
+            words[w] = (words[w] & ~(1 << b)) | (((new >> src) & 1) << b)
         row[1 + 8 * m:9 + 8 * m] = words
     return row
+
+
+def mirrored(table, rows, realm, realm_by, key):
+    """Copies of the replacing rows for the MIRRORS races, on their realm rows equal to the replaced one."""
+    strings_at, race, _ = TABLES[table]
+    if race is None:
+        return []
+    has_id = table != 'CharacterFacialHairStyles'
+    drop = {race, 0} if has_id else {race}
+    body = lambda r: tuple(x.lower() if i in strings_at else x for i, x in enumerate(r) if i not in drop)
+    by_body = {(r[race], body(r)): r for r in realm}
+    out = []
+    for r in rows:
+        old = realm_by.get(key(r))
+        if r[race] not in MIRRORS or old is None:
+            continue  # new rows: the copies' races have no row to replace
+        for c in MIRRORS[r[race]]:
+            twin = by_body.get((c, body(old)))
+            if twin is not None:
+                copy = list(r)
+                copy[race] = c
+                if has_id:
+                    copy[0] = twin[0]
+                out.append(copy)
+    return out
 
 
 def build(table, stock_dir, ref_dir, realm_dir, goblin):
@@ -117,6 +148,7 @@ def build(table, stock_dir, ref_dir, realm_dir, goblin):
             kept_realm += 1
             continue
         rows.append(r)
+    rows += mirrored(table, rows, realm, realm_by, key)
     ids = '' if table == 'CharacterFacialHairStyles' else f', new IDs up to {next_id - 1}'
     print(f'{table}: {len(rows)} rows, {kept_realm} stock rows kept as the realm has them{ids}')
     return fields, rows, strings_at
