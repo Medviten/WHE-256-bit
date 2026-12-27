@@ -9,7 +9,7 @@ most visible geometry render + detail (0x24 / 0x64), floors included: players fe
 and the Exile's Reach ships' decks. This clears F_DETAIL on every rendered
 triangle in the root's groups (<root>_NNN.wmo, the _lodN groups too). The BSP (MOBN / MOBR) already lists every
 triangle, so nothing else changes. Safe to rerun."""
-import glob, struct, sys
+import glob, re, struct, sys
 
 F_DETAIL, F_RENDER = 0x04, 0x20
 
@@ -32,6 +32,8 @@ def patch(path):
 
 def main():
     for root in sys.argv[1:]:
+        if re.search(r'_\d{3}(_lod\d)?\.wmo$', root, re.I):
+            continue   # a group file (retail's _NNN_lodN escape a plain `! -iregex _NNN.wmo` find): its root does it
         groups = glob.glob(root[:-4] + '_[0-9][0-9][0-9].wmo') + glob.glob(root[:-4] + '_[0-9][0-9][0-9]_lod[0-9].wmo')
         assert groups, root
         print('%s: %d triangles made solid in %d groups' % (root, sum(patch(g) for g in groups), len(groups)))
