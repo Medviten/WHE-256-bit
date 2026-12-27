@@ -28,6 +28,7 @@ def main():
     a = p.parse_args()
     term = f"world/minimaps/{(a.source or a.directory).lower()}/"
     found = json.loads(get(f"{API}/files?search={urllib.parse.quote(term)}&limit=5000") or b"{}")
+    found = found if isinstance(found, dict) else {}   # no match comes back as []
     by_path = {path.lower(): int(fdid) for fdid, path in found.items()}
     dest = os.path.join(a.out, "Textures", "Minimap", a.directory)
     os.makedirs(dest, exist_ok=True)

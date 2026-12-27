@@ -29,8 +29,10 @@ def main():
     p.add_argument("name")
     p.add_argument("out")
     p.add_argument("--version", default="12.1.5.70961")
+    p.add_argument("--art", help="this UiMapArtID, not UIMAP's (a garrison's tiers share one UiMap: F-182)")
     a = p.parse_args()
-    arts = [r["UiMapArtID"] for r in table(a.csv_dir, "UiMapXMapArt") if r["UiMapID"] == a.uimap and r["PhaseID"] == "0"]
+    arts = [a.art] if a.art else [r["UiMapArtID"] for r in table(a.csv_dir, "UiMapXMapArt")
+                                   if r["UiMapID"] == a.uimap and r["PhaseID"] == "0"]
     if len(arts) != 1:
         sys.exit(f"UiMap {a.uimap} has art {arts}, not one")
     style = next(r["UiMapArtStyleID"] for r in table(a.csv_dir, "UiMapArt") if r["ID"] == arts[0])
