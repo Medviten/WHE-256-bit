@@ -21,7 +21,9 @@ Worgoblin modpak's id (now in `legacy/`).
 - Monk trainers (`Monk Instructor`, friendly to everyone) two yards to the right of every stock warrior trainer
 - Leather, fist weapons, maces, swords, staves (axes and polearms from weapon masters), the Druid's base stats and game
   table rows, dual wield
-- Starts in the race's Warrior outfit (else its Rogue one) with Auto Attack and Jab on the bar
+- Starts in MoP's Monk outfit (Trainee's Vest, Leggings, Cord and Wristwraps, Trainee's Staff) with F-134 on, which
+  ports those items; Wandering Isle Pandaren get the staff from the Iron Bough quest and a Small Sugarcane Stalk, as in
+  MoP. Without F-134, the race's Warrior outfit (else its Rogue one). Auto Attack and Jab on the bar
 
 ### Data
 - `monk_class_port.py` writes the `[F-004]_` files of `dbc/` other than charbaseinfo, charstartoutfit, class_masks and
