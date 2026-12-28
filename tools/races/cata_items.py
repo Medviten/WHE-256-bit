@@ -206,7 +206,12 @@ class CataItems:
     def display_rows(self):
         """(id, {column: value}) for every display added so far."""
         for i in sorted(self.added):
-            yield i, dict(zip(DISPLAY_COLUMNS, self.added[i]))
+            row = dict(zip(DISPLAY_COLUMNS, self.added[i]))
+            # Cataclysm's and MoP's full-length cloak shapes 6-9 (geosets 1507-1510): many race models end at 1506 and
+            # would draw no cloak, so use stock's full-length one
+            if row["left_model_texture"].startswith("cape") and row["geoset_group_1"] > 5:
+                row["geoset_group_1"] = 1
+            yield i, row
 
     # ---- item_template ----
     def _damage_table(self, cls, sub, inv, flags2):
