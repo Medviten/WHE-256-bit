@@ -23,12 +23,14 @@ Kalimdor as the Cataclysm left them, NPCs and quests included; everyone else kee
 - quests: a quest stock has under the same id and title stays stock's, for everyone. The others (new, or rewritten
   under a stock id: those get NEW_ID+) are offered only in the phase (CONDITION_PHASEMASK); stock quests of those
   zones that Cataclysm dropped or rewrote are not offered in the phase
+- conditions on spells: a spell stock has rules for keeps them; only targets that are this modpak's own creatures and
+  objects are added to them
 - everything else (SmartAI, texts, gossip, loot, spells, items, displays) goes through cata_gilneas_port.Port, after
   the ids above are rewritten in Neltharion's rows; rows naming things nothing has are dropped and listed
 
 No C++ scripts come over: quests that need Neltharion's scripts are listed, not fixed.
 """
-import argparse, collections, copy, math, os, pickle, re, struct, sys
+import argparse, collections, copy, glob, math, os, pickle, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -90,6 +92,15 @@ SAI_ACTION_RANDOM_LISTS = {87}
 SAI_ACTION_LIST_RANGE = {88}
 SAI_TARGET_CREATURE = {9, 11, 19}            # creature range / distance / closest
 SAI_TARGET_GO = {13, 15, 20}
+# conditions on spells' targets (13) and casts (17). Neltharion's differ from AzerothCore's on 400 spells its scripts
+# use, so a spell stock has rules for keeps those
+AC_SQL = os.path.join(HERE, "..", "..", "..", "azerothcore-wotlk-256-bit", "data", "sql")
+SPELL_RULES = (13, 17)
+OWN_GROUP = 100                    # the first ElseGroup of this modpak's rules beside stock's
+# stock spells without a rule there, that Neltharion's contradictory double rules are for and nothing here casts: the
+# firework launchers' purple rockets, Vem's Vengeance, Finger of Death, Energy Field Modulator, Totemic Beacon, Varos'
+# Arcane Beam, Kill Tribunal Add
+STOCK_ONLY_SPELLS = {25790, 26346, 26353, 32111, 35772, 47129, 51022, 51288}
 SAI_EVENT_QUEST = {19, 20}                   # accepted / rewarded quest
 QUEST_CONDITIONS = {8, 9, 14, 28, 47}        # rewarded, taken, not taken, complete, quest state
 
@@ -103,6 +114,12 @@ def tsv(snap, name):
 
 def norm(s):
     return re.sub(r"\s+", " ", (s or "").replace("\\'", "'")).strip().lower()
+
+
+def own_rules_delete(rows):
+    return "\n".join("DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = %d AND `SourceGroup` = %d AND "
+                     "`SourceEntry` = %d AND `SourceId` = %d AND `ElseGroup` >= " % k + "%d;" % OWN_GROUP
+                     for k in sorted({tuple(r[:4]) for r in rows}))
 
 
 class Snapshot:
@@ -601,6 +618,47 @@ def remap(T, P, spawns_c, spawns_g):
     return out
 
 
+def stock_spell_rules():
+    """{(source, effect mask, spell, id)} of the spell conditions (SPELL_RULES) of the core's world database."""
+    row = re.compile(r"\s*(?:INSERT INTO.*VALUES\s*)?\((\d+),\s*(\d+),\s*(-?\d+),\s*(\d+),")
+    out = set()
+    for path in [os.path.join(AC_SQL, "base", "db_world", "conditions.sql")] + sorted(
+            glob.glob(os.path.join(AC_SQL, "updates", "db_world", "*.sql"))):
+        inside = False
+        with open(path, encoding="utf8", errors="replace") as f:
+            for line in f:
+                if line.startswith(("INSERT", "REPLACE")):
+                    inside = "`conditions`" in line
+                m = row.match(line) if inside else None
+                if m and int(m[1]) in SPELL_RULES:
+                    out.add(tuple(map(int, m.groups())))
+                if line.rstrip().endswith(";"):
+                    inside = False
+    if not out:
+        sys.exit("%s: no spell conditions" % AC_SQL)
+    return out
+
+
+def leave_to_stock(rows, stock, creatures, objects):
+    """(rows without the rules of spells stock has rules for, or that are STOCK_ONLY_SPELLS;
+    the rules among those that aim a stock rule's effects at `creatures` or `objects`, which only this modpak has, as
+    ElseGroups from OWN_GROUP on, beside stock's)."""
+    spells = {(k[0], k[2]) for k in stock}
+    kept, groups = [], collections.defaultdict(list)
+    for r in rows:
+        if r[0] in SPELL_RULES and ((r[0], r[2]) in spells or r[2] in STOCK_ONLY_SPELLS):
+            groups[tuple(r[:5])].append(r)
+        else:
+            kept.append(r)
+    own, last = [], collections.Counter()
+    for k, group in groups.items():
+        if k[:4] in stock and any(r[5] == 31 and not r[10] and r[8] in {3: creatures, 5: objects}.get(r[7], ())
+                                  for r in group):
+            own += [r[:4] + [OWN_GROUP + last[k[:4]]] + r[5:] for r in group]
+            last[k[:4]] += 1
+    return kept, own
+
+
 class Port(G.Port):
     """cata_gilneas_port.Port over the remapped rows, with F-175's ids and the phase."""
 
@@ -637,6 +695,10 @@ class Port(G.Port):
         self.text = {t: TEXT_BASE + i for i, t in enumerate(sorted({r["ID"] for r in self.t["npc_text"]}))}
         self.item_ids, self.spells = {}, set()
         self.assets = set()
+
+    def spell_rules(self, rows):
+        rows, self.own_rules = leave_to_stock(rows, stock_spell_rules(), self.entries, self.goentries)
+        return rows
 
     def neltharion_spells(self):
         pass                                              # Gilneas' server spells: F-130's
@@ -833,6 +895,7 @@ class Port(G.Port):
         self.write("72_hidden_stock_spawns", G.insert(
             "conditions", cols, vis, "DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 30 AND "
             "`ConditionTypeOrReference` = 1 AND `ConditionValue1` = %d AND `Comment` LIKE 'F-175:%%';" % AURA))
+        self.write("75_stock_spell_targets", G.insert("conditions", cols, self.own_rules, own_rules_delete(self.own_rules)))
         self.plan.report["quests: stock ones not offered in the phase"] = len(stock)
         self.plan.report["visibility conditions written"] = len(vis)
         self.graveyards()
@@ -870,7 +933,8 @@ class Port(G.Port):
         self.extras()
         with open(os.path.join(self.dest, ASSET_LIST), "w", encoding="utf8", newline="\n") as f:
             f.writelines(p + "\n" for p in sorted(self.assets))
-        for name in ("71_phase_quests", "72_hidden_stock_spawns", "73_phase_definition_aura", "74_graveyards"):
+        for name in ("71_phase_quests", "72_hidden_stock_spawns", "73_phase_definition_aura", "74_graveyards",
+                     "75_stock_spell_targets"):
             sql = self.files.get(os.path.join(G.SQL_DIR, "zz_[AUTO,%s]_%s.sql" % (TAG, name)))
             if not sql:
                 continue

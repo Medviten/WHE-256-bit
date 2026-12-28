@@ -23,6 +23,8 @@
   the stock spawns of those zones Cataclysm has nothing at (about 33,000 creatures and 19,000 objects) are hidden from
   players with the aura (object visibility conditions: a hidden creature can't see, aggro or attack them either).
   WHE's own spawns are never hidden
+- **Spells:** a spell stock has target or cast conditions for keeps them. Only this modpak's own creatures are added to
+  them (`75_stock_spell_targets`)
 - Quests: a quest stock has under the same id and title stays stock's, for everyone (about 3300). Cataclysm's new
   quests (about 4500, 261 of them Vashj'ir's, for everyone) and the ones it rewrote under a stock id (about 300, as copies on new ids) are offered only in
   the phase; the stock quests of those zones Cataclysm dropped or rewrote (300) are not offered there

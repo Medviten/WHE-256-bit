@@ -1105,6 +1105,10 @@ class Port:
                 "target_param2 target_param3 target_param4 target_x target_y target_z target_o comment").split()
         self.write("65_smart_scripts", insert("smart_scripts", cols, out, delete))
 
+    def spell_rules(self, rows):
+        """The conditions rows to write; F-175 leaves the spells stock has rules for to stock."""
+        return rows
+
     def conditions(self):
         out = []
         for r in self.t["conditions"]:
@@ -1145,7 +1149,7 @@ class Port:
             out.append([st, g, e, r["SourceId"], r["ElseGroup"], ct, r["ConditionTarget"]] + v
                        + [r["NegativeCondition"], r["ErrorType"], r["ErrorTextId"], r["ScriptName"] or "",
                           r["Comment"] or ""])
-        out = split_targets(out)
+        out = self.spell_rules(split_targets(out))
         keys = sorted({(r[0], r[1], r[2], r[3]) for r in out})
         delete = "\n".join("DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = %d AND `SourceGroup` = %d AND "
                            "`SourceEntry` = %d AND `SourceId` = %d;" % k for k in keys)
