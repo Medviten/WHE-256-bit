@@ -31,7 +31,7 @@ Rules:
 - phase auras (261): MoP's phase id becomes the port's phasemask bit (phase_bit)
 - creature entries in summon / kill credit effects go through entry() (the port's moved entries)
 """
-import collections, csv, os, sys
+import collections, csv, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cata406_dbc_port as c406  # noqa: E402
@@ -39,7 +39,8 @@ import cata406_dbc_port as c406  # noqa: E402
 SPELL_BASE = 13400000
 ICON_BASE = 13400000
 DURATION_BASE = 1340
-SP = dict(auraopt=10, castreq=12, categories=13, classopt=14, cooldowns=15, equipped=16, interrupts=17, levels=18,
+DESC_VARS_BASE = 1340          # SpellDescriptionVariables rows stock has under other text
+SP = dict(desc_vars=7, auraopt=10, castreq=12, categories=13, classopt=14, cooldowns=15, equipped=16, interrupts=17, levels=18,
           targetres=22, misc=24)
 EF = dict(effect=2, multiple_value=3, aura=4, amplitude=5, base_points=6, bonus_multiplier=7, damage_multiplier=8,
           chain_target=9, die_sides=10, item_type=11, mechanic=12, misc_a=13, misc_b=14, points_per_combo_point=15,
@@ -94,6 +95,7 @@ class MopSpells:
             for r in csv.DictReader(f):
                 self.text[int(r["ID"])] = (r["NameSubtext_lang"], r["Description_lang"], r["AuraDescription_lang"])
         self.icons_m, self.icons_s = self.m("SpellIcon"), self.s("SpellIcon")
+        self.vars_m, self.vars_s = self.m("SpellDescriptionVariables"), self.s("SpellDescriptionVariables")
         self.idx = {k: (self.m(n), self.s(n)) for k, n in (("cast", "SpellCastTimes"), ("dur", "SpellDuration"),
                                                            ("rng", "SpellRange"), ("radius", "SpellRadius"),
                                                            ("summon", "SummonProperties"))}
@@ -177,6 +179,40 @@ class MopSpells:
         return out
 
     taken_icons = set()
+
+    def desc_vars(self, mid):
+        """The $<name> variables of a description: MoP's row, on its own id unless stock has it with other text."""
+        r = self.vars_m.get(mid) if mid else None
+        if not r:
+            return 0
+        text = self.vars_m.s(r[1])
+        s = self.vars_s.get(mid)
+        if s and self.vars_s.s(s[1]) == text:
+            return mid
+        for out, row in self.out["vars"].items():
+            if row["var"] == text:
+                return out
+        out = mid if not s and mid not in self.out["vars"] else DESC_VARS_BASE + len(self.out["vars"])
+        self.out["vars"][out] = {"id": out, "var": text}
+        return out
+
+    # 3.3.5a's descriptions lack MoP's $@spelldesc/$@spelltooltip/$@spellname references: the referenced spell's text
+    # goes in their place, its own value tokens ($s1, $d, ${$m1*2}...) pointed at that spell ($123s1)
+    REF = re.compile(r"\$@(spelldesc|spelltooltip|spellname)(\d+)")
+    OWN = re.compile(r"\$([smMotaAdDnxhqbewr])(?=\d|[^a-zA-Z]|$)")
+
+    def expand(self, text, depth=0):
+        def ref(m):
+            mid = int(m.group(2))
+            here = self.map.get(mid, mid)
+            if m.group(1) == "spellname":
+                return self.names.get(mid, "")
+            if mid not in self.map and mid not in self.have:
+                self.dropped["description references to spells not ported (their values show as 0)"].append(mid)
+            inner = self.text.get(mid, ("", "", ""))[1 if m.group(1) == "spelldesc" else 2]
+            inner = self.expand(inner, depth + 1) if depth < 4 else ""
+            return self.OWN.sub(lambda t: "$%d%s" % (here, t.group(1)), inner)
+        return self.REF.sub(ref, text) if text else text
 
     def stock_radius(self, yards):
         """The stock SpellRadius row of exactly `yards`, else the nearest larger."""
@@ -306,6 +342,7 @@ class MopSpells:
             "active_icon_id": self.icon(misc[24]),
             "school_mask": misc[25],
             "spell_name_enus": name, "spell_subtext_enus": sub, "spell_desc_enus": desc, "spell_tooltip_enus": tip,
+            "spell_desc_variable_id": self.desc_vars(r[SP["desc_vars"]]),
             "proc_chance": 101, "equipped_item_class": -1, "damage_class": 0,
         })
         g = lambda k: self.sub[k].get(r[SP[k]]) if r[SP[k]] else None
@@ -367,10 +404,15 @@ class MopSpells:
 
     def files(self, prefix, comment):
         out = {}
+        for c in self.rows.values():
+            for col in ("spell_desc_enus", "spell_tooltip_enus"):
+                if c.get(col):
+                    c[col] = self.expand(c[col])
         tables = (("spell", self.rows, lambda c: "%d %s" % (c["id"], c["spell_name_enus"])),
                   ("spellicon", self.out["icon"], lambda c: c["name"]),
                   ("spellduration", self.out["dur"], lambda c: "%d ms" % c["base_duration"]),
-                  ("summonproperties", self.out["summon"], lambda c: "summon properties"))
+                  ("summonproperties", self.out["summon"], lambda c: "summon properties"),
+                  ("spelldescriptionvariables", self.out["vars"], lambda c: "description variables"))
         for table, rows, label in tables:
             if rows:
                 text = ["-- %s\n" % comment] + [c406.block(table, k, rows[k], label(rows[k])) for k in sorted(rows)]
@@ -395,4 +437,10 @@ if __name__ == "__main__":
     main = sp.rows[113244]
     helper = sp.rows[main["effect_trigger_spell_3"]]
     assert main["effect_3"] == 64 and helper["effect_1"] and helper["attributes"] & 0x80, (main, helper)
+    # $@spelldesc: the referenced spell's text, its tokens pointed at that spell (no $@ left for 3.3.5a)
+    sp.text[1] = ("", "Hits for $s1. $@spelldesc116", "")
+    sp.rows[116]["spell_desc_enus"] = sp.text[1][1]
+    sp.files("", "")
+    d = sp.rows[116]["spell_desc_enus"]
+    assert "$@" not in d and d.startswith("Hits for $s1. ") and "$116s1" in d and "$116d" in d, d
     print("ok")

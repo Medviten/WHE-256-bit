@@ -435,7 +435,8 @@ class Port:
             s = self.here(r[2])
             if not s or s not in self.sp.rows or s in tree:
                 continue
-            start = squash(self.level.get(r[2])) <= 1 or s in self.class_helpers
+            # MoP's acquire method 0 rows are helpers it never teaches (Dizzying Haze's debuff, Chi Wave's bolts...)
+            start = (r[7] == 2 and squash(self.level.get(r[2])) <= 1) or s in self.class_helpers
             out.append(self.sla_row(SLA_BASE + n, self.class_skill(r[2]), s, 2 if start else 0))
             n += 1
         for mop in CLASS_EXTRA:
