@@ -58,9 +58,10 @@ def scan(modpaks):
                     for i, m, x, y, z in rows(body, cols, ["ID", "Map", "x", "y", "z"]):
                         graveyards[int(i)] = (tag, int(m), x, y, z)
                 elif table == "creature":
-                    for g, e, m, x, y, p in rows(body, cols, ["guid", "id", "map", "position_x", "position_y",
-                                                              "phaseMask"]):
-                        spawns.append((int(g), int(e), int(m), x, y, int(p), tag))
+                    # no phaseMask column (F-189's fleet): the column's default, phase 1
+                    want = ["guid", "id", "map", "position_x", "position_y"] + ["phaseMask"] * ("phaseMask" in cols)
+                    for g, e, m, x, y, *p in rows(body, cols, want):
+                        spawns.append((int(g), int(e), int(m), x, y, int(p[0]) if p else 1, tag))
                 elif "npcflag" in cols:
                     healers |= {int(e) for e, n in rows(body, cols, ["entry", "npcflag"]) if int(n) & 0x4000}
     return graveyards, spawns, healers

@@ -29,3 +29,10 @@ UPDATE `creature_template` SET `AIName` = 'SmartAI' WHERE `entry` IN (341, 956, 
 UPDATE `creature_template` SET `AIName` = 'SmartAI' WHERE `entry` IN (2499) AND `AIName` = '' AND `ScriptName` = '';
 UPDATE `creature_template` SET `AIName` = 'SmartAI' WHERE `entry` IN (5088) AND `AIName` = '';
 UPDATE `creature_template` SET `AIName` = 'SmartAI' WHERE `entry` IN (16399) AND `AIName` = '';
+UPDATE `creature_template` SET `npcflag`=`npcflag`|2 WHERE `entry` IN (2140, 3479, 3501, 3946, 4507, 4605, 5601, 5602, 5610, 12481);
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry` IN (5601);
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry` IN (5602);
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry` IN (11957);
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry` IN (6236);
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry` IN (10578);
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry` IN (4567);

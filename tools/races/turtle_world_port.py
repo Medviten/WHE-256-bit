@@ -3,7 +3,8 @@
 
   python -I -X utf8 turtle_world_port.py TURTLE_MODULE [--modpak modpaks/F-161_turtle-world] [--remap OUT.json]
 
-TURTLE_MODULE is mod-turtle-content (the 2026-10-14 release: data/sql/db-world, client/Extracted MPQ files): Turtle
+TURTLE_MODULE is mod-turtle-content (the 2026-12-25 release: data/sql/db-world, client/Extracted MPQ files, unpacked
+  from its patch-r, -y and -z with tools/models/mpq_unpack.py): Turtle
 WoW's content converted for AzerothCore 3.3.5a by its own turtle2ac tool, as zone files that overwrite the Eastern
 Kingdoms' and Kalimdor's terrain for everyone. Here the terrain is a terrain swap (F-152) behind an aura, like F-153:
 
@@ -48,10 +49,12 @@ META = os.path.join(HERE, "..", "..", "..", "DBCTool-256-bit", "meta")
 LOC = ["enus", "kokr", "frfr", "dede", "zhcn", "zhtw", "eses", "esmx", "ruru", "jajp", "ptpt", "itit",
        "unused_1", "unused_2", "unused_3", "unused_4", "flags"]
 # Turtle (stock 3.3.5a) faction race masks -> WHE's config variables (word 1, word 2)
-RACE_MASKS = {1101: ("@AllianceMask", "@AllianceMask_2"), 690: ("@HordeMask", "@HordeMask_2"),
-              1791: ("@AllianceMask | @HordeMask", "@AllianceMask_2 | @HordeMask_2"), 0: ("0", "0"), -1: ("-1", "0")}
+# (the 2026-12-25 release adds its Goblin, race 9, to the Horde's and its High Elf, race 22, to the Alliance's)
+_A, _H, _BOTH = ("@AllianceMask", "@AllianceMask_2"), ("@HordeMask", "@HordeMask_2"), \
+    ("@AllianceMask | @HordeMask", "@AllianceMask_2 | @HordeMask_2")
+RACE_MASKS = {1101: _A, 2098253: _A, 690: _H, 946: _H, 1791: _BOTH, 2099199: _BOTH, 0: ("0", "0"), -1: ("-1", "0")}
 SINGLE_RACE = {1: "Human", 2: "Orc", 3: "Dwarf", 4: "NightElf", 5: "Undead", 6: "Tauren", 7: "Gnome", 8: "Troll",
-               10: "BloodElf", 11: "Draenei"}
+               9: "Goblin", 10: "BloodElf", 11: "Draenei", 22: "HighElf"}   # Turtle's race 22: WHE's High Elf (38)
 # client tables patch-y carries without a *_dbc table: new rows (ids stock lacks) are ported from its DBCs
 DBC_ONLY = {"AreaTrigger": "areatrigger", "LoadingScreens": "loadingscreens", "GroundEffectTexture": "groundeffecttexture",
             "Light": "light", "LightParams": "lightparams", "LightIntBand": "lightintband",
@@ -77,7 +80,11 @@ def load_turtle(module):
                 continue
             kind, table = m.group(1).upper(), m.group(2)
             if kind.startswith(("DROP", "CREATE")):
-                db.execute(s)
+                try:
+                    db.execute(s)
+                except sqlite3.OperationalError as e:
+                    # MySQL-only DDL (the 950-951 race files' playercreateinfo and charsections_dbc copies)
+                    print("skipped (%s): %s" % (e, s[:100]), file=sys.stderr)
                 continue
             if kind == "INSERT INTO" and table not in tables:
                 cols = re.match(r"INSERT INTO\s+`?\w+`?\s*\(([^)]*)\)", s, re.I)
@@ -268,7 +275,7 @@ class Port:
         retail_areas = {int(r["ID"]) for r in csv.DictReader(open(RETAIL_AREAS, encoding="utf-8"))}
         self.A = plan(q("SELECT ID FROM areatable_dbc"), whe["areatable"] | set(stock_area.rows) | retail_areas,
                       AREA_BASE, "areas")
-        free_nodes = [n for n in range(1, 448) if n not in whe["taxinodes"] and n not in stock_nodes.rows]
+        free_nodes = [n for n in range(1, 64 * 32) if n not in whe["taxinodes"] and n not in stock_nodes.rows]
         tw_nodes = q("SELECT ID FROM taxinodes_dbc")
         self.N, k = {}, 0
         for n in sorted(tw_nodes):
@@ -374,7 +381,7 @@ class Port:
             r["id"] = self.N.get(r["id"], r["id"])
             return r
         self.write_dbc("taxinodes", self.dbc_rows("taxinodes_dbc", "taxinodes", node),
-                       "Turtle's flight masters (ids other modpaks use moved to free ids below 448)")
+                       "Turtle's flight masters (ids other modpaks use moved to free ids, up to TaxiMaskSize * 32)")
 
         def path(r):
             r["id"], r["from_taxi_node"], r["to_taxi_node"] = self.P[r["id"]], self.N.get(r["from_taxi_node"], r["from_taxi_node"]), self.N.get(r["to_taxi_node"], r["to_taxi_node"])
@@ -438,7 +445,10 @@ INSERT INTO `spell` SET
         """Turtle's reputations: four stock factions made reputations, five new. Reputation indices 189 and up; the
         race masks of stock 3.3.5a's Alliance and Horde become WHE's (config.sql)."""
         out, idx = [], REP_INDEX_BASE
+        stock = Dbc(os.path.join(STOCK_DBC, "Faction.dbc")).rows
         for r in rows(self.db, "faction_dbc"):
+            if r["ID"] in stock and stock[r["ID"]][1] >= 0:
+                continue   # stock reputations: the 2026-12-25 release adds its races to their masks (WHE's are its own)
             row = {"id": r["ID"], "reputation_index": idx}
             idx += 1
             for n in range(1, 5):
@@ -446,7 +456,7 @@ INSERT INTO `spell` SET
                 if m in RACE_MASKS:
                     w1, w2 = RACE_MASKS[m]
                 else:
-                    names = [SINGLE_RACE[b + 1] for b in range(11) if m & (1 << b) and b + 1 in SINGLE_RACE]
+                    names = [SINGLE_RACE[b + 1] for b in range(22) if m & (1 << b) and b + 1 in SINGLE_RACE]
                     w1 = " | ".join("@%sMask" % x for x in names) or "0"
                     w2 = " | ".join("@%sMask_2" % x for x in names) or "0"
                 expr = lambda w: int(w) if w.lstrip("-").isdigit() else Expr("(%s)" % w if " " in w else w)
@@ -610,11 +620,11 @@ INSERT INTO `spell` SET
         self.write_world(out)
 
     def race_mask(self, m, item=False):
-        if m in (0, -1) or m == 1791:
+        if m in (0, -1, 1791, 2099199):
             return m if m in (0, -1) else (-1 if item else 0)
         if m in RACE_MASKS:
             return Expr(RACE_MASKS[m][0])
-        names = [SINGLE_RACE[b + 1] for b in range(11) if m & (1 << b) and b + 1 in SINGLE_RACE]
+        names = [SINGLE_RACE[b + 1] for b in range(22) if m & (1 << b) and b + 1 in SINGLE_RACE]
         return Expr("(%s)" % " | ".join("@%sMask" % x for x in names)) if names else m
 
     def race_mask2(self, m):

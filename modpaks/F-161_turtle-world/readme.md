@@ -5,14 +5,18 @@
 - The "Turtle World" aura (spell 14999017) shows the Eastern Kingdoms and Kalimdor as Turtle WoW made them: 404
   tiles (221 in the Eastern Kingdoms, 183 in Kalimdor) with Gilneas, Northwind, the Grim Reaches, Balor, Lapidis
   Isle, Gillijim's Isle, Tel'Abim, Mount Hyjal, Moonwhisper Coast and Turtle's changes to 30 other zones
-- Turtle's NPCs, objects and quests (2751 creatures, 2122 objects, 1400 quests, 2548 items, from
-  mod-turtle-content's 2026-10-14 release) are in their own phase on those continents: only players with
+- Turtle's NPCs, objects and quests (3473 creatures, 2648 objects, 1935 quests, 4022 items, from
+  mod-turtle-content's 2026-12-25 release) are in their own phase on those continents: only players with
   the aura see them or can take Turtle's quests. Everyone with the aura still sees the rest of the world
 - Turtle's own maps, for everyone: the Stormwrought Ruins (818), Gilneas City (815), Dragonmaw Retreat (816),
-  Windhorn Canyon (820), Crescent Grove (802), Hateforge Quarry (808), Frostmane Hollow (822) and the Stormwind
-  Vault (35), entered by their area triggers
+  Windhorn Canyon (820), Crescent Grove (802), Hateforge Quarry (808), Frostmane Hollow (822), the Emerald
+  Sanctum (807) and the Stormwind Vault (35), entered by their area triggers
+- The 2026-12-25 release's Goblin and High Elf start zones, Thalassian Highlands, Alah'Thalas and Blackstone Island,
+  with their quests (in the phase, like the rest): Turtle's race 9 is WHE's Goblin and its race 22 WHE's High Elf
+  (`@GoblinMask`, `@HighElfMask`). Their start positions, starting gear, racials and language spells are left out:
+  WHE's races have their own (F-005, F-023)
 - Turtle's reputations (Dalaran, Theramore, Silvermoon Remnant, Revantusk Trolls, Kul Tiras, Durotar Labor Union,
-  Earthen Ring, Draenei Exiles, Wardens of Time), flight paths, area names, buildings, sounds and object models
+  Earthen Ring, Draenei Exiles, Wardens of Time, Steamwheedle Blood Ring), flight paths, area names, buildings, sounds and object models
 - The world map changes with the phase: Turtle's maps of the Eastern Kingdoms and Kalimdor and of the zones it redrew
   or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
   explored-area overlays. With F-149, the World map shows Turtle's Eastern Kingdoms and Kalimdor too (the other
@@ -35,6 +39,9 @@
 
 ### Building it
 ```
+# releases from 2026-12-25 ship only client/patch-*.mpq: unpack them (in load order) where the tools look
+python -I tools/models/mpq_unpack.py "<mod-turtle-content>/client/Extracted MPQ files" \
+  <mod-turtle-content>/client/patch-r.mpq <mod-turtle-content>/client/patch-y.mpq <mod-turtle-content>/client/patch-z.mpq
 # the module's SQL and client tables -> this modpak; the id moves for the client tool
 python -I -X utf8 tools/races/turtle_world_port.py <mod-turtle-content> --remap D:/wow-scratch/turtle/remap.json \
   --art-out <WHE-common>/patch-TurtleWorld.MPQ                     # also the world map art
@@ -57,17 +64,18 @@ python -I tools/models/adt_strip_empty_mcsh.py <WHE-common>/patch-TurtleWorld.MP
 python3 swap_server_maps.py 3161 AzerothTurtle <DataDir> --base-map 0 --own-area
 python3 swap_server_maps.py 3162 KalimdorTurtle <DataDir> --base-map 1 --own-area
 python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln, 816 Dragonmaw, 820 MooCanyon,
-                                                                  # 802 Grove, 808 Hateforge, 822 FrostmaneCaverns
+                                                                  # 802 Grove, 808 Hateforge, 822 FrostmaneCaverns,
+                                                                  # 807 EmeraldSanctum
 ```
 
 ### Ids
 - Phase bit 0x20000000 (the aura's misc value 0x20000001 keeps phase 1); spell 14999017 "Turtle World"
 - Magic Mirror: item, Item.dbc display and SpellIcon 1619000, spell 14999018 (Highborne Soul Mirror icon)
 - Maps 3161 `AzerothTurtle` and 3162 `KalimdorTurtle` (swap maps only, never entered); Turtle's maps keep their ids
-- Turtle's ids stay where nothing else uses them. Moved: 474 creature entries F-133/F-134 use (to 1610000 and up),
-  89 items (1610000 and up), 50 creature loot ids (1615000 and up), 212 quest ids the retail map ports use (1610000 and up), 174 area ids retail or another modpak uses (30000 and up: retail's ports keep retail's ids; below 32768 for quest_template.QuestSortID),
-  11 flight masters (to free ids below 448); renumbered: WMOAreaTable (1610000), taxi paths (16100), path points
-  (1610000). Area exploration bits 16100 and up. Reputation indices 189-197
+- Turtle's ids stay where nothing else uses them. Moved: 613 creature entries F-133/F-134 use (to 1610000 and up),
+  280 items (1610000 and up), 59 creature loot ids (1615000 and up), 287 quest ids the retail map ports use (1610000 and up), 204 area ids retail or another modpak uses (30000 and up: retail's ports keep retail's ids; below 32768 for quest_template.QuestSortID),
+  18 flight masters (to free ids, past 448 too: WHE's core has room for 2048 nodes); renumbered: WMOAreaTable (1610000), taxi paths (16100), path points
+  (1610000). Area exploration bits 16100 and up. Reputation indices 189-198
 - Turtle's ranges as the module has them: spawn guids 9100001-9999999, quests 39001-80755, objects 12843-6000004,
   area triggers 5900-5932, graveyards 1900-1921
 
