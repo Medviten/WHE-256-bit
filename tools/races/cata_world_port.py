@@ -97,10 +97,11 @@ SAI_TARGET_GO = {13, 15, 20}
 AC_SQL = os.path.join(HERE, "..", "..", "..", "azerothcore-wotlk-256-bit", "data", "sql")
 SPELL_RULES = (13, 17)
 OWN_GROUP = 100                    # the first ElseGroup of this modpak's rules beside stock's
-# stock spells without a rule there, that Neltharion's contradictory double rules are for and nothing here casts: the
-# firework launchers' purple rockets, Vem's Vengeance, Finger of Death, Energy Field Modulator, Totemic Beacon, Varos'
-# Arcane Beam, Kill Tribunal Add
-STOCK_ONLY_SPELLS = {25790, 26346, 26353, 32111, 35772, 47129, 51022, 51288}
+# spells without a stock rule whose rule from Neltharion isn't wanted either. Its contradictory double rules, for spells
+# nothing here casts: the firework launchers' purple rockets, Vem's Vengeance, Finger of Death, Energy Field Modulator,
+# Totemic Beacon, Varos' Arcane Beam, Kill Tribunal Add; Clean Up Stink Bomb, aimed at Neltharion's own object; and two
+# F-013 has rules for
+STOCK_ONLY_SPELLS = {25790, 26346, 26353, 32111, 35772, 47129, 51022, 51288, 24973, 66137, 73425}
 SAI_EVENT_QUEST = {19, 20}                   # accepted / rewarded quest
 QUEST_CONDITIONS = {8, 9, 14, 28, 47}        # rewarded, taken, not taken, complete, quest state
 
@@ -639,14 +640,23 @@ def stock_spell_rules():
     return out
 
 
-def leave_to_stock(rows, stock, creatures, objects):
-    """(rows without the rules of spells stock has rules for, or that are STOCK_ONLY_SPELLS;
+def scripted_spells():
+    """The spells of the core's spell_script_names: their scripts pick the targets."""
+    with open(os.path.join(AC_SQL, "base", "db_world", "spell_script_names.sql"), encoding="utf8") as f:
+        return {int(s) for s in re.findall(r"^\(-?(\d+),", f.read(), re.M)}
+
+
+def leave_to_stock(rows, stock, creatures, objects, stock_spells, scripted):
+    """(rows without the rules of spells stock has rules for, or that are STOCK_ONLY_SPELLS, without cast rules on
+    `stock_spells` (stock allows those casts) and without target rules on those that are `scripted`. Target rules on
+    the other stock spells stay: without one the core takes any target near;
     the rules among those that aim a stock rule's effects at `creatures` or `objects`, which only this modpak has, as
     ElseGroups from OWN_GROUP on, beside stock's)."""
     spells = {(k[0], k[2]) for k in stock}
     kept, groups = [], collections.defaultdict(list)
     for r in rows:
-        if r[0] in SPELL_RULES and ((r[0], r[2]) in spells or r[2] in STOCK_ONLY_SPELLS):
+        if r[0] in SPELL_RULES and ((r[0], r[2]) in spells or r[2] in STOCK_ONLY_SPELLS
+                                    or (r[2] in stock_spells and (r[0] == 17 or r[2] in scripted))):
             groups[tuple(r[:5])].append(r)
         else:
             kept.append(r)
@@ -697,7 +707,8 @@ class Port(G.Port):
         self.assets = set()
 
     def spell_rules(self, rows):
-        rows, self.own_rules = leave_to_stock(rows, stock_spell_rules(), self.entries, self.goentries)
+        rows, self.own_rules = leave_to_stock(rows, stock_spell_rules(), self.entries, self.goentries,
+                                              G.dbc_ids("Spell"), scripted_spells())
         return rows
 
     def neltharion_spells(self):

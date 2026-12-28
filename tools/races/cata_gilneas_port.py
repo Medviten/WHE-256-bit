@@ -134,6 +134,8 @@ CONDITION_AURA, CONDITION_SPELL = 1, 25
 # TrinityCore's condition source 20 (quest show mark) is AzerothCore's gossip hello: those rows are left out
 CONDITION_SOURCE_QUEST_SHOW_MARK = 20
 # Neltharion's phase definition condition source (25) is F-013's 26
+# Throw Hammer: Neltharion lets it hit the Wildhammer Scouts throwing it, stock only their target dummies
+STOCK_RULED_SPELLS = {33805, 33806}
 CONDITION_PHASE_SOURCE = (25, 26)
 # AzerothCore has invisibility types 0-11 (it indexes an array by them): Cataclysm's quest invisibility types above
 # that move to ones stock doesn't use (6 is drunk, 7 and 8 the stock generic quest invisibility)
@@ -1106,8 +1108,8 @@ class Port:
         self.write("65_smart_scripts", insert("smart_scripts", cols, out, delete))
 
     def spell_rules(self, rows):
-        """The conditions rows to write; F-175 leaves the spells stock has rules for to stock."""
-        return rows
+        """The conditions rows to write, without those of spells whose stock rules stay. F-175 has more of them."""
+        return [r for r in rows if r[0] != 13 or r[2] not in STOCK_RULED_SPELLS]
 
     def conditions(self):
         out = []
