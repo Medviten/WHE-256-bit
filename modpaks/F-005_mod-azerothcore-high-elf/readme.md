@@ -6,6 +6,8 @@
     - Racial abilities (based on TurtleWoW's)
         - Enchanting bonus nerfed (identical to Blood Elf bonus)
     - Racial faction: High Elven Loyalists
+    - Character select and creation scene from Turtle WoW (`UI_HighElf`, in WHE-common `modpaks/F-005_mod-azerothcore-high-elf/`;
+      with Turtle's textures of it, which differ from the stock `UI_BloodElf` ones), with the Blood Elf ambience and lights
 
 ### Optional
 - `[F-005]_soundentries.sql`: High Elf voices from Turtle WoW (combat, emote and error sounds) instead of the Blood Elf ones
