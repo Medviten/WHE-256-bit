@@ -45,7 +45,7 @@ def chunks(data):
 def named(data):
     """The file ids a chunked file (.m2 or .skel) names."""
     c, ids = chunks(data), []
-    for tag in (b'SFID', b'TXID', b'BFID', b'SKID', b'SKPD'):
+    for tag in (b'SFID', b'TXID', b'BFID', b'SKID', b'SKPD', b'GPID', b'RPID'):
         if tag in c:
             body = c[tag]
             if tag == b'SKPD':   # 8 unknown bytes, then the parent skeleton

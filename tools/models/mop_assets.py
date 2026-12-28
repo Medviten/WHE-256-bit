@@ -15,7 +15,8 @@ A file counts as present when WHE-common's patch-A.MPQ, the client's patch folde
 --fetch downloads what is missing (wago.tools' MoP Classic build, --version) into STAGE under its community listfile
 path (--listfile, D:/wow-scratch/listfile/community-listfile.csv), with the skins, .anim files and textures its models
 name, and writes STAGE/listfile.csv. --convert runs Kalibros's wotlkconv on STAGE into STAGE-out, then
-m2_unshare_tracks.py on every model and m2_restore_anim_refs.py on those with .anim files. --install copies STAGE-out
+m2_unshare_tracks.py and m2_restore_particle_models.py on every model and m2_restore_anim_refs.py on those with
+.anim files. --install copies STAGE-out
 into --common-out (WHE-common/patch-MoP.MPQ for F-133 / F-134). Copy that folder into the client as Data/patch-MoP.MPQ;
 don't link it: D: is a USB disk enclosure, and reading the art through a link made map loads crawl.
 Without flags it only reports what is missing and what the listfile can't name. --no-doodads leaves out the M2 doodads
@@ -29,6 +30,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "checks"))
 from retail_fetch import API, get, named, chunks, EXT  # noqa: E402
 from f013_item_assets import tree, needs  # noqa: E402
 from check_f013_assets import Archive  # noqa: E402
+from m2_restore_particle_models import fix as restore_particle_models  # noqa: E402
 
 B = "\\"
 CONVERTER = "D:/wow-scratch/wotlkconv/RaceGuide/sources/Converter"
@@ -238,12 +240,15 @@ def convert(stage, community):
            "runpy.run_module('wotlkconv', run_name='__main__')" % (CONVERTER, HERE),
            "convert", stage, "-o", out, "-l", merged, "-q"]
     subprocess.run(cmd, check=True)
+    by_id = {i: p for p, i in listfile(merged).items()}
     fixed, anims = 0, 0
     for m2 in glob.glob(os.path.join(out, "**", "*.m2"), recursive=True):
         subprocess.run([sys.executable, "-I", os.path.join(HERE, "m2_unshare_tracks.py"), m2], check=True,
                        stdout=subprocess.DEVNULL)
         fixed += 1
         src = os.path.join(stage, os.path.relpath(m2, out))
+        if os.path.exists(src):
+            restore_particle_models(m2, src, by_id)
         if glob.glob(os.path.splitext(m2)[0] + "*.anim") and os.path.exists(src):
             r = subprocess.run([sys.executable, "-I", os.path.join(HERE, "m2_restore_anim_refs.py"), m2, src],
                                capture_output=True, text=True)
