@@ -18,11 +18,11 @@ SELECT `race`, @Monk, @Row1Button1, @SpellAutoAttack, @ActionbarSpell FROM `play
 UNION ALL
 SELECT `race`, @Monk, @Row1Button1 + 1, 100780, @ActionbarSpell FROM `playercreateinfo` WHERE `class` = @Monk;
 
--- The class and talent tree skill lines, and MoP's Monk weapons and armor. Its starting spells come with these skills
+-- The talent tree skill lines (the spellbook's tabs: no class line, as in WotLK), and MoP's Monk weapons and armor.
+-- Its starting spells come with these skills
 -- (SkillLineAbility acquire method 2, see dbc/).
 DELETE FROM `playercreateinfo_skills` WHERE `classMask` = @MonkMask;
 INSERT INTO `playercreateinfo_skills` (`raceMask`, `classMask`, `skill`, `rank`, `comment`) VALUES
-(0, @MonkMask,  829, 0, 'Monk'),
 (0, @MonkMask, 9011, 0, 'Monk - Brewmaster'),
 (0, @MonkMask, 9012, 0, 'Monk - Mistweaver'),
 (0, @MonkMask, 9013, 0, 'Monk - Windwalker'),

@@ -6,7 +6,8 @@
 The Monk is class 10, retail's id (F-100's Hero moved to 15). Spells come from the 5.4.8 split spell tables through
 mop_spells.MopSpells (English text from wago.tools' 5.5.4 SpellName.csv / Spell.csv in --data) and keep their MoP ids;
 the helpers it splits off and the talent ranks made here take SPELL_BASE and up. What goes in:
-- the class line (SkillLine 829): every SkillLineAbility row of it, the spells those trigger included
+- the class line (SkillLine 829): every SkillLineAbility row of it, the spells those trigger included. As in WotLK there
+  is no class tab: each goes on its spec's spellbook tab (CLASS_SPEC, the user's choice, 2026-12-28)
 - the three specs' SpecializationSpells and MoP's 18 Monk talents, which become three WotLK talent trees (the user's
   design, 2026-12-24): a spec's abilities are 1-point talents down its tree in MoP's level order, its passives get 2-5
   ranks (MoP's values split per rank, the full value at the top rank), and MoP's talents are spread over the trees by
@@ -33,7 +34,13 @@ TAG = "F-004"
 
 CLASS, MASK = 10, 1 << 9
 SPELL_BASE, SPELL_END = 14999600, 14999900     # F-004's block (config.sql)
-SKILL_MONK = 829                               # retail's Monk class line
+SKILL_MONK = 829                               # retail's Monk class line, read from MoP only
+# class-line spells -> the spec whose skill line (spellbook tab) they join, by theme; the rest go to Windwalker
+CLASS_SPEC = dict.fromkeys((                   # Brewmaster: tanking, brews
+    115546, 115543, 115203, 115176, 123725, 118022, 124507, 124334, 124335, 116812, 122281, 117368, 137562), 268)
+CLASS_SPEC.update(dict.fromkeys((              # Mistweaver: heals, mists, Jade Lightning, Detox, Resuscitate
+    116995, 123273, 115464, 135914, 125355, 119611, 132120, 132463, 132467, 130654, 124041, 135920, 136336, 125953,
+    117895, 126890, 115450, 125170, 115178, 115072, 115612, 117952, 117959, 123332, 124040, 117993, 115921), 270))
 SPECS = {268: ("Brewmaster", 9011, 415), 270: ("Mistweaver", 9012, 416), 269: ("Windwalker", 9013, 417)}
 TALENT_BASE, SLA_BASE, SRCI_BASE = 2400, 52501, 1400
 POINTS = 51
@@ -398,7 +405,7 @@ class Port:
 
     def skill_rows(self):
         out = []
-        for sid, label in [(SKILL_MONK, "Monk")] + [(v[1], v[0]) for v in SPECS.values()]:
+        for label, sid, _ in SPECS.values():
             r = {"id": sid, "category": 7, "cost": 0}
             r.update(self.named("name", label))
             r.update(self.named("desc", ""))
@@ -418,6 +425,10 @@ class Port:
     def in_trees(self):
         return set(self.tree_spells) | {s for v in self.ranks.values() for s in v} | {self.here(s) for _, s in self.learn}
 
+    @staticmethod
+    def class_skill(mop):
+        return SPECS[CLASS_SPEC.get(mop, 269)][1]
+
     def sla_rows(self):
         out, n, tree = [], 0, self.in_trees()
         for r in sorted(self.sla, key=lambda r: r[0]):
@@ -425,11 +436,11 @@ class Port:
             if not s or s not in self.sp.rows or s in tree:
                 continue
             start = squash(self.level.get(r[2])) <= 1 or s in self.class_helpers
-            out.append(self.sla_row(SLA_BASE + n, SKILL_MONK, s, 2 if start else 0))
+            out.append(self.sla_row(SLA_BASE + n, self.class_skill(r[2]), s, 2 if start else 0))
             n += 1
         for mop in CLASS_EXTRA:
             if self.here(mop) in self.sp.rows:
-                out.append(self.sla_row(SLA_BASE + n, SKILL_MONK, self.here(mop), 2))
+                out.append(self.sla_row(SLA_BASE + n, self.class_skill(mop), self.here(mop), 2))
                 n += 1
         for mop, spells in sorted(self.ranks.items()):
             for s in spells:
@@ -440,7 +451,7 @@ class Port:
     def srci_rows(self):
         return [{"id": SRCI_BASE + n, "skill_id": skill, "race_mask": 0, "class_mask": MASK, "flags": 0x410,
                  "min_level": 0, "skill_tier_id": 0, "skill_cost_id": 0}
-                for n, skill in enumerate([SKILL_MONK] + [v[1] for v in SPECS.values()])]
+                for n, skill in enumerate(v[1] for v in SPECS.values())]
 
     def tab_rows(self):
         out = []

@@ -32,7 +32,7 @@ Worgoblin modpak's id (now in `legacy/`).
   Regenerate rather than edit them.
   It reads `References/MoP/MoP_data/dbc` and wago.tools' MoP CSVs (`--data`, default `D:/wow-scratch/wi/db2`)
 - Spells keep their MoP ids where 3.3.5 lacks them; rank copies, split helpers and talent wrappers take
-  14999600-14999899 (the script-only helpers' split parts from 14999850). Class skill line: retail's 829. Tree skill lines 9011-9013, TalentTab 415-417, Talent 2400+,
+  14999600-14999899 (the script-only helpers' split parts from 14999850). No class skill line: retail's 829 is split over the tree skill lines 9011-9013 (the spellbook's tabs, as in WotLK), TalentTab 415-417, Talent 2400+,
   SkillLineAbility 52501+, SkillRaceClassInfo 1400+, trainer and trainer NPC 190160, creature guids 40040001+
   (`config.sql` lists the blocks)
 - A talent whose ability has hidden helpers (Elusive Brew's "Brewing:" stacks, Mana Tea's driver, ...) is a wrapper
