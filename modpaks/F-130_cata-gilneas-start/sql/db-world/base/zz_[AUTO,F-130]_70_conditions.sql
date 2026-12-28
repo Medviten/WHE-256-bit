@@ -109,8 +109,10 @@ DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 26 AND `SourceGroup` 
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 26 AND `SourceGroup` = 4755 AND `SourceEntry` = 5 AND `SourceId` = 0;
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 26 AND `SourceGroup` = 4755 AND `SourceEntry` = 6 AND `SourceId` = 0;
 INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry`, `SourceId`, `ElseGroup`, `ConditionTypeOrReference`, `ConditionTarget`, `ConditionValue1`, `ConditionValue2`, `ConditionValue3`, `NegativeCondition`, `ErrorType`, `ErrorTextId`, `ScriptName`, `Comment`) VALUES
-  (13, 1, 33805, 0, 0, 31, 0, 3, 19387, 0, 0, 0, 0, '', ''),
-  (13, 1, 33806, 0, 0, 31, 0, 3, 19388, 0, 0, 0, 0, '', ''),
+  (13, 1, 33805, 0, 0, 31, 0, 3, 19384, 0, 0, 0, 0, '', ''),
+  (13, 1, 33805, 0, 1, 31, 0, 3, 19387, 0, 0, 0, 0, '', ''),
+  (13, 1, 33806, 0, 0, 31, 0, 3, 19384, 0, 0, 0, 0, '', ''),
+  (13, 1, 33806, 0, 1, 31, 0, 3, 19388, 0, 0, 0, 0, '', ''),
   (14, 520001, 520002, 0, 0, 7, 0, 356, 225, 0, 0, 0, 0, '', 'Show different gossip if player has fishing skill 225'),
   (14, 520001, 520003, 0, 0, 7, 0, 356, 225, 0, 1, 0, 0, '', 'Show gossip if player has not fishing skill 225'),
   (14, 520002, 520007, 0, 0, 7, 0, 185, 1, 0, 0, 0, 0, '', 'Show different gossip if player has cooking profession'),
@@ -150,10 +152,6 @@ INSERT INTO `conditions` (`SourceTypeOrReferenceId`, `SourceGroup`, `SourceEntry
   (14, 520001, 520002, 0, 0, 7, 0, 356, 201, 0, 0, 0, 0, '', ''),
   (14, 520002, 520006, 0, 0, 7, 0, 185, 225, 0, 0, 0, 0, '', ''),
   (14, 520003, 520008, 0, 0, 7, 0, 129, 201, 0, 0, 0, 0, '', ''),
-  (13, 1, 33805, 0, 0, 31, 0, 3, 19384, 0, 0, 0, 0, '', ''),
-  (13, 1, 33805, 0, 1, 31, 0, 3, 19387, 0, 0, 0, 0, '', ''),
-  (13, 1, 33806, 0, 0, 31, 0, 3, 19384, 0, 0, 0, 0, '', ''),
-  (13, 1, 33806, 0, 1, 31, 0, 3, 19388, 0, 0, 0, 0, '', ''),
   (26, 4714, 7, 0, 0, 8, 0, 14321, 0, 0, 0, 0, 0, '', 'Phase 2 Duskhaven'),
   (26, 4755, 5, 0, 0, 28, 0, 24904, 0, 0, 0, 0, 0, '', 'Phase 1024 on quest complete'),
   (26, 4755, 3, 0, 0, 8, 0, 14293, 0, 0, 0, 0, 0, '', 'Phase 8 Gilneas'),

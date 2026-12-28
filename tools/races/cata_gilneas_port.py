@@ -238,6 +238,33 @@ def insert(table, cols, data, delete=None, comment=None):
     return "\n".join(out)
 
 
+def split_targets(rows):
+    """Neltharion lists some spells' targets twice, in different orders: the ElseGroup numbers collide, and a group that
+    wants its target to be two entries at once (condition 31) never passes. Gives each entry of such a group a group of
+    its own, with the group's other conditions. `rows` start with the conditions table's columns up to NegativeCondition."""
+    keys = {}
+    for r in rows:
+        keys.setdefault(tuple(r[:4]), {}).setdefault(r[4], []).append(r)
+    entry = lambda r: (r[6], r[7], r[8]) if r[5] == 31 and r[8] and not r[10] else None
+    out, done = [], set()
+    for r in rows:
+        key = tuple(r[:4])
+        split = []
+        for group in keys[key].values():
+            entries = sorted({entry(x) for x in group} - {None})
+            if len(entries) > len({e[0] for e in entries}):      # several entries for one ConditionTarget
+                split += [[x for x in group if entry(x) in (None, e)] for e in entries]
+            else:
+                split.append(group)
+        if len(split) == len(keys[key]):
+            out.append(r)
+        elif key not in done:
+            done.add(key)
+            unique = {frozenset(tuple(x[5:11]) for x in group): group for group in split}
+            out += [x[:4] + [n] + x[5:] for n, group in enumerate(unique.values()) for x in group]
+    return out
+
+
 def in_list(ids):
     return "(" + ", ".join(str(i) for i in sorted(ids)) + ")"
 
@@ -1118,6 +1145,7 @@ class Port:
             out.append([st, g, e, r["SourceId"], r["ElseGroup"], ct, r["ConditionTarget"]] + v
                        + [r["NegativeCondition"], r["ErrorType"], r["ErrorTextId"], r["ScriptName"] or "",
                           r["Comment"] or ""])
+        out = split_targets(out)
         keys = sorted({(r[0], r[1], r[2], r[3]) for r in out})
         delete = "\n".join("DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = %d AND `SourceGroup` = %d AND "
                            "`SourceEntry` = %d AND `SourceId` = %d;" % k for k in keys)
