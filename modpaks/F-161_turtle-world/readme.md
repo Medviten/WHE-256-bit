@@ -2,9 +2,14 @@
 ## F-161_turtle-world
 
 ### Features
-- The "Turtle World" aura (spell 14999017) shows the Eastern Kingdoms and Kalimdor as Turtle WoW made them: 404
-  tiles (221 in the Eastern Kingdoms, 183 in Kalimdor) with Gilneas, Northwind, the Grim Reaches, Balor, Lapidis
-  Isle, Gillijim's Isle, Tel'Abim, Mount Hyjal, Moonwhisper Coast and Turtle's changes to 30 other zones
+- The "Turtle World" aura (spell 14999017) shows the Eastern Kingdoms and Kalimdor as Turtle WoW made them: 336
+  tiles (173 in the Eastern Kingdoms, 163 in Kalimdor) with Gilneas, Northwind, the Grim Reaches, the Thalassian
+  Highlands, Mount Hyjal, Moonwhisper Coast and Turtle's changes to 30 other zones
+- Turtle's whole new islands are there for everyone, with or without the aura, as they lie in open sea and change no
+  land: Balor, Crown Island, Lapidis Isle, Kazon Island, Gillijim's Isle and the Southsea Sandbar off the Eastern
+  Kingdoms (69 tiles), Blackstone Island, Tel'Abim with the Jagged Isles, and Icepoint Rock off Kalimdor (47 tiles).
+  Their NPCs, objects and quests are still in the phase. Tyrandas and the Isle of Eternal Autumn stay in the phase:
+  their tiles also hold changed mainland
 - Turtle's NPCs, objects and quests (3473 creatures, 2648 objects, 1935 quests, 4022 items, from
   mod-turtle-content's 2026-12-25 release) are in their own phase on those continents: only players with
   the aura see them or can take Turtle's quests. Everyone with the aura still sees the rest of the world
@@ -13,7 +18,7 @@
   Sanctum (807) and the Stormwind Vault (35), entered by their area triggers
 - The 2026-12-25 release's Goblin and High Elf start zones, Thalassian Highlands, Alah'Thalas and Blackstone Island,
   with their quests (in the phase, like the rest): Turtle's race 9 is WHE's Goblin and its race 22 WHE's High Elf
-  (`@GoblinMask`, `@HighElfMask`). Their start positions, starting gear, racials and language spells are left out:
+  (`@GoblinMask`, `@HighElfMask`). F-193 starts them there. Turtle's starting gear, racials and language spells are left out:
   WHE's races have their own (F-005, F-023)
 - Turtle's reputations (Dalaran, Theramore, Silvermoon Remnant, Revantusk Trolls, Kul Tiras, Durotar Labor Union,
   Earthen Ring, Draenei Exiles, Wardens of Time, Steamwheedle Blood Ring), flight paths, area names, buildings, sounds and object models
@@ -31,13 +36,16 @@
 - F-010_patch-open-azeroth (the tiles replace its Eastern Kingdoms and Kalimdor tiles)
 - F-152_terrain-phasing (its core patch, table and a client that draws swaps), with `TerrainPhasing.Enable = 1`
 - The client files: [WHE-common](https://github.com/Medviten/WHE-common)'s `patch-TurtleWorld.MPQ` (put it in the
-  client's `Data`, as a folder or packed): the swap maps `World/Maps/AzerothTurtle` and `World/Maps/KalimdorTurtle`,
+  client's `Data`, as a folder or packed), and this modpak's own files there (the islands' tiles, minimaps and the
+  two continents' horizon), which `deploy-dbc.sh` copies into the realm's patch. `patch-TurtleWorld.MPQ`: the swap maps `World/Maps/AzerothTurtle` and `World/Maps/KalimdorTurtle`,
   Turtle's own maps, their minimaps, world map art, and the models, buildings, textures and sounds the client lacks
   - Also Turtle's Goblin character creation scene, `Interface/Glues/Models/UI_TurtleGoblin` (copied by hand from
     Turtle's client, renamed from `ui_goblin`; its 11 textures lie loose in `Interface/Glues/Models/`, where the M2
     looks for them), for character creation's Turtle phase
 - For the world maps, a client from 2026-11-30 on (wowdecomp-256-bit: phase versions of WorldMapArea rows)
 - The server's terrain in its `maps/`: the swap maps 3161 and 3162 and Turtle's maps (see below)
+- The islands' terrain, collision and navmesh in the server's base maps 0 and 1. With F-164, its files from 2026-12-29
+  on: older ones hand players near the islands over to the sea maps, where the phase's NPCs don't exist
 - Exploring Turtle's areas needs F-135's extended explored-zones field (their area bits are 16100 and up)
 
 ### Building it
@@ -54,8 +62,6 @@ python -I tools/models/phase_world_map.py Turtle <WHE-common>/patch-TurtleWorld.
 python -I -X utf8 tools/models/turtle_client.py "<mod-turtle-content>/client/Extracted MPQ files" \
   <WHE-common>/patch-TurtleWorld.MPQ D:/wow-scratch/turtle/remap.json \
   --sql "modpaks/F-161_turtle-world/dbc/[F-161]_md5translate.sql"
-python -I tools/models/swap_wdt.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/AzerothTurtle <Open Azeroth's Azeroth.wdt>
-python -I tools/models/swap_wdt.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle <Open Azeroth's Kalimdor.wdt>
 # Turtle's tiles have 4-bit alpha maps; the swaps are read with Open Azeroth's WDT flags (0xe, big alpha)
 python -I tools/models/adt_big_alpha.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/AzerothTurtle \
   <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle
@@ -63,12 +69,23 @@ python -I tools/models/adt_big_alpha.py <WHE-common>/patch-TurtleWorld.MPQ/World
 python -I tools/models/adt_unique_ids.py 0x46100000 <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/AzerothTurtle \
   <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle
 python -I tools/models/adt_strip_empty_mcsh.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/<each map>
+# the islands -> modpaks/F-161_turtle-world, for everyone; also cuts them out of F-153's and F-173's swap tiles
+python -I tools/models/turtle_islands.py <WHE-common> <base dir, see the script> \
+  "modpaks/F-161_turtle-world/dbc/[F-161]_md5translate.sql" "modpaks/F-153_cata-world-phase/dbc/[F-153]_md5translate.sql"
+# last, as the WDTs list the swap maps' tiles. F-153's and F-173's change too, but keep their own flags (0x6)
+python -I tools/models/swap_wdt.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/AzerothTurtle <Open Azeroth's Azeroth.wdt>
+python -I tools/models/swap_wdt.py <WHE-common>/patch-TurtleWorld.MPQ/World/Maps/KalimdorTurtle <Open Azeroth's Kalimdor.wdt>
 # server, in the worldserver's DataDir (reads the base map's .map files and dbc/LiquidType.dbc):
 python3 swap_server_maps.py 3161 AzerothTurtle <DataDir> --base-map 0 --own-area
 python3 swap_server_maps.py 3162 KalimdorTurtle <DataDir> --base-map 1 --own-area
 python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln, 816 Dragonmaw, 820 MooCanyon,
                                                                   # 802 Grove, 808 Hateforge, 822 FrostmaneCaverns,
                                                                   # 807 EmeraldSanctum
+python3 swap_server_maps.py 0 <the islands' Azeroth tiles> <DataDir> --new-map     # and 1 with Kalimdor's
+# collision: vmap4_extractor and vmap4_assembler on a game folder with only these tiles, then for 000, 001, 3161, 3162:
+python3 vmap_add_tile.py <old .vmtree> <new .vmtree> <out> <new .vmtile>...
+# navmesh of each new or changed tile; also copy the .mmap of 3161 and 3162, whose tile limit grows
+mmaps_generator <map> --tile <x>,<y>
 ```
 
 ### Ids
@@ -86,9 +103,8 @@ python3 swap_server_maps.py 818 Balor <DataDir> --new-map        # and 815 Giln,
 - Not tried in game yet
 - World maps as F-153's (WorldMapArea 16100 + Turtle's id, overlays 161000 + Turtle's id): only the continent the
   player is on shows Turtle's maps; Crescent Grove and Frostmane Hollow have no world map art in Turtle's patch
-- No collision for Turtle's maps' buildings yet (`--new-map` writes an empty vmtree) and no swap navmesh: NPCs path
-  on the base map's navmesh, and in Turtle's maps through walls. Turtle's own install rebuilds vmaps with the
-  extractor from a client that has its patch
+- `--new-map` writes an empty vmtree: a new Turtle map has no building collision until its vmaps are extracted
+- The islands aren't painted on the continents' normal map art, only on Turtle's; their zone maps work for everyone
 - Left out: Turtle's Deadmines, Wailing Caverns and Zul'Farrak changes (it changes their stock WMOs and tiles, which
   would apply to everyone), Turtle's height fixes and removals of stock spawns where its terrain differs (stock NPCs
   stand where Open Azeroth's ground is), its sky lights on the continents, and every client file the client already

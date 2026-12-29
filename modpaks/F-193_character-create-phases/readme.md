@@ -8,7 +8,8 @@
   With none, or for race and faction changes, there is no row
 - The character has the phase's aura from its first login, and that phase's mirror in its bags to turn it on and off
 - Start positions by phase (`playercreateinfo_phase`), where the character is bound too. In the Cataclysm phase Gnomes
-  start in Gnomeregan and Trolls on the Echo Isles, with F-175's quests; every other race where it does normally
+  start in Gnomeregan and Trolls on the Echo Isles, with F-175's quests; in Turtle WoW's, Goblins on Blackstone Island
+  and High Elves in the Thalassian Highlands. Every other race starts where it does normally
 - Characters who start in Acherus, Kezan or Gilneas get the mirror but not the aura: quests there move the player out
   of phase 1, which the aura would keep visible. They use the mirror once they have left
 - With F-141, Gnomes and Trolls have Cataclysm's creation scenes only while Cataclysm is chosen, and the Dwarf and Orc
@@ -34,7 +35,5 @@ To add a phase: a row in `character_create_phase` and a line in `Phase_Character
 
 ### Known Issues
 - Not tried in game yet
-- Turtle's Goblin and High Elf starts are left out until F-161 has the terrain of Blackstone Island and the Thalassian
-  Highlands (their places are in the SQL file)
 - Only the Eastern Kingdoms and Kalimdor differ between the phases, so other starts look the same until the character
   goes there

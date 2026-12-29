@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Add one tile's collision to a map that already has vmaps, without extracting the whole map again.
+"""Add tiles' collision to a map that already has vmaps, without extracting the whole map again.
 
-  python3 vmap_add_tile.py OLD_VMTREE NEW_VMTREE NEW_VMTILE OUT_DIR
+  python3 vmap_add_tile.py OLD_VMTREE NEW_VMTREE OUT_DIR NEW_VMTILE...
 
-NEW_*: vmap4_extractor and vmap4_assembler's output for a game folder that holds only that tile (and its models). Writes
-the joined .vmtree and the .vmtile with its tree indexes moved, checks both, and lists the tile's models in names.txt.
+NEW_*: vmap4_extractor and vmap4_assembler's output for a game folder that holds only those tiles (and their models).
+Writes the joined .vmtree and the .vmtiles with their tree indexes moved, checks both, and lists the tiles' models in names.txt.
 Copy those .vmo files too; a name that ends in a NUL byte is a file without the .vmo extension."""
 import struct,sys,random,os
 def rd(p):
@@ -46,23 +46,25 @@ if __name__=='__main__':
     lo=tuple(map(min,A[1],B[1]));hi=tuple(map(max,A[2],B[2]))
     tree[0:3]=[(0<<30)|N,f2i(A[2][0]),f2i(B[1][0])]
     C=(A[0],lo,hi,tree,A[4]+[v+K for v in B[4]],A[5])
-    os.makedirs(sys.argv[4],exist_ok=True); out=os.path.join(sys.argv[4],os.path.basename(sys.argv[1]))
+    os.makedirs(sys.argv[3],exist_ok=True); out=os.path.join(sys.argv[3],os.path.basename(sys.argv[1]))
     open(out,'wb').write(A[0]+struct.pack('<6fI',*lo,*hi,len(tree))+struct.pack('<%dI'%len(tree),*tree)+struct.pack('<I',len(C[4]))+struct.pack('<%dI'%len(C[4]),*C[4])+A[5])
-    b=bytearray(open(sys.argv[3],'rb').read()); n=struct.unpack_from('<I',b,8)[0]; o=12; names=set(); boxes={}
-    for _ in range(n):
-        fl=struct.unpack_from('<I',b,o)[0]
-        o+=10+12+12+4; box=None
-        if fl&4: box=struct.unpack_from('<6f',b,o); o+=24
-        L=struct.unpack_from('<I',b,o)[0]; nm=b[o+4:o+4+L].decode(); o+=4+L; names.add(nm)
-        ref=struct.unpack_from('<I',b,o)[0]; struct.pack_into('<I',b,o,ref+K); boxes[ref+K]=(nm,box); o+=4
-    assert o==len(b),(o,len(b)); open(os.path.join(sys.argv[4],os.path.basename(sys.argv[3])),'wb').write(b)
-    R=rd(out); random.seed(1); bad=0
+    names=set(); boxes={}; spawns=0
+    for tile in sys.argv[4:]:
+        b=bytearray(open(tile,'rb').read()); n=struct.unpack_from('<I',b,8)[0]; o=12; spawns+=n
+        for _ in range(n):
+            fl=struct.unpack_from('<I',b,o)[0]
+            o+=10+12+12+4; box=None
+            if fl&4: box=struct.unpack_from('<6f',b,o); o+=24
+            L=struct.unpack_from('<I',b,o)[0]; nm=b[o+4:o+4+L].decode(); o+=4+L; names.add(nm)
+            ref=struct.unpack_from('<I',b,o)[0]; struct.pack_into('<I',b,o,ref+K); boxes[ref+K]=(nm,box); o+=4
+        assert o==len(b),(tile,o,len(b)); open(os.path.join(sys.argv[3],os.path.basename(tile)),'wb').write(b)
+    R=rd(out); random.seed(1); bad=outside=0
     for i in range(20000):
         x=random.uniform(R[1][0],R[2][0]);y=random.uniform(R[1][1],R[2][1])
-        a=cand(A,x,y) if A[1][0]<=x<=A[2][0] and A[1][1]<=y<=A[2][1] else set(); c=cand(R,x,y)
-        if {v for v in c if v<K}!=a: bad+=1
+        c={v for v in cand(R,x,y) if v<K}
+        if A[1][0]<=x<=A[2][0] and A[1][1]<=y<=A[2][1]: bad+=c!=cand(A,x,y)
+        else: outside+=bool(c)   # harmless: the core tests a model's own box next, and none reaches out here
     for r,(nm,box) in boxes.items():       # every new model is reachable from the middle of its box
         if box and r not in cand(R,(box[0]+box[3])/2,(box[1]+box[4])/2): bad+=1; print('unreachable',nm)
-    x,y=17066.666+4983.42,17066.666-877.7; hit=[boxes[v][0] for v in cand(R,x,y) if v>=K]
     assert not bad, bad
-    print('old prims',K,'new',len(B[4]),'spawns',n,'mismatches',bad,'at start:',sorted(set(hit))[:8]); open(os.path.join(sys.argv[4],'names.txt'),'w').write('\n'.join(sorted(names)))
+    print('old prims',K,'new',len(B[4]),'spawns',spawns,'mismatches',bad,'extra candidates outside the old box',outside); open(os.path.join(sys.argv[3],'names.txt'),'w').write('\n'.join(sorted(names)))

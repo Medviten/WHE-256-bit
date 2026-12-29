@@ -26,7 +26,9 @@ from swap_tile_models import client_files  # noqa: E402
 from mpq_unpack import Archive  # noqa: E402
 
 SWAP = {"azeroth": "AzerothTurtle", "kalimdor": "KalimdorTurtle"}
-SKIP_MAPS = {"tanarisinstance"}            # Zul'Farrak: Turtle's tiles replace stock ones
+# Zul'Farrak and, since the 2026-12-25 release, more dungeons: Turtle's tiles replace stock ones
+SKIP_MAPS = {"tanarisinstance", "monasteryinstances", "razorfendowns", "razorfenkraulinstance", "shadowfang",
+             "wailingcaverns"}
 SKIP_TOP = ("dbfilesclient\\", "textures\\minimap\\", "world\\maps\\", "interface\\worldmap\\", "(listfile)",
             "(attributes)")
 

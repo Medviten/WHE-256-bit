@@ -38,6 +38,9 @@ textures, placed models and water. A tile is swapped where Cataclysm's differs f
 WotLK didn't have (Vashj'ir, the Lost Isles, Tol Barad, Twilight Highlands: Open Azeroth's versions are deliberate
 edits, and the Lost Isles have F-102's phases), open sea and GM Island.
 
+Taken out again: 23 tiles of bare sea floor (18 in the Eastern Kingdoms, 5 in Kalimdor) where Turtle WoW's islands now
+lie for everyone (F-161, `tools/models/turtle_islands.py`).
+
 Added by hand: Eastern Kingdoms 30_41. Its terrain is the same, but Cataclysm put another building there
 (`KZ_Gnomeragon02.wmo`), whose floors its Gnome start (F-193) and F-175's NPCs stand on. Its server collision was built
 for the one tile and added to the existing tree with `tools/models/vmap_add_tile.py`.

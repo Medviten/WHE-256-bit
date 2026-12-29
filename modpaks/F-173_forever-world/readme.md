@@ -30,6 +30,10 @@ textures, placed models, water; Forever's file ids named by the community listfi
 differs from Open Azeroth's (8+ chunks moved 2 yards, texture or model overlap under 0.7, or 16+ chunks' water
 changed) and WotLK had the tile, minus open sea and area 0, as F-153 chose.
 
+`tools/models/turtle_islands.py` then takes out 12 tiles of bare sea floor where Turtle WoW's islands lie for everyone
+(F-161). Forever has Gillijim islands of its own, so south of row 52 it keeps its tiles and gets 20 of the plain sea,
+which hide Turtle's.
+
 ### Building it
 ```
 # Forever's tiles: by the file ids in its WDTs (they aren't under listfile names), D:/wow-scratch/forever-world/wdt_fetch.py

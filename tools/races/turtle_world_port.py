@@ -35,6 +35,9 @@ TAG = "F-161"
 PHASE = 0x20000000
 SPELL = 14999017
 SWAP_MAPS = {0: (3161, "AzerothTurtle", "Eastern Kingdoms (Turtle)"), 1: (3162, "KalimdorTurtle", "Kalimdor (Turtle)")}
+# Zones (Turtle's area ids) whose islands tools/models/turtle_islands.py takes out of the phase: Balor, Gillijim, Lapidis,
+# Tel'Abim, Blackstone Island, Icepoint Rock. Their world maps show for everyone
+ISLAND_ZONES = {5561, 408, 409, 5121, 5536, 5024}
 SKIP_MAPS = {36, 43, 209}
 CREATURE_BASE, LOOT_BASE, ITEM_BASE, QUEST_BASE = 1610000, 1615000, 1610000, 1610000
 AREA_BASE, AREA_BIT_BASE = 30000, 16100   # areas above retail's ids (17798 in 12.1.5), below 32768 (quest_template.QuestSortID is a smallint)
@@ -799,7 +802,9 @@ INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `prio
         new_id, phase = {}, set()
         for r in wma.records:
             name = wma.s(r[3])
-            if r[1] in SWAP_MAPS and r[8] == -1 and (r[0] >= 2000 or r[0] in stock.rows and name.lower() in art):
+            if r[2] in ISLAND_ZONES and r[0] >= 2000:
+                pass                            # outside the phase: a zone of the continent like any other
+            elif r[1] in SWAP_MAPS and r[8] == -1 and (r[0] >= 2000 or r[0] in stock.rows and name.lower() in art):
                 phase.add(r[0])
             elif r[0] >= 2000:                  # Turtle's own maps (below 2000: the base client's rows)
                 pass
@@ -816,7 +821,7 @@ INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `prio
             f = lambda i: struct.unpack("<f", struct.pack("<i", r[i]))[0]
             ph = r[0] in phase
             out.append({"id": new_id[r[0]], "map_id": SWAP_MAPS[r[1]][0] if ph else r[1], "area_id": self.a(r[2]),
-                        "area_name": name + "Turtle" if ph else name, "loc_left": f(4), "loc_right": f(5),
+                        "area_name": name + "Turtle" if ph or r[2] in ISLAND_ZONES else name, "loc_left": f(4), "loc_right": f(5),
                         "loc_top": f(6), "loc_bottom": f(7), "display_map_id": r[1] if ph else r[8],
                         "default_dungeon_floor": r[9], "parent_world_map_id": new_id.get(r[10], 0)})
         self.write_dbc("worldmaparea", out, "Turtle's world maps: phase versions (maps %d/%d, display map 0/1) of the "
