@@ -1,8 +1,8 @@
 diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
-index a13313ade..35c525b23 100644
+index a13313ade..b72e11dcd 100644
 --- a/src/server/game/Globals/ObjectMgr.cpp
 +++ b/src/server/game/Globals/ObjectMgr.cpp
-@@ -8699,6 +8699,62 @@ void ObjectMgr::LoadTerrainSwapPhases()
+@@ -8699,6 +8699,91 @@ void ObjectMgr::LoadTerrainSwapPhases()
      LOG_INFO("server.loading", " ");
  }
  
@@ -58,7 +58,36 @@ index a13313ade..35c525b23 100644
 +        } while (result->NextRow());
 +    }
 +
-+    LOG_INFO("server.loading", ">> Loaded {} character creation phases in {} ms", _characterCreatePhaseStore.size(), GetMSTimeDiffToNow(oldMSTime));
++    uint32 starts = 0;
++    if (WorldDatabase.Query("SHOW TABLES LIKE 'playercreateinfo_phase'"))
++    {
++        //                                                0      1     2    3     4           5           6           7
++        if (QueryResult result = WorldDatabase.Query("SELECT phase, race, map, zone, position_x, position_y, position_z, orientation FROM playercreateinfo_phase"))
++        {
++            do
++            {
++                Field* fields = result->Fetch();
++                auto itr = _characterCreatePhaseStore.find(fields[0].Get<uint8>());
++                if (itr == _characterCreatePhaseStore.end()) // a phase this realm lacks
++                    continue;
++
++                uint8 const race = fields[1].Get<uint8>();
++                WorldLocation const start(fields[2].Get<uint32>(), fields[4].Get<float>(), fields[5].Get<float>(), fields[6].Get<float>(), fields[7].Get<float>());
++                MapEntry const* map = sMapStore.LookupEntry(start.GetMapId());
++                if (!map || map->Instanceable() || !MapMgr::IsValidMapCoord(start))
++                {
++                    LOG_ERROR("sql.sql", "Table `playercreateinfo_phase`: phase {} race {} has an invalid position, ignored.", itr->first, race);
++                    continue;
++                }
++
++                itr->second.raceStarts[race] = start;
++                itr->second.raceStartZones[race] = fields[3].Get<uint32>();
++                ++starts;
++            } while (result->NextRow());
++        }
++    }
++
++    LOG_INFO("server.loading", ">> Loaded {} character creation phases with {} start positions in {} ms", _characterCreatePhaseStore.size(), starts, GetMSTimeDiffToNow(oldMSTime));
 +    LOG_INFO("server.loading", " ");
 +}
 +
@@ -66,10 +95,10 @@ index a13313ade..35c525b23 100644
  {
      if (!sWorld->getBoolConfig(CONFIG_QUEST_POI_ENABLED))
 diff --git a/src/server/game/Globals/ObjectMgr.h b/src/server/game/Globals/ObjectMgr.h
-index 06331a730..b5f6f7972 100644
+index 06331a730..02c0908c8 100644
 --- a/src/server/game/Globals/ObjectMgr.h
 +++ b/src/server/game/Globals/ObjectMgr.h
-@@ -585,6 +585,13 @@ struct ReputationOnKillEntry
+@@ -585,6 +585,15 @@ struct ReputationOnKillEntry
      bool TeamDependent;
  };
  
@@ -78,12 +107,14 @@ index 06331a730..b5f6f7972 100644
 +{
 +    uint32 auraSpell = 0;                                   // the phase aura, kept until cancelled
 +    uint32 mirrorItem = 0;                                  // turns the aura on and off, 0 = none
++    std::unordered_map<uint8, WorldLocation> raceStarts;    // race -> its start in this phase (playercreateinfo_phase)
++    std::unordered_map<uint8, uint32> raceStartZones;
 +};
 +
  struct RepSpillover
  {
      uint32 faction;
-@@ -1131,6 +1138,12 @@ public:
+@@ -1131,6 +1140,12 @@ public:
      // F-194 Cata zone phasing progression
      void LoadPhaseDefinitions();
      void LoadTerrainSwapPhases(); // Custom: F-152
@@ -96,7 +127,7 @@ index 06331a730..b5f6f7972 100644
      [[nodiscard]] PhaseDefinitionStore const& GetPhaseDefinitionStore() const { return _phaseDefinitionStore; }
      [[nodiscard]] TerrainSwapInfo const* GetTerrainSwapInfo(uint32 mapId) const // I-385
      {
-@@ -1730,6 +1743,7 @@ private:
+@@ -1730,6 +1745,7 @@ private:
  
      PhaseDefinitionStore _phaseDefinitionStore; // F-194 zone -> ordered phase definitions
      TerrainSwapStore _terrainSwapStore;         // I-385 map -> server terrain swap rules
@@ -105,10 +136,10 @@ index 06331a730..b5f6f7972 100644
      CacheVendorItemContainer _cacheVendorItemStore;
      std::unordered_map<uint32, Trainer::Trainer> _trainers;
 diff --git a/src/server/game/Handlers/CharacterHandler.cpp b/src/server/game/Handlers/CharacterHandler.cpp
-index fd5e89b68..3eab86430 100644
+index fd5e89b68..e24850583 100644
 --- a/src/server/game/Handlers/CharacterHandler.cpp
 +++ b/src/server/game/Handlers/CharacterHandler.cpp
-@@ -347,2 +347,46 @@ void WorldSession::HandleCharEnumOpcode(WorldPacket& /*recvData*/)
+@@ -347,2 +347,71 @@ void WorldSession::HandleCharEnumOpcode(WorldPacket& /*recvData*/)
  
 +namespace
 +{
@@ -133,6 +164,31 @@ index fd5e89b68..3eab86430 100644
 +        }
 +    }
 +
++    // Custom: WHE F-193. Moves the just saved character, and its hearthstone, to its race's start in the phase, if it
++    // has one. Death Knights keep Acherus
++    bool SaveCreatePhaseStart(CharacterDatabaseTransaction trans, Player* player, CharacterCreatePhase const& phase)
++    {
++        auto itr = phase.raceStarts.find(player->getRace(true));
++        if (itr == phase.raceStarts.end() || player->GetMapId() == 609)
++            return false;
++
++        WorldLocation const& start = itr->second;
++        uint32 const zone = phase.raceStartZones.at(itr->first);
++        trans->Append("UPDATE characters SET map = {}, zone = {}, position_x = {}, position_y = {}, position_z = {}, "
++            "orientation = {} WHERE guid = {}", start.GetMapId(), zone, start.GetPositionX(), start.GetPositionY(),
++            start.GetPositionZ(), start.GetOrientation(), player->GetGUID().GetCounter());
++
++        CharacterDatabasePreparedStatement* stmt = CharacterDatabase.GetPreparedStatement(CHAR_INS_PLAYER_HOMEBIND);
++        stmt->SetData(0, player->GetGUID().GetRawValue());
++        stmt->SetData(1, uint16(start.GetMapId()));
++        stmt->SetData(2, uint16(zone));
++        stmt->SetData(3, start.GetPositionX());
++        stmt->SetData(4, start.GetPositionY());
++        stmt->SetData(5, start.GetPositionZ());
++        trans->Append(stmt);
++        return true;
++    }
++
 +    // Custom: WHE F-193, the row Player::_SaveAuras would write for the phase aura (effect 0, no duration)
 +    void SaveCreatePhaseAura(CharacterDatabaseTransaction trans, ObjectGuid guid, uint32 spellId)
 +    {
@@ -155,7 +211,7 @@ index fd5e89b68..3eab86430 100644
 +}
 +
  void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
-@@ -378,2 +422,10 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -378,2 +447,10 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
 +    // Custom: WHE F-193, the outfit byte (always 0 in stock clients) is the world phase to start in. Refuse one this
 +    // realm lacks rather than start the character in the normal world unasked
@@ -166,7 +222,7 @@ index fd5e89b68..3eab86430 100644
 +    }
 +
      if (!HasPermission(rbac::RBAC_PERM_SKIP_CHECK_CHARACTER_CREATION_TEAMMASK))
-@@ -697,2 +749,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -697,2 +774,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
 +            // Custom: WHE F-193, the chosen world phase's mirror
 +            CharacterCreatePhase const* createPhase = sObjectMgr->GetCharacterCreatePhase(createInfo->OutfitId);
@@ -174,10 +230,11 @@ index fd5e89b68..3eab86430 100644
 +                newChar->StoreNewItemInBestSlots(createPhase->mirrorItem, 1);
 +
              CharacterDatabaseTransaction characterTransaction = CharacterDatabase.BeginTransaction();
-@@ -704,2 +761,6 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -704,2 +786,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
  
 +            // Custom: WHE F-193, saved as an aura the character already has, so the first login loads into the phase
-+            if (createPhase && !StartsInQuestPhasedZone(createInfo->Race, createInfo->Class))
++            if (createPhase && (SaveCreatePhaseStart(characterTransaction, newChar.get(), *createPhase)
++                || !StartsInQuestPhasedZone(createInfo->Race, createInfo->Class)))
 +                SaveCreatePhaseAura(characterTransaction, newChar->GetGUID(), createPhase->auraSpell);
 +
              if (createInfo->HasRetailLook)
