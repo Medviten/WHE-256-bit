@@ -1,0 +1,34 @@
+# mod-worgoblin-high-elf
+## F-193_character-create-phases
+
+### Features
+- A phase row at the top of Character Creation: a new character can start in the normal world or in Turtle WoW's
+  (F-161), the Cataclysm's (F-153) or WoW Forever's (F-173). Always unlocked, no mirror has to be bought first
+- Only the phases the realm has (its Map.dbc has their terrain swap maps) and the client has the files of are offered.
+  With none, or for race and faction changes, there is no row
+- The character has the phase's aura from its first login, and that phase's mirror in its bags to turn it on and off
+- Characters who start in Acherus, Kezan or Gilneas get the mirror but not the aura: quests there move the player out
+  of phase 1, which the aura would keep visible. They use the mirror once they have left
+- With F-141, Gnomes and Trolls have Cataclysm's creation scenes only while Cataclysm is chosen, and the Dwarf and Orc
+  ones otherwise. The character select screen is unchanged: with F-141, always Cataclysm's
+
+### Requirements
+- F-152_terrain-phasing with `TerrainPhasing.Enable = 1`, and at least one of F-153, F-161 and F-173
+- `patches/core/character-create-phases.patch` (after F-013's and F-152's) and a recompile.
+  [azerothcore-wotlk-256-bit](https://github.com/Medviten/azerothcore-wotlk-256-bit) already has it
+- The wowdecomp client from 2026-12-29 on, or `patches/client/character-create-phases.patch`. Older clients show no row
+- The client files in WHE-common: this modpak's `Phase_CharacterCreate.lua`, and the shared `patch-A.MPQ` with its line
+  in `GlueXML.toc`
+
+### How it works
+The client sends the phase in `CMSG_CHAR_CREATE`'s outfit byte, which stock clients always send as 0 and the server
+ignored. The server looks it up in `character_create_phase` and refuses a phase the realm lacks. The table is read at
+startup.
+
+To add a phase: a row in `character_create_phase` and a line in `Phase_CharacterCreate.lua`, with the same id.
+
+### Known Issues
+- Not tried in game yet
+- Start positions are the normal world's in every phase
+- Only the Eastern Kingdoms and Kalimdor differ between the phases, so other starts look the same until the character
+  goes there

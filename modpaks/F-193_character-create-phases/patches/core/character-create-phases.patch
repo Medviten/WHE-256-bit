@@ -1,0 +1,197 @@
+diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
+index a13313ade..35c525b23 100644
+--- a/src/server/game/Globals/ObjectMgr.cpp
++++ b/src/server/game/Globals/ObjectMgr.cpp
+@@ -8699,6 +8699,62 @@ void ObjectMgr::LoadTerrainSwapPhases()
+     LOG_INFO("server.loading", " ");
+ }
+ 
++// Custom: WHE F-193, the world phases character creation offers. A row whose aura this realm's DBCs lack (its world's
++// modpak is off) is left out, so the same table serves every realm.
++void ObjectMgr::LoadCharacterCreatePhases()
++{
++    uint32 oldMSTime = getMSTime();
++    _characterCreatePhaseStore.clear();
++
++    // The table comes with F-193: querying a missing table would stop the server
++    if (!WorldDatabase.Query("SHOW TABLES LIKE 'character_create_phase'"))
++    {
++        LOG_INFO("server.loading", ">> Loaded 0 character creation phases. No table `character_create_phase`.");
++        LOG_INFO("server.loading", " ");
++        return;
++    }
++
++    //                                                0       1          2
++    if (QueryResult result = WorldDatabase.Query("SELECT id, aura_spell, mirror_item FROM character_create_phase"))
++    {
++        do
++        {
++            Field* fields = result->Fetch();
++            uint8 const id = fields[0].Get<uint8>();
++            CharacterCreatePhase phase;
++            phase.auraSpell = fields[1].Get<uint32>();
++            phase.mirrorItem = fields[2].Get<uint32>();
++
++            if (!id) // 0 is the normal world, what every stock client sends
++            {
++                LOG_ERROR("sql.sql", "Table `character_create_phase`: id 0 is the normal world, ignored.");
++                continue;
++            }
++
++            SpellInfo const* aura = sSpellMgr->GetSpellInfo(phase.auraSpell);
++            if (!aura)
++                continue;
++
++            if (!aura->HasAura(SPELL_AURA_PHASE))
++            {
++                LOG_ERROR("sql.sql", "Table `character_create_phase`: spell {} of id {} is not a phase aura, ignored.", phase.auraSpell, id);
++                continue;
++            }
++
++            if (phase.mirrorItem && !GetItemTemplate(phase.mirrorItem))
++            {
++                LOG_ERROR("sql.sql", "Table `character_create_phase`: item {} of id {} does not exist, not given.", phase.mirrorItem, id);
++                phase.mirrorItem = 0;
++            }
++
++            _characterCreatePhaseStore[id] = phase;
++        } while (result->NextRow());
++    }
++
++    LOG_INFO("server.loading", ">> Loaded {} character creation phases in {} ms", _characterCreatePhaseStore.size(), GetMSTimeDiffToNow(oldMSTime));
++    LOG_INFO("server.loading", " ");
++}
++
+ void ObjectMgr::LoadQuestPOI()
+ {
+     if (!sWorld->getBoolConfig(CONFIG_QUEST_POI_ENABLED))
+diff --git a/src/server/game/Globals/ObjectMgr.h b/src/server/game/Globals/ObjectMgr.h
+index 06331a730..b5f6f7972 100644
+--- a/src/server/game/Globals/ObjectMgr.h
++++ b/src/server/game/Globals/ObjectMgr.h
+@@ -585,6 +585,13 @@ struct ReputationOnKillEntry
+     bool TeamDependent;
+ };
+ 
++// Custom: WHE F-193, a world phase a new character can start in (character_create_phase)
++struct CharacterCreatePhase
++{
++    uint32 auraSpell = 0;                                   // the phase aura, kept until cancelled
++    uint32 mirrorItem = 0;                                  // turns the aura on and off, 0 = none
++};
++
+ struct RepSpillover
+ {
+     uint32 faction;
+@@ -1131,6 +1138,12 @@ public:
+     // F-194 Cata zone phasing progression
+     void LoadPhaseDefinitions();
+     void LoadTerrainSwapPhases(); // Custom: F-152
++    void LoadCharacterCreatePhases(); // Custom: WHE F-193
++    [[nodiscard]] CharacterCreatePhase const* GetCharacterCreatePhase(uint8 id) const
++    {
++        auto itr = _characterCreatePhaseStore.find(id);
++        return itr != _characterCreatePhaseStore.end() ? &itr->second : nullptr;
++    }
+     [[nodiscard]] PhaseDefinitionStore const& GetPhaseDefinitionStore() const { return _phaseDefinitionStore; }
+     [[nodiscard]] TerrainSwapInfo const* GetTerrainSwapInfo(uint32 mapId) const // I-385
+     {
+@@ -1730,6 +1743,7 @@ private:
+ 
+     PhaseDefinitionStore _phaseDefinitionStore; // F-194 zone -> ordered phase definitions
+     TerrainSwapStore _terrainSwapStore;         // I-385 map -> server terrain swap rules
++    std::unordered_map<uint8, CharacterCreatePhase> _characterCreatePhaseStore; // Custom: WHE F-193
+ 
+     CacheVendorItemContainer _cacheVendorItemStore;
+     std::unordered_map<uint32, Trainer::Trainer> _trainers;
+diff --git a/src/server/game/Handlers/CharacterHandler.cpp b/src/server/game/Handlers/CharacterHandler.cpp
+index fd5e89b68..3eab86430 100644
+--- a/src/server/game/Handlers/CharacterHandler.cpp
++++ b/src/server/game/Handlers/CharacterHandler.cpp
+@@ -347,2 +347,46 @@ void WorldSession::HandleCharEnumOpcode(WorldPacket& /*recvData*/)
+ 
++namespace
++{
++    // Custom: WHE F-193. The start zones whose quests move the player out of phase 1: a world phase's aura keeps phase 1
++    // visible, so with it the zone's earlier NPCs would stay. Who starts there only gets the mirror, to use afterwards.
++    bool StartsInQuestPhasedZone(uint8 race, uint8 playerClass)
++    {
++        PlayerInfo const* info = sObjectMgr->GetPlayerInfo(race, playerClass);
++        if (!info)
++            return false;
++
++        switch (info->areaId)
++        {
++            case 4298: // Plaguelands: The Scarlet Enclave
++            case 4714: // Gilneas
++            case 4720: // The Lost Isles
++            case 4737: // Kezan
++            case 4755: // Gilneas City
++                return true;
++            default:
++                return info->mapId == 609; // Ebon Hold
++        }
++    }
++
++    // Custom: WHE F-193, the row Player::_SaveAuras would write for the phase aura (effect 0, no duration)
++    void SaveCreatePhaseAura(CharacterDatabaseTransaction trans, ObjectGuid guid, uint32 spellId)
++    {
++        CharacterDatabasePreparedStatement* stmt = CharacterDatabase.GetPreparedStatement(CHAR_INS_AURA);
++        uint8 index = 0;
++        stmt->SetData(index++, guid.GetRawValue());
++        stmt->SetData(index++, guid.GetRawValue()); // caster
++        stmt->SetData(index++, uint64(0));          // cast item
++        stmt->SetData(index++, spellId);
++        stmt->SetData(index++, uint8(1));           // effect mask
++        stmt->SetData(index++, uint8(1));           // recalculate mask
++        stmt->SetData(index++, uint8(1));           // stack amount
++        for (uint8 i = 0; i < 2 * MAX_SPELL_EFFECTS; ++i)
++            stmt->SetData(index++, int32(0));       // amounts, base amounts
++        stmt->SetData(index++, int32(-1));          // max duration
++        stmt->SetData(index++, int32(-1));          // remaining time
++        stmt->SetData(index, uint8(0));             // charges
++        trans->Append(stmt);
++    }
++}
++
+ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+@@ -378,2 +422,10 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+ 
++    // Custom: WHE F-193, the outfit byte (always 0 in stock clients) is the world phase to start in. Refuse one this
++    // realm lacks rather than start the character in the normal world unasked
++    if (createInfo->OutfitId && !sObjectMgr->GetCharacterCreatePhase(createInfo->OutfitId))
++    {
++        SendCharCreate(CHAR_CREATE_FAILED);
++        return;
++    }
++
+     if (!HasPermission(rbac::RBAC_PERM_SKIP_CHECK_CHARACTER_CREATION_TEAMMASK))
+@@ -697,2 +749,7 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+ 
++            // Custom: WHE F-193, the chosen world phase's mirror
++            CharacterCreatePhase const* createPhase = sObjectMgr->GetCharacterCreatePhase(createInfo->OutfitId);
++            if (createPhase && createPhase->mirrorItem)
++                newChar->StoreNewItemInBestSlots(createPhase->mirrorItem, 1);
++
+             CharacterDatabaseTransaction characterTransaction = CharacterDatabase.BeginTransaction();
+@@ -704,2 +761,6 @@ void WorldSession::HandleCharCreateOpcode(WorldPacket& recvData)
+ 
++            // Custom: WHE F-193, saved as an aura the character already has, so the first login loads into the phase
++            if (createPhase && !StartsInQuestPhasedZone(createInfo->Race, createInfo->Class))
++                SaveCreatePhaseAura(characterTransaction, newChar->GetGUID(), createPhase->auraSpell);
++
+             if (createInfo->HasRetailLook)
+diff --git a/src/server/game/World/World.cpp b/src/server/game/World/World.cpp
+index 86af983a6..b312c043e 100644
+--- a/src/server/game/World/World.cpp
++++ b/src/server/game/World/World.cpp
+@@ -835,6 +835,9 @@ void World::SetInitialWorldSettings()
+     {
+         LOG_INFO("server.loading", "Loading Terrain Swap Phases...");
+         sObjectMgr->LoadTerrainSwapPhases();
++
++        LOG_INFO("server.loading", "Loading Character Creation Phases..."); // Custom: WHE F-193
++        sObjectMgr->LoadCharacterCreatePhases();
+     }
+ 
+     LOG_INFO("server.loading", "Loading Faction Change Achievement Pairs...");
