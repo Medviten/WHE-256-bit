@@ -4,6 +4,7 @@
 ### Features
 - Cataclysm's character creation and select scenes for Gnomes (`UI_Gnome`, Dun Morogh's snow) and Trolls (`UI_Troll`,
   the Echo Isles). Until then they show the Dwarf and Orc scenes, as in 3.3.5a
+- With F-193 they are shown only in character creation, and only while its Cataclysm phase is chosen
 - Client files only: WHE-common's `modpaks/F-141_cata-glue-scenes/Interface/Glues/Models`, which `deploy-dbc.sh` copies
   into the realm's client patch (`patch-WHE.<realm>.MPQ`) when this modpak is in the manifest. No SQL
 

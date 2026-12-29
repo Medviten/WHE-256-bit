@@ -12,7 +12,8 @@
 - Characters who start in Acherus, Kezan or Gilneas get the mirror but not the aura: quests there move the player out
   of phase 1, which the aura would keep visible. They use the mirror once they have left
 - With F-141, Gnomes and Trolls have Cataclysm's creation scenes only while Cataclysm is chosen, and the Dwarf and Orc
-  ones otherwise. The character select screen is unchanged: with F-141, always Cataclysm's
+  ones otherwise. The character select screen does not know a character's phase, so it always shows the Dwarf and Orc
+  ones
 
 ### Requirements
 - F-152_terrain-phasing with `TerrainPhasing.Enable = 1`, and at least one of F-153, F-161 and F-173
