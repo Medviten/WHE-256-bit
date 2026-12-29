@@ -7,6 +7,8 @@
     - BfA racial faction: Shadowforge City
 - Voice: Retail's emotes, error lines and combat sounds (`tools/races/retail_voices.py`; files in WHE-common `Sound/character`), the Kin race's where retail has none
 - Shaman totems: retail's racial totems (`tools/races/retail_totems.py`, `dbc/[F-016]_retail_totems.sql`; the models are in WHE-common under their retail paths)
+- Character select and creation scene from Sirus (`ui_darkirondwarf`, in WHE-common `modpaks/F-016_mod-dark-iron-dwarf/`,
+  with its own textures) instead of the Dwarf one; the Dwarf ambience and lights
 
 ### Known Issues
 - No racial abilities yet (Dwarf ones as placeholders)

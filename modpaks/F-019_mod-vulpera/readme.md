@@ -9,6 +9,9 @@
         - Caravan Hyena (without canopy)
 - Voice: Retail's emotes, error lines and combat sounds (`tools/races/retail_voices.py`; files in WHE-common `Sound/character`), the Kin race's where retail has none
 - Shaman totems: retail's racial totems (`tools/races/retail_totems.py`, `dbc/[F-019]_retail_totems.sql`; the models are in WHE-common under their retail paths)
+- Character select and creation scene from Sirus (`UI_Vulpera`, in WHE-common `modpaks/F-019_mod-vulpera/`, with its own
+  textures) instead of the Tauren one, also with F-137 on (`ExilesReachOwnScene` in `GlueParent.lua`); the Tauren ambience
+  and lights
 
 ### Known Issues
 
