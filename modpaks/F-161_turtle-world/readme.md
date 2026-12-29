@@ -33,6 +33,9 @@
 - The client files: [WHE-common](https://github.com/Medviten/WHE-common)'s `patch-TurtleWorld.MPQ` (put it in the
   client's `Data`, as a folder or packed): the swap maps `World/Maps/AzerothTurtle` and `World/Maps/KalimdorTurtle`,
   Turtle's own maps, their minimaps, world map art, and the models, buildings, textures and sounds the client lacks
+  - Also Turtle's Goblin character creation scene, `Interface/Glues/Models/UI_TurtleGoblin` (copied by hand from
+    Turtle's client, renamed from `ui_goblin`; its 11 textures lie loose in `Interface/Glues/Models/`, where the M2
+    looks for them), for character creation's Turtle phase
 - For the world maps, a client from 2026-11-30 on (wowdecomp-256-bit: phase versions of WorldMapArea rows)
 - The server's terrain in its `maps/`: the swap maps 3161 and 3162 and Turtle's maps (see below)
 - Exploring Turtle's areas needs F-135's extended explored-zones field (their area bits are 16100 and up)
