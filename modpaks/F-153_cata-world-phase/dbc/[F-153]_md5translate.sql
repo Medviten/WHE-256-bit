@@ -89,6 +89,7 @@ INSERT INTO `md5translate` (`src`, `dst`, `dir`) VALUES
 ('AzerothCata\\map31_30.blp', 'AzerothCata\\map31_30.blp', 'AzerothCata'),
 ('AzerothCata\\map31_32.blp', 'AzerothCata\\map31_32.blp', 'AzerothCata'),
 ('AzerothCata\\map31_33.blp', 'AzerothCata\\map31_33.blp', 'AzerothCata'),
+('AzerothCata\\map30_41.blp', 'AzerothCata\\map30_41.blp', 'AzerothCata'),
 ('AzerothCata\\map31_41.blp', 'AzerothCata\\map31_41.blp', 'AzerothCata'),
 ('AzerothCata\\map31_42.blp', 'AzerothCata\\map31_42.blp', 'AzerothCata'),
 ('AzerothCata\\map31_43.blp', 'AzerothCata\\map31_43.blp', 'AzerothCata'),

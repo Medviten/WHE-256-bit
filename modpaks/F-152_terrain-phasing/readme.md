@@ -4,7 +4,7 @@
 ### Features
 - Cataclysm-style terrain swaps: for players (and creatures) in a phase, another map's tiles replace a map's own, on
   the client (terrain and minimap) and the server (heights, water and lava, and pathing on a swap navmesh if there is
-  one). Nothing changes for anyone else
+  one, and buildings if the swap map has vmaps). Nothing changes for anyone else
 - Swaps by zone phase: F-013's `phase_definitions.terrainswapmap` (used by F-102, the Lost Isles)
 - Swaps by phase aura, map-wide: the `terrain_swap_phase` table names a map, phase bits and the swap map. Give a spell
   the phase aura (261) with the misc value 1 plus those bits, and its target sees and walks the swap map's tiles
@@ -39,6 +39,7 @@ loads (the server sends them again). On the server, a swap map's `.map` files ov
 anything whose phase mask resolves to that swap, and its navmesh is used where it covers the path.
 
 ### Known Issues
-- Line of sight and collision with buildings use the base map's vmaps in every phase
+- Line of sight and collision with buildings use the base map's vmaps where the swap map has no `.vmtile` for the tile. A
+  line that crosses from a swapped tile to another one is checked against the buildings of the tile it starts in
 - The minimap keeps the tiles it has already drawn until the player moves on to another tile
 - GMs (`.gm on`) see every phase, on the base terrain

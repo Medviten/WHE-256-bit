@@ -3,7 +3,7 @@
 
 ### Features
 - The "Cataclysm World" aura (spell 153001) shows the Eastern Kingdoms and Kalimdor as the Cataclysm left them, where
-  Open Azeroth keeps WotLK's terrain: 682 tiles (250 in the Eastern Kingdoms, 432 in Kalimdor), among them flooded
+  Open Azeroth keeps WotLK's terrain: 683 tiles (251 in the Eastern Kingdoms, 432 in Kalimdor), among them flooded
   Thousand Needles, Azshara, Darkshore, Tanaris, Feralas, Ashenvale, the Barrens, Desolace, Wetlands and Stranglethorn
 - Only the terrain changes: NPCs, quests and everything else stay where they are, and players with the aura still see
   everyone. Minimaps change with it
@@ -37,6 +37,10 @@ textures, placed models and water. A tile is swapped where Cataclysm's differs f
 2 yards, texture or model overlap under 0.7, or 16+ chunks' water changed) and WotLK had the tile. Left out: zones
 WotLK didn't have (Vashj'ir, the Lost Isles, Tol Barad, Twilight Highlands: Open Azeroth's versions are deliberate
 edits, and the Lost Isles have F-102's phases), open sea and GM Island.
+
+Added by hand: Eastern Kingdoms 30_41. Its terrain is the same, but Cataclysm put another building there
+(`KZ_Gnomeragon02.wmo`), whose floors its Gnome start (F-193) and F-175's NPCs stand on. Its server collision was built
+for the one tile and added to the existing tree with `tools/models/vmap_add_tile.py`.
 
 ### Building it
 ```
