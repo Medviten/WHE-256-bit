@@ -81,8 +81,9 @@ PAINTED = {1469: (726, (463, 319), 80), 2175: (1409, (374.5, 319.6), 32.46)}
 # tiles under --island-tiles: chunks whose ground rises above sea level), pasted on the painted spot
 ISLANDS = {2175: "ExilesReach"}
 # the ring's radius in pixels of the 1002 x 668 art (the painted whirlpool's arms reach ~50 from its centre); the
-# continent's highlight rectangle (its WorldMapContinent boundaries) gets a tile more on each side to hold it
-RING = {1469: 50, 2175: 22}
+# continent's highlight rectangle (its WorldMapContinent boundaries) gets a tile more on each side to hold it.
+# ISLANDS outline their coast instead
+RING = {1469: 50}
 # the map's point (tile column, row) that goes on the painted spot: the whirlpool's eye (world 800, 800, the funnel
 # adt_fill_ocean.py leaves dry), not the middle of the tiles retail's region touches (half a tile off)
 PAINTED_EYE = {1469: (30.5, 30.5), 2175: (36.14, 31.43)}   # Exile's Reach: its UiMap region's middle
@@ -538,7 +539,8 @@ def land_chunks(tiles_dir, name):
 
 
 def paint_island(canvas, rows, m, tiles_dir, name, cache, build):
-    """ISLANDS: the map's own UiMap art at its PAINTED size, its land pixels (by the tiles) blended on the World art."""
+    """ISLANDS: the map's own UiMap art at its PAINTED size, its land pixels (by the tiles) blended on the World art.
+    Returns the 1002 x 668 mask of the pixels mostly land, for its highlight."""
     ui, (cx, cy), width = PAINTED[m]
     own, (xmin, ymin, xmax, ymax) = own_region(rows, ui, m)
     W, H, px = art_image(rows, ui, cache, build)
@@ -561,14 +563,16 @@ def paint_island(canvas, rows, m, tiles_dir, name, cache, build):
                 for c in range(3):
                     a_[c] += small[k + c]
                 a_[3] += 1
-    n = 0
+    n, mask = 0, bytearray(1002 * 668)
     for (x, y), (r, g, b, k, total) in acc.items():
         if k and 0 <= x < 1002 and 0 <= y < 668:
             o, f = (y * 1024 + x) * 4, k / total
             for c, v in enumerate((r / k, g / k, b / k)):
                 canvas[o + c] = round(canvas[o + c] * (1 - f) + v * f)
+            mask[y * 1002 + x] = f >= 0.5
             n += 1
     print(f"map {m}: painted {n} pixels of its island at {cx}, {cy}")
+    return bytes(mask)
 
 
 def paste_oa(canvas, oa, src, dst, area, holes, oa_label, label, land=None, oa_land=None):
@@ -668,8 +672,8 @@ def main():
                 oa[k:k + 1024] = px[y * 1024:(y + 1) * 1024]
         for m, (src, area, holes, oa_label, label) in OA_PASTE.items():
             paste_oa(canvas, oa, src, place[m][:3], area, holes, oa_label, label)
-        for m, directory in ISLANDS.items():
-            paint_island(canvas, rows, m, os.path.join(a.island_tiles, directory), directory, a.cache, a.build)
+        island = {m: paint_island(canvas, rows, m, os.path.join(a.island_tiles, directory), directory, a.cache, a.build)
+                  for m, directory in ISLANDS.items()}
         write_tiles(canvas, os.path.join(wm, "World"), "World", pool)
         for m, ui in list(NEW.items()) + [(m, p[0]) for m, p in PAINTED.items()]:
             name = CONTINENTS[m][0]
@@ -689,7 +693,9 @@ def main():
                   f"y {bounds[m][2]}..{bounds[m][3]}")
         own = owners(canvas, [(tiles[m], *place[m][:3]) for m in CONTINENTS])
         for i, m in enumerate(CONTINENTS):
-            owned = ring(m) if m in PAINTED else bytes(v == i + 1 for v in own)
+            # a painted island's highlight outlines its coast, as the others' (a ring round it was cut off by the
+            # Maelstrom's); the Maelstrom's painting is the whirlpool, so a ring
+            owned = island[m] if m in island else ring(m) if m in PAINTED else bytes(v == i + 1 for v in own)
             lights.append((m, highlight(owned, bounds[m], *place[m][:3])))
         jobs = []
         for m, px in lights:

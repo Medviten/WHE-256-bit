@@ -26,6 +26,10 @@
   or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
   explored-area overlays. With F-149, the World map shows Turtle's Eastern Kingdoms and Kalimdor too (the other
   continents stay), with their highlights (WHE-common's F-149 `WorldTurtle` art; a client from 2026-12-17 on)
+- Every phase's continent maps show every island it has: Turtle's islands on the normal maps and the Cata phase's
+  (Balor, Gillijim, Lapidis, Tel'Abim, Blackstone Island), the normal maps' Harandar and Open Azeroth isles on the
+  Turtle phase's, with their hover areas. The normal maps' islands drawn from zone map art (Harandar, Crestfall,
+  Havenswood, the Lost Isles, Kezan) are redrawn in the continent maps' plainer style
 - The aura lasts until cancelled (right-click) and is kept over logout and death. The Magic Mirror (item 1619000, 1 gold from
   Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
   `src/magic_mirror.cpp`. GMs can still use `.aura 14999017`
@@ -36,8 +40,8 @@
 - F-010_patch-open-azeroth (the tiles replace its Eastern Kingdoms and Kalimdor tiles)
 - F-152_terrain-phasing (its core patch, table and a client that draws swaps), with `TerrainPhasing.Enable = 1`
 - The client files: [WHE-common](https://github.com/Medviten/WHE-common)'s `patch-TurtleWorld.MPQ` (put it in the
-  client's `Data`, as a folder or packed), and this modpak's own files there (the islands' tiles, minimaps and the
-  two continents' horizon), which `deploy-dbc.sh` copies into the realm's patch. `patch-TurtleWorld.MPQ`: the swap maps `World/Maps/AzerothTurtle` and `World/Maps/KalimdorTurtle`,
+  client's `Data`, as a folder or packed), and this modpak's own files there (the islands' tiles, minimaps, the
+  two continents' horizon, and the normal and Cata continent maps with the islands), which `deploy-dbc.sh` copies into the realm's patch. `patch-TurtleWorld.MPQ`: the swap maps `World/Maps/AzerothTurtle` and `World/Maps/KalimdorTurtle`,
   Turtle's own maps, their minimaps, world map art, and the models, buildings, textures and sounds the client lacks
   - Also Turtle's Goblin character creation scene, `Interface/Glues/Models/UI_TurtleGoblin` (copied by hand from
     Turtle's client, renamed from `ui_goblin`; its 11 textures lie loose in `Interface/Glues/Models/`, where the M2
@@ -58,6 +62,11 @@ python -I -X utf8 tools/races/turtle_world_port.py <mod-turtle-content> --remap 
   --art-out <WHE-common>/patch-TurtleWorld.MPQ                     # also the world map art
 # F-149's World map with Turtle's continents (World art of the Turtle 3.3.5 port in References)
 python -I tools/models/phase_world_map.py Turtle <WHE-common>/patch-TurtleWorld.MPQ
+# every phase's continent maps with every island it has (after the port's --art-out): the Turtle phase's in
+# patch-TurtleWorld.MPQ, the normal and Cata maps in WHE-common's modpaks/F-161_turtle-world (after F-153 and F-162)
+python -I tools/models/phase_map_layers.py <WHE-common> <client Data>/enUS/patch-enUS-3.MPQ \
+  <client Data>/patch-OA-maps.MPQ "<mod-turtle-content>/client/Extracted MPQ files/Interface/WorldMap" \
+  D:/wow-scratch/turtle/remap.json "modpaks/F-161_turtle-world/dbc/[F-161]_worldmaparea.sql" --preview <dir>
 # patch-y (extracted) -> WHE-common/patch-TurtleWorld.MPQ, minimap md5translate rows
 python -I -X utf8 tools/models/turtle_client.py "<mod-turtle-content>/client/Extracted MPQ files" \
   <WHE-common>/patch-TurtleWorld.MPQ D:/wow-scratch/turtle/remap.json \
@@ -104,7 +113,11 @@ mmaps_generator <map> --tile <x>,<y>
 - World maps as F-153's (WorldMapArea 16100 + Turtle's id, overlays 161000 + Turtle's id): only the continent the
   player is on shows Turtle's maps; Crescent Grove and Frostmane Hollow have no world map art in Turtle's patch
 - `--new-map` writes an empty vmtree: a new Turtle map has no building collision until its vmaps are extracted
-- The islands aren't painted on the continents' normal map art, only on Turtle's; their zone maps work for everyone
+- Icepoint Rock lies north of Kalimdor's continent map, so no continent map shows it; its zone map works for everyone
+- The continent maps' Open Azeroth and Harandar islands (in the Turtle phase, and redrawn plainer on the normal maps)
+  are placed by hand-picked rectangles in `phase_map_layers.py`: if their art moves, the rectangles must too. The
+  normal Eastern Kingdoms map is drawn on F-162's, so a realm with this modpak and without F-162 still shows Harandar
+- The Cata phase's maps get only Turtle's islands, not Harandar or Open Azeroth's isles
 - Left out: Turtle's Deadmines, Wailing Caverns and Zul'Farrak changes (it changes their stock WMOs and tiles, which
   would apply to everyone), Turtle's height fixes and removals of stock spawns where its terrain differs (stock NPCs
   stand where Open Azeroth's ground is), its sky lights on the continents, and every client file the client already
