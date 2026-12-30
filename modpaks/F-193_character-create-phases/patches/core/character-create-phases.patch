@@ -252,3 +252,102 @@ index 86af983a6..b312c043e 100644
      }
  
      LOG_INFO("server.loading", "Loading Faction Change Achievement Pairs...");
+diff --git a/src/server/game/Globals/ObjectMgr.cpp b/src/server/game/Globals/ObjectMgr.cpp
+index b72e11dcd..87cebebf5 100644
+--- a/src/server/game/Globals/ObjectMgr.cpp
++++ b/src/server/game/Globals/ObjectMgr.cpp
+@@ -8754,8 +8754,8 @@ void ObjectMgr::LoadCharacterCreatePhases()
+     uint32 starts = 0;
+     if (WorldDatabase.Query("SHOW TABLES LIKE 'playercreateinfo_phase'"))
+     {
+-        //                                                0      1     2    3     4           5           6           7
+-        if (QueryResult result = WorldDatabase.Query("SELECT phase, race, map, zone, position_x, position_y, position_z, orientation FROM playercreateinfo_phase"))
++        //                                                0      1     2    3     4           5           6           7            8
++        if (QueryResult result = WorldDatabase.Query("SELECT phase, race, map, zone, position_x, position_y, position_z, orientation, cinematic FROM playercreateinfo_phase"))
+         {
+             do
+             {
+@@ -8775,6 +8775,13 @@ void ObjectMgr::LoadCharacterCreatePhases()
+ 
+                 itr->second.raceStarts[race] = start;
+                 itr->second.raceStartZones[race] = fields[3].Get<uint32>();
++                if (uint32 const cinematic = fields[8].Get<uint32>())
++                {
++                    if (sCinematicSequencesStore.LookupEntry(cinematic))
++                        itr->second.raceStartCinematics[race] = cinematic;
++                    else
++                        LOG_ERROR("sql.sql", "Table `playercreateinfo_phase`: phase {} race {} has unknown cinematic {}, ignored.", itr->first, race, cinematic);
++                }
+                 ++starts;
+             } while (result->NextRow());
+         }
+diff --git a/src/server/game/Globals/ObjectMgr.h b/src/server/game/Globals/ObjectMgr.h
+index 02c0908c8..dd3382e79 100644
+--- a/src/server/game/Globals/ObjectMgr.h
++++ b/src/server/game/Globals/ObjectMgr.h
+@@ -592,6 +592,7 @@ struct CharacterCreatePhase
+     uint32 mirrorItem = 0;                                  // turns the aura on and off, 0 = none
+     std::unordered_map<uint8, WorldLocation> raceStarts;    // race -> its start in this phase (playercreateinfo_phase)
+     std::unordered_map<uint8, uint32> raceStartZones;
++    std::unordered_map<uint8, uint32> raceStartCinematics;  // CinematicSequences id, no entry = the race's own
+ };
+ 
+ struct RepSpillover
+@@ -1141,6 +1142,7 @@ public:
+     void LoadPhaseDefinitions();
+     void LoadTerrainSwapPhases(); // Custom: F-152
+     void LoadCharacterCreatePhases(); // Custom: WHE F-193
++    [[nodiscard]] std::unordered_map<uint8, CharacterCreatePhase> const& GetCharacterCreatePhases() const { return _characterCreatePhaseStore; }
+     [[nodiscard]] CharacterCreatePhase const* GetCharacterCreatePhase(uint8 id) const
+     {
+         auto itr = _characterCreatePhaseStore.find(id);
+diff --git a/src/server/game/Handlers/CharacterHandler.cpp b/src/server/game/Handlers/CharacterHandler.cpp
+index e24850583..1b71364b3 100644
+--- a/src/server/game/Handlers/CharacterHandler.cpp
++++ b/src/server/game/Handlers/CharacterHandler.cpp
+@@ -369,11 +369,11 @@ namespace
+     }
+ 
+     // Custom: WHE F-193. Moves the just saved character, and its hearthstone, to its race's start in the phase, if it
+-    // has one. Death Knights keep Acherus
++    // has one. Hero classes keep their own start
+     bool SaveCreatePhaseStart(CharacterDatabaseTransaction trans, Player* player, CharacterCreatePhase const& phase)
+     {
+         auto itr = phase.raceStarts.find(player->getRace(true));
+-        if (itr == phase.raceStarts.end() || player->GetMapId() == 609)
++        if (itr == phase.raceStarts.end() || IsHeroClass(player->getClass()))
+             return false;
+ 
+         WorldLocation const& start = itr->second;
+@@ -393,6 +393,20 @@ namespace
+         return true;
+     }
+ 
++    // Custom: WHE F-193, the flyby of the phase start a new character stands at, 0 = the class's or race's own
++    uint32 GetPhaseStartCinematic(Player const* player)
++    {
++        for (auto const& [id, phase] : sObjectMgr->GetCharacterCreatePhases())
++        {
++            auto cinematic = phase.raceStartCinematics.find(player->getRace(true));
++            if (cinematic != phase.raceStartCinematics.end() && player->HasAura(phase.auraSpell)
++                && player->IsWithinDist3d(&phase.raceStarts.at(cinematic->first), 10.0f))
++                return cinematic->second;
++        }
++
++        return 0;
++    }
++
+     // Custom: WHE F-193, the row Player::_SaveAuras would write for the phase aura (effect 0, no duration)
+     void SaveCreatePhaseAura(CharacterDatabaseTransaction trans, ObjectGuid guid, uint32 spellId)
+     {
+@@ -1121,7 +1135,9 @@ void WorldSession::HandlePlayerLoginFromDB(LoginQueryHolder const& holder)
+ 
+         if (ChrClassesEntry const* cEntry = sChrClassesStore.LookupEntry(pCurrChar->getClass()))
+         {
+-            if (cEntry->CinematicSequence)
++            if (uint32 const phaseCinematic = GetPhaseStartCinematic(pCurrChar)) // Custom: WHE F-193
++                pCurrChar->GetCinematicMgr().StartCinematic(phaseCinematic);
++            else if (cEntry->CinematicSequence)
+                 pCurrChar->GetCinematicMgr().StartCinematic(cEntry->CinematicSequence);
+             else if (ChrRacesEntry const* rEntry = sChrRacesStore.LookupEntry(pCurrChar->getRace()))
+                 pCurrChar->GetCinematicMgr().StartCinematic(rEntry->CinematicSequence);

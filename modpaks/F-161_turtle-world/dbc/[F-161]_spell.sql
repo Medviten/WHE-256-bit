@@ -1,11 +1,13 @@
 -- F-161 Turtle World: the aura that puts a player in it. Phase aura (261) with phase 1 (everyone's, so the
 -- world's NPCs stay visible) plus 0x20000000, the phase bit terrain_swap_phase swaps Turtle's terrain for and Turtle's
 -- spawns are in. Lasts until cancelled (right-click) and is kept over logout.
+-- attributes_ex_3: SPELL_ATTR3_ALLOW_AURA_WHILE_DEAD, so it is kept through death too.
 
 DELETE FROM `spell` WHERE `id` = 14999017;
 INSERT INTO `spell` SET
   `id` = 14999017,
   `attributes` = 0,
+  `attributes_ex_3` = 1048576,
   `cast_time_index` = 1,
   `duration_index` = 21,
   `range_index` = 1,

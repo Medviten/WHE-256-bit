@@ -26,7 +26,7 @@
   or added (Arathi, Stonetalon, Tirisfal, ... and Northwind, Balor, Gilneas, Tel'Abim, Hyjal, ...), with their
   explored-area overlays. With F-149, the World map shows Turtle's Eastern Kingdoms and Kalimdor too (the other
   continents stay), with their highlights (WHE-common's F-149 `WorldTurtle` art; a client from 2026-12-17 on)
-- The aura lasts until cancelled (right-click) and is kept over logout. The Magic Mirror (item 1619000, 1 gold from
+- The aura lasts until cancelled (right-click) and is kept over logout and death. The Magic Mirror (item 1619000, 1 gold from
   Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
   `src/magic_mirror.cpp`. GMs can still use `.aura 14999017`
 - Turtle World and Cataclysm World exclude each other: a mirror that turns its world on removes the other's aura
