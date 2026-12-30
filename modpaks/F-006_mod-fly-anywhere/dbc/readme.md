@@ -3,7 +3,7 @@
 
 ### Features
 - Flyable Eastern Kingdoms and Kalimdor
-- Flyable Dalaran in Northrend, which Open Azeroth does not have (`[F-006]_areatable.sql`; delete the file for stock behaviour)
+- Flyable Dalaran in Northrend, which Open Azeroth does not have, and the Deeprun Tram (`[F-006]_areatable.sql`; delete the file for stock behaviour)
 - Custom taxi paths between Auberdine and Exodar, commented out (uncomment both `[F-006]_taxipath*.sql` files to use them)
 
 ### Known Issues
