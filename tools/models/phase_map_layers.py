@@ -19,6 +19,7 @@ each piece kept only if it holds land (not a moved label), blended in over a few
   wins): F-162's Eastern Kingdoms and Open Azeroth's Kalimdor plus Turtle's islands (ISLAND_ZONES: their tiles are
   for everyone, turtle_islands.py)
 - Cata phase (modpaks/F-161_turtle-world, AzerothCata / KalimdorCata, after F-153): F-153's maps plus the islands
+  and the normal maps' that F-153's lack (SIMPLIFY's: Harandar, Crestfall, Havenswood, the Lost Isles, Kezan)
 - The normal maps' islands drawn from zone map art (SIMPLIFY) are redrawn in the continent map's plainer style first
 - Each map's .zmp (the hover map: 128 x 128 area ids) gets the same areas: the layer's cells where the map has none
 """
@@ -53,7 +54,8 @@ EXTRAS = {"Azeroth": [(712, 2, 852, 168),     # Harandar (F-162)
                        (714, 552, 816, 648)]}
 EXTRA_FEATHER = 10
 # islands the normal maps draw from their zone map art (far more detail than the continent map's style), redrawn in
-# that style by simplify(): Harandar (F-162), Open Azeroth's Crestfall and Havenswood, the Lost Isles and Kezan
+# that style by simplify(): Harandar (F-162), Open Azeroth's Crestfall and Havenswood, the Lost Isles and Kezan.
+# F-153's maps lack them all: the Cata phase gets them too, their land and shelf only (its sea is another tone)
 SIMPLIFY = {"Azeroth": [(706, 12, 852, 170), (152, 384, 216, 442), (286, 214, 340, 256)],
             "Kalimdor": [(704, 270, 808, 370), (716, 552, 814, 652)]}
 SEA_DIST = 60      # simplify(): a pixel this far (summed channels) from the rectangle's sea is land
@@ -162,7 +164,7 @@ def simplify(art, stock, rect, patch):
     """Redraws the island in rect (pixels of 1002 x 668) in the continent map's style: its land (what differs from
     the rectangle's sea, holes filled) one soft colour, its own colours blurred, with a dark coast and a pale shelf;
     the sea round it the rectangle's sea colour; both with the grain of stock's parchment at patch (GRAIN_PATCH);
-    faded into the map over the rectangle's edge."""
+    faded into the map over the rectangle's edge. Returns the land's pixel indices (of 1002 x 668)."""
     x0, y0, x1, y1 = rect
     w, h = x1 - x0, y1 - y0
     at = lambda img, i: (((y0 + i // w) * 1024 + x0 + i % w) * 4)
@@ -201,6 +203,7 @@ def simplify(art, stock, rect, patch):
             v = v * (1 - edge[i] * 0.85) + (100, 72, 38)[c] * edge[i] * 0.85
             a = fade(i)
             art[k + c] = max(0, min(255, round(art[k + c] * (1 - a) + v * a)))
+    return [(y0 + i // w) * W + x0 + i % w for i in range(w * h) if land[i]]
 
 
 def blend(target, art, mask, protect=None, feather=FEATHER, grow=True):
@@ -246,6 +249,18 @@ def zmp_merge(target, layer, cells, wins=()):
     return struct.pack("<16384I", *t), n
 
 
+def dark(art, keep_out):
+    """1002 x 668 0/1 of art's dark strokes (labels, the map's torn edge) outside keep_out: a pasted shelf leaves them."""
+    return bytearray(not keep_out[i] and sum(art[(i // W * 1024 + i % W) * 4 + c] for c in range(3)) < 240
+                     for i in range(W * H))
+
+
+def rect_mask(rects, f=EXTRA_FEATHER):
+    """1002 x 668 0/1 of the rectangles grown by f: blend(..., feather=f, grow=False) pastes each whole."""
+    return bytearray(any(x0 - f <= i % W < x1 + f and y0 - f <= i // W < y1 + f for x0, y0, x1, y1 in rects)
+                     for i in range(W * H))
+
+
 def in_rects(rects):
     """cells(i, j): the zmp cell's middle inside one of rects (pixels of 1002 x 668)."""
     return lambda i, j: any(x0 <= (i + 0.5) / 128 * W < x1 and y0 <= (j + 0.5) / 128 * H < y1 for x0, y0, x1, y1 in rects)
@@ -272,8 +287,10 @@ def main():
             a.stock_mpq, "Interface\\WorldMap\\%s\\%s%d.blp" % (cont, cont, i)))
         normal = canvas(folder_tiles(os.path.join(f162, "Azeroth"), "Azeroth") if cont == "Azeroth"
                         else mpq_tiles(a.oa_mpq, "Kalimdor"))
+        simple = bytearray(W * H)
         for r in SIMPLIFY[cont]:
-            simplify(normal, stock, r, GRAIN_PATCH[cont])
+            for i in simplify(normal, stock, r, GRAIN_PATCH[cont]):
+                simple[i] = 1
         cata_art = canvas(folder_tiles(os.path.join(cata, cont + "Cata"), cont + "Cata"))
         d = open(os.path.join(a.release, cont + ".zmp"), "rb").read()
         turtle_zmp = struct.pack("<16384I", *(areas.get(v, v) for v in struct.unpack("<16384I", d)))
@@ -284,9 +301,7 @@ def main():
         rects, island_ids = zone_rects(sql, ISLAND_ZONES[cont], cont)
         islands = land_pieces(turtle_diff, turtle, rects)
         extras = EXTRAS[cont]
-        f = EXTRA_FEATHER
-        own = bytearray(any(x0 - f <= i % W < x1 + f and y0 - f <= i // W < y1 + f for x0, y0, x1, y1 in extras)
-                        for i in range(W * H))
+        own = rect_mask(extras)
 
         t_out = bytearray(turtle)
         print(cont, "Turtle phase: %d pixels of the normal map's own" % blend(t_out, normal, own, protect=turtle_diff,
@@ -297,7 +312,11 @@ def main():
         n_zmp2, k2 = zmp_merge(n_zmp, turtle_zmp, in_rects(rects), island_ids)
         c_out = bytearray(cata_art)
         print(cont, "Cata phase: %d pixels of Turtle's islands" % blend(c_out, turtle, islands))
+        print(cont, "Cata phase: %d pixels of the normal map's own" % blend(c_out, normal, box_max(simple, W, H, 6),
+                                                                           protect=dark(cata_art, simple)))
         c_zmp2, k3 = zmp_merge(c_zmp, turtle_zmp, in_rects(rects), island_ids)
+        c_zmp2, k4 = zmp_merge(c_zmp2, n_zmp, in_rects(SIMPLIFY[cont]))
+        k3 += k4
         print(cont, "hover cells added: Turtle %d, normal %d, Cata %d" % (k1, k2, k3))
         out += [(os.path.join(tw, cont + "Turtle"), cont + "Turtle", t_out, t_zmp),
                 (os.path.join(f161, cont), cont, n_out, n_zmp2),

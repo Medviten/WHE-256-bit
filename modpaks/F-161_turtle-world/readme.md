@@ -29,7 +29,7 @@
 - Every phase's continent maps show every island it has: Turtle's islands on the normal maps and the Cata phase's
   (Balor, Gillijim, Lapidis, Tel'Abim, Blackstone Island), the normal maps' Harandar and Open Azeroth isles on the
   Turtle phase's, with their hover areas. The normal maps' islands drawn from zone map art (Harandar, Crestfall,
-  Havenswood, the Lost Isles, Kezan) are redrawn in the continent maps' plainer style
+  Havenswood, the Lost Isles, Kezan) are redrawn in the continent maps' plainer style, and added to the Cata phase's
 - The aura lasts until cancelled (right-click) and is kept over logout and death. The Magic Mirror (item 1619000, 1 gold from
   Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
   `src/magic_mirror.cpp`. GMs can still use `.aura 14999017`
@@ -117,7 +117,6 @@ mmaps_generator <map> --tile <x>,<y>
 - The continent maps' Open Azeroth and Harandar islands (in the Turtle phase, and redrawn plainer on the normal maps)
   are placed by hand-picked rectangles in `phase_map_layers.py`: if their art moves, the rectangles must too. The
   normal Eastern Kingdoms map is drawn on F-162's, so a realm with this modpak and without F-162 still shows Harandar
-- The Cata phase's maps get only Turtle's islands, not Harandar or Open Azeroth's isles
 - Left out: Turtle's Deadmines, Wailing Caverns and Zul'Farrak changes (it changes their stock WMOs and tiles, which
   would apply to everyone), Turtle's height fixes and removals of stock spawns where its terrain differs (stock NPCs
   stand where Open Azeroth's ground is), its sky lights on the continents, and every client file the client already
