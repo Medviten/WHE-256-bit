@@ -1,4 +1,4 @@
--- [F-004] monk: charstartoutfit: a copy of the race's Warrior outfit (Recruit's set, a sword), else its Rogue one, for
+-- [F-004] monk: charstartoutfit: a copy of the race's Warrior outfit (Recruit's set) with a staff, else its Rogue one, for
 -- every race that can be a Monk (keep after the race modpaks and F-002). With F-134 on, MoP's own Monk outfit instead
 -- (below): F-134 ports its Trainee's items.
 
@@ -10,6 +10,14 @@ CREATE TEMPORARY TABLE `monk_outfit` SELECT o.* FROM `charstartoutfit` o
 INNER JOIN (SELECT DISTINCT `race` FROM `charbaseinfo` WHERE `class` = @Monk) b ON b.`race` = o.`race`
 WHERE o.`class` = (SELECT MIN(CASE WHEN p.`class` = @Warrior THEN 0 WHEN p.`class` = @Rogue THEN 1 ELSE 2 END * 100 + p.`class`) % 100
                    FROM `charstartoutfit` p WHERE p.`race` = o.`race` AND p.`gender` = o.`gender` AND p.`class` != @DeathKnight);
+-- Monks know none of the Warriors' two-handed swords, axes and maces: a Bent Staff instead (InventoryType 17 too), and
+-- no throwing axe for Trolls (25). Warrior outfits have their weapon in slot 1, 4 or 5
+UPDATE `monk_outfit` SET
+    `item_1` = IF(`inventory_type_1` = 17, @BentStaffItem, `item_1`), `display_item_1` = IF(`inventory_type_1` = 17, @BentStaffItemDisplay, `display_item_1`),
+    `item_4` = IF(`inventory_type_4` = 17, @BentStaffItem, `item_4`), `display_item_4` = IF(`inventory_type_4` = 17, @BentStaffItemDisplay, `display_item_4`),
+    `item_5` = IF(`inventory_type_5` = 17, @BentStaffItem, `item_5`), `display_item_5` = IF(`inventory_type_5` = 17, @BentStaffItemDisplay, `display_item_5`),
+    `item_7` = IF(`inventory_type_7` = 25, 0, `item_7`), `display_item_7` = IF(`inventory_type_7` = 25, -1, `display_item_7`),
+    `inventory_type_7` = IF(`inventory_type_7` = 25, -1, `inventory_type_7`);
 UPDATE `monk_outfit` SET `id` = (@CharStartOutfitID := @CharStartOutfitID + 1), `class` = @Monk;
 INSERT INTO `charstartoutfit` SELECT * FROM `monk_outfit`;
 DROP TEMPORARY TABLE `monk_outfit`;
