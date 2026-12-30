@@ -117,6 +117,10 @@ mmaps_generator <map> --tile <x>,<y>
 - The continent maps' Open Azeroth and Harandar islands (in the Turtle phase, and redrawn plainer on the normal maps)
   are placed by hand-picked rectangles in `phase_map_layers.py`: if their art moves, the rectangles must too. The
   normal Eastern Kingdoms map is drawn on F-162's, so a realm with this modpak and without F-162 still shows Harandar
+- Balor's pale ground on the continent maps is darkened toward its own land colour (`DIM` in `phase_map_layers.py`),
+  so it doesn't look highlighted; the Turtle phase's Vashj'ir keeps a faint smudge where the normal map's label was
+- Balor's terrain tiles (Azeroth 23–26 × 45–47) replace Open Azeroth's Vashj'ir seabed tiles for everyone: the south
+  of Vashj'ir (Abyssal Depths, Shimmering Expanse, Kelp'thar) is open Turtle sea floor or Balor land
 - Left out: Turtle's Deadmines, Wailing Caverns and Zul'Farrak changes (it changes their stock WMOs and tiles, which
   would apply to everyone), Turtle's height fixes and removals of stock spawns where its terrain differs (stock NPCs
   stand where Open Azeroth's ground is), its sky lights on the continents, and every client file the client already

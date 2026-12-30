@@ -48,11 +48,17 @@ EXTRAS = {"Azeroth": [(712, 2, 852, 168),     # Harandar (F-162)
                       # Open Azeroth's three isles west of Lordaeron and the small one north of them, with its
                       # "The Great Sea" (moved for them), over stock's
                       (176, 218, 336, 376),
-                      (242, 362, 340, 462),   # the grey-blue isle west of the Wetlands (its tip under "Eastern" left out)
-                      (158, 388, 212, 438)],  # the small isle west of it
+                      (158, 388, 212, 438)],  # Crestfall
           "Kalimdor": [(706, 274, 800, 362),  # Open Azeroth's isles east of Kalimdor (above "The Great Sea")
                        (714, 552, 816, 648)]}
 EXTRA_FEATHER = 10
+# normal-map islands for the Turtle phase that reach under a label: (the island's rectangle, its map's own label's
+# rectangle, whose strokes are painted out: unlettered), pasted with a narrow edge under Turtle's label's strokes:
+# Vashj'ir, the grey-blue isle west of the Wetlands, under "Eastern Kingdoms" (the normal map's "Ea" on its tip)
+UNDER_LABEL = {"Azeroth": [((240, 358, 394, 468), (344, 392, 396, 434))], "Kalimdor": []}
+# Turtle's islands drawn with a pale glow the others lack (as if highlighted): their pale pixels (summed channels
+# above 450) blended this far toward the island's own land colour (its other land pixels' mean, a fifth brighter)
+DIM = {"BalorTurtle": 0.6}
 # islands the normal maps draw from their zone map art (far more detail than the continent map's style), redrawn in
 # that style by simplify(): Harandar (F-162), Open Azeroth's Crestfall and Havenswood, the Lost Isles and Kezan.
 # F-153's maps lack them all: the Cata phase gets them too, their land and shelf only (its sea is another tone)
@@ -160,6 +166,74 @@ def _pieces(m, w, h):
     return out
 
 
+def land_of(art, rect):
+    """The island in rect (pixels of 1002 x 668): w x h 0/1 of what differs from the rectangle's sea (its border's
+    median), smoothed, holes filled; specks, thin slivers and pieces cut by the rectangle's edge (but the largest)
+    dropped. Also returns the sea colour."""
+    x0, y0, x1, y1 = rect
+    w, h = x1 - x0, y1 - y0
+    at = lambda i: (((y0 + i // w) * 1024 + x0 + i % w) * 4)
+    border = [i for i in range(w * h) if i % w < 3 or i // w < 3 or i % w >= w - 3 or i // w >= h - 3]
+    sea = [sorted(art[at(i) + c] for i in border)[len(border) // 2] for c in range(3)]
+    land = bytearray(sum(abs(art[at(i) + c] - sea[c]) for c in range(3)) > SEA_DIST for i in range(w * h))
+    land = bytearray(v > 0.5 for v in box_blur(list(land), w, h, 2))          # smooth the coast
+    land = _erode(box_max(land, w, h, 2), w, h, 2)                           # close small gaps
+    land = box_max(_erode(land, w, h, 2), w, h, 2)                           # open: thin tendrils off the coast go
+    core = _erode(land, w, h, 2)                                             # what survives opening: not a sliver
+    pieces = _pieces(land, w, h)
+    big = max(pieces, key=len) if pieces else []
+    for comp in pieces:
+        edge = any(q % w < 7 or q // w < 7 or q % w >= w - 7 or q // w >= h - 7 for q in comp)
+        if comp is not big and (len(comp) < 30 or edge or not any(core[q] for q in comp)):
+            for q in comp:
+                land[q] = 0
+    for comp in _pieces(bytearray(1 - v for v in land), w, h):               # holes (not reaching the edge): land
+        if not any(q % w in (0, w - 1) or q // w in (0, h - 1) for q in comp):
+            for q in comp:
+                land[q] = 1
+    return land, sea
+
+
+def letters(art, rect, thick=True, dark_sum=300, red=30):
+    """1002 x 668 0/1 of the brown label strokes in rect (dark, red over blue: not the grey-blue isles or the sea;
+    thick: only strokes thicker than the 1-2 pixel coastlines, which an erosion by 1 removes)."""
+    x0, y0, x1, y1 = rect
+    out = bytearray(W * H)
+    for y in range(y0, y1):
+        for x in range(x0, x1):
+            k = (y * 1024 + x) * 4
+            out[y * W + x] = art[k] + art[k + 1] + art[k + 2] < dark_sum and art[k] > art[k + 2] + red
+    return box_max(_erode(out, W, H, 1), W, H, 1) if thick else out
+
+
+def unlettered(art, rect):
+    """art with the label strokes in rect (a label's own rectangle: every stroke, thin or faint) painted out: the
+    blur of the pixels round them."""
+    out = bytearray(art)
+    let = box_max(letters(art, rect, thick=False, dark_sum=330, red=25), W, H, 1)
+    keep = [0.0 if v else 1.0 for v in let]
+    for r in (5, 12):                     # the wider blur where the near one has no unlettered pixel
+        den = box_blur(keep, W, H, r)
+        for c in range(3):
+            num = box_blur([art[(i // W * 1024 + i % W) * 4 + c] * keep[i] for i in range(W * H)], W, H, r)
+            for i in range(W * H):
+                if let[i] and den[i] > 1e-6:
+                    out[(i // W * 1024 + i % W) * 4 + c] = round(num[i] / den[i])
+        let = [v and d <= 1e-6 for v, d in zip(let, den)]
+    return out
+
+
+def global_mask(local, rect):
+    """A w x h 0/1 of rect as 1002 x 668."""
+    x0, y0, x1, y1 = rect
+    w = x1 - x0
+    out = bytearray(W * H)
+    for i, v in enumerate(local):
+        if v:
+            out[(y0 + i // w) * W + x0 + i % w] = 1
+    return out
+
+
 def simplify(art, stock, rect, patch):
     """Redraws the island in rect (pixels of 1002 x 668) in the continent map's style: its land (what differs from
     the rectangle's sea, holes filled) one soft colour, its own colours blurred, with a dark coast and a pale shelf;
@@ -168,20 +242,7 @@ def simplify(art, stock, rect, patch):
     x0, y0, x1, y1 = rect
     w, h = x1 - x0, y1 - y0
     at = lambda img, i: (((y0 + i // w) * 1024 + x0 + i % w) * 4)
-    border = [i for i in range(w * h) if i % w < 3 or i // w < 3 or i % w >= w - 3 or i // w >= h - 3]
-    med = lambda img, idx: [sorted(img[at(img, i) + c] for i in idx)[len(idx) // 2] for c in range(3)]
-    sea = med(art, border)
-    land = bytearray(sum(abs(art[at(art, i) + c] - sea[c]) for c in range(3)) > SEA_DIST for i in range(w * h))
-    land = bytearray(v > 0.5 for v in box_blur(list(land), w, h, 2))          # smooth the coast
-    land = _erode(box_max(land, w, h, 2), w, h, 2)                           # close small gaps
-    for comp in _pieces(land, w, h):                                         # specks of land: sea
-        if len(comp) < 30:
-            for q in comp:
-                land[q] = 0
-    for comp in _pieces(bytearray(1 - v for v in land), w, h):               # holes (not reaching the edge): land
-        if not any(q % w in (0, w - 1) or q // w in (0, h - 1) for q in comp):
-            for q in comp:
-                land[q] = 1
+    land, sea = land_of(art, rect)
     fl = list(land)
     den = box_blur(fl, w, h, 7)
     num = [box_blur([art[at(art, i) + c] * fl[i] for i in range(w * h)], w, h, 7) for c in range(3)]
@@ -300,13 +361,29 @@ def main():
         turtle_diff = changed(turtle, stock)
         rects, island_ids = zone_rects(sql, ISLAND_ZONES[cont], cont)
         islands = land_pieces(turtle_diff, turtle, rects)
+        for name in ISLAND_ZONES[cont]:
+            if name in DIM:
+                ((x0, y0, x1, y1),), _ = zone_rects(sql, [name], cont)
+                inside = [(i // W * 1024 + i % W) * 4 for i in range(W * H)
+                          if islands[i] and x0 <= i % W < x1 and y0 <= i // W < y1]
+                pale = [k for k in inside if sum(turtle[k:k + 3]) > 450]
+                land = [k for k in inside if k not in set(pale) and is_land(*turtle[k:k + 3])]
+                tone = [min(255, 1.2 * sum(turtle[k + c] for k in land) / max(1, len(land))) for c in range(3)]
+                f = DIM[name]
+                for k in pale:
+                    for c in range(3):
+                        turtle[k + c] = round(turtle[k + c] * (1 - f) + tone[c] * f)
         extras = EXTRAS[cont]
         own = rect_mask(extras)
 
         t_out = bytearray(turtle)
         print(cont, "Turtle phase: %d pixels of the normal map's own" % blend(t_out, normal, own, protect=turtle_diff,
                                                                                    feather=EXTRA_FEATHER, grow=False))
-        t_zmp, k1 = zmp_merge(turtle_zmp, n_zmp, in_rects(extras))
+        for r, label in UNDER_LABEL[cont]:
+            print(cont, "Turtle phase: %d pixels of the normal map's islands under a label" % blend(
+                t_out, unlettered(normal, label), rect_mask([r], 3), feather=3, grow=False,
+                protect=bytearray(a or b for a, b in zip(turtle_diff, letters(turtle, r)))))
+        t_zmp, k1 = zmp_merge(turtle_zmp, n_zmp, in_rects(extras + [r for r, _ in UNDER_LABEL[cont]]))
         n_out = bytearray(normal)
         print(cont, "normal: %d pixels of Turtle's islands" % blend(n_out, turtle, islands))
         n_zmp2, k2 = zmp_merge(n_zmp, turtle_zmp, in_rects(rects), island_ids)
