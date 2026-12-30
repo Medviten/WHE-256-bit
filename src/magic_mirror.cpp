@@ -1,5 +1,5 @@
 // The mirrors Narkk sells in Booty Bay: using one turns its world's phase aura on or off.
-// Magic Mirror (modpak F-161, item 1619000, spell 14999018): Turtle World, aura 14999017.
+// Turtle Mirror (modpak F-161, item 1619000, spell 14999018): Turtle World, aura 14999017.
 // Cataclysm Mirror (modpak F-153, item 1539000, spell 14999019): Cataclysm World, aura 153001.
 // Forever Mirror (modpak F-173, item 1739000, spell 14999021): Forever World, aura 14999020.
 // Without the modpak in the manifest its item and spell do not exist and nothing happens.

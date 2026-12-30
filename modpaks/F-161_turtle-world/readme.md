@@ -30,7 +30,7 @@
   (Balor, Gillijim, Lapidis, Tel'Abim, Blackstone Island), the normal maps' Harandar and Open Azeroth isles on the
   Turtle phase's, with their hover areas. The normal maps' islands drawn from zone map art (Harandar, Crestfall,
   Havenswood, the Lost Isles, Kezan) are redrawn in the continent maps' plainer style, and added to the Cata phase's
-- The aura lasts until cancelled (right-click) and is kept over logout and death. The Magic Mirror (item 1619000, 1 gold from
+- The aura lasts until cancelled (right-click) and is kept over logout and death. The Turtle Mirror (item 1619000, 1 gold from
   Narkk, the goblin pirate-supplies vendor in Booty Bay; not bound) turns it on or off: a 2 s cast, not in combat, scripted in WHE's
   `src/magic_mirror.cpp`. GMs can still use `.aura 14999017`
 - Turtle World and Cataclysm World exclude each other: a mirror that turns its world on removes the other's aura
@@ -99,7 +99,7 @@ mmaps_generator <map> --tile <x>,<y>
 
 ### Ids
 - Phase bit 0x20000000 (the aura's misc value 0x20000001 keeps phase 1); spell 14999017 "Turtle World"
-- Magic Mirror: item, Item.dbc display and SpellIcon 1619000, spell 14999018 (Highborne Soul Mirror icon)
+- Turtle Mirror: item, Item.dbc display and SpellIcon 1619000, spell 14999018 (Highborne Soul Mirror icon)
 - Maps 3161 `AzerothTurtle` and 3162 `KalimdorTurtle` (swap maps only, never entered); Turtle's maps keep their ids
 - Turtle's ids stay where nothing else uses them. Moved: 613 creature entries F-133/F-134 use (to 1610000 and up),
   280 items (1610000 and up), 59 creature loot ids (1615000 and up), 287 quest ids the retail map ports use (1610000 and up), 204 area ids retail or another modpak uses (30000 and up: retail's ports keep retail's ids; below 32768 for quest_template.QuestSortID),

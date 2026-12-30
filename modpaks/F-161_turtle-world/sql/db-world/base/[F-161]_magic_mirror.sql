@@ -1,4 +1,4 @@
--- F-161: the Magic Mirror, which turns the Turtle World aura (14999017) on or off (spell 14999018, scripted in WHE's
+-- F-161: the Turtle Mirror, which turns the Turtle World aura (14999017) on or off (spell 14999018, scripted in WHE's
 -- src/magic_mirror.cpp). Narkk, Booty Bay's goblin pirate-supplies vendor, sells it for 1 gold; not bound, so it can
 -- be traded or put on the auction house.
 DELETE FROM `item_template` WHERE `entry` = 1619000;
@@ -7,7 +7,7 @@ INSERT INTO `item_template` SET
   `class` = 0,
   `subclass` = 8,
   `SoundOverrideSubclass` = -1,
-  `name` = 'Magic Mirror',
+  `name` = 'Turtle Mirror',
   `displayid` = 1619000,
   `Quality` = 1,
   `ItemLevel` = 1,

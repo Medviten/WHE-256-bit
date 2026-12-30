@@ -14,6 +14,6 @@ CREATE TABLE IF NOT EXISTS `character_create_phase` (
 
 DELETE FROM `character_create_phase` WHERE `id` IN (1, 2, 3);
 INSERT INTO `character_create_phase` (`id`, `aura_spell`, `mirror_item`, `comment`) VALUES
-(1, 14999017, 1619000, 'F-161 Turtle World, Magic Mirror'),
+(1, 14999017, 1619000, 'F-161 Turtle World, Turtle Mirror'),
 (2, 153001, 1539000, 'F-153 Cataclysm World, Cataclysm Mirror'),
 (3, 14999020, 1739000, 'F-173 Forever World, Forever Mirror');
