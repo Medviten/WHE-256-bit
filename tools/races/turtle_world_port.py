@@ -851,11 +851,12 @@ INSERT INTO `terrain_swap_phase` (`map_id`, `phasemask`, `terrainswapmap`, `prio
             src = art.get(name.lower())
             if not src:
                 continue
-            dst_name = name + "Turtle" if r[0] in phase else name
+            renamed = r[0] in phase or r[2] in ISLAND_ZONES   # as area_name above
+            dst_name = name + "Turtle" if renamed else name
             dst = os.path.join(art_out, "Interface", "WorldMap", dst_name)
             os.makedirs(dst, exist_ok=True)
             for f in os.listdir(os.path.join(art_dir, src)):
-                g = dst_name + f[len(name):] if r[0] in phase and f.lower().startswith(name.lower()) else f
+                g = dst_name + f[len(name):] if renamed and f.lower().startswith(name.lower()) else f
                 shutil.copyfile(os.path.join(art_dir, src, f), os.path.join(dst, g))
                 n += 1
             zmp = os.path.join(art_dir, name + ".zmp")
