@@ -21,9 +21,6 @@ DELETE FROM `npc_vendor`                 WHERE entry      IN (1234567, 1337016);
 DELETE FROM `creature_loot_template`     WHERE Entry = 883;    -- "XP Rates" dev loot (lootid of 1337016)
 DELETE FROM `creature_immunities`        WHERE ID = 91102;     -- dev boss-immunity profile (1337016)
 
--- dev spawns
-DELETE FROM `creature` WHERE guid IN (12001140, 12001141);
-
--- Gnomey's dev crate GO 205112 + its two spawns (crate spawn 6500405; aura marker 6500008 on stock GO 183812)
-DELETE FROM `gameobject`          WHERE guid  IN (6500008, 6500405);
+-- Gnomey's dev crate GO 205112. No spawn deletes: the generated files no longer spawn any of these, and their old
+-- guids are other Kezan spawns now
 DELETE FROM `gameobject_template` WHERE entry = 205112;
