@@ -6,12 +6,17 @@
   gnome vendor at the Merchant Square in Gilneas City who sells convenience items for free: Foror's Crate of Endless Resist
   Gear Storage (a 36-slot bag), food, drink, potions and more
 - The props he stands on: a green glow (stock object 183812) and a half-size crate (205112), spawn guids 7900001-7900002
+- The same at his nine other spots, in F-175's Cataclysm World phase (not the normal world): Northshire, Stormwind (with
+  a second crate), Coldridge Valley, the Gnome start, Shadowglen, the Valley of Trials, the Echo Isles, Deathknell and
+  Camp Narache. Spawn guids 13900002-13900010 and 7900003-7900021
 - Not part of Cataclysm: Neltharion added him to their server. F-130 used to carry him; its port
-  (`tools/races/cata_gilneas_port.py`, `NELTHARION_NPCS`) now leaves him out, and this modpak holds what it dropped, so
-  he is there only if you want him
+  (`tools/races/cata_gilneas_port.py`, `NELTHARION_NPCS`) and F-175's
+  (`tools/races/cata_world_port.py`, `GNOMEY_PROPS`) leave him out, and this modpak holds what they dropped, so he is
+  there only if you want him
 
 ### Requirements
-- None. He stands in Gilneas City (map 0), where F-130's start puts new Worgen, but works without it
+- None. He stands in Gilneas City (map 0), where F-130's start puts new Worgen, but works without it. His
+  other spots show only in F-153's Cataclysm World phase, which F-175 fills
 
 ### Known Issues
 - The items and their displays are F-130's port of the 4.0.6a data, copied as they were (spawn guid 13900001)

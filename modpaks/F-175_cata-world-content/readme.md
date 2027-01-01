@@ -15,6 +15,7 @@
   Commander Thorak in Orgrimmar) and those two NPCs are seen without the aura. Mount Hyjal (Deathwing's Twilight's
   Hammer and Ragnaros), Uldum (the Neferset serve Deathwing) and the Twilight Highlands (the Worldbreaker) stay in
   the phase (`OPEN_ZONES` in the generator)
+- Neltharion's vendor Gnomey, with his green glow and crates in the starting zones, is in F-138_gnomey-helper instead
 - Graveyards of the new zones: Cataclysm's 33 (Neltharion's zone links, 4.0.6a's places) on ids 1750000 + Cataclysm's
   id, for everyone, with their spirit healers' spawns; the 11 with no healer in Neltharion's data (Vashj'ir's 10 among
   them) get one each (Mount Hyjal's two Turtle graveyards from F-161 keep their phase-only healers)
