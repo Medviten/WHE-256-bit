@@ -8,9 +8,9 @@
   With none, or for race and faction changes, there is no row
 - The character has the phase's aura from its first login, and that phase's mirror in its bags to turn it on and off
 - Start positions by phase (`playercreateinfo_phase`), where the character is bound too. In the Cataclysm phase Gnomes
-  start in Gnomeregan and Trolls on the Echo Isles, with F-175's quests; in Turtle WoW's, Goblins on Blackstone Island
+  and Mechagnomes start in Gnomeregan, Trolls and Zandalari Trolls on the Echo Isles, with F-175's quests; in Turtle WoW's, Goblins on Blackstone Island
   and High Elves in the Thalassian Highlands. Every other race starts where it does normally
-- Those four have the flyby and narration Cataclysm or Turtle WoW made for that start (`playercreateinfo_phase`'s
+- Those starts have the flyby and narration Cataclysm or Turtle WoW made for that start (`playercreateinfo_phase`'s
   `cinematic`, `dbc/[F-193]_phase_start_cinematics.sql`), each ending at it or just short of it
 - Characters who start in Acherus, Kezan or Gilneas get the mirror but not the aura: quests there move the player out
   of phase 1, which the aura would keep visible. They use the mirror once they have left

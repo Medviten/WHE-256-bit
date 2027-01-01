@@ -23,4 +23,6 @@ INSERT INTO `playercreateinfo_phase` (`phase`, `race`, `map`, `zone`, `position_
 (1, @Goblin, @Kalimdor, 30114, -233, -7177, 16.52, 1.76, 193001, 'Turtle: Goblin, Blackstone Island'),
 (1, @HighElf, @EasternKingdoms, 5225, 3212.63, -2501.44, 111.71, 0.79, 193002, 'Turtle: High Elf, Thalassian Highlands'),
 (2, @Gnome, @EasternKingdoms, @DunMorogh, -4983.42, 877.7, 274.31, 3.06393, 193003, 'Cataclysm: Gnome, Gnomeregan (Pinned Down)'),
-(2, @Troll, @Kalimdor, @Durotar, -1171.45, -5263.65, 0.847728, 5.78945, 193004, 'Cataclysm: Troll, Echo Isles (The Rise of the Darkspear)');
+(2, @Troll, @Kalimdor, @Durotar, -1171.45, -5263.65, 0.847728, 5.78945, 193004, 'Cataclysm: Troll, Echo Isles (The Rise of the Darkspear)'),
+(2, @Mechagnome, @EasternKingdoms, @DunMorogh, -4983.42, 877.7, 274.31, 3.06393, 193003, 'Cataclysm: Mechagnome, with the Gnomes'),
+(2, @ZandalariTroll, @Kalimdor, @Durotar, -1171.45, -5263.65, 0.847728, 5.78945, 193004, 'Cataclysm: Zandalari Troll, with the Darkspear');
