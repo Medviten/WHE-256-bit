@@ -9,6 +9,8 @@
 - The same at his nine other spots, in F-175's Cataclysm World phase (not the normal world): Northshire, Stormwind (with
   a second crate), Coldridge Valley, the Gnome start, Shadowglen, the Valley of Trials, the Echo Isles, Deathknell and
   Camp Narache. Spawn guids 13900002-13900010 and 7900003-7900021
+- Also in Quel'thalas, same phase, where Neltharion had only the crate: Gnomey (13900011) and the glow (7900023) are
+  added here, the crate is 7900022
 - Not part of Cataclysm: Neltharion added him to their server. F-130 used to carry him; its port
   (`tools/races/cata_gilneas_port.py`, `NELTHARION_NPCS`) and F-175's
   (`tools/races/cata_world_port.py`, `GNOMEY_PROPS`) leave him out, and this modpak holds what they dropped, so he is

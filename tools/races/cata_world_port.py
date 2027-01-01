@@ -72,8 +72,7 @@ MENU_BASE = TEXT_BASE = 17500000
 # markers (F-150 has its own) but for the two Captain's Logs triggers
 QUEST_HELPERS = {208829, 208880, 282280, 60011, 60014}
 NELTHARION_SERVER = lambda e: e not in QUEST_HELPERS and (e >= 99000 or 60000 <= e < 60400)
-# Gnomey's glow and crates go with him to F-138 (Stormwind has a second crate 4 yards off); others of the crate stay
-GNOMEY, GNOMEY_PROPS, GNOMEY_REACH = 1234567, {183812, 205112}, 5.0
+GNOMEY_PROPS = {183812, 205112}    # the glow and crate Neltharion's Gnomey stands on: F-138 has them, with him
 SUMMON_EFFECTS = (28, 56, 90, 134)   # summon, summon pet, kill credit, kill credit 2: their misc value is a creature
 GO_SUMMON_EFFECTS = (50, 76, 104, 105, 106, 107)   # trans door, summon object wild, object slots 1-4: an object
 # 4.3.4's CreatureDisplayInfo(Extra), CreatureModelData and GameObjectDisplayInfo, extracted from the 4.3.4 client's
@@ -198,10 +197,7 @@ class Plan:
         cata = [r for r in self.T[kind] if r["map"] in MAPS and r["zone"] in self.zones
                 and r["id"] not in G.NELTHARION_NPCS and not (kind == "creature" and NELTHARION_SERVER(r["id"]))]
         if kind == "gameobject":
-            spots = [r for r in self.T["creature"] if r["id"] == GNOMEY]
-            cata = [r for r in cata if r["id"] not in GNOMEY_PROPS or not any(
-                s["map"] == r["map"] and math.hypot(s["position_x"] - r["position_x"],
-                                                    s["position_y"] - r["position_y"]) < GNOMEY_REACH for s in spots)]
+            cata = [r for r in cata if r["id"] not in GNOMEY_PROPS]
         for r in cata:
             m, x, y, z = r["map"], r["position_x"], r["position_y"], r["position_z"]
             best = None
